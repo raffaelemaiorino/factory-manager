@@ -9,6 +9,12 @@ e il versioning [Semantic Versioning](https://semver.org/lang/it/).
 
 ## [Unreleased]
 
+## [3.12.20] - 2026-12-06
+
+### Changed
+- Runtime Electron aggiornato da 35.7 a 45.6 (motore Chromium più recente e patch di sicurezza)
+- Tool di build: `electron-builder` 26.18.1; dipendenze transitive (`tar`, `glob`, `minimatch`) allineate — `npm audit` a 0 vulnerabilità
+
 ## [3.12.19] - 2026-12-06
 
 ### Changed

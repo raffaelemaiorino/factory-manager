@@ -1,6 +1,6 @@
 {
   "name": "factory-manager",
-  "version": "3.12.19",
+  "version": "3.12.20",
   "description": "Unofficial local production planner for Satisfactory — chains, machines, rates, and power on your PC.",
   "productName": "Factory Manager",
   "desktopName": "factory-manager.desktop",
@@ -114,13 +114,18 @@
   "author": "Raffaele Maiorino",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^35.0.0",
-    "electron-builder": "^26.18.0"
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.1"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
     "html-to-image": "^1.11.13",
     "sql.js": "^1.17.0"
+  },
+  "overrides": {
+    "tar": "^8.1.3",
+    "glob": "^14.0.7",
+    "minimatch": "^11.0.10"
   },
   "social": {
     "facebook": "https://www.facebook.com/groups/factorymanager"

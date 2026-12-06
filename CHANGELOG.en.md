@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.12.20] - 2026-12-06
+
+### Changed
+- Electron runtime updated from 35.7 to 45.6 (newer Chromium engine and security patches)
+- Build tool: `electron-builder` 26.18.1; transitive deps (`tar`, `glob`, `minimatch`) aligned — `npm audit` reports 0 vulnerabilities
+
 ## [3.12.19] - 2026-12-06
 
 ### Changed

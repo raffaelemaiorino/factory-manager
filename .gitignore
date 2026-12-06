@@ -15,3 +15,7 @@ start.bat
 src/database/seeds/translations/_import-progress.json
 graphify-out/
 
+
+# Local Cursor chat restore backups
+_cursor-restore-backup/
+
