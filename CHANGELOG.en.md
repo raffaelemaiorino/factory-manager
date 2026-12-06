@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.12.19] - 2026-12-06
+
+### Changed
+- Updated `sql.js` dependency to 1.17.0 (in-process SQLite database)
+- Icons: Font Awesome updated from 6.7 to 7.3 (app CSS/webfont assets aligned)
+- Build tool: `electron-builder` updated to 26.18.0 (creates Windows installer and portable)
+
 ## [3.12.18] - 2026-09-09
 
 ### Fixed
