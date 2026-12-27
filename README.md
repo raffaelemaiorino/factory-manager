@@ -6,174 +6,156 @@
 
 > Italiano: [`README.it.md`](README.it.md)
 
-A local desktop app for planning Satisfactory factories.
+Factory Manager is a desktop app for planning factories in **Satisfactory**. Choose what to make and how much you want per minute. The app works out how many machines you need, how much raw material to extract, and how much power the factory will draw.
 
-I built it because working out production chains by hand (machines, rates, power, extractions) gets messy fast. Factory Manager keeps an item catalog, production plans, and power plans on your PC — no account, no cloud, not affiliated with Coffee Stain.
+I built Factory Manager because changing one target meant redoing the math for the whole production chain by hand. You can save your plans on your computer and work offline without an account.
 
-Plan chains, machines, rates, and layouts locally. Fan-made. Independent. Not affiliated with Coffee Stain.
+[Download Factory Manager from GitHub](https://github.com/raffaelemaiorino/factory-manager/releases) · [English changelog](CHANGELOG.en.md) · [Novità in italiano](CHANGELOG.md)
 
-## Features
+## Planning production
 
-### Auto-plan from targets
+Say you want 8 rotors and 10 reinforced iron plates per minute. With the default recipes, you need 200 screws per minute for the rotors and another 120 for the plates. Factory Manager combines both requirements into one step that produces **320 screws per minute**.
 
-Pick one or more products and a rate per minute — the app builds the chain for you: default recipes, raw extractions, and supply links, with shared intermediates combined instead of duplicated. Edit targets anytime; the tree rebuilds.
+The app works backward from your finished products to the raw materials, linking each step to the machines or extractors that supply it. When you change your targets, it rebuilds the chain.
 
-Same idea for **power**: set a target as **MW** or as **fuel consumption /min** (e.g. 200 compacted coal), choose generator and fuel. Generators and fuel/water extractions are sized automatically. For crafted fuels you can optionally create a linked Production plan, or keep power-only (generators + extractions).
+You can also build a plan one recipe at a time. Select an ingredient to find out how to make it. To find a use for an output such as uranium waste, select it to see which recipes consume it.
 
-### Constraints that match the factory floor
+The catalog lists item descriptions and recipes. **History** shows the resources you’ve viewed recently.
 
-- **Power shard budget** — limited (default 0 → prefer 100% clock) or unlimited
-- **Highest belt / pipe Mk** — edges, Complex tree mode, and per-step/per-station Mk selectors use these limits
-- **Sink byproducts** — optional disposal lines for unused secondary outputs (package fluids, sink solids)
+### Power shards and transport limits
 
-### Tree view you can actually navigate
+Enter the number of power shards you have or select **Unlimited**. The default is zero. When you set a limit, the planner favors machines running at 100% clock speed.
 
-- Left-to-right graph of extractions → steps → targets (and power: extractions → generators → MW)
-- **Simple / Complex** — Complex splits steps into manifold banks when belt/pipe throughput needs multiple lines
-- **Pan, zoom, fit, fullscreen** — scroll to zoom (sharp CSS zoom), drag empty space to pan, Fit to frame, fullscreen for big plans
-- Drag nodes freely; layout is kept across Simple ↔ Complex and rebuilds
-- Toolbar: **Belts/pipes** Mk hints on edges (off by default); export graph as **PNG**
-- Compact header in tree mode so the canvas gets the screen
-- Machine count @ clock highlighted on nodes and plan steps; build summary by building type
-- **Group tree** — if the plan has groups, each group is one node with only main inputs and outputs
-- Inputs show **(unlinked)** or **(external)** when they have no supply, or come from another plan
+Choose the highest belt and pipe tiers you’ve unlocked. To get those 120 screws per minute to the plate assemblers, you need two Mk.1 belts carrying 60 each or one Mk.2 belt.
 
-### Production plans
+The **Line schematic** shows how to split machines across lines. You can adjust machine counts and clock speeds to fit the lines while keeping total output the same.
 
-- Browse the game item catalog: names, descriptions, and recipes; resource picker with a recent **History** section
-- Rename, duplicate, and highlight plans; rename individual steps
-- Group steps, then rename, collapse, and reorder groups; collapse state is kept
-- Plan chains: inputs, outputs, machine counts, rates, overclock, Somersloop
-- Editable input/output rates (including byproducts) — recalculate machines and overclock
-- **Resource Schema Input / Output** — add a recipe that produces or consumes a chosen item (e.g. dispose of uranium waste)
-- Link an input to surplus from another production plan (**Link from production**)
-- Extractions split into **Minerals**, **Fluids**, and **Resource wells** (sub-nodes, pressurizer, nitrogen); water and crude oil as pump or well
-- Multi-source link allocation; auto-scale extractors/nodes when output exceeds max at 250% OC
-- Line schematic, per-step belt/pipe Mk, align-machines helper, Input/Output per machine panels
-- Save projects and reopen them later
+### Byproduct disposal
 
-### Power plans
+Enable **Sink byproducts** to add disposal steps for unused outputs. The planner can route solids to the AWESOME Sink and package fluids when a suitable recipe is available.
 
-- Generators + fuel, with editable rates (fuel, water, MW, waste) like Production
-- Link extractions ↔ generators; surplus/shortfall flags on extractions
-- Optional linked fuel Production plan when creating or rebuilding
-- Extractions auto-scale when typed output exceeds max at 250% OC
+### Resources and links between plans
 
-### Transport plans
+- Choose a source under **Minerals**, **Fluids**, or **Resource wells**. Water and crude oil can come from pumps or wells. Wells also supply nitrogen gas. Set the purity of each satellite node and adjust the pressurizer’s clock speed for the entire well.
+- You can split demand for an ingredient across several sources. If another plan makes more than it uses, select **Link from production** to use the surplus.
+- Check what each machine consumes and produces. Change any input or output rate, including a byproduct, to recalculate machine counts and clock speeds. If the extractors can’t keep up even at 250% clock speed, the app adds extractors or resource nodes.
 
-- Freight-car (train) plans for now; trucks, drones, and other vehicles stay visible but disabled
-- Saved routes with cargo and outbound/return times (min or s)
-- Automatic freight-car counts; station belt/pipe Mk; 2-port platform cap awareness
-- Solids: dedicated cars, or mixed with other solids; fluids stay in dedicated cars
-- Trains: convoy count splits load across trains; composition preview; click a car for slots or the fluid tank
-- Dashboard fleet overview (KPIs, cards, chart) and Transport shortcut
+You can rename, duplicate, or highlight a plan. Within a plan, you can rename steps and organize them into groups. Reorder the groups or collapse the ones you don’t need to see. They stay collapsed when you reopen the plan.
 
-### Share and restore plans
+### Tree view
 
-Export and import JSON for production and power (extractions, generators, links). One file = a backup or something you can send a friend. Imports are labeled `(import)` so they don’t get mixed up with your originals. The importer checks that the file is really a Factory Manager export before writing to the database.
+Read the tree from left to right, from raw materials to finished products. In a power plan, follow the fuel supply to the generators and see their output in MW.
 
-### Power metrics and power shards
+- **Simple** shows machine counts and clock speeds. **Complex** splits machines into rows when a single belt or pipe can’t carry the full load.
+- Turn on **Belts/pipes** to see how many belts or pipes each connection needs and which tier to use. This option is off by default.
+- **Group tree** shows each group as a single node with just its main inputs and outputs.
+- An input marked **(unlinked)** has no assigned source. If it’s marked **(external)**, another plan supplies it.
 
-- Base MW use in the catalog for extractors and production machines
-- Calculated use on plans and extractions (overclock + Somersloop)
-- Power shards and Somersloops in the side summary, plus totals in Info
-- Dashboard KPIs for use / balance, production vs use chart, top chains, generator mix, resource deficits, and a warning if you burn more than you produce
-- Clear status: Covered / Deficit / Uncovered, with MW of headroom or shortfall
+Drag the background to pan, scroll to zoom, or select **Fit** to see the whole tree. You can move nodes, switch to full screen, and export the tree as a PNG. The app remembers where you placed the nodes when you switch modes.
 
-### Languages
+## Power generation and consumption
 
-Italian and English first, then the full SCIM catalog set (German, French, Spanish, Polish, Portuguese, Dutch, and more) — UI strings plus resource, building, recipe, item description, and transport names. Your language choice is kept across restarts. Arabic, Hebrew, and Persian get basic RTL layout. If a UI string is missing, it falls back to English without breaking the app. New installs default to English UI and en-US number format.
+Choose a generator and fuel. Start with the power you want to generate in MW or the amount of fuel you have per minute.
 
-### Desktop app, data on your PC
+For example, 200 units of compacted coal per minute can supply 28 coal generators at 100% clock speed. Together, they generate **2,100 MW** and consume **1,260 m³ of water per minute**.
 
-Windows: NSIS installer or portable build. macOS and Linux builds are available too when published. Data stays local (AppData on Windows), with automatic migration if you used an older path. Fully offline.
+If you need to manufacture the fuel, select **Create linked fuel production** when creating or rebuilding the plan. Factory Manager builds a separate production plan for the fuel and links it to your generators.
 
-Footer shows the Coffee Stain disclaimer and attribution. Custom window chrome (no native Windows menu bar), updated logo, and a clearer Info popup.
+Change the fuel or water consumption, power output, or waste output to recalculate generator counts and clock speeds. Each connected source shows whether it can meet the generators’ demand.
 
-### Everyday comfort
+### Power balance
 
-- More reliable startup on slow PCs (no leftover “ghost” process)
-- Splash (“Preparing data…”) on first catalog seed
-- Sticky menu while you scroll
-- Dashboard KPIs in a four-column layout; hover-delete on projects
-- Settings: raise the caps for machines and generators; number format (IT / US)
-- Floating, draggable calculator and modals; Electron hardening, sandbox, file limits
+The build summary lists how many buildings of each type you need, along with power shards and Somersloops. The catalog shows the base power draw of each machine and extractor. The planner accounts for overclocking and Somersloops when calculating power use.
 
-### Update check
+The dashboard compares generation with consumption and shows how many MW you have to spare or how far short you are. Charts break down power by generator type, show each chain’s targets, and flag resource shortages.
 
-On launch the app can check GitHub for a newer release. If there is one, you get a dismissible banner with a download link — no forced download.
+## Rail transport
 
-Data can be wrong or out of date after a game patch. Double-check important numbers in-game if it matters.
+Only trains are available for route planning at the moment. Trucks, drones, and other vehicles appear in the list but can’t be selected.
 
-## Releases vs building yourself
+1. Choose the cargo and enter the outbound and return travel times in minutes or seconds.
+2. Set the number of trains on the route and choose the belts or pipes at the station. The app divides the load among the trains and calculates the number of freight cars per train, allowing for two ports per platform.
+3. Give each solid material its own car or load several materials into the same car. Each fluid needs dedicated cars.
 
-GitHub Releases include Windows installers / portable builds (and other platforms when published). Those binaries are built from this repo with electron-builder. They are **not code-signed**, so Windows SmartScreen (and similar warnings on macOS/Linux) may complain — that is normal for an unsigned indie app, not proof the file is malicious.
+Select a car in the train preview to inspect its inventory slots or tank level. The dashboard shows how many cars you need across all saved routes and links directly to the Transport section.
 
-If you prefer not to trust a prebuilt `.exe`, build from this source (steps below). That is the most transparent option.
+## Saving and sharing plans
 
-## Changelog
+On first launch, Factory Manager sets up the catalog on your computer. On Windows, it stores the database in `%APPDATA%\factory-manager\data\factory-manager.db`. If there’s no database there yet, the app checks the locations used by older versions and copies the most recent database it finds.
 
-- Italian: [`CHANGELOG.md`](CHANGELOG.md)
-- English: [`CHANGELOG.en.md`](CHANGELOG.en.md)
+Export a production or power plan as JSON to back it up or share it. The file includes your extraction setup and its connections to machines or generators. When you import a plan, the app checks the file format and adds `(import)` to the copy’s name.
 
-## Build from source (step by step)
+## Language and settings
 
-You do not need to be a developer. Roughly: install Node.js, download the code, install dependencies, run or build.
+The interface and catalog are available in 25 languages. New installations use English and US number formatting (1,234.56). You can change these settings independently. The app remembers your preferences and displays any missing interface translations in English. Arabic, Hebrew, and Persian have basic right-to-left support.
+
+In Settings, you can change the limits on machine and generator counts. The menu stays visible as you scroll. You can move the calculator and dialogs out of the way to keep your plan in view.
+
+## Updates
+
+At startup, Factory Manager checks GitHub for a newer release. If one is available, a banner offers a download link. You can dismiss it and keep working.
+
+After a Satisfactory update, check important numbers in the game in case the catalog still reflects the previous version.
+
+## Downloading the app
+
+The [Releases page](https://github.com/raffaelemaiorino/factory-manager/releases) lists the Windows installer and a portable `.exe` you can run directly. macOS and Linux packages appear on the same page when available.
+
+The release files are built from this repository with electron-builder. They’re unsigned, so Windows SmartScreen may display a warning. If you prefer to build the app yourself, follow the steps below.
+
+## Running from source
+
+You can run Factory Manager after the first four steps. Step 5 is only for building a package you can distribute.
 
 ### 1. Install Node.js
 
-1. Open [https://nodejs.org](https://nodejs.org)
-2. Download **Node.js 26 LTS** for your OS
-3. Install it with the default options
-4. Open a terminal (PowerShell on Windows, Terminal on macOS/Linux) and check:
+Download [Node.js 26 LTS](https://nodejs.org) for your operating system and install it with the default options. Open PowerShell on Windows or a terminal on macOS or Linux. Check that Node.js and npm are available.
 
 ```bash
 node -v
 npm -v
 ```
 
-Both commands should print a version number. If they fail, restart the terminal (or reboot) and try again.
+Both commands should print a version number. If your terminal doesn’t recognize them, reopen it and try again.
 
 ### 2. Get the source code
 
-**Option A — Git (if you have it):**
+If you use Git, run these commands.
 
 ```bash
 git clone https://github.com/raffaelemaiorino/factory-manager.git
 cd factory-manager
 ```
 
-**Option B — ZIP from GitHub:**
-
-1. On the GitHub repo page, click **Code → Download ZIP**
-2. Unzip somewhere easy to find
-3. In the terminal, `cd` into that folder
+Alternatively, select **Code → Download ZIP** on the [repository page](https://github.com/raffaelemaiorino/factory-manager). Extract the archive and use `cd` to enter the folder containing `package.json`.
 
 ### 3. Install dependencies
 
-From the project folder:
+Open a terminal in the project folder.
 
 ```bash
 npm ci
 ```
 
-This installs the versions recorded in `package-lock.json`. The first launch may download the Electron runtime. Run `npm test` to check the application logic and bundled assets.
+This installs the versions recorded in `package-lock.json`. The first launch may download Electron. Run `npm test` to check automatic planning, rate calculations, transport, and bundled assets.
 
-### 4. Run the app (no installer)
+### 4. Start Factory Manager
+
+You can run the app directly on Windows, macOS, or Linux without building an installer.
 
 ```bash
 npm start
 ```
 
-Or with more console logging:
+For more detailed console logs, start the app in development mode.
 
 ```bash
 npm run dev
 ```
 
-Same idea on Windows, macOS, and Linux — it is a normal Electron app.
+### 5. Build a package for your system
 
-### 5. Build installers / portable apps
+If you already ran `npm ci` in step 3, run only the build command for your platform.
 
 ```bash
 npm ci
@@ -182,55 +164,49 @@ npm run build:mac     # macOS: .dmg
 npm run build:linux   # Linux: AppImage
 ```
 
-Finished files go under `dist/`.  
-`npm run build` (no suffix) is the same as `npm run build:win` (kept for older habits).
+The packages go in `dist/`. Running `npm run build` is equivalent to `npm run build:win`. The Linux build produces both an AppImage and a `.deb` package.
 
-#### Windows code signing (optional)
+#### Windows code signing
 
-Without a certificate the Windows build is unsigned (SmartScreen may warn). To sign with Authenticode, set these before `npm run build:win`:
-
-- `CSC_LINK` — path to `.pfx` / `.p12` (or `WIN_CSC_LINK`)
-- `CSC_KEY_PASSWORD` — certificate password
-
-electron-builder picks them up automatically.
+To sign the files with Authenticode, set the environment variables before running `npm run build:win`. Set `CSC_LINK` (or `WIN_CSC_LINK`) to the path of your `.pfx` or `.p12` certificate and `CSC_KEY_PASSWORD` to its password. electron-builder reads these values during the build.
 
 #### macOS Gatekeeper
 
-The macOS build has `hardenedRuntime` enabled but is **not** notarized by Apple. Gatekeeper will warn on first launch (“unidentified developer”) unless you notarize it yourself (Apple Developer account) or the user right-clicks → **Open** once to bypass the warning.
+The macOS build enables `hardenedRuntime`. Apple hasn’t notarized the package, so Gatekeeper may prevent it from opening. Submitting a build for notarization requires an Apple Developer account.
 
 #### Linux AppImage
 
-You get a single `AppImage` file. Make it executable (`chmod +x`) and run it, or use an AppImage launcher. Running it directly often needs `libfuse2` on the host; without that, extract and run:
+Make the `AppImage` executable with `chmod +x` followed by the filename, or use an AppImage launcher. If your distribution requires `libfuse2` and it isn’t installed, you can extract the app and run it from the extracted folder.
 
 ```bash
 ./Factory*.AppImage --appimage-extract
 ./squashfs-root/factory-manager
 ```
 
-## Architecture (for contributors)
+## Architecture
 
-Everything runs locally — no server or cloud backend. Data lives in a SQLite database file (via [sql.js](https://sql.js.org/), SQLite compiled to WASM) in Electron’s per-user app-data folder.
+Factory Manager uses a local SQLite database through [sql.js](https://sql.js.org/), a build of SQLite compiled to WebAssembly. The database lives in Electron’s per-user data folder.
 
-- **`electron/`** — main process: window/lifecycle (`main.js`), IPC bridge as `window.satisfactory` (`preload.js`), GitHub update check (`update-check.js`), production-view UI state JSON (`production-ui-state-store.js`).
-- **`src/database/`** — data layer in the main process, reached only via IPC: schema/migrations, domain files (`items.js`, `buildings.js`, `production-chains.js`, `auto-plan.js`, `auto-plan-energy.js`, …), seeds under `seeds/`.
-- **`src/renderer/`** — UI (`index.html` + plain `<script>` files, no bundler). Load order in `index.html` matters; scripts share one global scope.
-- **`src/locales/ui/`** — UI language packs (not game catalog text).
-- **`scripts/`** — manual import helpers (`npm run import:*`). One-off generators live under `scripts/archive/` — see `scripts/archive/README.md`.
+- `electron/` contains the main process. `main.js` manages the window and app lifecycle. `preload.js` exposes the IPC bridge as `window.satisfactory`. The windows use context isolation with Node.js integration disabled. The GitHub update check runs in `update-check.js`. The `production-ui-state-store.js` module saves the production view’s state as JSON.
+- `src/database/` contains the schema, migrations, and planning logic. Modules such as `items.js`, `buildings.js`, `production-chains.js`, `auto-plan.js`, and `auto-plan-energy.js` run in the main process. The renderer calls them through IPC. Initial data lives in `seeds/`.
+- `src/renderer/` contains the interface. `index.html` loads plain `<script>` files without a bundler. The scripts share a global scope, so their order matters.
+- `src/locales/ui/` contains interface translations. Catalog translations live in `src/database/seeds/translations/`.
+- `scripts/` contains the manual import tools (`npm run import:*`). See [`scripts/archive/README.md`](scripts/archive/README.md) for the archived generators.
 
-There is a Node test suite for the production auto-plan / scale / transport domain (`npm test`). UI changes are still checked by running the app and trying the affected flow.
+To check interface changes, start the app and try the affected steps.
 
 ## Community
 
-Facebook group: [Factory Manager](https://www.facebook.com/groups/factorymanager)
+Join the [Factory Manager Facebook group](https://www.facebook.com/groups/factorymanager).
 
 ## Credits
 
-- **Auto-plan** (production & power from targets) and navigable tree view: [@loafdaddy](https://github.com/loafdaddy) — [PR #3](https://github.com/raffaelemaiorino/factory-manager/pull/3), integrated in **2.0.0**.
+Thanks to [@loafdaddy](https://github.com/loafdaddy) for the interactive tree view and the automatic planner for production and power. [PR #3](https://github.com/raffaelemaiorino/factory-manager/pull/3) was merged in version **2.0.0**.
 
 ## Disclaimer
 
-Factory Manager is an independent, unofficial fan project. It is not affiliated with, endorsed by, sponsored by, or connected to Coffee Stain Studios AB, Coffee Stain Publishing AB, or any Coffee Stain company.
+Factory Manager is an independent, unofficial fan project. It is not affiliated with, endorsed by, sponsored by, or connected to Coffee Stain Studios AB, Coffee Stain Publishing AB, or any other Coffee Stain company.
 
-Satisfactory and related names, trademarks, logos, images, icons, game data, and assets belong to Coffee Stain Studios AB and/or their respective owners. This app does not claim ownership of that content; game references are for identification and planning only.
+Satisfactory and its associated names, trademarks, logos, images, icons, game data, and assets belong to Coffee Stain Studios AB and/or their respective owners. Factory Manager claims no rights to this content. References to the game are solely for identification and factory planning.
 
-Factory Manager does not replace Satisfactory, does not let you play the game, and does not ship game executables or files. It is provided as-is, without warranties.
+Factory Manager does not replace Satisfactory, let you play the game, or distribute game files or executables. It is provided as is, without warranties.

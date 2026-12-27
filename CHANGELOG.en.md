@@ -1,25 +1,28 @@
 # Changelog
 
-All notable changes to this project are documented in this file.
+This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-
-> Italian version: see `CHANGELOG.md`.
+> [Versione italiana](CHANGELOG.md)
 
 ## [Unreleased]
+
+## [3.12.24] - 2026-12-27
+
+### Changed
+- The English and Italian READMEs now show how to calculate screw demand, choose conveyor belts, and size a coal power plant. The build instructions also cover the Linux `.deb` package.
+- Revised release notes in both languages and corrected decimal separators in older English examples.
 
 ## [3.12.23] - 2026-12-27
 
 ### Changed
-- README: features already in the app (resource wells, groups, cross-plan links, train transport) are now described in English and Italian
+- Both READMEs now explain how to use resource wells, group production steps, link plans, and plan train routes.
 
 ## [3.12.22] - 2026-12-26
 
 ### Fixed
-- The catalog shows item descriptions and recipe names in the selected language instead of the Italian fallback
-- Splash, file dialogs, startup errors, and calculator tooltips follow the interface language
-- Database error messages are translated; vehicles use the localized name when available
+- Item descriptions and recipe names now appear in the selected language where the catalog previously showed Italian text.
+- The splash screen, file dialogs, startup errors, and calculator tooltips now use the interface language.
+- The app now translates database errors and uses vehicle names in the selected language when available.
 
 ## [3.12.21] - 2026-12-26
 
@@ -33,132 +36,132 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [3.12.20] - 2026-12-06
 
 ### Changed
-- Electron runtime updated from 35.7 to 45.6 (newer Chromium engine and security patches)
-- Build tool: `electron-builder` 26.18.1; transitive deps (`tar`, `glob`, `minimatch`) aligned — `npm audit` reports 0 vulnerabilities
+- Updated Electron from 35.7 to 45.6, including a newer version of Chromium and security fixes.
+- Updated `electron-builder` to 26.18.1 along with `tar`, `glob`, and `minimatch`. At release time, `npm audit` reported no vulnerabilities.
 
 ## [3.12.19] - 2026-12-06
 
 ### Changed
-- Updated `sql.js` dependency to 1.17.0 (in-process SQLite database)
-- Icons: Font Awesome updated from 6.7 to 7.3 (app CSS/webfont assets aligned)
-- Build tool: `electron-builder` updated to 26.18.0 (creates Windows installer and portable)
+- Updated `sql.js`, which runs SQLite within the app, to 1.17.0.
+- Updated Font Awesome from 6.7 to 7.3, including the bundled stylesheets and web fonts.
+- Updated `electron-builder` to 26.18.0. It builds the Windows installer and portable app.
 
 ## [3.12.18] - 2026-09-09
 
 ### Fixed
-- Power: leftover extraction capacity is split across linked generators instead of each treating the full miner output as its own
-- Power / Production: linked surplus uses attributed leftover, not the producer’s full rate; exhausted producers show «fully used»
-- Power: generator output uses a localized «Electricity» label instead of hardcoded Italian
-- Transport: language switch reloads the list and open plan; unknown cargo is treated as missing stack size, not as a fluid
-- Dashboard: vehicle KPI uses fleet size (trains × cars), not per-train cars
+- Generators connected to the same source now share its remaining output. Previously, the calculation counted the entire amount for each generator.
+- In power and production plans, each connection now uses only its share of the surplus. Once the entire output is allocated, the producer is marked “fully used.”
+- The “Electricity” label on generator outputs now follows the interface language.
+- Changing languages refreshes both the transport list and the open plan. Unknown cargo now triggers a missing stack size warning instead of being classified as a fluid.
+- The dashboard now shows the total number of freight cars in the fleet by multiplying the number of trains by the cars per train.
 
 ## [3.12.17] - 2026-09-05
 
 ### Added
-- Production plans: pencil button to rename a resource step (e.g. “Non-fissile Uranium #1”)
+- Use the pencil button to rename a production step, such as “Non-fissile Uranium #1.”
 
 ### Fixed
-- Translations: localized pressurizer and miner/extractor terms that were still English; UI keys aligned (no missing keys)
+- Filled in missing interface translations, including terms for pressurizers, miners, and extractors that still appeared in English.
 
 ## [3.12.16] - 2026-08-30
 
 ### Fixed
-- Production steps: when multiple recipes produce the same output, progressive names use `#1`, `#2`, … by product item (no longer a separate `#1` per different recipe)
-- Transport: the trash button to remove a cargo line is always visible on the cargo card
+- Steps that make the same item now share one numbering sequence (`#1`, `#2`, …), even when they use different recipes.
+- The delete button stays visible on each cargo card in transport plans.
 
 ## [3.12.15] - 2026-08-20
 
 ### Changed
-- Transport: only the **freight car** (trains) can be selected when creating or editing a plan; trucks, drones and other vehicles stay visible but disabled until they are optimized
+- Only the **freight car** is available when you create or edit a transport plan. Trucks, drones, and other vehicles remain visible but disabled pending further optimization.
 
 ## [3.12.14] - 2026-08-20
 
 ### Added
-- Production tree: inputs with no link show bold **(unlinked)** (e.g. Pressure Conversion Cube)
+- The production tree marks inputs that have no source, such as a pressure conversion cube, as **(unlinked)**.
 
 ## [3.12.13] - 2026-08-20
 
 ### Added
-- Production tree: inputs linked from another plan show bold **(external)** (e.g. Uranium Waste)
+- The production tree marks inputs supplied by another plan, such as uranium waste, as **(external)**.
 
 ## [3.12.12] - 2026-08-20
 
 ### Fixed
-- Production tree: extractions appear and connect only when the link flag to a step is set (no more auto-wiring by resource type)
+- The tree now shows only sources explicitly linked to a production step. Previously, a matching resource type was enough to create a connection.
 
 ## [3.12.11] - 2026-08-20
 
 ### Fixed
-- Extraction links: after changing a step’s output, other steps and the shared extraction refresh too (no more “fully covered” while undersupplied)
+- Changing a step’s output now updates the shared source and every other step that uses it. The app no longer reports full coverage when there’s a shortage.
 
 ## [3.12.10] - 2026-08-20
 
 ### Changed
-- Extraction picker: fluid/well label only in history (same card subtitle style), not repeated in the already split sections
+- Only the history section of the extraction picker now labels entries as fluids or wells. The other sections already make that distinction in their headings.
 
 ## [3.12.9] - 2026-08-20
 
 ### Fixed
-- Extractions: from Fluids, water and crude oil again use the water pump / oil pump instead of a resource well
-- Extraction picker: history labels water and crude oil with (fluid) or (resource well)
+- Selecting water or crude oil under **Fluids** once again uses the corresponding pump. Wells remain available in their own section.
+- For water and crude oil, the history now shows your choice of fluid or resource well in parentheses.
 
 ## [3.12.8] - 2026-08-19
 
 ### Fixed
-- Translations: update banner, category label, and water fallback now present in Italian and English
-- Resource picker: the count (“N resources”) follows the UI language instead of staying in Italian
-- Non-IT/EN languages: filled missing keys (wells, power balance, calculator, tree zoom, line alignment, settings) and translated leftover English UI strings
+- The update banner, category label, and default “Water” label are now available in Italian and English.
+- The resource count in the picker now uses the interface language.
+- Completed translations beyond Italian and English for wells, power balance, the calculator, tree zoom, line alignment, and settings. Also translated text that still appeared in English.
 
 ## [3.12.7] - 2026-08-19
 
 ### Fixed
-- Resource wells: + and trash buttons on sub-nodes work; well extractions are correctly recognized in calculations
+- The buttons for adding and removing resource well nodes work again. Calculations now correctly identify resources extracted from wells.
 
 ### Changed
-- Resource wells: extractor field text left-aligned like other inputs
+- The extractor count for resource wells is now left-aligned like the other fields.
 
 ## [3.12.6] - 2026-08-19
 
 ### Changed
-- Resource wells: node output is read-only (no editable field); restored per-node extractor slider with aligned rows
+- Each well node’s output is read-only. You can adjust the extractor count with the restored slider, which now lines up with the other fields.
 
 ## [3.12.5] - 2026-08-19
 
 ### Changed
-- Resource wells: aligned node rows (no slider under extractors); editable output with production-schema styling and behavior (yellow field + external unit)
+- The slider and extractor count now share a row for each well node. You can edit output in the yellow field, with the unit alongside it, just as in production plans.
 
 ## [3.12.4] - 2026-08-19
 
 ### Changed
-- Resource wells: dedicated node row cards, column headers, readonly output field, and alignment consistent with other extractions
+- Each well node has its own card with column headings and a read-only output field. The fields line up with those for other extraction methods.
 
 ## [3.12.3] - 2026-08-19
 
 ### Changed
-- Resource wells: top row only output and pressurizer overclock; sub-nodes below with purity, extractors per node, output, and +/× buttons; fixed sliders overlapping labels
+- The top row shows only well output and pressurizer clock speed. Each node below shows purity, extractor count, output, and +/× controls. Sliders no longer cover the labels.
 
 ## [3.12.2] - 2026-08-19
 
 ### Changed
-- Resource wells: same config grid as other extractions (output, pressurizer overclock, extractors); extractor count slider restored; per-sub-node purity rows with visible delete button
+- The well controls for output, pressurizer clock speed, and extractor count now follow the layout used for other sources. The extractor slider is back. Each node shows its purity and a delete button.
 
 ## [3.12.1] - 2026-08-19
 
 ### Changed
-- Resource wells: overclock applies to the pressurizer only (one setting for the whole well), with power shards and consumption updated accordingly; extractors have no individual overclock
+- One pressurizer clock setting now applies to the whole well. The app updates power draw and the number of power shards required.
 
 ## [3.12.0] - 2026-08-19
 
 ### Added
-- Resource wells: per-sub-node purity, +/× buttons to add or remove extractors, schema linking for nitrogen gas too
+- You can set the purity of each well node, add or remove extractors with the +/× buttons, and link nitrogen gas wells to your plans.
 
 ### Changed
-- Resource wells: pressurizer power consumption (150 MW fixed per well at 100% OC, regardless of extractor count)
+- At 100% clock speed, the pressurizer draws 150 MW per well regardless of the number of extractors.
 
 ## [3.11.0] - 2026-08-19
 
 ### Added
-- Extractions: picker split into Minerals, Fluids, and Resource wells; water and crude oil appear as both pump and well; nitrogen gas added from wells
+- The extraction picker groups sources under **Minerals**, **Fluids**, and **Resource wells**. You can use pumps or wells for water and crude oil. Wells also supply nitrogen gas.
 
 ## [3.10.1] - 2026-08-19
 
@@ -240,16 +243,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [3.6.0] - 2026-08-15
 
 ### Added
-- Power: «Create linked fuel production» option when creating or rebuilding a plan — for crafted fuels you choose whether to also generate a Production plan
+- When creating or rebuilding a power plan, select “Create linked fuel production” to add a production plan for fuel that requires crafting.
 
 ### Changed
-- Power: with the option off, auto-plan only builds generators and extractions (water/coal); it no longer creates Production plans by surprise
+- With the option off, the planner adds only the generators and any water extractors and coal miners they need.
 
 ## [3.5.0] - 2026-08-15
 
 ### Added
-- Power: generator input/output rates (fuel, water, MW, waste) are editable like Production — they recalculate machines and overclock
-- Power: if fuel (or a linked rate) exceeds the max at 250% OC, generator count increases automatically
+- You can edit fuel and water consumption, power output in MW, and waste production just as you edit rates in production plans. The app recalculates generator counts and clock speeds.
+- If fuel demand or a linked rate exceeds what the generators can handle at 250% clock speed, the planner adds more generators.
 
 ## [3.4.1] - 2026-08-15
 
@@ -260,7 +263,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [3.4.0] - 2026-08-15
 
 ### Added
-- Power: auto-plan target can be MW or fuel consumption /min (e.g. 200 compacted coal)
+- You can plan power generation around a target in MW or a fuel consumption rate, such as 200 units of compacted coal per minute.
 
 ## [3.3.0] - 2026-08-15
 
@@ -292,7 +295,7 @@ Major: Transport — definitive train planning support (time units, total trip t
 ### Added
 - Transport: minutes/seconds time-unit selector in create and detail (always stored as seconds)
 - Transport: total trip time field (outbound + return); manual entry sets outbound and return to half each
-- Transport (trains only): convoy count field; load is split across trains (e.g. 2 trains ≈ half the cars per train)
+- Set the number of trains on a route to split the load between them. With two trains, for example, each needs roughly half as many freight cars.
 
 ### Changed
 - Transport: plan list uses a single-row layout with a compact summary; platform port-limit warning visible again
@@ -1307,7 +1310,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [1.3.3] - 2026-07-05
 
 ### Fixed
-- Resource production schema: inputs and outputs no longer show spurious values (e.g. 288,015/min instead of 288/min) when overclock and machines produce an exact total — floating-point noise is no longer rounded up
+- Rounding errors no longer inflate input and output rates when the machine count and clock speed give an exact total. For example, the plan now shows 288/min instead of 288.015/min.
 
 ## [1.3.2] - 2026-07-05
 
@@ -1330,7 +1333,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [1.2.5] - 2026-07-05
 
 ### Fixed
-- Reset resource schema: recipes with fractional base (e.g. silica 37,5/min) no longer round output to integer (38) with overclock recalculated to 101,334%; reset returns to base @ 100%
+- Resetting a recipe with a fractional output rate restores 100% clock speed. For silica, this gives 37.5 units per minute. Previously, the app rounded up to 38 and set the clock speed to 101.334%.
 
 ## [1.2.4] - 2026-07-05
 
@@ -1340,7 +1343,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [1.2.3] - 2026-07-05
 
 ### Fixed
-- Resource production schema: slow recipes (e.g. uranium rod 0,4/min, plutonium 0,25/min) now start from base @ 100% instead of being forced to 1/min with 250% overclock; slider and output field accept decimals when maximum is below 1/min
+- Slow recipes now start at 100% clock speed, including uranium fuel rods (0.4/min) and plutonium fuel rods (0.25/min). Previously, the app forced a rate of 1/min at 250% clock speed. The slider and output field accept decimals even when the maximum is below 1/min.
 
 ## [1.2.2] - 2026-07-05
 
@@ -1420,7 +1423,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.94] - 2026-07-04
 
 ### Changed
-- Energy, top summary table: shows all required inputs (coal, compacted coal, coke, water…) with Required, Produced, and Missing columns, as in Resource Planning
+- The table at the top of the power plan now shows the required, produced, and missing amounts for each input, including coal, compacted coal, coke, and water, just as in Resource Planning.
 
 ## [0.3.93] - 2026-07-04
 
@@ -1462,17 +1465,17 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.86] - 2026-07-04
 
 ### Fixed
-- Power generators: compacted coal @ 100% uses exact value **7,142857**/min (not rounded to 7,144)
+- At 100% clock speed, the calculation uses the full consumption rate for compacted coal instead of rounding it to 7.144 units per minute. To six decimal places, the rate is **7.142857**.
 
 ## [0.3.85] - 2026-07-04
 
 ### Fixed
-- Power generators: changing fuel type (e.g. compacted coal → coal) calculation restarts from new fuel default @ 100%
+- When you switch fuels, for example from compacted coal to coal, the calculation starts from the new fuel’s base consumption at 100% clock speed.
 
 ## [0.3.84] - 2026-07-04
 
 ### Fixed
-- Power generators: fuel field shows full decimals on default restore (e.g. compacted coal 7,144/min)
+- Resetting a generator to its defaults shows all decimal places in the fuel field, for example 7.144 units of compacted coal per minute.
 
 ## [0.3.83] - 2026-07-04
 
@@ -1487,7 +1490,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.81] - 2026-07-04
 
 ### Fixed
-- Resource schemas: Output field arrows and spinner advance by ±1 and keep integer values (no more 0,001 steps after overclock recalculation)
+- The Output arrows in production steps now change the value by 1 and keep it at a whole number. Recalculating clock speed could previously reduce the step to 0.001.
 
 ## [0.3.80] - 2026-07-04
 
@@ -1536,7 +1539,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 
 ### Added
 - New **Energy** section: create schemas with extractions (water and coal) and generators
-- Coal generator: 75 MW at 100%, overclock, fuel (coal, compacted coal, petroleum coke) and water consumption (45 m³/min)
+- The coal generator produces 75 MW at 100% clock speed and uses 45 m³ of water per minute. You can overclock it and choose coal, compacted coal, or petroleum coke as fuel.
 
 ## [0.3.71] - 2026-07-04
 
@@ -1602,7 +1605,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.59] - 2026-07-04
 
 ### Fixed
-- Output slider in resource extractions: each step sets an exact integer value (67, 68, …) without decimals from overclock recalculation (no more 67,001)
+- The extraction output slider now selects whole numbers (67, 68, …). Recalculating clock speed no longer introduces fractional values such as 67.001.
 
 ## [0.3.58] - 2026-07-04
 
@@ -1618,7 +1621,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.56] - 2026-07-04
 
 ### Changed
-- Values calculated to three decimals (output, overclock, rate): rounded up (e.g. 83,333… → 83,334)
+- The app rounds output, clock speeds, and rates up to three decimal places. For example, 83.333… becomes 83.334.
 
 ## [0.3.55] - 2026-07-04
 
@@ -1658,7 +1661,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.48] - 2026-07-04
 
 ### Fixed
-- Links between schemas: surpluses and deficits below 0,05/min (or 0,1% of flow) no longer shown — avoids false "Surplus: 0,01/min" from decimal overclock rounding
+- Links between plans now hide surpluses and shortfalls below 0.05 units per minute or 0.1% of the flow. This prevents false surplus warnings such as 0.01 units per minute caused by clock speed rounding.
 
 ## [0.3.47] - 2026-07-04
 
@@ -1698,12 +1701,12 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 
 ### Changed
 - Overclock slider: always steps of 1 (integer values); overclock numeric field keeps decimals when calculated from output
-- Total output with up to 3 decimals when overclock is not an integer (e.g. 63,333% → 19 /min)
+- When the clock speed is fractional, total output shows up to 3 decimal places. For example, a machine running at 63.333% produces 19 units per minute.
 
 ## [0.3.40] - 2026-07-04
 
 ### Changed
-- Output per machine moved to building panel (orange row): e.g. **19 /min** 1× @ 63,333%; removed separate field below overclock/machines
+- The orange row in the building panel now shows output per machine, for example **19 units per minute** for 1 machine at 63.333% clock speed. This replaces the separate field below the clock speed and machine count controls.
 
 ## [0.3.39] - 2026-07-04
 
@@ -1852,7 +1855,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.12] - 2026-07-04
 
 ### Fixed
-- Resource schemas: +/- arrows on Output and Overclock increment/decrement by 1 (no longer 0,001)
+- In production plans, the arrows in the Output and Overclock fields now change the value by 1 per click. The previous increment was 0.001.
 
 ## [0.3.11] - 2026-07-04
 
@@ -1895,7 +1898,7 @@ Major release: target-based auto-plan (production and power), navigable tree vie
 ## [0.3.5] - 2026-07-04
 
 ### Fixed
-- Somersloop toggle: output now scales by ratio (×1,5 / ×1,25 etc.) without machine rounding drift
+- Toggling a Somersloop now applies the correct output multiplier (for example, ×1.5 or ×1.25) without accumulating rounding errors in the machine count.
 
 ## [0.3.4] - 2026-07-04
 

@@ -1,25 +1,28 @@
 # Changelog
 
-Tutte le modifiche rilevanti del progetto sono documentate in questo file.
+Il registro delle modifiche segue il formato [Keep a Changelog](https://keepachangelog.com/it/1.1.0/). Per i numeri di versione il progetto usa il [versionamento semantico](https://semver.org/lang/it/).
 
-Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/),
-e il versioning [Semantic Versioning](https://semver.org/lang/it/).
-
-> English version: see `CHANGELOG.en.md`.
+> [English version](CHANGELOG.en.md)
 
 ## [Unreleased]
+
+## [3.12.24] - 2026-12-27
+
+### Changed
+- I README in italiano e inglese ora spiegano con esempi come calcolare il fabbisogno di viti, scegliere i nastri e dimensionare una centrale a carbone. Le istruzioni per Linux includono anche il pacchetto `.deb`.
+- Riviste le note di rilascio in entrambe le lingue. Negli esempi numerici del changelog inglese è stato corretto l’uso del separatore decimale.
 
 ## [3.12.23] - 2026-12-27
 
 ### Changed
-- README: funzioni già presenti nell’app (pozzi, gruppi, collegamenti tra schemi, trasporti treno) ora descritte in italiano e inglese
+- I README in italiano e inglese ora spiegano come usare i pozzi di risorse, raggruppare le fasi, collegare gli schemi e pianificare il trasporto ferroviario.
 
 ## [3.12.22] - 2026-12-26
 
 ### Fixed
-- Il catalogo mostra descrizioni e nomi delle ricette nella lingua scelta, invece del testo italiano di fallback
-- Splash, dialoghi di file, errori di avvio e suggerimenti della calcolatrice seguono la lingua dell’interfaccia
-- I messaggi di errore del database arrivano tradotti; i veicoli usano il nome localizzato quando disponibile
+- Il catalogo mostra le descrizioni degli oggetti e i nomi delle ricette nella lingua scelta anche nei casi in cui prima comparivano in italiano.
+- La schermata di avvio, le finestre di selezione dei file, gli errori di avvio e i suggerimenti della calcolatrice seguono la lingua dell’interfaccia.
+- L’app traduce i messaggi di errore del database e mostra i nomi dei veicoli nella lingua scelta quando la traduzione è disponibile.
 
 ## [3.12.21] - 2026-12-26
 
@@ -33,132 +36,132 @@ e il versioning [Semantic Versioning](https://semver.org/lang/it/).
 ## [3.12.20] - 2026-12-06
 
 ### Changed
-- Runtime Electron aggiornato da 35.7 a 45.6 (motore Chromium più recente e patch di sicurezza)
-- Tool di build: `electron-builder` 26.18.1; dipendenze transitive (`tar`, `glob`, `minimatch`) allineate — `npm audit` a 0 vulnerabilità
+- Aggiornato Electron dalla versione 35.7 alla 45.6, con una versione più recente di Chromium e correzioni di sicurezza.
+- Il progetto usa ora `electron-builder` 26.18.1 e versioni aggiornate di `tar`, `glob` e `minimatch`. Al momento del rilascio, `npm audit` non segnalava vulnerabilità.
 
 ## [3.12.19] - 2026-12-06
 
 ### Changed
-- Dipendenza `sql.js` aggiornata a 1.17.0 (database SQLite in-process)
-- Icone: Font Awesome aggiornato da 6.7 a 7.3 (asset CSS/webfonts dell’app allineati)
-- Tool di build: `electron-builder` aggiornato a 26.18.0 (crea installer e portable Windows)
+- L’app usa ora `sql.js` 1.17.0 per eseguire SQLite.
+- L’aggiornamento di Font Awesome dalla versione 6.7 alla 7.3 include i relativi fogli di stile e caratteri.
+- Per creare il programma di installazione e la versione portatile per Windows, il progetto usa ora `electron-builder` 26.18.0.
 
 ## [3.12.18] - 2026-09-09
 
 ### Fixed
-- Energia: la capacità residua delle estrazioni è ripartita tra i generatori collegati invece di conteggiare l’output completo per ciascuno
-- Energia / Produzione: il surplus collegato usa la quota attribuita, non l’output pieno del produttore; i produttori esauriti mostrano «usato completamente»
-- Energia: etichetta uscita generatore localizzata («Elettricità» / «Electricity») invece del testo italiano fisso
-- Trasporto: il cambio lingua ricarica elenco e piano aperto; cargo sconosciuto non è più trattato come fluido
-- Dashboard: il KPI veicoli usa la flotta (treni × vagoni), non i vagoni per treno
+- I generatori collegati alla stessa estrazione ora si dividono la quantità residua. Prima il calcolo assegnava l’intera quantità a ciascun generatore.
+- Negli schemi di energia e produzione, ogni collegamento usa solo la quota di eccedenza assegnata. Quando non resta nulla, il produttore risulta «usato completamente».
+- L’etichetta «Elettricità» all’uscita dei generatori segue la lingua dell’interfaccia.
+- Quando cambi lingua, si aggiornano sia l’elenco dei piani di trasporto sia il piano aperto. Per le merci sconosciute l’app segnala che manca il numero di unità per pila e non le classifica più come fluidi.
+- La dashboard mostra il numero totale di vagoni della flotta, calcolato moltiplicando il numero di treni per i vagoni di ciascun treno.
 
 ## [3.12.17] - 2026-09-05
 
 ### Added
-- Schemi di produzione: pulsante matita per rinominare lo schema risorsa (es. «Uranio non fissile #1»)
+- Usa il pulsante con la matita per rinominare una fase di produzione, ad esempio «Uranio non fissile #1».
 
 ### Fixed
-- Traduzioni: pressurizzatore e termini estrazione/trivella localizzati dove restavano in inglese; chiavi UI allineate (nessuna chiave mancante)
+- Completate le traduzioni mancanti dell’interfaccia, compresi i termini relativi al pressurizzatore, alle trivelle e alle estrazioni rimasti in inglese.
 
 ## [3.12.16] - 2026-08-30
 
 ### Fixed
-- Schemi di produzione: con più ricette per lo stesso output il nome progressivo è `#1`, `#2`, … in base all’item prodotto (non più una `#1` per ogni ricetta diversa)
-- Trasporti: il cestino per rimuovere un cargo è sempre visibile sulla card
+- Le fasi che producono lo stesso oggetto seguono un’unica numerazione (`#1`, `#2`, …), anche se usano ricette diverse.
+- Nei piani di trasporto il pulsante per rimuovere una merce è sempre visibile sulla relativa scheda.
 
 ## [3.12.15] - 2026-08-20
 
 ### Changed
-- Trasporti: in creazione e nel dettaglio si può selezionare solo il **vagone merci** (treni); camion, drone e altri mezzi restano visibili ma disabilitati finché non vengono ottimizzati
+- Quando crei o modifichi un piano di trasporto puoi selezionare solo il **vagone merci**. Camion, droni e altri mezzi restano visibili ma disabilitati in attesa di ulteriori ottimizzazioni.
 
 ## [3.12.14] - 2026-08-20
 
 ### Added
-- Albero produzione: sugli input senza collegamento compare **(non collegato)** in grassetto (es. Cubo convertitore di pressione)
+- Nell’albero di produzione, **(non collegato)** identifica gli ingredienti senza una fonte, ad esempio un cubo convertitore di pressione.
 
 ## [3.12.13] - 2026-08-20
 
 ### Added
-- Albero produzione: sugli input collegati da uno schema esterno compare **(esterno)** in grassetto (es. Scorie di uranio)
+- Nell’albero di produzione, **(esterno)** identifica le risorse che arrivano da un altro schema, ad esempio le scorie di uranio.
 
 ## [3.12.12] - 2026-08-20
 
 ### Fixed
-- Albero produzione: le estrazioni compaiono e si collegano solo se c’è il flag di collegamento allo schema (niente più collegamento automatico per tipo di risorsa)
+- L’albero mostra solo le estrazioni collegate esplicitamente a una fase. Prima bastava che il tipo di risorsa coincidesse.
 
 ## [3.12.11] - 2026-08-20
 
 ### Fixed
-- Collegamenti estrazione: dopo aver cambiato l’output di uno schema, si aggiornano anche gli altri schemi e l’estrazione che condividono la stessa risorsa (niente più «coperto completamente» in sottoscorta)
+- Quando modifichi la produzione di una fase, l’app aggiorna anche l’estrazione condivisa e le altre fasi collegate. Se la risorsa scarseggia, il fabbisogno non risulta più coperto per intero.
 
 ## [3.12.10] - 2026-08-20
 
 ### Changed
-- Picker estrazioni: etichetta liquido/pozzo solo in cronologia (stesso stile delle card), non ripetuta nelle sezioni già divise
+- Nella finestra di selezione delle estrazioni, le etichette che distinguono liquidi e pozzi compaiono solo nella cronologia. Nelle altre sezioni la distinzione è già nel titolo.
 
 ## [3.12.9] - 2026-08-20
 
 ### Fixed
-- Estrazioni: da Liquidi, acqua e greggio usano di nuovo pompa acqua / pompa petrolio invece del pozzo di risorse
-- Picker estrazioni: in cronologia acqua e greggio indicano tra parentesi se sono liquido o pozzo di risorse
+- Selezionando acqua o greggio in **Liquidi**, l’app usa di nuovo la pompa corrispondente. I pozzi restano disponibili nella sezione dedicata.
+- Per l’acqua e il greggio, la cronologia indica tra parentesi se hai scelto un liquido o un pozzo di risorse.
 
 ## [3.12.8] - 2026-08-19
 
 ### Fixed
-- Traduzioni: banner aggiornamento, etichetta categoria e fallback «Acqua» presenti in italiano e inglese
-- Picker risorse: il conteggio («N risorse») segue la lingua invece di restare in italiano
-- Lingue diverse da IT/EN: allineate le chiavi mancanti (pozzi, bilancio potenza, calcolatrice, zoom albero, allineamento linee, impostazioni) e tradotto l’inglese rimasto nell’interfaccia
+- L’avviso di aggiornamento, l’etichetta della categoria e il nome predefinito «Acqua» sono disponibili in italiano e in inglese.
+- Il conteggio delle risorse nella finestra di selezione segue la lingua dell’interfaccia.
+- Completate le traduzioni nelle altre lingue per i pozzi, il bilancio energetico, la calcolatrice, lo zoom dell’albero, l’allineamento delle linee e le impostazioni. Tradotti anche i testi rimasti in inglese.
 
 ## [3.12.7] - 2026-08-19
 
 ### Fixed
-- Pozzi di risorse: pulsanti + e cestino sui sottonodi funzionanti; riconoscimento corretto delle estrazioni da pozzo nel calcolo
+- Nei pozzi di risorse funzionano di nuovo i pulsanti per aggiungere e rimuovere i sottonodi. I calcoli riconoscono correttamente le estrazioni da pozzo.
 
 ### Changed
-- Pozzi di risorse: testo campo estrattori allineato a sinistra come gli altri input
+- Nei pozzi, il numero di estrattori è allineato a sinistra come gli altri valori.
 
 ## [3.12.6] - 2026-08-19
 
 ### Changed
-- Pozzi di risorse: output nodo solo in lettura (niente campo editabile); ripristinato slider estrattori per nodo con righe allineate
+- Per ogni nodo del pozzo, la produzione è di sola lettura. Puoi regolare il numero di estrattori con il cursore, ora allineato agli altri campi.
 
 ## [3.12.5] - 2026-08-19
 
 ### Changed
-- Pozzi di risorse: righe nodo allineate (niente slider sotto gli estrattori); output editabile con stile e comportamento degli schemi produzione (campo giallo + unità esterna)
+- Nei pozzi, il cursore e il numero di estrattori sono sulla stessa riga. Puoi modificare la produzione nel campo giallo, con l’unità di misura a lato, come negli schemi di produzione.
 
 ## [3.12.4] - 2026-08-19
 
 ### Changed
-- Pozzi di risorse: righe nodo con card dedicate, intestazioni colonne, output in campo readonly e allineamento coerente con le altre estrazioni
+- Ogni nodo del pozzo ha una scheda con intestazioni di colonna e un campo di sola lettura per la produzione. I campi sono allineati come nelle altre estrazioni.
 
 ## [3.12.3] - 2026-08-19
 
 ### Changed
-- Pozzi di risorse: griglia superiore solo output e overclock pressurizzatore; sottonodi sotto con purezza, estrattori per nodo, output e pulsanti +/×; risolto lo slider che copriva le etichette
+- La prima riga del pozzo mostra solo la produzione e l’overclock del pressurizzatore. Sotto trovi purezza, numero di estrattori, produzione e pulsanti +/× per ciascun sottonodo. I cursori non coprono più le etichette.
 
 ## [3.12.2] - 2026-08-19
 
 ### Changed
-- Pozzi di risorse: stessa griglia delle altre estrazioni (output, overclock pressurizzatore, estrattori); slider estrattori di nuovo configurabile; purezza per sottonodo con pulsante elimina visibile
+- I pozzi usano la stessa disposizione delle altre estrazioni per produzione, overclock del pressurizzatore e numero di estrattori. È di nuovo disponibile il cursore per gli estrattori. Ogni sottonodo mostra la purezza e il pulsante per eliminarlo.
 
 ## [3.12.1] - 2026-08-19
 
 ### Changed
-- Pozzi di risorse: overclock sul pressurizzatore (configurazione unica per tutto il pozzo) con frammenti energetici e consumo aggiornati di conseguenza; gli estrattori restano senza overclock individuale
+- Nei pozzi regoli l’overclock del pressurizzatore per tutti gli estrattori insieme. L’app aggiorna il consumo e il numero di frammenti energetici necessari.
 
 ## [3.12.0] - 2026-08-19
 
 ### Added
-- Pozzi di risorse: sottonodi con purezza dedicata, pulsanti +/× per aggiungere o rimuovere estrattori, collegamento agli schemi anche per azoto gassoso
+- Puoi impostare la purezza di ciascun sottonodo di un pozzo, aggiungere o rimuovere estrattori con i pulsanti +/× e collegare agli schemi anche i pozzi di azoto gassoso.
 
 ### Changed
-- Pozzi di risorse: consumo del pressurizzatore (150 MW fissi per pozzo a 100% OC, indipendente dal numero di estrattori)
+- Al 100% il pressurizzatore consuma 150 MW per pozzo, indipendentemente dal numero di estrattori.
 
 ## [3.11.0] - 2026-08-19
 
 ### Added
-- Estrazioni: popup diviso in Minerali, Liquidi e Pozzi di risorse; acqua e greggio compaiono sia come pompa sia come pozzo; aggiunto azoto gassoso da pozzo
+- Nella finestra di selezione delle estrazioni puoi scegliere tra **Minerali**, **Liquidi** e **Pozzi di risorse**. Puoi estrarre acqua e greggio con una pompa o da un pozzo e ottenere azoto gassoso dai pozzi.
 
 ## [3.10.1] - 2026-08-19
 
@@ -240,16 +243,16 @@ e il versioning [Semantic Versioning](https://semver.org/lang/it/).
 ## [3.6.0] - 2026-08-15
 
 ### Added
-- Energia: opzione «Crea produzione combustibile collegata» in creazione e ricostruzione schema — per combustibili craftati puoi scegliere se generare anche lo schema in Produzione
+- Quando crei o ricalcoli uno schema energetico, puoi attivare «Crea produzione combustibile collegata» per aggiungere uno schema di produzione per i combustibili che richiedono una ricetta.
 
 ### Changed
-- Energia: senza l’opzione attiva, l’auto-plan crea solo generatori ed estrazioni (acqua/carbone); non aggiunge più piani produzione a sorpresa
+- Se lasci disattivata l’opzione, l’app crea solo i generatori e le estrazioni di acqua e carbone necessarie.
 
 ## [3.5.0] - 2026-08-15
 
 ### Added
-- Energia: i rate di input/output dei generatori (combustibile, acqua, MW, scorie) sono editabili come in Produzione — ricalcolano macchine e overclock
-- Energia: se il combustibile (o un rate collegato) supera il massimo a 250% OC, aumenta automaticamente il numero di generatori
+- Come negli schemi di produzione, puoi modificare i consumi di combustibile e acqua, la potenza in MW e la quantità di scorie. L’app ricalcola il numero di generatori e la loro velocità.
+- Se il consumo di combustibile o una delle quantità collegate supera il massimo al 250%, l’app aggiunge altri generatori.
 
 ## [3.4.1] - 2026-08-15
 
@@ -260,7 +263,7 @@ e il versioning [Semantic Versioning](https://semver.org/lang/it/).
 ## [3.4.0] - 2026-08-15
 
 ### Added
-- Energia: nello schema automatico puoi impostare l’obiettivo come MW oppure come consumo combustibile /min (es. 200 carbone compatto)
+- Per pianificare la produzione di energia puoi indicare la potenza desiderata in MW o il consumo di combustibile al minuto, ad esempio 200 unità di carbone compattato.
 
 ## [3.3.0] - 2026-08-15
 
@@ -292,7 +295,7 @@ Major: sezione Trasporti — versione treni definitiva (unità di tempo, tempo t
 ### Added
 - Trasporti: selettore unità di tempo minuti/secondi in creazione e dettaglio (persistenza sempre in secondi)
 - Trasporti: campo tempo totale di viaggio (andata + ritorno); valorizzazione manuale → andata e ritorno impostati a metà ciascuno
-- Trasporti (solo treni): campo numero di convogli; il carico viene ripartito tra i treni (es. 2 treni ≈ metà vagoni per treno)
+- Per ogni tratta ferroviaria puoi indicare il numero di treni. L’app ripartisce il carico tra i convogli. Con due treni, ad esempio, ciascun convoglio richiede circa la metà dei vagoni.
 
 ### Changed
 - Trasporti: elenco piani su layout a riga singola con riepilogo compatto; avviso limite porte piattaforma di nuovo visibile
@@ -1307,7 +1310,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [1.3.3] - 2026-07-05
 
 ### Fixed
-- Schema produzione risorse: input e output non mostrano più valori spurii (es. 288,015/min invece di 288/min) quando overclock e macchine producono un totale esatto — il rumore floating-point non viene più arrotondato per eccesso
+- Quando il numero di macchine e l’overclock danno un totale esatto, gli arrotondamenti non alterano più le quantità in ingresso e in uscita. Ad esempio, lo schema mostra 288/min anziché 288,015/min.
 
 ## [1.3.2] - 2026-07-05
 
@@ -1330,7 +1333,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [1.2.5] - 2026-07-05
 
 ### Fixed
-- Reset schema risorsa: ricette con base frazionaria (es. silice 37,5/min) non arrotondano più l'output a intero (38) con overclock ricalcolato al 101,334%; reset torna a base @ 100%
+- Il ripristino di una ricetta con produzione frazionaria riporta la macchina al 100%. Per la silice, ad esempio, si torna a 37,5 unità al minuto. Prima il calcolo arrotondava a 38 e impostava la velocità al 101,334%.
 
 ## [1.2.4] - 2026-07-05
 
@@ -1340,7 +1343,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [1.2.3] - 2026-07-05
 
 ### Fixed
-- Schema produzione risorse: ricette lente (es. barra di uranio 0,4/min, plutonio 0,25/min) partono ora dalla base @ 100% invece di essere forzate a 1/min con overclock al 250%; slider e campo output accettano decimali quando il massimo è sotto 1/min
+- Le ricette lente partono al 100% della velocità di base, anche per le barre di uranio (0,4/min) e di plutonio (0,25/min). Prima l’app imponeva 1 unità al minuto e il 250% di velocità. Il cursore e il campo di produzione accettano decimali anche se il massimo è inferiore a 1/min.
 
 ## [1.2.2] - 2026-07-05
 
@@ -1420,7 +1423,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.94] - 2026-07-04
 
 ### Changed
-- Energia, tabella riepilogo in alto: mostra tutti gli input richiesti (carbone, carbone compatto, coke, acqua…) con colonne Richiesta, Prodotta e Mancante, come in Pianificazione risorse
+- Come in Pianificazione risorse, la tabella in alto nella sezione Energia indica le quantità richieste, prodotte e mancanti per ogni risorsa, tra cui carbone, carbone compattato, coke e acqua.
 
 ## [0.3.93] - 2026-07-04
 
@@ -1462,17 +1465,17 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.86] - 2026-07-04
 
 ### Fixed
-- Generatori energia: carbone compatto @ 100% usa il valore esatto **7,142857**/min (non arrotondato a 7,144)
+- Per un generatore al 100%, il calcolo usa il consumo di carbone compattato senza arrotondarlo a 7,144 unità al minuto. Il valore a sei decimali è **7,142857**.
 
 ## [0.3.85] - 2026-07-04
 
 ### Fixed
-- Generatori energia: cambiando tipo combustibile (es. carbone compatto → carbone) il calcolo riparte dal default @ 100% del nuovo combustibile
+- Quando cambi combustibile, ad esempio passando dal carbone compattato al carbone, il calcolo riparte dal consumo di base del nuovo combustibile al 100%.
 
 ## [0.3.84] - 2026-07-04
 
 ### Fixed
-- Generatori energia: il campo combustibile mostra i decimali completi al ripristino predefinito (es. carbone compatto 7,144/min)
+- Quando ripristini i valori predefiniti del generatore, il campo del combustibile mostra tutti i decimali, ad esempio 7,144 unità di carbone compattato al minuto.
 
 ## [0.3.83] - 2026-07-04
 
@@ -1487,7 +1490,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.81] - 2026-07-04
 
 ### Fixed
-- Schemi risorsa: frecce e spinner del campo Output avanzano di ±1 e mantengono valori interi (niente più passi da 0,001 dopo il ricalcolo overclock)
+- Negli schemi di produzione le frecce del campo Output aumentano o riducono il valore di 1 unità intera anche dopo il ricalcolo dell’overclock. Prima il passo poteva scendere a 0,001.
 
 ## [0.3.80] - 2026-07-04
 
@@ -1536,7 +1539,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 
 ### Added
 - Nuova sezione **Energia**: crea schemi con estrazioni (acqua e carbone) e generatori
-- Generatore a carbone: 75 MW al 100%, overclock, combustibile (carbone, carbone compatto, coke petrolifero) e consumo acqua (45 m³/min)
+- Il generatore a carbone produce 75 MW al 100% e consuma 45 m³ d’acqua al minuto. Puoi regolare l’overclock e scegliere tra carbone, carbone compattato e coke petrolifero.
 
 ## [0.3.71] - 2026-07-04
 
@@ -1602,7 +1605,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.59] - 2026-07-04
 
 ### Fixed
-- Slider output nelle estrazioni risorse: ogni step imposta un valore intero esatto (67, 68, …) senza decimali derivati dal ricalcolo overclock (niente più 67,001)
+- Il cursore che regola la produzione degli estrattori ora seleziona valori interi (67, 68, …). Il ricalcolo dell’overclock non introduce più decimali come 67,001.
 
 ## [0.3.58] - 2026-07-04
 
@@ -1618,7 +1621,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.56] - 2026-07-04
 
 ### Changed
-- Valori calcolati a tre decimali (output, overclock, rate): arrotondamento per eccesso (es. 83,333… → 83,334)
+- L’app arrotonda per eccesso alla terza cifra decimale la produzione, l’overclock e le quantità al minuto. Ad esempio, 83,333… diventa 83,334.
 
 ## [0.3.55] - 2026-07-04
 
@@ -1658,7 +1661,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.48] - 2026-07-04
 
 ### Fixed
-- Collegamenti tra schemi: eccedenze e deficit inferiori a 0,05/min (o allo 0,1% del flusso) non vengono più mostrati — evita falsi «Eccedenza: 0,01/min» da arrotondamenti con overclock decimale
+- Nei collegamenti tra schemi l’app nasconde eccedenze e carenze inferiori a 0,05 unità al minuto o allo 0,1% del flusso. In questo modo gli arrotondamenti dell’overclock non generano più falsi avvisi di eccedenza, ad esempio di 0,01 unità al minuto.
 
 ## [0.3.47] - 2026-07-04
 
@@ -1698,12 +1701,12 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 
 ### Changed
 - Slider overclock: passi sempre di 1 (valori interi); il campo numerico overclock resta con decimali quando calcolato dall'output
-- Output totale con fino a 3 decimali quando l'overclock non è un numero intero (es. 63,333% → 19 /min)
+- Se la velocità ha decimali, la produzione totale mostra fino a 3 cifre decimali. Ad esempio, al 63,333% la macchina produce 19 unità al minuto.
 
 ## [0.3.40] - 2026-07-04
 
 ### Changed
-- Output per macchina spostato nel pannello edificio (riga arancione): es. **19 /min** 1× @ 63,333%; rimosso il campo separato sotto overclock/macchine
+- La riga arancione del pannello dell’edificio mostra la produzione per macchina, ad esempio **19 unità al minuto** per 1 macchina al 63,333%. Rimosso il campo separato sotto i comandi dell’overclock e del numero di macchine.
 
 ## [0.3.39] - 2026-07-04
 
@@ -1852,7 +1855,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.12] - 2026-07-04
 
 ### Fixed
-- Schemi risorsa: frecce +/- su Output e Overclock incrementano/decrementano di 1 (non più 0,001)
+- Negli schemi di produzione, le frecce dei campi Output e Overclock modificano il valore di 1 a ogni clic. Prima il passo era di 0,001.
 
 ## [0.3.11] - 2026-07-04
 
@@ -1895,7 +1898,7 @@ Major release: auto-plan da obiettivi (produzione ed energia), albero navigabile
 ## [0.3.5] - 2026-07-04
 
 ### Fixed
-- Toggle Somersloop: l'output ora scala per rapporto (×1,5 / ×1,25 ecc.) senza drift da arrotondamento macchine
+- Quando attivi o disattivi un Somersloop, l’app applica il moltiplicatore previsto (ad esempio ×1,5 o ×1,25) senza accumulare errori di arrotondamento nel calcolo delle macchine.
 
 ## [0.3.4] - 2026-07-04
 

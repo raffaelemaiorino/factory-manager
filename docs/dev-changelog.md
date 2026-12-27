@@ -1,5 +1,13 @@
 # Registro tecnico
 
+## 2026-12-27 · Codex · GPT-6 · 3.12.24 · Revisione dei README e delle note di rilascio in italiano e inglese
+
+- I README ripetevano l’introduzione, mescolavano termini tecnici italiani e inglesi e citavano vecchie etichette dell’interfaccia. La revisione copre tutte le 28 sezioni originali per lingua, ora riunite in 25. I testi descrivono come passare dagli obiettivi alle macchine, gestire le eccedenze, impostare i trasporti e leggere il bilancio energetico. Le istruzioni per Linux citano anche il pacchetto `.deb` previsto da `package.json`.
+- Verificati gli esempi con il catalogo di prova in memoria e le funzioni `autoPlanProductionChain`, `describeTransportNeed` e `sizeGeneratorsForTargetFuel`. Per 8 rotori e 10 piastre rinforzate al minuto lo schema include una sola fase da 320 viti al minuto. Alle piastre ne servono 120, trasportabili su due nastri Mk.1 o un Mk.2. Con 200 unità di carbone compattato al minuto, 28 generatori al 100% producono 2.100 MW e consumano 1.260 m³/min d’acqua.
+- Corrette 62 voci preesistenti per lingua, soprattutto nelle versioni 3.12 e negli esempi con decimali. Nei testi inglesi la virgola resta negli esempi di inserimento con virgola decimale e di formattazione italiana. Le altre voci storiche sono state controllate per struttura e corrispondenza tra le lingue. Nessuna modifica alla logica dell’app.
+- File toccati — `README.it.md`, `README.md`, `CHANGELOG.md`, `CHANGELOG.en.md`, `package.json` e questo registro.
+- Verifiche — `npm test` su Windows con Node.js 26.15.1, 74 test superati su 74. Controllati i 25 pacchetti lingua, le etichette dei comandi, i collegamenti locali e la corrispondenza dei 7 blocchi di comandi per README con la revisione precedente. Le 339 versioni dei changelog coincidono per numero, data, sezioni e numero di voci. Verificato `git diff --check`. Nessuna build o pubblicazione su GitHub.
+
 ## 2026-12-27 · Cursor · Composer · 3.12.23 · README allineato alle funzioni già in app
 
 - Il README GitHub (`README.md` in pagina, `README.it.md` dal link) descriveva auto-plan, albero e trasporti generici, ma ometteva funzioni già rilasciate: pozzi di risorse, raggruppamenti, «Collega da produzione», etichette albero, e diceva ancora che si sceglievano drone/camion. Confrontato `CHANGELOG.md` con i testi UI attuali (`en.json` / `it.json`, `transport-ui.js`: solo `freight-wagon` selezionabile).

@@ -6,174 +6,156 @@
 
 > English: [`README.md`](README.md)
 
-App desktop locale per pianificare le fabbriche di Satisfactory.
+Factory Manager è un’app desktop per progettare le tue fabbriche in **Satisfactory**. Indica cosa vuoi produrre e in quale quantità al minuto. L’app calcola quante macchine servono, quante risorse devi estrarre e quanta energia consumerà la fabbrica.
 
-L’ho fatta perché calcolare a mano catene, macchine, rate, estrazioni ed energia diventa presto un pasticcio. Factory Manager tiene catalogo oggetti, schemi di produzione e schemi energia sul PC — niente account, niente cloud, non affiliato a Coffee Stain.
+Ho creato Factory Manager perché mi ritrovavo a rifare i conti a mano per tutta la catena ogni volta che cambiavo un obiettivo. L’app salva i progetti sul tuo computer e funziona anche offline, senza bisogno di un account.
 
-Pianifica catene, macchine, rate e layout in locale. Fan-made. Indipendente. Non affiliato a Coffee Stain.
+[Scarica Factory Manager da GitHub](https://github.com/raffaelemaiorino/factory-manager/releases) · [Novità in italiano](CHANGELOG.md) · [Changelog in English](CHANGELOG.en.md)
 
-## Funzionalità
+## Pianificare la produzione
 
-### Auto-plan dagli obiettivi
+Per produrre 8 rotori e 10 piastre di ferro rinforzate al minuto con le ricette predefinite, servono 200 viti per i rotori e 120 per le piastre. Factory Manager somma le due quantità e inserisce nello schema un’unica fase da **320 viti al minuto**.
 
-Scegli uno o più prodotti e un rate al minuto: l’app costruisce la catena (ricette default, estrazioni, collegamenti), unendo gli intermedi condivisi invece di duplicarli. Modifica gli obiettivi quando vuoi: l’albero si ricostruisce.
+L’app risale dai prodotti finiti alle materie prime e collega ogni fase alla precedente o a un’estrazione. Se modifichi gli obiettivi, l’app ricostruisce la catena.
 
-Stessa logica per l’**energia**: obiettivo in **MW** oppure in **consumo combustibile /min** (es. 200 carbone compatto), tipo di generatore e combustibile. Generatori ed estrazioni combustibile/acqua si dimensionano da soli. Per i combustibili craftati puoi creare opzionalmente uno schema Produzione collegato, oppure restare solo energia (generatori + estrazioni).
+Puoi anche costruire lo schema una ricetta alla volta. Seleziona un ingrediente per scoprire come produrlo. Se invece vuoi riutilizzare le scorie di uranio, per esempio, selezionale tra i prodotti per vedere quali ricette le consumano.
 
-### Vincoli da fabbrica vera
+Nel catalogo trovi le descrizioni degli oggetti e le relative ricette. La **Cronologia** mostra le ultime risorse consultate.
 
-- **Budget power shard** — limitato (default 0 → preferisci clock al 100%) oppure illimitato
-- **Nastro / tubo Mk massimi** — usati sugli archi, in modalità Complesso e nei selettori Mk per step/stazione
-- **Sink sottoprodotti** — linee opzionali per smaltire gli output secondari non usati (packaging fluidi, sink solidi)
+### Frammenti energetici e capacità di nastri e tubi
 
-### Vista ad albero navigabile
+Puoi indicare quanti frammenti energetici hai a disposizione oppure scegliere **Illimitati**. Il limite predefinito è zero. Quando il limite è attivo, l’app privilegia le configurazioni in cui le macchine lavorano al 100%.
 
-- Grafo sinistra → destra: estrazioni → passi → obiettivi (e in energia: estrazioni → generatori → MW)
-- **Semplice / Complesso** — Complesso divide gli step in banchi manifold quando nastro/tubo non reggono tutto il flusso
-- **Pan, zoom, adatta, schermo intero** — scroll per zoom nitido, trascina lo sfondo per spostarti, Fit per inquadrare, fullscreen per i piani grandi
-- Nodi trascinabili; layout conservato tra Semplice ↔ Complesso e ai ri-render
-- Toolbar: suggerimenti Mk **Nastri/tubi** sugli archi (off di default); export grafo in **PNG**
-- Header compatto in modalità albero così il canvas prende lo schermo
-- Conteggio macchine @ clock in evidenza su nodi e passi; riepilogo costruzione per edificio
-- **Albero a Gruppi** — se lo schema ha raggruppamenti, ogni gruppo è un nodo con soli input e output principali
-- Sugli input compaiono **(non collegato)** o **(esterno)** se manca la fornitura, o arriva da un altro schema
+Scegli il livello massimo (Mk) dei nastri e dei tubi che hai sbloccato. Per le 120 viti al minuto destinate alle piastre rinforzate servono due nastri Mk.1 da 60 viti al minuto ciascuno oppure un solo nastro Mk.2.
 
-### Schemi di produzione
+Lo **Schema linee** mostra come distribuire le macchine tra le linee. Puoi ricalcolare il numero di macchine e la loro velocità mantenendo invariata la produzione totale.
 
-- Catalogo oggetti: nomi, descrizioni e ricette; selettore risorse con sezione **Cronologia**
-- Rinomina, duplica ed evidenzia gli schemi; rinomina i singoli step
-- Raggruppa gli step, poi rinomina, comprimi e riordina i gruppi; lo stato compresso resta salvato
-- Catene: input, output, numero macchine, rate, overclock, Somersloop
-- Rate input/output editabili (anche byproduct) — ricalcolano macchine e overclock
-- **Schema Risorsa Input / Output** — aggiungi una ricetta che produce o consuma un oggetto scelto (es. smaltire scorie di uranio)
-- Collega un input al surplus di un altro schema produzione (**Collega da produzione**)
-- Estrazioni divise in **Minerali**, **Liquidi** e **Pozzi di risorse** (sottonodi, pressurizzatore, azoto); acqua e greggio come pompa o pozzo
-- Riparto multi-fonte; auto-scala estrattori/nodi se l’output supera il max a 250% OC
-- Schema linee, Mk nastro/tubo per step, allinea-macchine, pannelli Input/Output per macchina
-- Salva i progetti e riaprili dopo
+### Smaltimento dei sottoprodotti
 
-### Schemi energia
+Con **Smaltisci sottoprodotti**, l’app aggiunge allo schema una linea per inviare i solidi inutilizzati all’AWESOME Sink. Per i fluidi, aggiunge una fase di confezionamento se trova una ricetta adatta.
 
-- Generatori + combustibile, con rate editabili (combustibile, acqua, MW, scorie) come in Produzione
-- Collegamenti estrazioni ↔ generatori; segnalazione eccedenza/carenza sulle estrazioni
-- Opzione schema Produzione combustibile collegato in creazione/ricostruzione
-- Estrazioni che auto-scalano se digiti un output oltre il max a 250% OC
+### Risorse e collegamenti tra schemi
 
-### Piani di trasporto
+- Per l’estrazione puoi scegliere tra **Minerali**, **Liquidi** e **Pozzi di risorse**. Per l’acqua e il greggio puoi usare una pompa o un pozzo. I pozzi permettono anche di estrarre azoto gassoso. Imposta la purezza di ciascun sottonodo e regola l’overclock del pressurizzatore per tutto il pozzo.
+- Puoi ripartire il fabbisogno tra più fonti. Se un altro schema produce più di quanto utilizza, seleziona **Collega da produzione** per usarne l’eccedenza.
+- Per ogni macchina puoi vedere quanto consuma e quanto produce. Se modifichi una quantità al minuto, anche per un sottoprodotto, l’app ricalcola il numero di macchine e la loro velocità. Se gli estrattori non bastano nemmeno al 250%, l’app aumenta il numero di estrattori o di nodi.
 
-- Per ora piani sul vagone merci (treni); camion, drone e altri mezzi restano visibili ma disabilitati
-- Percorsi salvati con cargo e tempi andata/ritorno (min o s)
-- Conteggio automatico vagoni; Mk nastro/tubo per stazione; rispetto del tetto 2 porte piattaforma
-- Solidi: vagoni dedicati, oppure misti con altri solidi; i fluidi restano in vagoni dedicati
-- Treni: numero di convogli ripartisce il carico; anteprima composizione; click su un vagone per slot o serbatoio
-- Dashboard flotta (KPI, card, grafico) e scorciatoia Trasporti
+Puoi rinominare, duplicare o evidenziare uno schema. Per organizzare una catena lunga, dai un nome alle singole fasi e raggruppale. Puoi riordinare i gruppi e comprimerli. L’app ricorda quali hai lasciato aperti.
 
-### Condividi e riprendi gli schemi
+### Vista ad albero
 
-Esporta e importa in JSON sia la produzione sia l’energia (estrazioni, generatori, collegamenti). Un file = un backup o uno scambio con un amico. Gli import arrivano etichettati `(import)` così non confondi gli originali. Prima di scrivere nel database, l’import verifica che il file sia davvero un export Factory Manager.
+Leggi la catena da sinistra a destra, dalle estrazioni ai prodotti finiti. Negli schemi energetici puoi seguire il percorso del combustibile fino ai generatori e vedere la potenza prodotta in MW.
 
-### Metriche energia e Power Shards
+- **Semplice** mostra il numero di macchine e la loro velocità. **Complesso** distribuisce le macchine su più linee quando la portata di un solo nastro o tubo non basta.
+- **Nastri/tubi** mostra quanti nastri o tubi servono per ciascun collegamento e di quale livello. L’opzione è disattivata all’inizio.
+- **Albero a Gruppi** riunisce le fasi di ciascun gruppo in un solo nodo e mostra soltanto gli ingressi e le uscite principali.
+- Un ingrediente contrassegnato con **(non collegato)** non ha ancora una fonte. Se leggi **(esterno)**, la risorsa arriva da un altro schema.
 
-- Consumo base (MW) nel catalogo per estrattori e macchine di produzione
-- Consumo calcolato su schemi ed estrazioni con overclock e Somersloop
-- Frammenti energetici e Somersloop nel riepilogo laterale e totali nel box Info
-- Dashboard con KPI consumo/bilancio, grafico produzione vs consumo, top catene, mix generatori, deficit risorse e avviso se sprechi più di quanto produci
-- Stato chiaro: Coperta / Deficit / Non coperta, con MW di margine o di deficit
+Trascina lo sfondo per spostarti e usa la rotellina per ingrandire o ridurre la vista. Con **Adatta** inquadri l’intero albero. Puoi spostare i nodi, passare a schermo intero ed esportare l’albero in PNG. L’app conserva la posizione dei nodi quando cambi modalità.
 
-### Multilingua
+## Produzione e consumo di energia
 
-Parti da italiano e inglese, poi tutte le lingue del catalogo SCIM (tedesco, francese, spagnolo, polacco, portoghese, olandese e altre): interfaccia + nomi e descrizioni di risorse, edifici, ricette e mezzi di trasporto. La preferenza resta al riavvio. Per arabo, ebraico e persiano c’è un layout RTL di base. Se manca un pezzo di UI, si cade in inglese senza rompere l’app. Le nuove installazioni partono da UI inglese e formato numeri en-US.
+Scegli il tipo di generatore e il combustibile. Come obiettivo puoi indicare la potenza da produrre in MW oppure la quantità di combustibile da consumare al minuto.
 
-### Desktop, dati sul tuo PC
+Con 200 unità di carbone compattato al minuto puoi alimentare 28 generatori a carbone al 100%. In questo caso lo schema indica una potenza di **2.100 MW** e un consumo d’acqua di **1.260 m³/min**.
 
-Windows: installer NSIS oppure portable. Ci sono anche build macOS e Linux quando pubblicate. I dati restano in locale (AppData su Windows), con migrazione automatica se venivi da un percorso precedente. Tutto offline.
+Per i combustibili che richiedono una ricetta, attiva **Crea produzione combustibile collegata** quando crei o ricalcoli lo schema. L’app prepara anche la catena di produzione del combustibile e la collega ai generatori.
 
-In footer trovi disclaimer e attribuzione Coffee Stain. Logo aggiornato, interfaccia più pulita (niente menu nativo Windows), popup Info più leggibile.
+Puoi modificare il consumo di acqua e combustibile, la potenza e la quantità di scorie. L’app ricalcola il numero di generatori e la loro velocità. Per ogni estrazione collegata vedi se la quantità disponibile copre il fabbisogno dei generatori.
 
-### Comfort quotidiano
+### Bilancio energetico
 
-- Avvio più affidabile sui PC lenti (niente processo “fantasma”)
-- Splash «Preparazione dati…» al primo seed del catalogo
-- Menu sticky mentre scorri
-- Dashboard KPI a 4 colonne; elimina progetto al passaggio del mouse
-- In Impostazioni: tetti macchine/generatori e formato numeri (IT / US)
-- Calcolatrice e popup flottanti/trascinabili; hardening Electron, sandbox, limiti sui file
+Nel riepilogo trovi il numero di edifici per tipo, i frammenti energetici e i Somersloop necessari. Per calcolare il consumo effettivo, l’app parte dai valori di base indicati nel catalogo per macchine ed estrattori e tiene conto dell’overclock e dei Somersloop.
 
-### Aggiornamenti
+La dashboard confronta la potenza prodotta dai generatori con quella assorbita dalla fabbrica e indica quanti MW restano o mancano. I grafici mostrano il contributo di ciascun tipo di generatore, gli obiettivi delle catene e le risorse che scarseggiano.
 
-All’avvio può controllare GitHub: se c’è una versione nuova compare un banner chiudibile con link al download. Nessun download forzato.
+## Trasporto ferroviario
 
-I dati possono essere sbagliati o non aggiornati dopo una patch del gioco. Se ti serve precisione, ricontrolla i numeri in-game.
+Al momento puoi pianificare solo il trasporto in treno. Camion, droni e altri mezzi compaiono nell’elenco, ma non sono selezionabili.
 
-## Release vs build da soli
+1. Indica le merci da trasportare e i tempi di andata e ritorno in minuti o secondi.
+2. Scegli quanti treni percorrono la tratta e quali nastri o tubi usi in stazione. L’app divide il carico tra i treni e calcola quanti vagoni servono per ciascuno, tenendo conto delle due porte di ogni piattaforma.
+3. Decidi se riservare un vagone a ciascun materiale solido o caricare più materiali insieme. Ogni fluido richiede vagoni dedicati.
 
-Le GitHub Releases includono installer / portable Windows (e altre piattaforme quando pubblicate). Quei binari escono da questo repo con electron-builder. **Non sono firmati**: SmartScreen su Windows (e avvisi simili su macOS/Linux) può lamentarsi — normale per un’app indie senza certificato, non è prova che il file sia dannoso.
+Seleziona un vagone nell’anteprima del treno per vedere come sono occupati gli scomparti o quanto è pieno il serbatoio. La dashboard mostra quanti vagoni servono in totale per le tratte salvate e permette di aprire direttamente la sezione Trasporti.
 
-Se preferisci non fidarti di un `.exe` già pronto, compila dal sorgente (passi sotto). È l’opzione più trasparente.
+## Salvare e condividere gli schemi
 
-## Changelog
+Al primo avvio, Factory Manager prepara il catalogo sul tuo computer. Su Windows salva il database in `%APPDATA%\factory-manager\data\factory-manager.db`. Se il database non esiste ancora, l’app cerca i dati delle versioni precedenti e copia il database più recente che trova.
 
-- Italiano: [`CHANGELOG.md`](CHANGELOG.md)
-- English: [`CHANGELOG.en.md`](CHANGELOG.en.md)
+Puoi esportare uno schema di produzione o di energia in JSON per conservarne una copia o condividerlo. Il file include le estrazioni e i relativi collegamenti alle macchine o ai generatori. Quando importi uno schema, l’app verifica il formato del file e aggiunge `(import)` al nome della copia.
 
-## Build dal sorgente (passo passo)
+## Lingua e impostazioni
 
-Non serve essere sviluppatori. In sintesi: installi Node.js, scarichi il codice, installi le dipendenze, avvii o buildi.
+L’interfaccia e il catalogo sono disponibili in 25 lingue. Al primo avvio trovi l’interfaccia in inglese e i numeri nel formato statunitense (1,234.56). Puoi scegliere la lingua e il formato dei numeri separatamente. L’app ricorda le preferenze e mostra in inglese i testi dell’interfaccia per cui manca una traduzione. Per arabo, ebraico e persiano è disponibile un supporto di base per la scrittura da destra a sinistra.
+
+Nelle impostazioni puoi modificare i limiti per macchine e generatori. Il menu resta visibile mentre scorri la pagina e puoi spostare la calcolatrice e le finestre di dialogo per tenere in vista lo schema.
+
+## Aggiornamenti
+
+All’avvio l’app controlla su GitHub se è disponibile una nuova versione. Se la trova, mostra un avviso con il link per scaricarla. Puoi chiudere l’avviso e continuare a lavorare.
+
+Dopo un aggiornamento di Satisfactory, i dati del catalogo potrebbero essere superati. Verifica nel gioco i valori più importanti.
+
+## Scaricare l’app
+
+Nella pagina [Releases](https://github.com/raffaelemaiorino/factory-manager/releases) trovi il programma di installazione per Windows e la versione portatile, che puoi avviare direttamente dal file `.exe`. I pacchetti per macOS e Linux compaiono nella stessa pagina quando disponibili.
+
+I file distribuiti sono generati con electron-builder a partire da questo repository. Non hanno una firma digitale, quindi Windows SmartScreen potrebbe mostrare un avviso. Se preferisci creare il pacchetto sul tuo computer, segui le istruzioni qui sotto.
+
+## Avviare l’app dal codice sorgente
+
+Per usare Factory Manager dal sorgente bastano i primi quattro passaggi. Il quinto serve solo a creare un pacchetto da distribuire.
 
 ### 1. Installa Node.js
 
-1. Apri [https://nodejs.org](https://nodejs.org)
-2. Scarica **Node.js 26 LTS** per il tuo sistema
-3. Installa con le opzioni predefinite
-4. Apri un terminale (PowerShell su Windows, Terminale su macOS/Linux) e verifica:
+Scarica [Node.js 26 LTS](https://nodejs.org) per il tuo sistema e installalo con le opzioni predefinite. Apri PowerShell su Windows o il terminale su macOS e Linux. Verifica che Node.js e npm siano disponibili.
 
 ```bash
 node -v
 npm -v
 ```
 
-Entrambi devono stampare un numero di versione. Se falliscono, chiudi e riapri il terminale (o riavvia) e riprova.
+Entrambi i comandi dovrebbero mostrare un numero di versione. Se il terminale non li riconosce, chiudilo e riaprilo prima di riprovare.
 
-### 2. Prendi il codice
+### 2. Scarica il codice
 
-**Opzione A — Git (se lo hai):**
+Se usi Git, esegui questi comandi.
 
 ```bash
 git clone https://github.com/raffaelemaiorino/factory-manager.git
 cd factory-manager
 ```
 
-**Opzione B — ZIP da GitHub:**
-
-1. Nella pagina del repo: **Code → Download ZIP**
-2. Scompatta in una cartella facile da trovare
-3. Nel terminale, `cd` in quella cartella
+In alternativa, nella [pagina del progetto](https://github.com/raffaelemaiorino/factory-manager) scegli **Code → Download ZIP**. Estrai l’archivio e usa `cd` per entrare nella cartella che contiene `package.json`.
 
 ### 3. Installa le dipendenze
 
-Dalla cartella del progetto:
+Esegui questo comando nella cartella del progetto.
 
 ```bash
 npm ci
 ```
 
-Installa le versioni registrate in `package-lock.json`. Al primo avvio può essere necessario scaricare Electron. Con `npm test` puoi verificare la logica dell’app e le risorse incluse.
+Il comando installa le versioni indicate in `package-lock.json`. Al primo avvio potrebbe essere necessario scaricare Electron. Con `npm test` puoi verificare la pianificazione automatica, il ricalcolo delle quantità, i trasporti e i file inclusi nel pacchetto.
 
-### 4. Avvia l’app (senza installer)
+### 4. Avvia Factory Manager
+
+Su Windows, macOS e Linux puoi avviare l’app senza creare un pacchetto di installazione.
 
 ```bash
 npm start
 ```
 
-Oppure con più log in console:
+Per mostrare più dettagli nella console, avvia l’app in modalità sviluppo.
 
 ```bash
 npm run dev
 ```
 
-Stesso approccio su Windows, macOS e Linux — è una normale app Electron.
+### 5. Crea un pacchetto per il tuo sistema
 
-### 5. Build installer / portable
+Se hai già eseguito `npm ci` al passaggio 3, scegli solo il comando di compilazione per il tuo sistema.
 
 ```bash
 npm ci
@@ -182,55 +164,49 @@ npm run build:mac     # macOS: .dmg
 npm run build:linux   # Linux: AppImage
 ```
 
-I file finiti finiscono in `dist/`.  
-`npm run build` (senza suffisso) è uguale a `npm run build:win` (tenuto per abitudine).
+Trovi i pacchetti in `dist/`. Il comando `npm run build` equivale a `npm run build:win`. Su Linux, oltre all’AppImage, la compilazione genera un pacchetto `.deb`.
 
-#### Firma codice Windows (opzionale)
+#### Firma digitale su Windows
 
-Senza certificato la build Windows non è firmata (SmartScreen può avvisare). Per firmare con Authenticode, imposta prima di `npm run build:win`:
+Per firmare i file con Authenticode, imposta le variabili d’ambiente prima di eseguire `npm run build:win`. Indica il percorso del certificato `.pfx` o `.p12` in `CSC_LINK` (o `WIN_CSC_LINK`) e la password in `CSC_KEY_PASSWORD`. electron-builder legge questi valori durante la compilazione.
 
-- `CSC_LINK` — percorso al `.pfx` / `.p12` (o `WIN_CSC_LINK`)
-- `CSC_KEY_PASSWORD` — password del certificato
+#### Gatekeeper su macOS
 
-electron-builder li legge da solo.
+Su macOS, `hardenedRuntime` è attivo. Il pacchetto non è autenticato da Apple, quindi Gatekeeper potrebbe impedirne l’apertura. Per richiedere l’autenticazione serve un account Apple Developer.
 
-#### Gatekeeper macOS
+#### AppImage su Linux
 
-La build macOS ha `hardenedRuntime` ma **non** è notarizzata da Apple. Gatekeeper avvisa al primo avvio («sviluppatore non identificato») finché non la notarizzi tu (account Apple Developer) oppure l’utente fa click destro → **Apri** una volta.
-
-#### AppImage Linux
-
-Ottieni un unico file `AppImage`. Rendilo eseguibile (`chmod +x`) e avvialo, oppure usa un launcher AppImage. Per eseguirlo direttamente spesso serve `libfuse2`; senza, estrai e avvia:
+Rendi eseguibile il file `AppImage` con `chmod +x` seguito dal nome del file, oppure usa un programma di avvio per AppImage. Se la tua distribuzione richiede `libfuse2` e la libreria non è installata, puoi estrarre l’app ed eseguirla dalla cartella estratta.
 
 ```bash
 ./Factory*.AppImage --appimage-extract
 ./squashfs-root/factory-manager
 ```
 
-## Architettura (per chi contribuisce)
+## Architettura
 
-Tutto gira in locale — niente server né cloud. I dati stanno in un file SQLite (via [sql.js](https://sql.js.org/), SQLite in WASM) nella cartella app-data di Electron.
+Factory Manager usa un database SQLite locale tramite [sql.js](https://sql.js.org/), una versione di SQLite compilata in WebAssembly. Il database si trova nella cartella dei dati utente di Electron.
 
-- **`electron/`** — processo main: finestra/ciclo di vita (`main.js`), bridge IPC come `window.satisfactory` (`preload.js`), check aggiornamenti GitHub (`update-check.js`), stato UI della vista produzione in JSON (`production-ui-state-store.js`).
-- **`src/database/`** — layer dati nel main, solo via IPC: schema/migrazioni, file di dominio (`items.js`, `buildings.js`, `production-chains.js`, `auto-plan.js`, `auto-plan-energy.js`, …), seed in `seeds/`.
-- **`src/renderer/`** — UI (`index.html` + `<script>` semplici, senza bundler). L’ordine di caricamento in `index.html` conta: gli script condividono uno scope globale.
-- **`src/locales/ui/`** — pack lingue UI (non il catalogo di gioco).
-- **`scripts/`** — helper di import manuali (`npm run import:*`). I generatori one-off stanno in `scripts/archive/` — vedi `scripts/archive/README.md`.
+- `electron/` contiene il processo principale. `main.js` gestisce la finestra e il ciclo di vita dell’app. `preload.js` espone le funzioni IPC tramite `window.satisfactory`. Le finestre usano l’isolamento del contesto e non hanno accesso diretto a Node.js. Il controllo degli aggiornamenti è in `update-check.js`. Il modulo `production-ui-state-store.js` salva in JSON lo stato della vista di produzione.
+- `src/database/` contiene lo schema, le migrazioni e la logica di calcolo. I moduli `items.js`, `buildings.js`, `production-chains.js`, `auto-plan.js` e `auto-plan-energy.js` girano nel processo principale. L’interfaccia li usa tramite IPC. I dati iniziali si trovano in `seeds/`.
+- `src/renderer/` contiene l’interfaccia. `index.html` carica direttamente i file con i tag `<script>`, senza bundler. Gli script condividono lo stesso ambito globale, quindi l’ordine di caricamento è importante.
+- `src/locales/ui/` contiene le traduzioni dell’interfaccia. Le traduzioni del catalogo sono in `src/database/seeds/translations/`.
+- `scripts/` contiene gli strumenti di importazione manuale (`npm run import:*`). Per i generatori archiviati, consulta [`scripts/archive/README.md`](scripts/archive/README.md).
 
-C’è una suite di test Node sul dominio auto-plan / scale / transport (`npm test`). Le modifiche UI si verificano ancora avviando l’app e provando il flusso toccato.
+Per le modifiche all’interfaccia, avvia l’app e prova le operazioni interessate.
 
 ## Community
 
-Gruppo Facebook: [Factory Manager](https://www.facebook.com/groups/factorymanager)
+Puoi partecipare al [gruppo Facebook di Factory Manager](https://www.facebook.com/groups/factorymanager).
 
 ## Crediti
 
-- **Auto-plan** (produzione ed energia da obiettivi) e vista ad albero navigabile: [@loafdaddy](https://github.com/loafdaddy) — [PR #3](https://github.com/raffaelemaiorino/factory-manager/pull/3), integrato in **2.0.0**.
+[@loafdaddy](https://github.com/loafdaddy) ha contribuito alla pianificazione automatica della produzione e dell’energia e alla vista ad albero interattiva. La versione **2.0.0** ha integrato queste funzioni con la [PR #3](https://github.com/raffaelemaiorino/factory-manager/pull/3).
 
-## Disclaimer
+## Note legali
 
-Factory Manager è un progetto fan indipendente e non ufficiale. Non è affiliato, approvato, sponsorizzato né collegato a Coffee Stain Studios AB, Coffee Stain Publishing AB o altre società Coffee Stain.
+Factory Manager è un progetto indipendente e non ufficiale creato da appassionati. Non è affiliato a Coffee Stain Studios AB, Coffee Stain Publishing AB o ad altre società del gruppo Coffee Stain. Nessuna di queste società approva o sponsorizza il progetto, né è coinvolta nel suo sviluppo.
 
-Satisfactory e i relativi nomi, marchi, loghi, immagini, icone, dati e asset appartengono a Coffee Stain Studios AB e/o ai rispettivi titolari. Questa app non rivendica diritti su quei contenuti; i riferimenti al gioco servono solo a identificarlo e a pianificare.
+Satisfactory e i relativi nomi, marchi, loghi, immagini, icone, dati e contenuti appartengono a Coffee Stain Studios AB e/o ai rispettivi titolari. Factory Manager non rivendica alcun diritto su questi contenuti. I riferimenti servono esclusivamente a identificare il gioco e a pianificare le fabbriche.
 
-Factory Manager non sostituisce Satisfactory, non permette di giocare e non distribuisce eseguibili o file del gioco. È fornito così com’è, senza garanzie.
+Factory Manager non sostituisce Satisfactory, non consente di giocare e non distribuisce file o eseguibili del gioco. L’app è fornita così com’è, senza garanzie.
