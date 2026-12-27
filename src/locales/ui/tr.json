@@ -827,6 +827,25 @@
     "backspaceAria": "Basamağı sil",
     "clipboardAria": "Pano",
     "copy": "Kopyala",
-    "paste": "Yapıştır"
+    "paste": "Yapıştır",
+    "mcTitle": "Belleği temizle",
+    "mrTitle": "Belleği geri çağır",
+    "mPlusTitle": "Belleğe ekle",
+    "mMinusTitle": "Bellekten çıkar",
+    "msTitle": "Belleğe kaydet"
+  },
+  "splash": {
+    "preparing": "Veriler hazırlanıyor…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager başlatılamadı"
+  },
+  "dialogs": {
+    "allFiles": "Tüm dosyalar",
+    "exportPng": "Ağacı PNG olarak dışa aktar",
+    "exportProduction": "Üretim planını dışa aktar",
+    "importProduction": "Üretim planını içe aktar",
+    "exportEnergy": "Enerji planını dışa aktar",
+    "importEnergy": "Enerji planını içe aktar"
   }
 }

@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/da/items",
     "buildings": "https://satisfactory-calculator.com/da/buildings"
   },
-  "importedAt": "2026-07-20T19:03:07.814Z",
+  "importedAt": "2026-12-26T19:37:05.614Z",
   "itemCategories": {
     "minerali": "Malme",
     "lingotti": "Barrer",
@@ -39,443 +39,2497 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Kalksten",
-      "description": "Brugt til fremstilling. En basal ressource, der primært anvendes til stabile fundamenter."
+      "description": "Bruges til fremstilling. A basic resource primarily used for stable Foundations.",
+      "schemas": [
+        {
+          "name": "Limestone (Sulfur)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "Jernmalm",
-      "description": "Brugt til fremstilling. Den mest essentielle basis ressource."
+      "description": "Bruges til fremstilling. Den mest essentielle basis ressource.",
+      "schemas": [
+        {
+          "name": "Iron Ore (Limestone)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "Kobbermalm",
-      "description": "Brugt til fremstilling. En basal ressource, der primært anvendes til elektricitet."
+      "description": "Bruges til fremstilling. A basic resource primarily used for electricity.",
+      "schemas": [
+        {
+          "name": "Copper Ore (Quartz)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        },
+        {
+          "name": "Copper Ore (Sulfur)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "Cateriummalm",
-      "description": "Smeltes til caterium barrer, som primært anvendes til avanceret elektronik."
+      "description": "Smelted into Caterium Ingots, which are primarily used for advanced electronics.",
+      "schemas": [
+        {
+          "name": "Caterium Ore (Copper)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        },
+        {
+          "name": "Caterium Ore (Quartz)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "Kul",
-      "description": "Primært brugt som brændstof til køretøjer og kulkraftværker, eller i stålproduktion."
+      "description": "Mainly used as fuel for vehicles & Coal-Powered Generators, or in Steel production.",
+      "schemas": [
+        {
+          "name": "Alternativ: Biokul",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Alternativ: Trækul",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "Coal (Iron)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        },
+        {
+          "name": "Coal (Limestone)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Rå kvarts",
-      "description": "Kan forarbejdes til kvartskrystaller og silica, som begge tilbyder en række anvendelser."
+      "description": "Can be processed into Quartz Crystals and Silica, which both offer a variety of applications.",
+      "schemas": [
+        {
+          "name": "Raw Quartz (Bauxite)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "Raw Quartz (Coal)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "Svovl",
-      "description": "Primært brugt til at fremstille sort krudt."
+      "description": "Primarily used to produce Black Powder.",
+      "schemas": [
+        {
+          "name": "Sulfur (Coal)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        },
+        {
+          "name": "Sulfur (Iron)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "Bauxit",
-      "description": "Bruges til at producere aluminiumoxid, som kan yderligere raffineres til aluminiumsskrot, der kræves for at producere aluminium barrer."
+      "description": "Used to produce Alumina, which can be further refined into the Aluminum Scrap required to produce Aluminum Ingots.",
+      "schemas": [
+        {
+          "name": "Bauxite (Caterium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "Bauxite (Copper)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
       "name": "SAM",
-      "description": "Sær Alien-Materie, ofte omtalt som SAM, ser ikke ud til at følge de kendte fysiske love. Det hvisker om nye muligheder."
+      "description": "Strange Alien Matter, commonly referred to as SAM, doesn't seem to follow the known laws of physics. It whispers of new possibilities."
     },
     "Desc_OreUranium_C": {
       "name": "Uran",
-      "description": "Et radioaktivt elment. Bruges til at producere indkapslede uranceller til uranbrændselsstave. Forsigtig: Moderat radioaktivt."
+      "description": "A radioactive element. Used to produce Encased Uranium Cells for Uranium Fuel Rods. Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Uranium Ore (Bauxite)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "Jernbarre",
-      "description": "Bruges til fremstilling af de mest basale dele."
+      "description": "Used for crafting the most basic parts.",
+      "schemas": [
+        {
+          "name": "Jernbarre",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "Alternate: Basic Iron Ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "Alternate: Leached Iron Ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        },
+        {
+          "name": "Alternativ: Legeret jernbarre",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "Alternativ: Ren Jernblok",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "Kobberbarre",
-      "description": "Bruges til fremstilling af de mest basale dele."
+      "description": "Used for crafting the most basic parts.",
+      "schemas": [
+        {
+          "name": "Kobberbarre",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Alternate: Leached Copper Ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "Alternate: Tempered Copper Ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "Alternativ: Legeret kobberbarre",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Alternativ: Ren Kopperbarre",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "Cateriumbarre",
-      "description": "Smeltet fra caterium malm. Primært brugt til avanceret elektronik."
+      "description": "Smelted from Caterium Ore. Primarily used for advanced electronics.",
+      "schemas": [
+        {
+          "name": "Cateriumbarre",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Alternate: Leached Caterium Ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "Alternate: Tempered Caterium Ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "Alternativ: Ren Carteriumblok",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "Stålbarre",
-      "description": "Smeltet fra en kombination af jernmalm og kul. Kan formes til flere dele, der bruges i konstruktion af bygninger."
+      "description": "Smelted from a combination of Iron Ore and Coal. Can be made into several parts used in building construction.",
+      "schemas": [
+        {
+          "name": "Stålbarre",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Alternativ: Koksstålbarre",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "Alternativ: Kompakt stålbarre",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        },
+        {
+          "name": "Alternativ: Solid stålbarre",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "Aluminiumbarre",
-      "description": "Smeltet fra aluminiumsskrot, som er raffineret fra opløst aluminiumoxid. Bruges til at producere specialiserede aluminiumbaserede dele."
+      "description": "Smelted from Aluminum Scrap, which is refined from Alumina Solution. Used to produce specialized aluminum-based parts.",
+      "schemas": [
+        {
+          "name": "Aluminiumbarre",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "Alternativ: Ren aluminiumsbarre",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
-      "name": "Ficsite bar",
-      "description": "Produceret ved at rekonstruere andre metaller på et molekylært niveau gennem brug af sær alien-materie. Syntetiseret af FICSIT til at være det perfekte byggemateriale og brugt i de mest avancerede processer."
+      "name": "Ficsite Ingot",
+      "description": "Produced by reconstructing other metals on a molecular level using Strange Alien Matter. Synthesized by FICSIT to be the perfect construction material, and used in the most high-end processes.",
+      "schemas": [
+        {
+          "name": "Ficsite Ingot (Aluminum)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Ingot (Caterium)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Ingot (Iron)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "Cement",
-      "description": "Bruges til bygning. Godt til et stabilt fundament."
+      "description": "Used for building. Godt til et stabilt fundament.",
+      "schemas": [
+        {
+          "name": "Cement",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "Alternativ: Fint cement",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "Alternativ: Gummicement",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        },
+        {
+          "name": "Alternativ: Våd Cement",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "Kvartskrystal",
-      "description": "Udvundet fra rå kvarts. Brugt i produktionen af avanceret radarteknologi og højkvalitetsskærme."
+      "description": "Udvundet fra rå kvarts. Brugt i produktionen af avanceret radarteknologi og højkvalitetsskærme.",
+      "schemas": [
+        {
+          "name": "Kvartskrystal",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Alternate: Fused Quartz Crystal",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "Alternate: Quartz Purification",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "Alternativ: Ren Kvartskrystal",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "Silica",
-      "description": "Afledt af rå kvarts. Bruges almindeligvis til glaskonstruktioner, i avancerede raffineringsprocesser og til alternativ produktion af elektronik."
+      "description": "Derived from Raw Quartz. Commonly used to create glass structures, in advanced refinement processes, and for alternative production of electronics.",
+      "schemas": [
+        {
+          "name": "Aluminiumoxidblanding",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Silica",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "Alternate: Distilled Silica",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternativ: Billig silica",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "Kobberpulver",
-      "description": ". Den naturligt høje tæthed af kobber, kombineret med pulverets granularitet, gør denne del egnet til fremstilling af nuklear pasta i partikelacceleratoren."
+      "description": "Ground-up Copper Ingots. The high natural density of Copper, combined with the granularity of the powder, makes this part perfect for producing Nuclear Pasta in the Particle Accelerator.",
+      "schemas": [
+        {
+          "name": "Kobberpulver",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "Polymerharpiks",
-      "description": "Et biprodukt af olieraffinering til brændstof. Anvendes almindeligvis til fremstilling af plastik og gummi."
+      "description": "A by-product of Crude Oil refinement into Fuel. Commonly used to manufacture Plastic and Rubber.",
+      "schemas": [
+        {
+          "name": "Brændstof",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Alternativ: Polymerharpiks",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternativ: Tunge Olierester",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Petroleumskoks",
-      "description": "Brugt til fremstilling. Et kulstofrigt materiale destilleret fra tunge olierester. Anvendt som en mindre effektiv kulsubstitution."
+      "description": "Bruges til fremstilling. A carbon-rich material distilled from Heavy Oil Residue. Anvendt som en mindre effektiv kulsubstitution.",
+      "schemas": [
+        {
+          "name": "Petroleumskoks",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
       "name": "Aluminiumskrot",
-      "description": "Raffineret fra aluminiumoxid. Kan smeltes til aluminium barrer til industrielt brug."
+      "description": "Refined from Alumina. Can be smelted into Aluminum Ingots for industrial usage.",
+      "schemas": [
+        {
+          "name": "Aluminiumskrot",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Alternate: Electrode Aluminum Scrap",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternativ: Hurtigskrot",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "Fremmedartet protein",
-      "description": "Malede rester af fremmed fauna, i en lille fin pakke. Bruges til medicinske formål, og til at forske i fremmedartede organismer."
+      "description": "Ground-up Alien Remains in a neat little package. Used for medical purposes and to research alien organisms."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Fremmedartet DNA kapsel",
-      "description": "Oversætter organiske kemikalier til læselige fremmede genetiske oplysninger. Bruges ved forskning i fremmedartede organismer. Gå den ekstra kilometer! Viden er magt, og magt er bare effektivitet med færre trin. At putte kapsler med alien DNA i SUPERFED kværnen giver FICSIT viden, og pionerer kuponer."
+      "description": "Translates organic chemicals into readable alien genetic information. Used for researching alien organisms. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons.",
+      "schemas": [
+        {
+          "name": "Fremmedartet DNA kapsel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "Vand",
-      "description": "Det er vand."
+      "description": "Det er vand.",
+      "schemas": [
+        {
+          "name": "Aluminiumskrot",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Batteri",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Non-Fissile Uranium",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Tøm vand",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternate: Distilled Silica",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternate: Electrode Aluminum Scrap",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 5,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternativ: Hurtigskrot",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "Alternativ: Rigt uran",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "Råolie",
-      "description": "Raffineret til alle former for oliebaserede ressourcer, såsom brændstof og plastik."
+      "description": "Refined into all kinds of Oil-based resources, like Fuel and Plastic.",
+      "schemas": [
+        {
+          "name": "Tøm olie",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "Tunge Olierester",
-      "description": "Et biprodukt af plastik- og gummiproduktion. Kan forarbejdes yderligere til brændstof og petroleumskoks."
+      "description": "Et biprodukt af plastik- og gummiproduktion. Kan forarbejdes yderligere til brændstof og petroleumskoks.",
+      "schemas": [
+        {
+          "name": "Gummi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Plastik",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Tøm tunge olierester",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativ: Polymerharpiks",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternativ: Tunge Olierester",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
       "name": "Brændstof",
-      "description": "Kan bruges ubehandlet til at generere strøm, eller pakkes til at blive brugt som brændstof til køretøjer eller jetpacken."
+      "description": "Can be used as-is to generate power, or packaged to be used as fuel for vehicles or the Jetpack.",
+      "schemas": [
+        {
+          "name": "Brændstof",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Tøm brændstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativ: Fortyndet brændstof",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "Restbrændstof",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "Flydende biobrændsel",
-      "description": "Flydende biobrændsel kan bruges ubehandlet til at generere strøm eller pakkes til brug som brændstof til køretøjer."
+      "description": "Liquid Biofuel can be used as-is to generate power, or packaged to be used as fuel for vehicles.",
+      "schemas": [
+        {
+          "name": "Flydende biobrændsel",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "Tøm flydende biobrændsel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "Turbobrændstof",
-      "description": "Et mere effektivt alternativ til brændstof. Kan bruges ubehandlet til at generere strøm eller pakkes til brug som brændstof til køretøjer."
+      "description": "A more efficient alternative to Fuel. Can be used as-is to generate power, or packaged to be used as fuel for vehicles.",
+      "schemas": [
+        {
+          "name": "Turbobrændstof",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Tøm turbobrændstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativ: Turboblenderbrændstof",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        },
+        {
+          "name": "Alternativ: Turbobrændstof",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Aluminiumoxidblanding",
-      "description": "Opløst aluminiumoxid, udvundet fra bauxit. Kan raffineres yderligere til aluminiumskrot til brug til produktion af aluminiumsbarre."
+      "description": "Opløst aluminiumoxid, udvundet fra bauxit. Kan raffineres yderligere til aluminiumskrot til brug til produktion af aluminiumsbarre.",
+      "schemas": [
+        {
+          "name": "Aluminiumoxidblanding",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Tøm aluminiumoxidopløsning",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativ: Sløset aluminiumoxid",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "Svovlsyre",
-      "description": "Produceret ved at kombinere svovl og vand i en kompleks reaktion. Anvendes primært i raffineringsprocesser og batteriproduktion."
+      "description": "Produced by combining Sulfur and Water in a complex reaction. Primarily used in refinement processes and Battery production.",
+      "schemas": [
+        {
+          "name": "Indkapslet Uraniums Celle",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Svovlsyre",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "Tøm svovlsyre",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "Salpetersyre",
-      "description": "Produceret når nitrogen gas reagerer med vand. Dets høje ætsende og oxiderende egenskaber gør det til et fremragende valg til raffinerings- og brændstofproduktionsprocesser."
+      "description": "Produced when Nitrogen Gas reacts with Water. Its high corrosiveness and oxidizing properties make it an excellent choice for refinement and fuel production processes.",
+      "schemas": [
+        {
+          "name": "Salpetersyre",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        },
+        {
+          "name": "Tøm salpetersyre",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
-      "name": "Opløst silica",
-      "description": "Silica opløst i vand, fremstillet som en del af den alternative raffinering af rå kvarts. Silicaen kan udvindes fra vandet for at fuldende raffineringsprocessen."
+      "name": "Dissolved Silica",
+      "description": "Silica dissolved in Water, produced as part of the alternative refinement of Raw Quartz. The Silica can be extracted from the Water to complete the refinement process.",
+      "schemas": [
+        {
+          "name": "Alternate: Quartz Purification",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "Nitrogengas",
-      "description": "Har en bred vifte af anvendelser, herunder metallurgi, afkøling og produktion af salpetersyre. På MASSAGE-2 (AB)b kan det udvindes fra underjordiske gasbrønde."
+      "description": "Has a variety of uses, including metallurgy, cooling, and Nitric Acid production. On MASSAGE-2 (AB)b, it can be extracted from underground gas wells.",
+      "schemas": [
+        {
+          "name": "Nitrogengas",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "Tøm nitrogengas",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Nitrogen Gas (Bauxite)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "Nitrogen Gas (Caterium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "Raketbrændstof",
-      "description": "Et komprimeret højimpuls gasbrændsel. Kan bruges som det er til at drive brændstofdrevne generatorer, eller pakkes til at blive brugt som brændstof til køretøjer eller jetpacken."
+      "description": "A high-impulse compressed gas fuel. Can be used as-is to power Fuel-Powered Generators, or packaged to be used as fuel for vehicles or the Jetpack.",
+      "schemas": [
+        {
+          "name": "Raketbrændstof",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Unpackage Rocket Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Alternate: Nitro Rocket Fuel",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
-      "name": "Ioniseret brændstof",
-      "description": "Brændstof, der er blevet ioniseret, hvilket gør det i stand til at levere en utrolig ydelse. Kan bruges som det er til at drive brændstofdrevne generatorer, eller pakkes til at blive brugt som brændstof til køretøjer eller jetpacken."
+      "name": "Ionized Fuel",
+      "description": "Fuel that has been ionized, allowing it to deliver incredible output. Can be used as-is to power Fuel-Powered Generators, or packaged to be used as fuel for vehicles or the Jetpack.",
+      "schemas": [
+        {
+          "name": "Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Unpackage Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Alternate: Dark-Ion Fuel",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
-      "name": "Mørkt stofrester",
-      "description": "Produceret som et biprodukt af kvantekodningsprocesser og alternativt genereret i omdanneren. Forskellige områder inden for videnskab diskuterer stadig arten og egenskaberne af mørkt stof. I mellemtiden, har FICSIT fundet flere applikationer af det i rum-tid manipulation."
+      "name": "Dark Matter Residue",
+      "description": "Produced as a by-product of Quantum Encoding processes and alternatively generated in the Converter. Various fields of science are still debating the nature and properties of Dark Matter. Meanwhile, FICSIT has found several applications for it in space-time manipulation.",
+      "schemas": [
+        {
+          "name": "AI Expansion Server",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Alien Power Matrix",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "Dark Matter Residue",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "Ficsonium Fuel Rod",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "Neural-Quantum Processor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Overlejring Oscillator",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Synthetic Power Shard",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Exciteret fotonisk stof",
-      "description": "Exciteret fotonisk stof er essentielt for alle produktionsprocesser i kvantekoderen. Dannet i omdanneren ved at inducere intense foton interaktioner gennem SAM eksponering i et høj-energi miljø."
+      "name": "Excited Photonic Matter",
+      "description": "Excited Photonic Matter is essential for all production processes in the Quantum Encoder. Formed in the Converter by inducing intense photon interactions through exposure to SAM in a high-energy environment."
     },
     "Desc_IronRod_C": {
       "name": "Jernstang",
-      "description": "Brugt til fremstilling. En af de mest grundlæggende dele."
+      "description": "Bruges til fremstilling. En af de mest grundlæggende dele.",
+      "schemas": [
+        {
+          "name": "Jernstang",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Alternate: Aluminum Rod",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "Alternativ: Stålstang",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
       "name": "Skrue",
-      "description": "Brugt til fremstilling. En af de mest grundlæggende dele."
+      "description": "Bruges til fremstilling. En af de mest grundlæggende dele.",
+      "schemas": [
+        {
+          "name": "Skrue",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Alternativ: Stålskrue",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        },
+        {
+          "name": "Alternativ: Støbeskruer",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "Jernplade",
-      "description": "Brugt til fremstilling. En af de mest grundlæggende dele."
+      "description": "Bruges til fremstilling. En af de mest grundlæggende dele.",
+      "schemas": [
+        {
+          "name": "Jernplade",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Alternate: Steel Cast Plate",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        },
+        {
+          "name": "Alternativ: Belagt jernplade",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Forstærket jernplade",
-      "description": "Brugt til fremstilling. En mere robust og mere holdbar jernplade."
+      "description": "Bruges til fremstilling. En mere robust og mere holdbar jernplade.",
+      "schemas": [
+        {
+          "name": "Forstærket jernplade",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativ: Boltet jernplade",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Alternativ: Fastklæbet jernplade",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativ: Hæftede jernplader",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "Kobberark",
-      "description": "Brugt til fremstilling. Bruges primært til rørledninger på grund af høj korrosionsbestandighed."
+      "description": "Bruges til fremstilling. Bruges primært til rørledninger på grund af høj korrosionsbestandighed.",
+      "schemas": [
+        {
+          "name": "Kobberark",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Alternativ: Dampet kobberfolie",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Legeret alumuniumfolie",
-      "description": "Bruges til at fremstille produkter, der kræver høj varmeledning eller en høj specifik styrke. Tynd, let og meget holdbart."
+      "description": "Used to make products that require high heat conduction or a high specific strength. Thin, lightweight, and highly durable.",
+      "schemas": [
+        {
+          "name": "Legeret alumuniumfolie",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "Aluminiumskasse",
-      "description": "En alsidig beholder støbt af aluminiumbarrer."
+      "description": "En alsidig beholder støbt af aluminiumbarrer.",
+      "schemas": [
+        {
+          "name": "Aluminiumskasse",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Alternativ: Legeret kasse",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "Stålrør",
-      "description": "Primært brugt ved opførelse af lidt mere avancerede bygninger."
+      "description": "Primarily used when constructing slightly more advanced buildings.",
+      "schemas": [
+        {
+          "name": "Stålrør",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "Alternate: Iron Pipe",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "Alternate: Molded Steel Pipe",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "Stålbjælke",
-      "description": "Primært brugt ved opførelse af lidt mere avancerede bygninger."
+      "description": "Primarily used when constructing slightly more advanced buildings.",
+      "schemas": [
+        {
+          "name": "Stålbjælke",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Alternate: Aluminum Beam",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Alternate: Molded Beam",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
-      "name": "Armeret betonbjælke",
-      "description": "Udnytter både den kompressive styrke af beton og trækstyrken af stål. Bruges mest som stabilt fundament til konstruktionen af bygninger."
+      "name": "Indkapslet industribjælke",
+      "description": "Simultaneously utilizes the compressive strength of concrete and the tensile strength of steel. Mostly used as a stable base for constructing buildings.",
+      "schemas": [
+        {
+          "name": "Indkapslet industribjælke",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativ: Armeret betonrør",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
       "name": "Modulært stel",
-      "description": "Brugt til fremstilling. En multifunktionel byggesten."
+      "description": "Bruges til fremstilling. A multipurpose building block.",
+      "schemas": [
+        {
+          "name": "Modulært stel",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "Alternativ: Boltet stel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        },
+        {
+          "name": "Alternativ: Stålstel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "Tungt modulært stel",
-      "description": "En mere robust multifunktionel ramme."
+      "description": "A more robust multipurpose frame.",
+      "schemas": [
+        {
+          "name": "Tungt modulært stel",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternativ: Kraftig indkapslet ramme",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        },
+        {
+          "name": "Alternativ: Tungt fleksibelt stel",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "Sammensmeltet modulært stel",
-      "description": "En korrosionsbestandig, nitrid-hærdet, yderst-robust-dog-letvægts modulær ramme."
+      "description": "A corrosion-resistant, nitride-hardened, highly-robust-yet-lightweight modular frame.",
+      "schemas": [
+        {
+          "name": "Sammensmeltet modulært stel",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Alternativ: Varmehærdet stel",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
-      "name": "Ficsit trekant",
-      "description": "Ficsit trekanten, lavet af ficsit barrer, er perfekt formet til alle konstruktionsudfordringer. Dens ydeevne er så exceptionel, at den i praksis har løst strukturel ingeniørkunst."
+      "name": "Ficsite Trigon",
+      "description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. Its performance is so exceptional, it basically solved structural engineering.",
+      "schemas": [
+        {
+          "name": "Ficsite Trigon",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "Stof",
-      "description": "Bruges til at lave udstyr. Fleksibelt men holdbart stof."
+      "description": "Used to craft equipment. Flexible but durable fabric.",
+      "schemas": [
+        {
+          "name": "Stof",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternate: Polyester Fabric",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "Plastik",
-      "description": "Alsidig og nem at fremstille, dette materiale har en bred vifte af anvendelser."
+      "description": "Versatile and easy to manufacture, this material has a wide range of uses.",
+      "schemas": [
+        {
+          "name": "Plastik",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Alternativ: Genanvendt plastik",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        },
+        {
+          "name": "Restplastik",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "Gummi",
-      "description": "Et meget fleksibelt materiale, der har en masse friktion."
+      "description": "A very flexible material that has a lot of friction.",
+      "schemas": [
+        {
+          "name": "Gummi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternativ: Genanvendt gummi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "Restgummi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "Rotor",
-      "description": "Brugt til fremstilling. De bevægelige dele af en motor."
+      "description": "Bruges til fremstilling. De bevægelige dele af en motor.",
+      "schemas": [
+        {
+          "name": "Rotor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Alternativ: Kobberrotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "Alternativ: Stålrotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "Stator",
-      "description": "Brugt til fremstilling. Den ubevægelige del af en motor."
+      "description": "Bruges til fremstilling. Den ubevægelige del af en motor.",
+      "schemas": [
+        {
+          "name": "Stator",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "Alternativ: Kvikledningsstator",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "Batteri",
-      "description": "Primært brugt som brændstof for droner og køretøjer."
+      "description": "Primært brugt som brændstof for droner og køretøjer.",
+      "schemas": [
+        {
+          "name": "Batteri",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Alternativ: Klassisk batteri",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "Motor",
-      "description": "Udøver en mekanisk kraft, der bruges til at flytte ting fra maskiner til køretøjer."
+      "description": "Creates a mechanical force that is used to move things from machines to vehicles.",
+      "schemas": [
+        {
+          "name": "Motor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Alternate: Rigor Motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        },
+        {
+          "name": "Alternativ: Elektrisk motor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "Køleplade",
-      "description": "Bruges til at bortlede varme hurtigere."
+      "description": "Bruges til at bortlede varme hurtigere.",
+      "schemas": [
+        {
+          "name": "Køleplade",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativ: Varmeveksler",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "Kølesystem",
-      "description": "Afholder avanceret dele og bygninger fra at overstige effektive temperaturniveauer."
+      "description": "Keeps advanced parts and buildings from exceeding efficient temperature levels.",
+      "schemas": [
+        {
+          "name": "Kølesystem",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Alternativ: Køleenhed",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "Turbomotor",
-      "description": "En mere kompleks og kraftfuld version af den almindelige motor."
+      "description": "A more complex and powerful version of the regular Motor.",
+      "schemas": [
+        {
+          "name": "Turbomotor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Alternativ: Turbo Elektrisk motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        },
+        {
+          "name": "Alternativ: Turbo trykmotor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "Tråd",
-      "description": "Brugt til fremstilling. En af de mest grundlæggende dele."
+      "description": "Bruges til fremstilling. En af de mest grundlæggende dele.",
+      "schemas": [
+        {
+          "name": "Tråd",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Alternativ: Cateriumtråd",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "Alternativ: Jerntråd",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        },
+        {
+          "name": "Alternativ: Sammensmeltet ledning",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "Kabel",
-      "description": "Brugt til fremstilling. Bruges primært til at bygge strømkabler."
+      "description": "Bruges til fremstilling. Bruges primært til at bygge strømkabler.",
+      "schemas": [
+        {
+          "name": "Kabel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Alternativ: Belagt kabel",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "Alternativ: Isoleret kabel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "Alternativ: Kvikledningskabel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
-      "name": "Kvikledning",
-      "description": "Cateriums høje ledningsevne og korrosionsbestandighed gør den ideel til småt, avancerede elektronik."
+      "name": "Kviktråd",
+      "description": "Caterium's high conductivity and resistance to corrosion make it ideal for small, advanced electronics.",
+      "schemas": [
+        {
+          "name": "Kviktråd",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Alternativ: Sammensmeltet kvikledning",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "Kredsløbsplade",
-      "description": "Avanceret elektronik, der har en overflod af forskellige anvendelser."
+      "description": "Advanced electronics that have a plethora of different uses.",
+      "schemas": [
+        {
+          "name": "Kredsløbsplade",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternativ: Cateriumprintplade",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Alternativ: Elektrodeprintplade",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternativ: Siliciumprintplade",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "AI-begrænser",
-      "description": "Styrer kunstig intelligens og forhindre dem i at udvikle sig på ondsindet måder. Super avanceret elektronik."
+      "description": "Controls AIs and keeps them from evolving in malicious ways. Super advanced electronics.",
+      "schemas": [
+        {
+          "name": "AI-begrænser",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "Alternate: Plastic AI Limiter",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "Højhastighedsforbinder",
-      "description": "Tilslutter flere kabler og ledninger på en meget effektiv måde. Bruger et standardmønster, så det har mange forskellige applikationer."
+      "description": "Connects multiple cables and wires in a very efficient way. Uses a standard pattern, so it has many varied applications.",
+      "schemas": [
+        {
+          "name": "Højhastighedsforbinder",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Alternativ: Silicium højhastighedsstik",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
-      "name": "Genanimeret SAM",
-      "description": "Den aktive og sikrede form af det Sære Alien-Materie. Korrekt elektromagnetisk opbevaring er påkrævet, da det synes at være i stand til at manipulere atombånd af enhver materie, det kommer i kontakt med."
+      "name": "Reanimated SAM",
+      "description": "The active and contained form of the Strange Alien Matter. Proper electromagnetic containment is required, as it appears to be able to manipulate the atomic bonds of any matter it comes into contact with.",
+      "schemas": [
+        {
+          "name": "Reanimated SAM",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "SAM-fluktuator",
-      "description": "SAM fluctuatoren er i stand til at regulere og styre adfærden af genanimeret SAM gennem anvendelsen af elektriske ladninger med varierende frekvenser. Denne kontrol muliggør teknologier såsom materie-til-energi omdannelse og geotidsmanipulation."
+      "description": "The SAM Fluctuator is able to regulate and direct the behavior of Reanimated SAM through the application of electric charges with varying frequencies. This control facilitates technologies such as matter-to-energy conversion and spatiotemporal matter manipulation.",
+      "schemas": [
+        {
+          "name": "SAM-fluktuator",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "Computer",
-      "description": "En kompleks logik maskine, der bruges til at styre avanceret adfærd i andre maskiner."
+      "description": "A complex logic machine that is used to control advanced behavior in other machines.",
+      "schemas": [
+        {
+          "name": "Computer",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Alternativ: Caterium Computer",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Alternativ: Krystalcomputer",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
       "name": "Supercomputer",
-      "description": "Den næste generation af en Computer."
+      "description": "The next-gen version of a Computer.",
+      "schemas": [
+        {
+          "name": "Supercomputer",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternativ: Supercomputer",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternativ: Supertilstandscomputer",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
       "name": "Radio kontrolenhed",
-      "description": "Forstærker og styrer radiosignaler."
+      "description": "Forstærker og styrer radiosignaler.",
+      "schemas": [
+        {
+          "name": "Radio kontrolenhed",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Alternativ: Radioforbindelsesenhed",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        },
+        {
+          "name": "Alternativ: Radiokontrolsystem",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "Krystaloscillator",
-      "description": "Et elektronisk oscillator kredsløb, der bruger den mekaniske resonans af en vibrerende krystal til at skabe et elektrisk signal med en præcis frekvens."
+      "description": "An electronic oscillator circuit that uses the mechanical resonance of a vibrating crystal to create an electrical signal with a precise frequency.",
+      "schemas": [
+        {
+          "name": "Krystaloscillator",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Alternativ: Isoleret krystaloscillator",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Overlejring Oscillator",
-      "description": "Et oscillator kredsløb, der bruger mekanisk resonans af en vibrerende krystal til at skabe en streng vibration med en præcis frekvens. Ofte anvendt i teleportationsteknologi og dimensionel manipulation."
+      "description": "An oscillator circuit that uses the mechanical resonance of a vibrating crystal to create a string vibration with a precise frequency. Often used in teleportation technology and dimensional manipulation.",
+      "schemas": [
+        {
+          "name": "Overlejring Oscillator",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
-      "name": "Diamanter",
-      "description": "Syntetiske diamanter fremstillet ved at udsætte kul for ekstrem varme og tryk. Anvendes i produktionen af tidskrystaller og mørkt stof krystaller. Strømforbrug: 250-750 MW (500 MW i gennemsnit)."
+      "name": "Diamonds",
+      "description": "Synthetic Diamonds produced by exposing Coal to extreme heat and pressure. Used in the production of Time Crystals and Dark Matter Crystals. Power Usage: 250-750 MW (500 MW average).",
+      "schemas": [
+        {
+          "name": "Diamonds",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "Alternate: Cloudy Diamonds",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "Alternate: Oil-Based Diamonds",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        },
+        {
+          "name": "Alternate: Petroleum Diamonds",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "Alternate: Pink Diamonds",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "Alternate: Turbo Diamonds",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
-      "name": "Tidskrystal",
-      "description": "Tidskrystaller er diamanter, der er blevet omkonfigureret på et subatomart niveau i omdanneren til at bevare en tids-periodisk selvorganiserende struktur. Dette gør det muligt at anvende dem i udviklingen af kvantebehandlings- og lagringsteknologier."
+      "name": "Time Crystal",
+      "description": "Time Crystals are Diamonds that have been reconfigured on a sub-atomic level in the Converter to retain a time-periodic self-organizing structure. This allows them to be used in the development of quantum processing and storage technologies.",
+      "schemas": [
+        {
+          "name": "Time Crystal",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
-      "name": "Mørkt stof krystal",
-      "description": "Koncentreret mørkt stof rester, der er isoleret i en krystallinsk beholder. Denne form for opbevaring muliggør pålidelig anvendelse af mørkt stof i andre produktionsprocesser. Strømforbrug: 500-1500 MW (1000 MW i gennemsnit)."
+      "name": "Dark Matter Crystal",
+      "description": "Concentrated Dark Matter Residue that is isolated within a crystalline vessel. This form of containment allows for utilising Dark Matter reliably in other production processes. Power Usage: 500-1500 MW (1000 MW average).",
+      "schemas": [
+        {
+          "name": "Dark Matter Crystal",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternate: Dark Matter Crystallization",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternate: Dark Matter Trap",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
-      "name": "Singularitetscelle",
-      "description": "Brugt til at nedbryde rum og tid. Nødvendig for at drive portaler."
+      "name": "Singularity Cell",
+      "description": "Used to break down space and time. Required to power Portals.",
+      "schemas": [
+        {
+          "name": "Singularity Cell",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
-      "name": "Neural-kvante processor",
-      "description": "Neural-kvante processoren udnytter en kombination af neurale netværksarkitekturer og kvantecomputeringsteknikker for at opnå hidtil uset ydeevne. Denne teknologi har muliggjort nogle af FICSIT's største fremskridt inden for kunstig intelligens og relativistisk ingeniørarbejde."
+      "name": "Neural-Quantum Processor",
+      "description": "The Neural-Quantum Processor utilizes a combination of neural network architecture and quantum computing techniques to achieve unprecedented performance. This technology has enabled some of FICSIT's biggest advancements in artificial intelligence and relativistic engineering.",
+      "schemas": [
+        {
+          "name": "Neural-Quantum Processor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
-      "name": "Alien kraftmatrix",
-      "description": "Denne indviklede kondenseret-stof matrix bruges til at øge outputtet af alien strømforstærkeren. Oprindeligt udviklet i et forsøg på at lave en menneskeskabt Somersloop, kan alien strøm-matrixen ikke opretholde den ekstra-dimensionelle energiforbindelse selvstændigt. Men den kan effektivt stabilisere energistrømmen fra Somersloopen."
+      "name": "Alien Power Matrix",
+      "description": "This intricate condensed-matter matrix is used to enhance the output of the Alien Power Augmenter. Initially developed in efforts to create a human-made Somersloop, the Alien Power Matrix cannot sustain the extra-dimensional energy connection on its own. However, it can effectively stabilize the energy stream of the Somersloop.",
+      "schemas": [
+        {
+          "name": "Alien Power Matrix",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "Tom dunk",
-      "description": "Bruges til at forberede væsker til transport."
+      "description": "Bruges til at forberede væsker til transport.",
+      "schemas": [
+        {
+          "name": "Tom dunk",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Tøm aluminiumoxidopløsning",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Tøm brændstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Tøm flydende biobrændsel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Tøm olie",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Tøm svovlsyre",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Tøm tunge olierester",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Tøm turbobrændstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Tøm vand",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativ: Belagt jerndunk",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 9,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Alternativ: Ståldunk",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 10,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "Tom væsketank",
-      "description": "Bruges til at pakke gasser og ustabile væsker til transport."
+      "description": "Bruges til at pakke gasser og ustabile væsker til transport.",
+      "schemas": [
+        {
+          "name": "Tom væsketank",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        },
+        {
+          "name": "Tøm nitrogengas",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Tøm salpetersyre",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Unpackage Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Unpackage Rocket Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
-      "name": "Trykomdannelseskube",
-      "description": "Konverterer udgående kraft til internt tryk. Nødvendig for at fastholde ustabilt, højenergimateriale."
+      "name": "Tryk Omdannelses Kube",
+      "description": "Konverterer udgående kraft til internt tryk. Nødvendig for at fastholde ustabilt, højenergimateriale.",
+      "schemas": [
+        {
+          "name": "Tryk Omdannelses Kube",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "Vanddunk",
-      "description": "Vand, pakket for alternativ transport."
+      "description": "Vand, pakket for alternativ transport.",
+      "schemas": [
+        {
+          "name": "Vanddunk",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "Dunk m. aluminiumoxidopløsning",
-      "description": "Aluminiumoxidblanding, indpakket til alternativ transport."
+      "description": "Aluminiumoxidblanding, indpakket til alternativ transport.",
+      "schemas": [
+        {
+          "name": "Dunk m. aluminiumoxidopløsning",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "Dunk m. svovlsyre",
-      "description": "Svovl, indpakket til alternativ transport."
+      "description": "Svovl, indpakket til alternativ transport.",
+      "schemas": [
+        {
+          "name": "Dunk m. svovlsyre",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "Dunk m. salpetersyre",
-      "description": "Salpetersyre, pakket til alternativ transport."
+      "description": "Salpetersyre, pakket til alternativ transport.",
+      "schemas": [
+        {
+          "name": "Dunk m. salpetersyre",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "Dunk m. nitrogengas",
-      "description": "Nitrogengas, pakket for alternativ transport."
+      "description": "Nitrogengas, pakket for alternativ transport.",
+      "schemas": [
+        {
+          "name": "Dunk m. nitrogengas",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "Blade",
-      "description": "Bruges primært som brændstof. Biomasseforbrændere og køretøjer kan bruge blade som brændstof."
+      "description": "Primarily used as fuel. Biomass Burners and vehicles can use Leaves for power."
     },
     "Desc_Mycelia_C": {
       "name": "Mycelium",
-      "description": "Brugt til fremstilling. Biomasseforbrændere og køretøjer kan også bruge mycelium som brændstof."
+      "description": "Bruges til fremstilling. Biomass Burners and vehicles can also use Mycelia for power."
     },
     "Desc_FlowerPetals_C": {
       "name": "Blomsterblade",
-      "description": "Brugt til fremstilling. Farverige lokale blomsterblade."
+      "description": "Bruges til fremstilling. Farverige lokale blomsterblade."
     },
     "Desc_Wood_C": {
       "name": "Træ",
-      "description": "Bruges primært som brændstof. Biomasseforbrændere og køretøjer kan bruge træ som brændstof."
+      "description": "Primarily used as fuel. Biomass Burners and vehicles can use Wood for power."
     },
     "Desc_GenericBiomass_C": {
       "name": "Biomasse",
-      "description": "Bruges primært som brændstof. Biomasseforbrændere og køretøjer kan bruge det som brændstof. Biomasse er langt mere energieffektivt end ubearbejdet biologisk materiale."
+      "description": "Primarily used as fuel. Biomasseforbrændere og køretøjer kan bruge det som brændstof. Biomass is much more energy-efficient than raw biological matter.",
+      "schemas": [
+        {
+          "name": "Biomasse (Mycelium)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "Biomasse (blade)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Biomasse (fremmedartet protein)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biomasse (træ)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Komprimeret kul",
-      "description": "Et langt mere effektivt alternativ til kul. Bruges som brændstof til køretøjer og kulkraftværker."
+      "description": "A much more efficient alternative to Coal. Used as fuel for vehicles and Coal-Powered Generators.",
+      "schemas": [
+        {
+          "name": "Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Komprimeret kul",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "0::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "Raketbrændstof",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Alternate: Dark-Ion Fuel",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Alternate: Nitro Rocket Fuel",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "Olietønde",
-      "description": "Råolie, pakket til alternativ transport. Kan bruges som brændstof til køretøjer."
+      "description": "Råolie, pakket til alternativ transport. Kan bruges som brændstof til køretøjer.",
+      "schemas": [
+        {
+          "name": "Olietønde",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "Tønde m. tunge olierester",
-      "description": "Tunge olierester, pakket for alternativ transport. Kan bruges som brændstof for køretøjer."
+      "description": "Tunge olierester, pakket for alternativ transport. Kan bruges som brændstof for køretøjer.",
+      "schemas": [
+        {
+          "name": "Tønde m. tunge olierester",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "Fast biobrændsel",
-      "description": "Den mest energieffektive form for fast biomasse. Kan bruges som brændstof til motorsaven."
+      "description": "Den mest energieffektive form for fast biomasse. Kan bruges som brændstof til motorsaven.",
+      "schemas": [
+        {
+          "name": "Fast biobrændsel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "Brændstofdunk",
-      "description": "Brændstof, pakket for alternativ transport. Kan bruges som brændstof til køretøjer og Jetpacken."
+      "description": "Brændstof, pakket for alternativ transport. Kan bruges som brændstof til køretøjer og Jetpacken.",
+      "schemas": [
+        {
+          "name": "Brændstofdunk",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "Alternativ: Fortyndet olie i dunk",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "Dunk m. flydende biobrændsel",
-      "description": "."
+      "description": ".",
+      "schemas": [
+        {
+          "name": "Dunk m. flydende biobrændsel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "Dunk m. turbobrændstof",
-      "description": "Turbobrændstof, pakket for alternativ transport. Kan bruges som brændstof til køretøjer og Jetpacken."
+      "description": "Turbobrændstof, pakket for alternativ transport. Kan bruges som brændstof til køretøjer og Jetpacken.",
+      "schemas": [
+        {
+          "name": "Dunk m. turbobrændstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
-      "name": "Pakket raketbrændstof",
-      "description": "Raketbrændstof, pakket for alternativ transport. Kan bruges som brændstof i køretøjer og jetpacken."
+      "name": "Packaged Rocket Fuel",
+      "description": "Rocket Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack.",
+      "schemas": [
+        {
+          "name": "Packaged Rocket Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
-      "name": "Pakket ioniseret brændstof",
-      "description": "Ioniseret brændstof, pakket for alternativ transport. Kan bruges som brændstof i køretøjer og jetpacken."
+      "name": "Packaged Ionized Fuel",
+      "description": "Ionized Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack.",
+      "schemas": [
+        {
+          "name": "Packaged Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
-      "name": "Uranbrændselsstav",
-      "description": "Bruges som brændsel i atomkraftværker. Forsigtig: Producerer radioaktivt uranaffald, når det forbruges. Forsigtig: Moderat radioaktivt."
+      "name": "Uranbrændselsstang",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Uranium Waste when consumed. Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Uranbrændselsstang",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternativ: Uranbrændselsenhed",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
-      "name": "Plutoniumbrændselsstav",
-      "description": "Bruges som brændsel i atomkraftværker. Forsigtig: Producerer radioaktivt plutoniumaffald, når det forbruges. Forsigtig: MEGET radioaktivt."
+      "name": "Plutoniumbrændselsstang",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Plutonium Waste when consumed. Caution: HIGHLY Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutoniumbrændselsstang",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternativ: Plutoniumsbrændselsenhed",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "Krudt",
-      "description": "Et eksplosivt pulver som almindeligvis bruges til at fremstille simple eksplosiver."
+      "description": "Et eksplosivt pulver som almindeligvis bruges til at fremstille simple eksplosiver.",
+      "schemas": [
+        {
+          "name": "Krudt",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "Alternativ: Fint krudt",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "Røgfrit pulver",
-      "description": "Et eksplosivt pulver som almindeligvis bruges til at fremstille moderne skydevåben."
+      "description": "Et eksplosivt pulver som almindeligvis bruges til at fremstille moderne skydevåben.",
+      "schemas": [
+        {
+          "name": "Røgfrit pulver",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "Gasfilter",
-      "description": "Filtrerer gift og luftforurenende stoffer, når det anvendes med en gasmaske."
+      "description": "Filters out toxins and pollutants from the air when used with a Gas Mask.",
+      "schemas": [
+        {
+          "name": "Gasfilter",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Farvepatron",
@@ -486,108 +2540,371 @@
       "description": "AFVENTER AT BLIVE FJERNET Denne genstand vil (formentlig) blive fjernet i en fremtidig opdatering. I øjeblikket bruges den kun som ingrediens i en alternativ opskrift."
     },
     "Desc_HazmatFilter_C": {
-      "name": "Jodtilført filter",
-      "description": "Absorberer radioaktive partikler, når det anvendes med en beskyttelsesdragt."
+      "name": "Iodine-Infused Filter",
+      "description": "Absorbs radioactive particles when used with the Hazmat Suit.",
+      "schemas": [
+        {
+          "name": "Iodine-Infused Filter",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
-      "name": "Sømmagasin",
-      "description": "Kan skydes med armeringspistolen i selvforsvar."
+      "name": "Søm",
+      "description": "Can be shot using the Rebar Gun for self-defense purposes.",
+      "schemas": [
+        {
+          "name": "Søm",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
-      "name": "Stødsømmagasin",
-      "description": "Stunner målet ved stød, bedøver det i kort tid. Stun varighed: 5 sekunder"
+      "name": "Stødsøm",
+      "description": "Electrocutes the target on impact, stunning it for a short time. Stun varighed: 5 sekunder",
+      "schemas": [
+        {
+          "name": "Stødsøm",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
-      "name": "Splintresømmagasin",
-      "description": "Splintres ved affyring, og skyder dødbringende fragmenter med stor spredning, men begrænset rækkevidde."
+      "name": "Splintresøm",
+      "description": "Fractures when shot, launching deadly debris with wide spread but limited range.",
+      "schemas": [
+        {
+          "name": "Splintresøm",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
-      "name": "Eksplosiv sømmagasin",
-      "description": "Eksploderer ved kontakt og giver meget store skader."
+      "name": "Eksplosivt søm",
+      "description": "Eksploderer ved kontakt og giver meget store skader.",
+      "schemas": [
+        {
+          "name": "Eksplosivt søm",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "Riffelammunition",
-      "description": "Standard riffelmagasin, brugbar til at fastslå dominans."
+      "description": "Standard riffelmagasin, brugbar til at fastslå dominans.",
+      "schemas": [
+        {
+          "name": "Riffelammunition",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Søgende riffelammunition",
-      "description": "Kuglestyringssystemet, der er indbygget i denne ammunition, gør det muligt at ramme ethvert mål inden for sigtekornets område nøjagtigt. Især nyttigt, når man beskæftiger sig med agile trusler eller for pionerer, der ikke gider at sigte ordentligt."
+      "description": "The bullet guidance system built into this ammunition allows it to accurately hit any target within the reticle area. Især nyttigt, når man beskæftiger sig med agile trusler eller for pionerer, der ikke gider at sigte ordentligt.",
+      "schemas": [
+        {
+          "name": "Søgende riffelammunition",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "Turboriffelammunition",
-      "description": "Lette, kompakte og ustabile. Disse patroner giver ekstrem kapacitet og skudrate, på bekostning af nøjagtighed."
+      "description": "Lightweight, compact, and volatile. These rounds provide extreme capacity and rate of fire at the cost of accuracy.",
+      "schemas": [
+        {
+          "name": "Turboriffelammunition",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "Turboriffelammunition",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "Nobelisk",
-      "description": "En simpel eksplosion. Brugbar til at fjerne stenblokke, vegetation og andre forhindringer."
+      "description": "En simpel eksplosion. Brugbar til at fjerne stenblokke, vegetation og andre forhindringer.",
+      "schemas": [
+        {
+          "name": "Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "Gasnobelisk",
-      "description": "Skaber en dødbringende gassky i stedet for en almindelig eksplosion."
+      "description": "Creates a deadly gas cloud instead of a regular explosion.",
+      "schemas": [
+        {
+          "name": "Gasnobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "Choknobelisk",
-      "description": "Genererer en kraftfuld trykbølge i stedet for en almindelig eksplosion."
+      "description": "Generates a powerful shockwave instead of a regular explosion.",
+      "schemas": [
+        {
+          "name": "Choknobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "Klyngenobelisk",
-      "description": "Detonerer i flere mindre eksplosioner. Praktisk til at rydde store områder for vegetation og andre gener."
+      "description": "Detonates into multiple smaller explosions. Practical for clearing out large areas of vegetation and other inconveniences.",
+      "schemas": [
+        {
+          "name": "Klyngenobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "Atomnobelisk",
-      "description": "Bruger en nuklear fissionsreaktion til at generere en massiv eksplosion. ADVARSEL: Sørg for at al FICSIT ejendom er væk fra sprængningsområdet før detonation."
+      "description": "Uses a nuclear fission reaction to generate a massive explosion. WARNING: Ensure all FICSIT property is clear of the blast zone before detonation.",
+      "schemas": [
+        {
+          "name": "Atomnobelisk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Elektromagnetisk kontrolstav",
-      "description": "Regulerer strøm via elektromagnetisme."
+      "description": "Regulates power output via electromagnetism.",
+      "schemas": [
+        {
+          "name": "Elektromagnetisk kontrolstav",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "Alternativ: elektromagnetisk forbindelses stav",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
-      "name": "Indkapslet urancelle",
-      "description": "Bruges til at producere uran brændselsstænger til strømproduktion ved atomkraft. Lavet af uran malm. Forsigtig: Mildt radioaktivt."
+      "name": "Indkapslet Uraniums Celle",
+      "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. Caution: Mildly Radioactive.",
+      "schemas": [
+        {
+          "name": "Indkapslet Uraniums Celle",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Alternativ: Sammensmeltet urancelle",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
-      "name": "Ikke-fissilt uran",
-      "description": "Isotopen Uran-238 er ikke-fissil, hvilket betyder at den ikke kan bruges til nuklear fission. Det kan dog omdannes til fissilt plutonium i partikelacceleratoren. Forsigtig: Mildt radioaktivt."
+      "name": "Non-Fissile Uranium",
+      "description": "The Uranium-238 isotope is non-fissile, meaning it cannot be used for nuclear fission. It can, however, be converted into fissile Plutonium in the Particle Accelerator. Caution: Mildly Radioactive.",
+      "schemas": [
+        {
+          "name": "Non-Fissile Uranium",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Alternativ: Rigt uran",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Plutoniumpiller",
-      "description": "Produceret i partikelacceleratoren gennem konvertering af ikke-fissilt uran. Bruges til at producere indkapslede plutoniumceller til plutoniumbrændselsstave. Strømforbrug: 250-750 MW (500 MW i gennemsnit). Forsigtig: Moderat radioaktivt."
+      "description": "Produced in the Particle Accelerator through conversion of Non-fissile Uranium. Used to produce Encased Plutonium Cells for Plutonium Fuel Rods. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutoniumpiller",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "Indkapslet Plutoniums Celle",
-      "description": "Plutoniumpiller indkapslet i beton. Bruges til at producere plutoniumbrændselsstænger til atomkraftproduktion. Strømforbrug: 250-750 MW (500 MW i gennemsnit). Forsigtig: Moderat radioaktivt."
+      "description": "Plutonium Pellets encased in concrete. Used to produce Plutonium Fuel Rods for Nuclear Power production. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Indkapslet Plutoniums Celle",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Alternativ: Hurtig plutoniumcelle",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonium",
-      "description": "Brug og produktion af dette materiale er strengt forbudt. På Jorden, altså. Der er ingen regler i rummet, kun effektivitet. Strømforbrug: 500-1500 MW (1000 MW i gennemsnit). Forsigtig: Moderat radioaktivt."
+      "description": "Usage and production of this material is strictly prohibited. On Earth, that is. There are no rules in space, only efficiency. Power Usage: 500-1500 MW (1000 MW average). Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Ficsonium",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
-      "name": "Ficsonium brændselsstang",
-      "description": "Bruges som brændsel i atomkraftværker. Strømkilden, der satte FICSIT på kortet. Bogstaveligt talt. Krateret er der stadig. Forsigtig: Moderat radioaktivt."
+      "name": "Ficsonium Fuel Rod",
+      "description": "Used as fuel for Nuclear Power Plants. The power source that put FICSIT on the map. Literally. The crater is still there. Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Ficsonium Fuel Rod",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "Uranaffald",
-      "description": "Biproduktet når uranbrændselsstænger forbruges i atomkraftværket. Ikke-fissilt uran kan udvindes. Håndter med forsigtighed. Forsigtig: MEGET radioaktivt."
+      "description": "The by-product of consuming Uranium Fuel Rods in a Nuclear Power Plant. Ikke-fissilt uran kan udvindes. Håndter med forsigtighed. Caution: HIGHLY Radioactive.",
+      "schemas": [
+        {
+          "name": "Uranaffald",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "Plutoniumaffald",
-      "description": "Biproduktet når plutoniumbrændselsstænger forbruges i atomkraftværket. Skal opbevares et sikkert sted. Håndter med forsigtighed. Forsigtig: EKSTREMT radioaktivt."
+      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. Caution: EXTREMELY Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutoniumaffald",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "Blå energisnegl",
-      "description": "En sær snegl, der udstråler en ukendt svag energi."
+      "description": "A strange slug radiating an unknown weak power."
     },
     "Desc_Crystal_mk2_C": {
       "name": "Gul energisnegl",
-      "description": "En sær snegl, der udstråler en mærkelig kraft."
+      "description": "A strange slug radiating an unknown power."
     },
     "Desc_Crystal_mk3_C": {
       "name": "Lilla energisnegl",
-      "description": "En sær snegl, der udstråler en kraftig, mærkelig kraft."
+      "description": "A strange slug radiating a powerful unknown power."
     },
     "Desc_CrystalShard_C": {
       "name": "Energiskår",
-      "description": "Kraftsnegl slim, komprimeret til et fast krystallignende fragment. Det udstråler en mærkelig kraft."
+      "description": "Power Slug mucus compressed into a solid crystal-like shard. It radiates a strange power.",
+      "schemas": [
+        {
+          "name": "Energicelle (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Energicelle (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Energicelle (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Synthetic Power Shard",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT-kupon",
@@ -595,62 +2912,191 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Smartpansring",
-      "description": "Projekt del #1. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\"."
+      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Smartpansring",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Alternativ: Plastiksmartpansring",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
-      "name": "Alsidigt stel",
-      "description": "Projekt del #2. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\"."
+      "name": "Alsidige Rammer",
+      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Alsidige Rammer",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Alternativ: Fleksibel Rammeværk",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
-      "name": "Automatiseret ledningsføring",
-      "description": "Projekt del #3. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\"."
+      "name": "Automatiseret tråd",
+      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Automatiseret tråd",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Alternativ: Automatiseret hurtigledningsføring",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Modulær motor",
-      "description": "Projekt del #4. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\"."
+      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Modulær motor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Adaptiv kontrolenhed",
-      "description": "Projekt del #5. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\"."
+      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Adaptiv kontrolenhed",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
-      "name": "Montagestyringssystem",
-      "description": "Projekt del #6. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\". Dette ekstremt hurtige og præcise computersystem er specielt designet til at styre Projekt Montage: Monteringsfasen."
+      "name": "Hoved Samlings System",
+      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. This extremely fast and precise computing system is specifically designed to direct the Project Assembly: Assembly Phase.",
+      "schemas": [
+        {
+          "name": "Hoved Samlings System",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Magnetfeltgenerator",
-      "description": "Projekt del #7. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\". Disse modulære generatorer bruger superledende magneter og enorme mængder elektricitet for at producere et let udvideligt og kraftigt magnetfelt."
+      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. These modular generators use superconducting magnets and vast amounts of electricity to produce a powerful and easily expandable magnetic field.",
+      "schemas": [
+        {
+          "name": "Magnetfeltgenerator",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Termisk fremdriftsraket",
-      "description": "Projekt del #8. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\". Bruger ekstrem varme til at producere det højtryksplasma der kræves for at få sat Projekt Sæt Sammen i bevægelse."
+      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Uses extreme heat to produce the high-pressure plasma required to get Project Assembly into motion.",
+      "schemas": [
+        {
+          "name": "Termisk fremdriftsraket",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Atompasta",
-      "description": "Projekt del #9. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\". Strømforbrug: 500-1500 MW (1000 MW i gennemsnit). Nuklear pasta er ekstremt tæt, degenereret stof, dannet når ekstremt tryk tvinger protoner og elektroner sammen til neutroner. Det er teoretiseret at eksistere naturligt i skorpen af neutronstjerner."
+      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 500-1500 MW (1000 MW average). Nuclear Pasta is extremely dense degenerate matter, formed when extreme pressure forces protons and electrons together into neutrons. It is theorized to exist naturally within the crust of neutron stars.",
+      "schemas": [
+        {
+          "name": "Atompasta",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
-      "name": "Biokemisk skulptør",
-      "description": "Projekt del #10. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\". År forud for konkurrenterne, er denne topmoderne 3D-printer designet til produktion af syntetiske biologiske ressourcer."
+      "name": "Biochemical Sculptor",
+      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Years ahead of the competition, this top-of-the-line 3D printer is used for the production of synthetic biological resources.",
+      "schemas": [
+        {
+          "name": "Biochemical Sculptor",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
-      "name": "Ballistisk warp-drev",
-      "description": "Projekt del #11. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\". Det kræver en stor mængde kraft at aktivere warp-drev, så at spænde raketter fast til dem var det næste logiske skridt. Derudover forbedredes resultaterne betydeligt, når observatørerne blev placeret længere væk fra warp-drevene ved aktivering."
+      "name": "Ballistic Warp Drive",
+      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation.",
+      "schemas": [
+        {
+          "name": "Ballistic Warp Drive",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
-      "name": "Kunstig intelligens udvidelsesserver",
-      "description": "Projekt del #12. Send via rumelevatoren for at fuldføre faser af projekt \"Sæt sammen\". Strømforbrug: 0-2000 MW (Gennemsnit: 1000 MW). Vækst er den måleenhed, hvormed vi måler succes."
+      "name": "AI Expansion Server",
+      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success.",
+      "schemas": [
+        {
+          "name": "AI Expansion Server",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
     "Build_MinerMk1_C": {
-      "name": "Minebor Mk.1"
+      "name": "Minebor Nv.1"
     },
     "Build_MinerMk2_C": {
-      "name": "Minebor Mk.2"
+      "name": "Minebor Nv.2"
     },
     "Build_MinerMk3_C": {
-      "name": "Minebor Mk.3"
+      "name": "Minebor Nv.3"
     },
     "Build_OilPump_C": {
       "name": "Oliepumpe"
@@ -674,7 +3120,7 @@
       "name": "Konstruktør"
     },
     "Build_AssemblerMk1_C": {
-      "name": "Fremstillingsmaskine"
+      "name": "Sammensætter"
     },
     "Build_ManufacturerMk1_C": {
       "name": "Fabrikant"
@@ -701,10 +3147,10 @@
       "name": "Biomasse Forbrænder"
     },
     "Build_GeneratorCoal_C": {
-      "name": "Kuldrevet Generator"
+      "name": "Coal-Powered Generator"
     },
     "Build_GeneratorFuel_C": {
-      "name": "Brændstofdrevet Generator"
+      "name": "Fuel-Powered Generator"
     },
     "Build_GeneratorGeoThermal_C": {
       "name": "Geotermisk generator"
@@ -713,13 +3159,13 @@
       "name": "Atomkraftværk"
     },
     "Build_PowerStorageMk1_C": {
-      "name": "Strømlager"
+      "name": "Strømbeholder"
     },
     "Build_AlienPowerBuilding_C": {
-      "name": "Fremmed Strømforstærker"
+      "name": "Alien Power Augmenter"
     },
     "Build_TradingPost_C": {
-      "name": "HUB'en"
+      "name": "HUB"
     },
     "Build_Mam_C": {
       "name": "MAM"
@@ -731,19 +3177,19 @@
       "name": "Rumelevator"
     },
     "Build_BlueprintDesigner_C": {
-      "name": "Byggeplansdesigner version 1"
+      "name": "Blueprint Designer Mk.1"
     },
     "Build_BlueprintDesigner_MK2_C": {
-      "name": "Byggeplansdesigner version 2"
+      "name": "Blueprint Designer Mk.2"
     },
     "Build_ResourceSink_C": {
-      "name": "AWESOME-kværn"
+      "name": "AWESOME-makulator"
     },
     "Build_ResourceSinkShop_C": {
       "name": "AWESOME-butik"
     },
     "Build_WorkBench_C": {
-      "name": "Arbejdsbænk"
+      "name": "Crafting Bench"
     },
     "Build_Workshop_C": {
       "name": "Udstyrsværksted"
@@ -758,7 +3204,7 @@
       "name": "Fareopbevaringsboks"
     },
     "Build_StorageContainerMk1_C": {
-      "name": "Opbevaringscontainer"
+      "name": "Container"
     },
     "Build_PipeStorageTank_C": {
       "name": "Væskebuffer"
@@ -767,10 +3213,10 @@
       "name": "Industriel væskebuffer"
     },
     "Build_CentralStorage_C": {
-      "name": "Dimensional depot uploader"
+      "name": "Dimensional Depot Uploader"
     },
     "Build_StackableShelf_C": {
-      "name": "Basis Hylde Enhed"
+      "name": "Basic Shelf Unit"
     },
     "Build_TruckStation_C": {
       "name": "Lastbil station"

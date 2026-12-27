@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/ru/items",
     "buildings": "https://satisfactory-calculator.com/ru/buildings"
   },
-  "importedAt": "2026-07-20T19:16:40.752Z",
+  "importedAt": "2026-12-26T20:08:12.051Z",
   "itemCategories": {
     "minerali": "Руды",
     "lingotti": "Слитки",
@@ -39,35 +39,163 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Известняк",
-      "description": "Используются в производстве. Базовый ресурс, прежде всего применяемый для строительства крепких фундаментов."
+      "description": "Используется в производстве. Базовый ресурс, прежде всего применяемый для строительства крепких фундаментов.",
+      "schemas": [
+        {
+          "name": "Известняк (сера)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "Железная руда",
-      "description": "Используются в производстве. Самый важный базовый ресурс."
+      "description": "Используется в производстве. Самый важный базовый ресурс.",
+      "schemas": [
+        {
+          "name": "Железная руда (известняк)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "Медная руда",
-      "description": "Используются в производстве. Базовый ресурс, применяемый прежде всего для получения электроэнергии."
+      "description": "Используется в производстве. Базовый ресурс, применяемый прежде всего для получения электроэнергии.",
+      "schemas": [
+        {
+          "name": "Медная руда (кварц)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        },
+        {
+          "name": "Медная руда (сера)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "Катерийная руда",
-      "description": "Переплавляется в катерийные слитки, которые в основном используются при производстве электроники нового поколения."
+      "description": "Переплавляется в катерийные слитки, которые в основном используются при производстве электроники нового поколения.",
+      "schemas": [
+        {
+          "name": "Катерийная руда (кварц)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        },
+        {
+          "name": "Катерийная руда (медь)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "Уголь",
-      "description": "В основном используется в качестве топлива для транспортных средств и угольных генераторов, а также при производстве стали."
+      "description": "В основном используется в качестве топлива для транспортных средств и угольных генераторов, а также при производстве стали.",
+      "schemas": [
+        {
+          "name": "Альт.: биоуголь",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Альт.: древесный уголь",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "Уголь (железо)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        },
+        {
+          "name": "Уголь (известняк)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Неогранённый кварц",
-      "description": "Можно переработать в кварцевые кристаллы и кремнезём, которые имеют множество различных применений."
+      "description": "Можно переработать в кварцевые кристаллы и кремнезём, которые имеют множество различных применений.",
+      "schemas": [
+        {
+          "name": "Неогранённый кварц (боксит)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "Неогранённый кварц (уголь)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "Сера",
-      "description": "В основном используется для производства черного пороха."
+      "description": "В основном используется для производства черного пороха.",
+      "schemas": [
+        {
+          "name": "Сера (железо)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        },
+        {
+          "name": "Сера (уголь)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "Боксит",
-      "description": "Используется для получения глинозёма, который затем можно перерабатывать в алюминиевый лом, необходимый для производства алюминиевых слитков."
+      "description": "Используется для получения глинозёма, который затем можно перерабатывать в алюминиевый лом, необходимый для производства алюминиевых слитков.",
+      "schemas": [
+        {
+          "name": "Боксит (катерий)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "Боксит (медь)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
       "name": "СИМ",
@@ -75,7 +203,16 @@
     },
     "Desc_OreUranium_C": {
       "name": "Уран",
-      "description": "Радиоактивный элемент. Используется для производства обетонированных урановых ячеек, необходимых для изготовления урановых стержней. Внимание: умеренно радиоактивна."
+      "description": "Радиоактивный элемент. Используется для производства обетонированных урановых ячеек, необходимых для изготовления урановых стержней. Внимание: умеренно радиоактивен.",
+      "schemas": [
+        {
+          "name": "Урановая руда (боксит)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "Железный слиток",
@@ -87,6 +224,34 @@
           "building_slug": "smelter",
           "sort_order": 0,
           "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "Альт.: выщелоченный железный слиток",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        },
+        {
+          "name": "Альт.: обычный железный слиток",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "Альт.: слиток железного сплава",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "Альт.: слиток чистого железа",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
         }
       ]
     },
@@ -100,6 +265,34 @@
           "building_slug": "smelter",
           "sort_order": 0,
           "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Альт.: выщелоченный медный слиток",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "Альт.: закалённый медный слиток",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "Альт.: слиток медного сплава",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Альт.: слиток чистой меди",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
         }
       ]
     },
@@ -113,6 +306,27 @@
           "building_slug": "smelter",
           "sort_order": 0,
           "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Альт.: выщелоченный катерийный слиток",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "Альт.: закалённый катерийный слиток",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "Альт.: слиток чистого катерия",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
         }
       ]
     },
@@ -126,6 +340,27 @@
           "building_slug": "foundry",
           "sort_order": 0,
           "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Альт.: коксовый стальной слиток",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "Альт.: прессованный стальной слиток",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        },
+        {
+          "name": "Альт.: прочный стальной слиток",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
         }
       ]
     },
@@ -139,6 +374,13 @@
           "building_slug": "foundry",
           "sort_order": 0,
           "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "Альт.: слиток чистого алюминия",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
         }
       ]
     },
@@ -179,6 +421,27 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "Альт.: мелкозернистый бетон",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "Альт.: прорезиненный бетон",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        },
+        {
+          "name": "Альт.: сырой бетон",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
         }
       ]
     },
@@ -192,6 +455,27 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Альт.: очистка кварца",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "Альт.: плавленный кварцевый кристалл",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "Альт.: чистый кварцевый кристалл",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
         }
       ]
     },
@@ -212,6 +496,20 @@
           "building_slug": "refinery",
           "sort_order": 1,
           "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Альт.: дешёвый кремнезём",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "Альт.: дистиллированный кремнезём",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
         }
       ]
     },
@@ -238,12 +536,26 @@
           "building_slug": "refinery",
           "sort_order": 0,
           "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Альт.: мазут",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Альт.: полимерная смола",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
         }
       ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Нефтяной кокс",
-      "description": "Используются в производстве. Материал с высоким содержанием углерода, получаемый путем дистилляции мазута. Используется в качестве менее эффективной замены угля.",
+      "description": "Используется в производстве. Материал с высоким содержанием углерода, получаемый путем дистилляции мазута. Используется в качестве менее эффективной замены угля.",
       "schemas": [
         {
           "name": "Нефтяной кокс",
@@ -264,11 +576,26 @@
           "building_slug": "refinery",
           "sort_order": 0,
           "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Альт.: быстрый лом",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "Альт.: электрод — алюминиевый лом",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
         }
       ]
     },
     "Desc_AlienProtein_C": {
-      "name": "Инопланетный протеин"
+      "name": "Инопланетный протеин",
+      "description": "Измельчённые останки инопланетных существ, помещенные в маленький удобный контейнер. Используются для медицинских целей и изучения инопланетных организмов."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Капсула инопланетной ДНК",
@@ -314,6 +641,34 @@
           "building_slug": "blender",
           "sort_order": 3,
           "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Альт.: быстрый лом",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "Альт.: дистиллированный кремнезём",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 5,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Альт.: плодородный уран",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        },
+        {
+          "name": "Альт.: электрод — алюминиевый лом",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 7,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
         }
       ]
     },
@@ -354,6 +709,20 @@
           "building_slug": "refinery",
           "sort_order": 2,
           "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Альт.: мазут",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Альт.: полимерная смола",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
         }
       ]
     },
@@ -374,6 +743,20 @@
           "building_slug": "packager",
           "sort_order": 1,
           "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Альт.: разбавленное топливо",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "Остаточное топливо",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
         }
       ]
     },
@@ -414,6 +797,20 @@
           "building_slug": "packager",
           "sort_order": 1,
           "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Альт.: смешанное турботопливо",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        },
+        {
+          "name": "Альт.: тяжёлое турботопливо",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
         }
       ]
     },
@@ -434,6 +831,13 @@
           "building_slug": "packager",
           "sort_order": 1,
           "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Альт.: разжиженный глинозём",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
         }
       ]
     },
@@ -486,7 +890,16 @@
     },
     "Desc_DissolvedSilica_C": {
       "name": "Раствор кременезёма",
-      "description": "Растворенный в воде кремнезём, полученный в ходе альтернативной очистки неогранённого кварца. Кремнезём можно выделить из воды, чтобы завершить процесс очистки."
+      "description": "Растворенный в воде кремнезём, полученный в ходе альтернативной очистки неогранённого кварца. Кремнезём можно выделить из воды, чтобы завершить процесс очистки.",
+      "schemas": [
+        {
+          "name": "Альт.: очистка кварца",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "Азот",
@@ -505,6 +918,20 @@
           "building_slug": "packager",
           "sort_order": 1,
           "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Азот (боксит)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "Азот (катерий)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
         }
       ]
     },
@@ -525,6 +952,13 @@
           "building_slug": "packager",
           "sort_order": 1,
           "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Альт.: нитроглицериновое ракетное топливо",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
         }
       ]
     },
@@ -545,6 +979,13 @@
           "building_slug": "packager",
           "sort_order": 1,
           "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Альт.: топливо на основе темных ионов",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
         }
       ]
     },
@@ -604,11 +1045,12 @@
       ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Возбужденная фотонная материя"
+      "name": "Возбужденная фотонная материя",
+      "description": "Возбужденная фотонная материя необходима для всех производственных процессов, которые выполняются с помощью квантового шифратора. Формируется в преобразователе за счет активного взаимодействия фотонов, вызванного контактом с СИМ в высокоэнергетической среде."
     },
     "Desc_IronRod_C": {
       "name": "Железный прут",
-      "description": "Используются в производстве. Базовая деталь.",
+      "description": "Используется в производстве. Базовая деталь.",
       "schemas": [
         {
           "name": "Железный прут",
@@ -616,25 +1058,53 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Альт.: алюминиевый прут",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "Альт.: стальной прут",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
         }
       ]
     },
     "Desc_IronScrew_C": {
-      "name": "Винт",
-      "description": "Используются в производстве. Базовая деталь.",
+      "name": "Винты",
+      "description": "Используется в производстве. Базовая деталь.",
       "schemas": [
         {
-          "name": "Винт",
+          "name": "Винты",
           "is_alternative": 0,
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Альт.: литой винт",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        },
+        {
+          "name": "Альт.: стальной винт",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
         }
       ]
     },
     "Desc_IronPlate_C": {
       "name": "Железная пластина",
-      "description": "Используются в производстве. Базовая деталь.",
+      "description": "Используется в производстве. Базовая деталь.",
       "schemas": [
         {
           "name": "Железная пластина",
@@ -642,12 +1112,26 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Альт.: железная пластина с покрытием",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "Альт.: литая стальная пластина",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
         }
       ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Усиленная железная пластина",
-      "description": "Используются в производстве. Более надёжная и прочная железная пластина.",
+      "description": "Используется в производстве. Более надёжная и прочная железная пластина.",
       "schemas": [
         {
           "name": "Усиленная железная пластина",
@@ -655,12 +1139,33 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Альт.: прошитая железная пластина",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Альт.: сборная железная пластина",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Альт.: скреплённая железная пластина",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
         }
       ]
     },
     "Desc_CopperSheet_C": {
       "name": "Медный лист",
-      "description": "Используются в производстве. В основном применяется при постройке трубопровода, так как практически не поддаётся коррозии.",
+      "description": "Используется в производстве. В основном применяется при постройке трубопровода, так как практически не поддаётся коррозии.",
       "schemas": [
         {
           "name": "Медный лист",
@@ -668,6 +1173,13 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Альт.: пропаренный медный лист",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
         }
       ]
     },
@@ -694,6 +1206,13 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Альт.: дюралюминиевый корпус",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
         }
       ]
     },
@@ -707,6 +1226,20 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "Альт.: железная труба",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "Альт.: формованная стальная труба",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
         }
       ]
     },
@@ -720,6 +1253,20 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Альт.: алюминиевая балка",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Альт.: формованная балка",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
         }
       ]
     },
@@ -733,12 +1280,19 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "Альт.: железобетонная труба",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
         }
       ]
     },
     "Desc_ModularFrame_C": {
       "name": "Модульный каркас",
-      "description": "Используются в производстве. Многофункциональный структурный элемент.",
+      "description": "Используется в производстве. Многофункциональный структурный элемент.",
       "schemas": [
         {
           "name": "Модульный каркас",
@@ -746,6 +1300,20 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "Альт.: закалённый каркас",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        },
+        {
+          "name": "Альт.: сборный каркас",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
         }
       ]
     },
@@ -759,6 +1327,20 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Альт.: тяжёлый гибкий каркас",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Альт.: тяжёлый железобетонный каркас",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
         }
       ]
     },
@@ -772,6 +1354,13 @@
           "building_slug": "blender",
           "sort_order": 0,
           "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Альт.: термосплавный каркас",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
         }
       ]
     },
@@ -798,6 +1387,13 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Альт.: синтетическая ткань",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
         }
       ]
     },
@@ -811,6 +1407,20 @@
           "building_slug": "refinery",
           "sort_order": 0,
           "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Альт.: переработанный пластик",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        },
+        {
+          "name": "Остаточный пластик",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
         }
       ]
     },
@@ -824,12 +1434,26 @@
           "building_slug": "refinery",
           "sort_order": 0,
           "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Альт.: переработанная резина",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "Остаточная резина",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
         }
       ]
     },
     "Desc_Rotor_C": {
       "name": "Ротор",
-      "description": "Используются в производстве. Вращающаяся часть мотора.",
+      "description": "Используется в производстве. Вращающаяся часть мотора.",
       "schemas": [
         {
           "name": "Ротор",
@@ -837,12 +1461,26 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Альт.: медный ротор",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "Альт.: стальной ротор",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
         }
       ]
     },
     "Desc_Stator_C": {
       "name": "Статор",
-      "description": "Используются в производстве. Неподвижная часть мотора.",
+      "description": "Используется в производстве. Неподвижная часть мотора.",
       "schemas": [
         {
           "name": "Статор",
@@ -850,6 +1488,13 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "Альт.: статор из сверхпроволоки",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
         }
       ]
     },
@@ -863,6 +1508,13 @@
           "building_slug": "blender",
           "sort_order": 0,
           "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Альт.: классический аккумулятор",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
         }
       ]
     },
@@ -876,6 +1528,20 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Альт.: высокоточный мотор",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        },
+        {
+          "name": "Альт.: электромотор",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
         }
       ]
     },
@@ -889,6 +1555,13 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Альт.: теплообменник",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
         }
       ]
     },
@@ -902,6 +1575,13 @@
           "building_slug": "blender",
           "sort_order": 0,
           "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Альт.: устройство охлаждения",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
         }
       ]
     },
@@ -915,12 +1595,26 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Альт.: турбомотор с компрессором",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        },
+        {
+          "name": "Альт.: электрический турбомотор",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
         }
       ]
     },
     "Desc_Wire_C": {
       "name": "Проволока",
-      "description": "Используются в производстве. Базовая деталь.",
+      "description": "Используется в производстве. Базовая деталь.",
       "schemas": [
         {
           "name": "Проволока",
@@ -928,12 +1622,33 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Альт.: железная проволока",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        },
+        {
+          "name": "Альт.: катерийная проволока",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "Альт.: сплавленная проволока",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
         }
       ]
     },
     "Desc_Cable_C": {
       "name": "Кабель",
-      "description": "Используются в производстве. В основном применяется при постройке линий электросети.",
+      "description": "Используется в производстве. В основном применяется при постройке линий электросети.",
       "schemas": [
         {
           "name": "Кабель",
@@ -941,6 +1656,27 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Альт.: изолированный кабель",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "Альт.: кабель с покрытием",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "Альт.: сверхпроводящий кабель",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
         }
       ]
     },
@@ -954,6 +1690,13 @@
           "building_slug": "constructor",
           "sort_order": 0,
           "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Альт.: сплавленная сверхпроволока",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
         }
       ]
     },
@@ -967,6 +1710,27 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Альт.: катерийная плата",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Альт.: кремниевая плата",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        },
+        {
+          "name": "Альт.: электродная плата",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
         }
       ]
     },
@@ -980,6 +1744,13 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "Альт.: пластиковый ограничитель ИИ",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
         }
       ]
     },
@@ -993,6 +1764,13 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Альт.: кремниевый разъём",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
         }
       ]
     },
@@ -1032,6 +1810,20 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Альт.: катерийный компьютер",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Альт.: кварцевый компьютер",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
         }
       ]
     },
@@ -1045,6 +1837,20 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Альт.: мощный суперкомпьютер",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "Альт.: разогнанный суперкомпьютер",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
         }
       ]
     },
@@ -1058,6 +1864,20 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Альт.: блок радиосвязи",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        },
+        {
+          "name": "Альт.: система радиоуправления",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
         }
       ]
     },
@@ -1071,6 +1891,13 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Альт.: изолированный кварцевый резонатор",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
         }
       ]
     },
@@ -1097,6 +1924,41 @@
           "building_slug": "particle-accelerator",
           "sort_order": 0,
           "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "Альт.: алмазы на нефтяной основе",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        },
+        {
+          "name": "Альт.: матовые алмазы",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "Альт.: нефтяные алмазы",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "Альт.: розовые алмазы",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "Альт.: турбо-алмазы",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
         }
       ]
     },
@@ -1115,7 +1977,7 @@
     },
     "Desc_DarkMatter_C": {
       "name": "Кристаллы темной материи",
-      "description": "Остаточный концентрат темной материи, заключенный в кристаллический сосуд. Благодаря такой форме темную материю можно уверенно использовать в различных производственных процессах. Затраты электроэнергии: 500-1500 МВт (в среднем 1000 МВт).",
+      "description": "Остаточный концентрат темной материи, заключенный в кристаллический сосуд. Благодаря такой форме темную материю можно уверенно использовать в различных производственных процессах. Затраты электроэнергии: 500–1500 МВт (в среднем 1000 МВт).",
       "schemas": [
         {
           "name": "Кристаллы темной материи",
@@ -1123,6 +1985,20 @@
           "building_slug": "particle-accelerator",
           "sort_order": 0,
           "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "Альт.: кристаллизация темной материи",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "Альт.: ловушка для темной материи",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
         }
       ]
     },
@@ -1231,6 +2107,20 @@
           "building_slug": "packager",
           "sort_order": 8,
           "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Альт.: железная канистра с покрытием",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 9,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Альт.: стальная канистра",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 10,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
         }
       ]
     },
@@ -1359,18 +2249,49 @@
     },
     "Desc_Mycelia_C": {
       "name": "Мицелий",
-      "description": "Используются в производстве. Мицелий может также служить источником энергии для сжигателей биомассы и транспортных средств."
+      "description": "Используется в производстве. Мицелий может также служить источником энергии для сжигателей биомассы и транспортных средств."
     },
     "Desc_FlowerPetals_C": {
       "name": "Цветочные лепестки",
-      "description": "Используются в производстве. Яркие лепестки местных цветов."
+      "description": "Используется в производстве. Яркие лепестки местных цветов."
     },
     "Desc_Wood_C": {
       "name": "Древесина",
       "description": "В основном используется в качестве топлива. Древесина может служить источником энергии для сжигателей биомассы и транспортных средств."
     },
     "Desc_GenericBiomass_C": {
-      "name": "Биомасса"
+      "name": "Биомасса",
+      "description": "В основном используется в качестве топлива. Может служить топливом для сжигателей биомассы и транспортных средств. Биомасса имеет намного большую энергоэффективность, чем необработанный биоматериал.",
+      "schemas": [
+        {
+          "name": "Биомасса (древесина)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Биомасса (инопланетный протеин)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Биомасса (листва)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Биомасса (мицелий)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Угольный брикет",
@@ -1396,6 +2317,20 @@
           "building_slug": "blender",
           "sort_order": 2,
           "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Альт.: нитроглицериновое ракетное топливо",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Альт.: топливо на основе темных ионов",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
         }
       ]
     },
@@ -1448,6 +2383,13 @@
           "building_slug": "packager",
           "sort_order": 0,
           "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "Альт.: канистра разбавленного топлива",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
         }
       ]
     },
@@ -1505,7 +2447,7 @@
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Урановый стержень",
-      "description": "Используется в качестве топлива на атомных электростанциях. Внимание: после использования остаются радиоактивные урановые отходы. Внимание: умеренно радиоактивна.",
+      "description": "Используется в качестве топлива для атомной электростанции. Внимание: после использования остаются радиоактивные урановые отходы. Внимание: умеренно радиоактивен.",
       "schemas": [
         {
           "name": "Урановый стержень",
@@ -1513,12 +2455,19 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Альт.: урановый топливный элемент",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
         }
       ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Плутониевый стержень",
-      "description": "Используется в качестве топлива на атомных электростанциях. Внимание: после использования остаются радиоактивные плутониевые отходы. Внимание: ОЧЕНЬ радиоактивен.",
+      "description": "Используется в качестве топлива для атомной электростанции. Внимание: после использования остаются радиоактивные плутониевые отходы. Внимание: ОЧЕНЬ радиоактивны.",
       "schemas": [
         {
           "name": "Плутониевый стержень",
@@ -1526,6 +2475,13 @@
           "building_slug": "manufacturer",
           "sort_order": 0,
           "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Альт.: плутониевый топливный элемент",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
         }
       ]
     },
@@ -1539,6 +2495,13 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "Альт.: мелкозернистый чёрный порох",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
         }
       ]
     },
@@ -1741,7 +2704,7 @@
     },
     "Desc_NobeliskNuke_C": {
       "name": "Ядерный нобелиск",
-      "description": "Использует ядерную реакцию деления для создания мощного взрыва. ВНИМАНИЕ: Перед детонацией убедитесь, что в зоне взрыва не находится какое-либо имущество FICSIT.",
+      "description": "Производит мощный взрыв за счет ядерной реакции деления. ВНИМАНИЕ: перед детонацией убедитесь, что в зоне взрыва не находится какое-либо имущество FICSIT.",
       "schemas": [
         {
           "name": "Ядерный нобелиск",
@@ -1762,6 +2725,13 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "Альт: электромагнитный соединяющий стержень",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
         }
       ]
     },
@@ -1775,6 +2745,13 @@
           "building_slug": "blender",
           "sort_order": 0,
           "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Альт.: заряженная урановая ячейка",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
         }
       ]
     },
@@ -1788,12 +2765,19 @@
           "building_slug": "blender",
           "sort_order": 0,
           "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Альт.: плодородный уран",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
         }
       ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Плутониевая таблетка",
-      "description": "Производится в ускорителе частиц путём преобразования нерасщепляемого урана. Используется для производства обетонированных плутониевых ячеек, необходимых для изготовления плутониевых стержней. Затраты электроэнергии: 250–750 МВт (в среднем 500 МВт). Внимание: умеренно радиоактивна.",
+      "description": "Производится в ускорителе частиц путём преобразования нерасщепляемого урана. Используется для производства обетонированных плутониевых ячеек, необходимых для изготовления плутониевых стержней. Затраты электроэнергии: 250–750 МВт (в среднем 500 МВт). Внимание: умеренно радиоактивен.",
       "schemas": [
         {
           "name": "Плутониевая таблетка",
@@ -1814,12 +2798,19 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Альт.: быстрая плутониевая ячейка",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
         }
       ]
     },
     "Desc_Ficsonium_C": {
       "name": "Фиксоний",
-      "description": "Производство и использование этого материала строго запрещены. На Земле. А в космосе только одно правило — будьте эффективными. Затраты электроэнергии: 500-1500 МВт (в среднем 1000 МВт). Внимание: умеренно радиоактивна.",
+      "description": "Производство и использование этого материала строго запрещены. На Земле. А в космосе только одно правило — будьте эффективными. Затраты электроэнергии: 500–1500 МВт (в среднем 1000 МВт). Внимание: умеренно радиоактивен.",
       "schemas": [
         {
           "name": "Фиксоний",
@@ -1832,7 +2823,7 @@
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Фиксониевый стержень",
-      "description": "Используется в качестве топлива на атомных электростанциях. Источник энергии FICSIT, оставляющий неизгладимое впечатление. В буквальном смысле. Можете взглянуть на кратер. Внимание: умеренно радиоактивна.",
+      "description": "Используется в качестве топлива для атомной электростанции. Источник энергии FICSIT, оставляющий неизгладимое впечатление. В буквальном смысле. Можете взглянуть на кратер. Внимание: умеренно радиоактивен.",
       "schemas": [
         {
           "name": "Фиксониевый стержень",
@@ -1845,7 +2836,7 @@
     },
     "Desc_NuclearWaste_C": {
       "name": "Урановые отходы",
-      "description": "Побочный продукт использования урановых стержней в атомной электростанции. Можно извлечь нерасщепляемый уран. Обращаться с осторожностью. Внимание: ОЧЕНЬ радиоактивен.",
+      "description": "Побочный продукт использования урановых стержней в атомной электростанции. Можно извлечь нерасщепляемый уран. Обращаться с осторожностью. Внимание: ОЧЕНЬ радиоактивны.",
       "schemas": [
         {
           "name": "Урановые отходы",
@@ -1921,7 +2912,7 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Умная обшивка",
-      "description": "Часть проекта № 1. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка».",
+      "description": "Деталь № 1. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка».",
       "schemas": [
         {
           "name": "Умная обшивка",
@@ -1929,12 +2920,19 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Альт.: пластиковая умная обшивка",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Универсальный каркас",
-      "description": "Часть проекта № 2. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка».",
+      "description": "Деталь № 2. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка».",
       "schemas": [
         {
           "name": "Универсальный каркас",
@@ -1942,12 +2940,19 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Альт.: гибкий каркас",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "Автопроводка",
-      "description": "Часть проекта № 3. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка».",
+      "description": "Деталь № 3. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка».",
       "schemas": [
         {
           "name": "Автопроводка",
@@ -1955,12 +2960,19 @@
           "building_slug": "assembler",
           "sort_order": 0,
           "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Альт.: скоростная автопроводка",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Модульный двигатель",
-      "description": "Часть проекта № 4. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка».",
+      "description": "Деталь № 4. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка».",
       "schemas": [
         {
           "name": "Модульный двигатель",
@@ -1973,7 +2985,7 @@
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Адаптивный блок управления",
-      "description": "Часть проекта № 5. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка».",
+      "description": "Деталь № 5. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка».",
       "schemas": [
         {
           "name": "Адаптивный блок управления",
@@ -1986,7 +2998,7 @@
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Система управления сборкой",
-      "description": "Часть проекта № 6. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». Эта чрезвычайно быстрая и точная вычислительная система была специально разработана для управления сборочной фазой проекта «Сборка».",
+      "description": "Деталь № 6. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка». Эта чрезвычайно быстрая и точная вычислительная система была специально разработана для управления сборочной фазой проекта «Сборка».",
       "schemas": [
         {
           "name": "Система управления сборкой",
@@ -1999,7 +3011,7 @@
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Генератор магнитного поля",
-      "description": "Часть проекта № 7. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». Эти модульные генераторы используют сверхпроводящие магниты и большие объёмы электроэнергии для создания легко расширяемого и мощного магнитного поля.",
+      "description": "Деталь № 7. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка». Эти модульные генераторы используют сверхпроводящие магниты и большие объёмы электроэнергии для создания легко расширяемого и мощного магнитного поля.",
       "schemas": [
         {
           "name": "Генератор магнитного поля",
@@ -2012,7 +3024,7 @@
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Ракета на тепловой тяге",
-      "description": "Часть проекта № 8. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». С помощью экстремального тепла производит плазму с высоким давлением, необходимую для выполнения проекта «Сборка».",
+      "description": "Деталь № 8. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка». С помощью экстремального тепла производит плазму с высоким давлением, необходимую для выполнения проекта «Сборка».",
       "schemas": [
         {
           "name": "Ракета на тепловой тяге",
@@ -2025,7 +3037,7 @@
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Ядерная паста",
-      "description": "Часть проекта № 9. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». Затраты электроэнергии: 500-1500 МВт (в среднем 1000 МВт). Ядерная паста — это чрезвычайно плотная вырожденная материя, образующаяся при экстремальном давлении, которое объединяет протоны и электроны в нейтроны. Предполагается, что она образуется естественным путём в коре нейтронных звёзд.",
+      "description": "Деталь № 9. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка». Затраты электроэнергии: 500–1500 МВт (в среднем 1000 МВт). Ядерная паста — это чрезвычайно плотная вырожденная материя, образующаяся при экстремальном давлении, которое объединяет протоны и электроны в нейтроны. Предполагается, что она образуется естественным путём в коре нейтронных звёзд.",
       "schemas": [
         {
           "name": "Ядерная паста",
@@ -2038,7 +3050,7 @@
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Биохимический скульптор",
-      "description": "Часть проекта № 10. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». Этот супертехнологичный 3D-принтер, опережающий конкурентов на несколько лет, используется для изготовления синтетических биоресурсов.",
+      "description": "Деталь № 10. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». Этот супертехнологичный 3D-принтер, опережающий конкурентов на несколько лет, используется для изготовления синтетических биоресурсов.",
       "schemas": [
         {
           "name": "Биохимический скульптор",
@@ -2051,7 +3063,7 @@
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Баллистический варп-двигатель",
-      "description": "Часть проекта № 11. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». Для запуска варп-двигателей требуется мощная сила, поэтому логично было объединить их с ракетами. Кроме того, результаты существенно улучшились благодаря тому, что увеличилась дистанция между варп-двигателями и наблюдателями после запуска.",
+      "description": "Деталь № 11. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка». Для запуска варп-двигателей требуется мощная сила, поэтому логично было объединить их с ракетами. Кроме того, результаты существенно улучшились благодаря тому, что увеличилась дистанция между варп-двигателями и наблюдателями после запуска.",
       "schemas": [
         {
           "name": "Баллистический варп-двигатель",
@@ -2064,7 +3076,7 @@
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "Расширенный сервер ИИ",
-      "description": "Часть проекта № 12. Совершайте поставки через космический лифт, чтобы завершать фазы проекта «Сборка». Энергопотребление: 0-2000 МВт (1000МВт в среднем). Расширение — наше всё.",
+      "description": "Деталь № 12. Совершайте поставки через космический лифт, чтобы выполнять фазы проекта «Сборка». Затраты электроэнергии: 0–2000 МВт (в среднем 1000 МВт). Расширение — наше всё.",
       "schemas": [
         {
           "name": "Расширенный сервер ИИ",
@@ -2108,7 +3120,7 @@
       "name": "Конструктор"
     },
     "Build_AssemblerMk1_C": {
-      "name": "Ассемблер"
+      "name": "Сборщик"
     },
     "Build_ManufacturerMk1_C": {
       "name": "Изготовитель"
@@ -2159,7 +3171,7 @@
       "name": "ММА"
     },
     "Build_PortalPotty_C": {
-      "name": "SPWN"
+      "name": "МСПО"
     },
     "Build_SpaceElevator_C": {
       "name": "Космический лифт"
@@ -2210,7 +3222,7 @@
       "name": "Грузовая станция"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "Грузовая станция для цистерн"
     },
     "Build_DroneStation_C": {
       "name": "Порт дронов"
@@ -2225,7 +3237,7 @@
       "name": "Смотровая вышка"
     },
     "Build_RadarTower_C": {
-      "name": "Радиолокационные вышки"
+      "name": "Радиолокационная вышка"
     }
   },
   "unmatched": {

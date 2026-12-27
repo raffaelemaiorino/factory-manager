@@ -827,6 +827,25 @@
     "backspaceAria": "Számjegy törlése",
     "clipboardAria": "Vágólap",
     "copy": "Másolás",
-    "paste": "Beillesztés"
+    "paste": "Beillesztés",
+    "mcTitle": "Memória törlése",
+    "mrTitle": "Memória előhívása",
+    "mPlusTitle": "Hozzáadás a memóriához",
+    "mMinusTitle": "Kivonás a memóriából",
+    "msTitle": "Mentés a memóriába"
+  },
+  "splash": {
+    "preparing": "Adatok előkészítése…"
+  },
+  "boot": {
+    "failedTitle": "A Factory Manager nem indult el"
+  },
+  "dialogs": {
+    "allFiles": "Minden fájl",
+    "exportPng": "Fa exportálása PNG-be",
+    "exportProduction": "Termelési terv exportálása",
+    "importProduction": "Termelési terv importálása",
+    "exportEnergy": "Energiaterv exportálása",
+    "importEnergy": "Energiaterv importálása"
   }
 }

@@ -827,6 +827,25 @@
     "backspaceAria": "Ziffer löschen",
     "clipboardAria": "Zwischenablage",
     "copy": "Kopieren",
-    "paste": "Einfügen"
+    "paste": "Einfügen",
+    "mcTitle": "Speicher löschen",
+    "mrTitle": "Speicher abrufen",
+    "mPlusTitle": "Zum Speicher addieren",
+    "mMinusTitle": "Vom Speicher subtrahieren",
+    "msTitle": "Im Speicher ablegen"
+  },
+  "splash": {
+    "preparing": "Daten werden vorbereitet…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager konnte nicht gestartet werden"
+  },
+  "dialogs": {
+    "allFiles": "Alle Dateien",
+    "exportPng": "Baum als PNG exportieren",
+    "exportProduction": "Produktionsplan exportieren",
+    "importProduction": "Produktionsplan importieren",
+    "exportEnergy": "Energieplan exportieren",
+    "importEnergy": "Energieplan importieren"
   }
 }

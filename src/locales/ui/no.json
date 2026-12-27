@@ -827,6 +827,25 @@
     "backspaceAria": "Slett siffer",
     "clipboardAria": "Utklippstavle",
     "copy": "Kopier",
-    "paste": "Lim inn"
+    "paste": "Lim inn",
+    "mcTitle": "Tøm minne",
+    "mrTitle": "Hent minne",
+    "mPlusTitle": "Legg til minne",
+    "mMinusTitle": "Trekk fra minne",
+    "msTitle": "Lagre i minne"
+  },
+  "splash": {
+    "preparing": "Forbereder data…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager kunne ikke starte"
+  },
+  "dialogs": {
+    "allFiles": "Alle filer",
+    "exportPng": "Eksporter tre som PNG",
+    "exportProduction": "Eksporter produksjonsplan",
+    "importProduction": "Importer produksjonsplan",
+    "exportEnergy": "Eksporter energiplan",
+    "importEnergy": "Importer energiplan"
   }
 }

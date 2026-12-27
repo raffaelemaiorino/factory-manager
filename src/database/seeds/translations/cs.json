@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/cs/items",
     "buildings": "https://satisfactory-calculator.com/cs/buildings"
   },
-  "importedAt": "2026-07-20T19:02:14.457Z",
+  "importedAt": "2026-12-26T20:01:29.353Z",
   "itemCategories": {
     "minerali": "Rudy",
     "lingotti": "Ingoty",
@@ -28,7 +28,7 @@
   },
   "buildingCategories": {
     "estrazione": "Extrakce",
-    "produzione": "Produkce",
+    "produzione": "Výroba",
     "generatori": "Generátory",
     "speciali": "Speciální",
     "postazioni-di-lavoro": "Pracovní stanice",
@@ -39,95 +39,559 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Vápenec",
-      "description": "Používají se na výrobu. Základní zdroj, který se používá především na pevné základy."
+      "description": "Používá se na výrobu. Základní zdroj, který se používá především na pevné základy.",
+      "schemas": [
+        {
+          "name": "Vápenec (síra)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "Železná ruda",
-      "description": "Používají se na výrobu. Nejnutnější základní zdroj."
+      "description": "Používá se na výrobu. Nejnutnější základní zdroj.",
+      "schemas": [
+        {
+          "name": "Železná ruda (vápenec)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "Měděná ruda",
-      "description": "Používají se na výrobu. Základní zdroj, který se používá především v energetice."
+      "description": "Používá se na výrobu. Základní zdroj, který se používá především v energetice.",
+      "schemas": [
+        {
+          "name": "Měděná ruda (křemen)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        },
+        {
+          "name": "Měděná ruda (síra)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "Cateriová ruda",
-      "description": "Roztavené na Cateriové ingoty, které jsou primárně použité pro pokročilejší elektroniku."
+      "description": "Lze vytavit na cateriové ingoty, které se používají zejména pro výrobu pokročilejší elektroniky.",
+      "schemas": [
+        {
+          "name": "Cateriová ruda (křemen)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        },
+        {
+          "name": "Cateriová ruda (měď)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "Uhlí",
-      "description": "Používá se především jako palivo pro vozidla a uhelné generátory a také při výrobě oceli."
+      "description": "Používá se především jako palivo pro vozidla a uhelné generátory a také při výrobě oceli.",
+      "schemas": [
+        {
+          "name": "Alternativa: Biouhlí",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Alternativa: Dřevěné uhlí",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "Uhlí (vápenec)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "Uhlí (železo)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Surový křemen",
-      "description": "Surový křemen lze přepracovat na křemenné krystaly nebo křemenný písek, přičemž oba nabízí mnoho použití."
+      "description": "Surový křemen lze přepracovat na křemenné krystaly nebo křemenný písek, přičemž oba nabízí mnoho použití.",
+      "schemas": [
+        {
+          "name": "Surový křemen (bauxit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "Surový křemen (uhlí)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "Síra",
-      "description": "Převážně využívaná k výrobě střelného prachu."
+      "description": "Převážně využívaná k výrobě střelného prachu.",
+      "schemas": [
+        {
+          "name": "Síra (uhlí)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        },
+        {
+          "name": "Síra (železo)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "Bauxit",
-      "description": "Používá se k výrobě aluminy, která se dá dále rafinovat na hliníkový šrot potřebný pro výrobu hliníkových ingotů."
+      "description": "Používá se k výrobě aluminy, která se dá dále rafinovat na hliníkový šrot potřebný pro výrobu hliníkových ingotů.",
+      "schemas": [
+        {
+          "name": "Bauxit (caterium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "Bauxit (měď)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
-      "name": "ZMK",
-      "description": "Prapodivná mimozemská hmota, obvykle označovaná jako SAM, nevypadá, že by se řídila známými fyzikálními zákony. Našeptává nové možnosti."
+      "name": "SAM",
+      "description": "Prapodivná mimozemská hmota, obvykle označovaná jako SAM, se zdánlivě neřídí známými fyzikálními zákony. Našeptává nové možnosti."
     },
     "Desc_OreUranium_C": {
       "name": "Uran",
-      "description": "A radioactive element. Používá se na výrobu uranových článků na uranové jaderné tyče. Varování: Středně radioaktivní."
+      "description": "Radioaktivní prvek. Používá se na výrobu uranových článků na uranové jaderné tyče. Varování: Středně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Uran (bauxit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "Železný ingot",
-      "description": "Používá se na výrobu. Jeden z nejzákladnějších dílů."
+      "description": "Používá se na výrobu nejběžnějších dílů.",
+      "schemas": [
+        {
+          "name": "Železný ingot",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "Alternativa: Ingot železné slitiny",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "Alternativa: Jednoduchý železný ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "Alternativa: Vyluhovaný železný ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        },
+        {
+          "name": "Alternativa: Čistý železný ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "Měděný ingot",
-      "description": "Používá se na výrobu. Jeden z nejzákladnějších dílů."
+      "description": "Používá se na výrobu nejběžnějších dílů.",
+      "schemas": [
+        {
+          "name": "Měděný ingot",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Alternativa: Ingot měděné slitiny",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Alternativa: Tvrzený měděný ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "Alternativa: Vyluhovaný měděný ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "Alternativa: Čistý měděný ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "Cateriový ingot",
-      "description": "Vytaven z Cateriové rudy. Primárně použitý pro pokročilejší elektroniku."
+      "description": "Vytaven z cateriové rudy. Používá se pro výrobu pokročilejší elektroniky.",
+      "schemas": [
+        {
+          "name": "Cateriový ingot",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Alternativa: Tvrzený cateriový ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "Alternativa: Vyluhovaný cateriový ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "Alternativa: Čistý cateriový ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "Ocelový ingot",
-      "description": "Tavený směsí železné rudy a uhlí. Může být zpracován na několik dílů používaných ve stavebnictví."
+      "description": "Tavený směsí železné rudy a uhlí. Může být zpracován na několik dílů používaných ve stavebnictví.",
+      "schemas": [
+        {
+          "name": "Ocelový ingot",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Alternativa: Koksovaný ocelový ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "Alternativa: Lisovaný ocelový ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        },
+        {
+          "name": "Alternativa: Pevný ocelový ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "Hliníkový ingot",
-      "description": "Tavené z hliníkového šrotu, který se rafinuje z roztoku aluminy. Využívají se k výrobě specializovaných hliníkových dílů."
+      "description": "Tavené z hliníkového šrotu, který se rafinuje z roztoku aluminy. Využívají se k výrobě specializovaných hliníkových dílů.",
+      "schemas": [
+        {
+          "name": "Hliníkový ingot",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "Alternativa: Čistý hliníkový ingot",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
       "name": "Ficsitinový ingot",
-      "description": "Vzniká rekonstrukcí jiných kovů na molekulární úrovni za pomocí zvláštní mimozemské hmoty. Syntetizováno společností FICSIT jako dokonalý stavební materiál užívaný v nejpokročilejších procesech."
+      "description": "Vzniká rekonstrukcí jiných kovů na molekulární úrovni za pomocí zvláštní mimozemské hmoty. Syntetizováno společností FICSIT jako dokonalý stavební materiál užívaný v nejpokročilejších procesech.",
+      "schemas": [
+        {
+          "name": "Ficsitinový ingot (caterium)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsitinový ingot (hliník)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsitinový ingot (železo)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "Beton",
-      "description": "Používá se pro výstavbu. Dobrý pro stabilní základy."
+      "description": "Používá se pro výstavbu. Dobrý pro stabilní základy.",
+      "schemas": [
+        {
+          "name": "Beton",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "Alternativa: Jemný beton",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "Alternativa: Mokrý beton",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        },
+        {
+          "name": "Alternativa: Pryžový beton",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "Křemenný krystal",
-      "description": "Derivát surového křemene. Používá se při výrobě pokročilé radarové technologie a vysoce kvalitních displejů."
+      "description": "Derivát surového křemene. Používá se při výrobě pokročilé radarové technologie a vysoce kvalitních displejů.",
+      "schemas": [
+        {
+          "name": "Křemenný krystal",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Alternativa: Tavený křemenný krystal",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "Alternativa: Čistý křemenný krystal",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "Alternativa: Čištěný křemen",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_Silica_C": {
-      "name": "KřP",
-      "description": "Derivát surového křemene. Nejčastěji se využívá k výrobě skleněných struktur, v pokročilých procesech rafinace a k alternativní výrobě elektroniky."
+      "name": "Křemenný písek",
+      "description": "Derivát surového křemene. Nejčastěji se využívá k výrobě skleněných struktur, v pokročilých procesech rafinace a k alternativní výrobě elektroniky.",
+      "schemas": [
+        {
+          "name": "Křemenný písek",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "Roztok aluminy",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Alternativa: Destilovaný křemenný písek",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternativa: Levný křemenný písek",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
-      "name": "Měděný prach",
-      "description": "Namleté měděné ingoty. Vysoká přírodní hustota mědi, zkombinovaná se zrnitostí prášku, dělají tento díl způsobilý pro výrobu jaderných těstovin v urychlovači částic."
+      "name": "Měděný prášek",
+      "description": "Namleté měděné ingoty. Vysoká přírodní hustota mědi, zkombinovaná se zrnitostí prášku, dělají tento díl způsobilý pro výrobu jaderných těstovin v urychlovači částic.",
+      "schemas": [
+        {
+          "name": "Měděný prášek",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "Polymerní pryskyřice",
-      "description": "Vedlejší produkt rafinace ropy na palivo. Často se využívá při výrobě plastu a pryže."
+      "description": "Vedlejší produkt rafinace ropy na palivo. Často se využívá při výrobě plastu a pryže.",
+      "schemas": [
+        {
+          "name": "Palivo",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Alternativa: Polymerní pryskyřice",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternativa: Zbytková těžká ropa",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Ropný koks",
-      "description": "Používají se na výrobu. Materiál bohatý na uhlík destilovaný ze zbytkové těžké ropy. Používáno jako méně efektivní náhražka uhlí."
+      "description": "Používá se na výrobu. Materiál bohatý na uhlík destilovaný ze zbytkové těžké ropy. Používáno jako méně efektivní náhražka uhlí.",
+      "schemas": [
+        {
+          "name": "Ropný koks",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
       "name": "Hliníkový šrot",
-      "description": "Rafinováno z aluminy. Lze přetavit na hliníkové ingoty k průmyslovým účelům."
+      "description": "Rafinováno z aluminy. Lze přetavit na hliníkové ingoty k průmyslovým účelům.",
+      "schemas": [
+        {
+          "name": "Hliníkový šrot",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Alternativa: Elektrolyzovaný hliníkový šrot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternativa: Instantní šrot",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "Mimozemský protein",
@@ -135,63 +599,450 @@
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Kapsle s mimozemským DNA",
-      "description": "Překládá organické chemikálie na srozumitelnou mimozemskou genetickou informaci. Používá se pro výzkum mimozemských organismů. Nevzdávej to a běž ještě dál! Ve znalostech je síla a síla je jen efektivita s dalšími extra kroky. Zasíláním mimozemských DNA kapslí do ÚŽASNÉHO drtiče zajistíš FICSITu vědomosti, a pionýrům kupóny."
+      "description": "Překládá organické chemikálie na srozumitelnou mimozemskou genetickou informaci. Používá se pro výzkum mimozemských organismů. Nevzdávej to a běž ještě dál! Ve znalostech je síla a síla je jen efektivita s dalšími extra kroky. Zasíláním mimozemských DNA kapslí do ÚŽASNÉHO drtiče zajistíš společnosti FICSIT vědomosti, a pionýrům kupóny.",
+      "schemas": [
+        {
+          "name": "Kapsle s mimozemským DNA",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "Voda",
-      "description": "Prostě voda."
+      "description": "Prostě voda.",
+      "schemas": [
+        {
+          "name": "Baterie",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Hliníkový šrot",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Neštěpitelný uran",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Rozbalit vodu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativa: Destilovaný křemenný písek",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternativa: Elektrolyzovaný hliníkový šrot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 5,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternativa: Instantní šrot",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "Alternativa: Neobohacený uran",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "Ropa",
-      "description": "Zpracováno na celou řadu ropných produktů, jako je třeba palivo nebo plast."
+      "description": "Lze rafinovat na celou řadu ropných produktů, jako je třeba palivo nebo plast.",
+      "schemas": [
+        {
+          "name": "Rozbalit ropu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "Zbytková těžká ropa",
-      "description": "Vedlejší produkt výroby plastu a pryže. Dá se dále rafinovat na palivo nebo na ropný koks."
+      "description": "Vedlejší produkt výroby plastu a pryže. Dá se dále rafinovat na palivo nebo na ropný koks.",
+      "schemas": [
+        {
+          "name": "Plast",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Pryž",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Rozbalit zbytkovou těžkou ropu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativa: Polymerní pryskyřice",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternativa: Zbytková těžká ropa",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
-      "name": "Pal",
-      "description": "Dá se použít pro výrobu elektrické energie nebo zabaleno jako palivo pro vozidla a jetpack."
+      "name": "Palivo",
+      "description": "Dá se použít pro výrobu elektrické energie nebo zabaleno jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Palivo",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Rozbalit palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativa: Zředěné palivo",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "Zbytkové palivo",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "Kapalné biopalivo",
-      "description": "Kapalné biopalivo se dá použít pro výrobu elektrické energie nebo zabaleno jako palivo pro vozidla."
+      "description": "Kapalné biopalivo se dá použít pro výrobu elektrické energie nebo zabaleno jako palivo pro vozidla.",
+      "schemas": [
+        {
+          "name": "Kapalné biopalivo",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "Rozbalit kapalné biopalivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "Turbopalivo",
-      "description": "Efektivnější alternativa paliva. Dá se použít pro výrobu elektrické energie nebo zabaleno jako palivo pro vozidla."
+      "description": "Efektivnější alternativa paliva. Dá se použít pro výrobu elektrické energie nebo zabaleno jako palivo pro vozidla.",
+      "schemas": [
+        {
+          "name": "Rozbalit turbopalivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Turbopalivo",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Alternativa: Míchané turbopalivo",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        },
+        {
+          "name": "Alternativa: Těžké turbopalivo",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Roztok aluminy",
-      "description": "Rozpuštěná alumina, extrahovaná z bauxitu. Může být dále rafinována na hliníkový šrot pro výrobu hliníkových ingotů."
+      "description": "Rozpuštěná alumina, extrahovaná z bauxitu. Může být dále rafinována na hliníkový šrot pro výrobu hliníkových ingotů.",
+      "schemas": [
+        {
+          "name": "Rozbalit roztok aluminy",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Roztok aluminy",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Alternativa: Neupravený roztok aluminy",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "Kyselina sírová",
-      "description": "Vyrobená spojením síry a vody komplexní reakcí. Používá se zejména při rafinačních procesech a výrobě baterií."
+      "description": "Vyrobená spojením síry a vody komplexní reakcí. Používá se zejména při rafinačních procesech a výrobě baterií.",
+      "schemas": [
+        {
+          "name": "Kyselina sírová",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "Rozbalit kyselinu sírovou",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Uranový článek",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "Kyselina dusičná",
-      "description": "Vyrábí se reakcí dusíku a vody. Vysoká žíravost a oxidační vlastnosti ji činí perfektní volbou pro rafinaci a výrobní procesy paliv."
+      "description": "Vyrábí se reakcí dusíku a vody. Vysoká žíravost a oxidační vlastnosti ji činí perfektní volbou pro rafinaci a výrobní procesy paliv.",
+      "schemas": [
+        {
+          "name": "Kyselina dusičná",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        },
+        {
+          "name": "Rozbalit kyselinu dusičnou",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
       "name": "Rozpuštěný křemenný písek",
-      "description": "Křemenný písek rozpuštěný ve vodě jako součást alternativní rafinace křemene. Pro dokončení procesu rafinace lze křemenný písek z vody extrahovat."
+      "description": "Křemenný písek rozpuštěný ve vodě jako součást alternativní rafinace křemene. Pro dokončení procesu rafinace lze křemenný písek z vody extrahovat.",
+      "schemas": [
+        {
+          "name": "Alternativa: Čištěný křemen",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "Dusík",
-      "description": "Dusík má široké možnosti využití, jako například v hutnictví, chlazení a výrobě kyseliny dusičné. Na Massage-2(AB)b se získává z podzemních zdrojů."
+      "description": "Dusík má široké možnosti využití, jako například v hutnictví, chlazení a výrobě kyseliny dusičné. Na Massage-2(AB)b se získává z podzemních zdrojů.",
+      "schemas": [
+        {
+          "name": "Dusík",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "Rozbalit dusík",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Dusík (bauxit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "Dusík (caterium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "Raketové palivo",
-      "description": "Vysoce impulzní stlačené plynné palivo. Dá se využít pro napájení palivových generátorů nebo zabaleno jako palivo pro vozidla a jetpack."
+      "description": "Vysoce impulzní stlačené plynné palivo. Dá se využít pro napájení palivových generátorů nebo zabaleno jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Raketové palivo",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Rozbalit raketové palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Alternativa: Dusíkové raketové palivo",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
       "name": "Ionizované palivo",
-      "description": "Fuel that has been ionized, allowing it to deliver incredible output. Dá se využít pro napájení palivových generátorů nebo zabaleno jako palivo pro vozidla a jetpack."
+      "description": "Fuel that has been ionized, allowing it to deliver incredible output. Dá se využít pro napájení palivových generátorů nebo zabaleno jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Ionizované palivo",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Rozbalit ionizované palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Alternativa: Temné iontové palivo",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
       "name": "Zbytková temná hmota",
-      "description": "Vyráběno jako vedlejší produkt procesů kvantového kódování a alternativně generováno v konvertoru. Různé oblasti vědy stále debatují o povaze a vlastnostech temné hmoty. Mezitím FICSIT pro ni našel uplatnění v manipulaci s prostorem a časem."
+      "description": "Tvořena jako vedlejší produkt procesů kvantového kódování, nebo ji lze generovat v konvertoru. Různé oblasti vědy stále debatují o povaze a vlastnostech temné hmoty. Mezitím FICSIT pro ni našel uplatnění v manipulaci s prostorem a časem.",
+      "schemas": [
+        {
+          "name": "Ficsoniová palivová tyč",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "Mimozemská energetická matrice",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "Neuronový kvantový procesor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 2,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Server pro rozšíření AI",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Superpoziční oscilátor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Umělý energetický střep",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "Zbytková temná hmota",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 6,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
       "name": "Excitovaná fotonová hmota",
@@ -199,207 +1050,1198 @@
     },
     "Desc_IronRod_C": {
       "name": "Železná tyč",
-      "description": "Používají se na výrobu. Jeden z nejzákladnějších dílů."
+      "description": "Používá se na výrobu. Jeden z nejzákladnějších dílů.",
+      "schemas": [
+        {
+          "name": "Železná tyč",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Alternativa: Hliníková tyč",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "Alternativa: Ocelová tyč",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
-      "name": "Šroub",
-      "description": "Používají se na výrobu. Jeden z nejzákladnějších dílů."
+      "name": "Šroubky",
+      "description": "Používá se na výrobu. Jeden z nejzákladnějších dílů.",
+      "schemas": [
+        {
+          "name": "Šroubky",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Alternativa: Ocelové šroubky",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        },
+        {
+          "name": "Alternativa: Odlité šroubky",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "Železný plát",
-      "description": "Používají se na výrobu. Jeden z nejzákladnějších dílů."
+      "description": "Používá se na výrobu. Jeden z nejzákladnějších dílů.",
+      "schemas": [
+        {
+          "name": "Železný plát",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Alternativa: Ocelí tavený plát",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        },
+        {
+          "name": "Alternativa: Potažený železný plát",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Vyztužený železný plát",
-      "description": "Používají se na výrobu. Pevnější a odolnější železný plát."
+      "description": "Používá se na výrobu. Pevnější a odolnější železný plát.",
+      "schemas": [
+        {
+          "name": "Vyztužený železný plát",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativa: Nýtovaný železný plát",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Alternativa: Pogumovaný železný plát",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativa: Vyztužený železný plát",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "Měděný plech",
-      "description": "Používají se na výrobu. Slouží převážně ke stavbě potrubí kvůli své odolnosti vůči korozi."
+      "description": "Používá se na výrobu. Slouží převážně ke stavbě potrubí kvůli své odolnosti vůči korozi.",
+      "schemas": [
+        {
+          "name": "Měděný plech",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Alternativa: Spařený měděný plech",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Duralový plech",
-      "description": "Používá se k výrobě produktů, které vyžadují vysokou tepelnou vodivost nebo velkou tržnou délku. Tenký, lehký a vysoce odolný."
+      "description": "Používá se k výrobě dílů, které vyžadují vysokou tepelnou vodivost nebo velkou tržnou délku. Tenký, lehký a vysoce odolný.",
+      "schemas": [
+        {
+          "name": "Duralový plech",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "Hliníková nádoba",
-      "description": "Univerzální nádoba odlitá z hliníkových ingotů."
+      "description": "Univerzální nádoba odlitá z hliníkových ingotů.",
+      "schemas": [
+        {
+          "name": "Hliníková nádoba",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Alternativa: Duralová nádoba",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "Ocelová trubka",
-      "description": "Primárně používané v lehce pokročilejších konstrukcích."
+      "description": "Používá se především pro stavbu lehce pokročilejších budov.",
+      "schemas": [
+        {
+          "name": "Ocelová trubka",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "Alternativa: Lisovaná ocelová trubka",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        },
+        {
+          "name": "Alternativa: Železná trubka",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "Ocelový nosník",
-      "description": "Primárně používané v lehce pokročilejších konstrukcích."
+      "description": "Používá se především pro stavbu lehce pokročilejších budov.",
+      "schemas": [
+        {
+          "name": "Ocelový nosník",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Alternativa: Hliníkový nosník",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Alternativa: Lisovaný nosník",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "Vyztužený betonový nosník",
-      "description": "Vyztužené betonové nosníky využívají současně pevnost v tlaku betonu a v tahu oceli. Většinou se používají jako stabilní základ pro stavbu budov."
+      "description": "Současně využívá pevnost v tlaku betonu a v pevnost v tahu oceli. Většinou se používají jako stabilní základ pro stavbu budov.",
+      "schemas": [
+        {
+          "name": "Vyztužený betonový nosník",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativa: Kulatý betonový nosník",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
       "name": "Modulární rám",
-      "description": "Používají se na výrobu. Víceúčelový stavební rám."
+      "description": "Používá se na výrobu. Víceúčelový stavební rám.",
+      "schemas": [
+        {
+          "name": "Modulární rám",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "Alternativa: Nýtovaný modulární rám",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        },
+        {
+          "name": "Alternativa: Ocelový modulární rám",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "Silný modulární rám",
-      "description": "Robustnější, všestranný rám."
+      "description": "Robustnější, všestranný rám.",
+      "schemas": [
+        {
+          "name": "Silný modulární rám",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternativa: Silný flexibilní rám",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternativa: Silně vyztužený rám",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "Tavený modulární rám",
-      "description": "Nereznoucí, nitridem vytvrzený, vysoce robustní a přesto lehký modulární blok."
+      "description": "Nereznoucí, nitridem vytvrzený, vysoce robustní a přesto lehký modulární rám.",
+      "schemas": [
+        {
+          "name": "Tavený modulární rám",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Alternativa: Tepelně tavený rám",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "Ficsitinový trigon",
-      "description": "Ficsitový trigon, vyrobený z Ficsitiových ingotů, je dokonale tvarován pro všechny stavební výzvy. Jeho výkon je tak výjimečný, že v podstatě vyřešil stavební inženýrství."
+      "description": "Ficsitinový trigon, vyrobený z Ficsitinových ingotů, je dokonale tvarován pro všechny stavební výzvy. Jeho výkon je tak výjimečný, že v podstatě vyřešil stavební inženýrství.",
+      "schemas": [
+        {
+          "name": "Ficsitinový trigon",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "Tkanina",
-      "description": "Používá se na výrobu vybavení. Pružná, ale přesto odolná látka."
+      "description": "Používá se na výrobu vybavení. Pružná, ale přesto odolná látka.",
+      "schemas": [
+        {
+          "name": "Tkanina",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternativa: Tkanina z polyesteru",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "Plast",
-      "description": "Všestranný a snadný na výrobu. Tento materiál má širokou škálu využití."
+      "description": "Všestranný a snadný na výrobu. Tento materiál má širokou škálu využití.",
+      "schemas": [
+        {
+          "name": "Plast",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Alternativa: Recyklovaný plast",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        },
+        {
+          "name": "Zbytkový plast",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "Pryž",
-      "description": "Velmi pružný materiál se spoustou tření."
+      "description": "Velmi pružný materiál se spoustou tření.",
+      "schemas": [
+        {
+          "name": "Pryž",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternativa: Recyklovaná pryž",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "Zbytková pryž",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "Rotor",
-      "description": "Používají se na výrobu. Pohyblivé části motoru."
+      "description": "Používá se na výrobu. Pohyblivé části motoru.",
+      "schemas": [
+        {
+          "name": "Rotor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Alternativa: Měděný rotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "Alternativa: Ocelový rotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "Stator",
-      "description": "Používají se na výrobu. Pevné části motoru."
+      "description": "Používá se na výrobu. Pevné části motoru.",
+      "schemas": [
+        {
+          "name": "Stator",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "Alternativa: Rychlodrátový stator",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "Baterie",
-      "description": "Používají se především jako palivo pro drony a vozidla."
+      "description": "Používají se především jako palivo pro drony a vozidla.",
+      "schemas": [
+        {
+          "name": "Baterie",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Alternativa: Klasická baterie",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "Motor",
-      "description": "Vytváří mechanickou sílu, která se používá k pohánění věcí od strojů až po vozidla."
+      "description": "Vytváří mechanickou sílu, která se používá k pohánění věcí od strojů až po vozidla.",
+      "schemas": [
+        {
+          "name": "Motor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Alternativa: Elektrický motor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        },
+        {
+          "name": "Alternativa: Přesný motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "Pasivní chladič",
-      "description": "Používá se k rychlejšímu rozptýlení tepla."
+      "description": "Používá se k rychlejšímu rozptýlení tepla.",
+      "schemas": [
+        {
+          "name": "Pasivní chladič",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternativa: Výměník tepla",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "Aktivní chladicí systém",
-      "description": "Udržuje a chrání před překročením efektivní teploty pokročilých části a budov."
+      "description": "Udržuje a chrání před překročením efektivní teploty pokročilých dílů a budov.",
+      "schemas": [
+        {
+          "name": "Aktivní chladicí systém",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Alternativa: Chladicí zařízení",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "Turbomotor",
-      "description": "Komplexnější a výkonnější verze běžného motoru."
+      "description": "Komplexnější a výkonnější verze běžného motoru.",
+      "schemas": [
+        {
+          "name": "Turbomotor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Alternativa: Elektrický turbomotor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        },
+        {
+          "name": "Alternativa: Tlakuvzdorný turbomotor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "Drát",
-      "description": "Používají se na výrobu. Jeden z nejzákladnějších dílů."
+      "description": "Používá se na výrobu. Jeden z nejzákladnějších dílů.",
+      "schemas": [
+        {
+          "name": "Drát",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Alternativa: Cateriový drát",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "Alternativa: Tavený drát",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "Alternativa: Železný drát",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "Kabel",
-      "description": "Používají se na výrobu. Hlavní použití je při stavbě elektrického vedení."
+      "description": "Používá se na výrobu. Hlavní použití je při stavbě elektrického vedení.",
+      "schemas": [
+        {
+          "name": "Kabel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Alternativa: Izolovaný kabel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "Alternativa: Potažený kabel",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "Alternativa: Rychlodrátový kabel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
       "name": "Rychlodrát",
-      "description": "Caterium je vysoce vodivé a odolné korozi, takže je ideální pro drobnou, pokročilou elektroniku."
+      "description": "Caterium je vysoce vodivé a odolné korozi, takže je ideální pro drobnou, pokročilou elektroniku.",
+      "schemas": [
+        {
+          "name": "Rychlodrát",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Alternativa: Tavený rychlodrát",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "Obvodová deska",
-      "description": "Pokročilá elektronika která má jedno a milion použití."
+      "description": "Pokročilá elektronika která má nespočet různých způsobů využití.",
+      "schemas": [
+        {
+          "name": "Obvodová deska",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternativa: Cateriová obvodová deska",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Alternativa: Elektrodová obvodová deska",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternativa: Křemíková obvodová deska",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "Omezovač AI",
-      "description": "Řídí umělé inteligence a brání jim vyvíjet se škodlivým způsobem. Vysoce pokročilá elektronika."
+      "description": "Řídí umělé inteligence a brání jim vyvíjet se škodlivým způsobem. Vysoce pokročilá elektronika.",
+      "schemas": [
+        {
+          "name": "Omezovač AI",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "Alternativa: Plastový omezovač AI",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "Vysokorychlostní spojka",
-      "description": "Spojuje vícero kabelů a drátu velmi efektivním způsobem. Využívá běžný vzor, tudíž má širokou škálu užití."
+      "description": "Spojuje vícero kabelů a vodičů velmi efektivním způsobem. Využívá běžný vzor, tudíž má širokou škálu užití.",
+      "schemas": [
+        {
+          "name": "Vysokorychlostní spojka",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Alternativa: Křemíková vysokorychlostní spojka",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "Oživená SAM",
-      "description": "Aktivní a potlačená podoba zvláštní mimozemské hmoty. Je vyžadováno správné elektromagnetické zapouzdření kvůli její schopnosti manipulovat s atomovými vazbami jakékoliv hmoty, se kterou přijde do styku."
+      "description": "Aktivní a potlačená podoba zvláštní mimozemské hmoty. Je vyžadováno správné elektromagnetické zapouzdření kvůli její schopnosti manipulovat s atomovými vazbami jakékoliv hmoty, se kterou přijde do styku.",
+      "schemas": [
+        {
+          "name": "Oživená SAM",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "SAM fluktuátor",
-      "description": "SAM fluktuátor je chopen regulovat a usměrňovat chování oživené SAM elektrickými náboji s proměnnou frekvencí. Tento prvek umožňuje technologie, jako je přeměna hmoty na energii a manipulace s hmotou v časoprostoru."
+      "description": "SAM fluktuátor je schopen regulovat a usměrňovat chování oživené SAM pomocí elektrických nábojů s proměnnou frekvencí. Tyto vlastnosti umožňují zprostředkování technologií, jako například přeměnu hmoty na energii nebo manipulace s hmotou v časoprostoru.",
+      "schemas": [
+        {
+          "name": "SAM fluktuátor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "Počítač",
-      "description": "Komplexní logický stroj, použitý k ovládání pokročilých funkcí jiných strojů."
+      "description": "Komplexní logický stroj, používá se k ovládání pokročilých funkcí strojů.",
+      "schemas": [
+        {
+          "name": "Počítač",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Alternativa: Cateriový počítač",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Alternativa: Krystalový počítač",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
       "name": "Superpočítač",
-      "description": "Počítač nové generace."
+      "description": "Počítač nové generace.",
+      "schemas": [
+        {
+          "name": "Superpočítač",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternativa: Superpokročilý počítač",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternativa: Výkonný superpočítač",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
       "name": "Rádiová řídicí jednotka",
-      "description": "Zesiluje a usměrňuje rádiové signály."
+      "description": "Zesiluje a usměrňuje rádiové signály.",
+      "schemas": [
+        {
+          "name": "Rádiová řídicí jednotka",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Alternativa: Rádiový řídicí systém",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        },
+        {
+          "name": "Změnit: Rádiová spojovací jednotka",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "Krystalový oscilátor",
-      "description": "Elektronický oscilátor, který využívá mechanické rezonance vibrujícího krystalu k vytvoření elektrického signálu o přesné frekvenci."
+      "description": "Elektronický oscilátor, který využívá mechanické rezonance vibrujícího krystalu k vytvoření elektrického signálu o přesné frekvenci.",
+      "schemas": [
+        {
+          "name": "Krystalový oscilátor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Alternativa: Izolovaný krystalový oscilátor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Superpoziční oscilátor",
-      "description": "Superpoziční oscilátor je oscilační obvod, který využívá mechanickou rezonanci vibrujícího krystalu k vytvoření strunové vibrace o přesné frekvenci. Často se používá v teleportační technologii a pro dimenzionální manipulaci."
+      "description": "Superpoziční oscilátor je oscilační obvod, který využívá mechanickou rezonanci vibrujícího krystalu k vytvoření strunové vibrace o přesné frekvenci. Často se používá v teleportační technologii a pro dimenzionální manipulaci.",
+      "schemas": [
+        {
+          "name": "Superpoziční oscilátor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
       "name": "Diamanty",
-      "description": "Synteticky vytvořené diamanty vznikají vystavením uhlí extrémním tlakům a teplotám. Užívá se k výrobě časových krystalů a krystalů temné hmoty. Spotřeba energie: 250-750 MW (500 MW v průměru)."
+      "description": "Synteticky vytvořené diamanty vznikají vystavením uhlí extrémním tlakům a teplotám. Užívá se k výrobě časových krystalů a krystalů temné hmoty. Spotřeba energie: 250-750 MW (500 MW v průměru).",
+      "schemas": [
+        {
+          "name": "Diamanty",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "Alternativa: Kalné diamanty",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "Alternativa: Koksové diamanty",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "Alternativa: Ropné diamanty",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        },
+        {
+          "name": "Alternativa: Růžové diamanty",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "Alternativa: Turbodiamanty",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
       "name": "Časový krystal",
-      "description": "Time Crystals are Diamonds that have been reconfigured on a sub-atomic level in the Converter to retain a time-periodic self-organizing structure. This allows them to be used in the development of quantum processing and storage technologies."
+      "description": "Time Crystals are Diamonds that have been reconfigured on a sub-atomic level in the Converter to retain a time-periodic self-organizing structure. This allows them to be used in the development of quantum processing and storage technologies.",
+      "schemas": [
+        {
+          "name": "Časový krystal",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
       "name": "Krystal z temné hmoty",
-      "description": "Koncentrovaný zbytek temné hmoty, který je izolován v krystalické nádobě. Tento způsob uchovávání umožňuje spolehlivé využití temné hmoty v dalších výrobních procesech. Spotřeba energie: 500-1500 MW (1000 MW v průměru)."
+      "description": "Koncentrovaný zbytek temné hmoty, který je izolován v krystalické nádobě. Tento způsob uchovávání umožňuje spolehlivé využití temné hmoty v dalších výrobních procesech. Spotřeba energie: 500-1500 MW (1000 MW v průměru).",
+      "schemas": [
+        {
+          "name": "Krystal z temné hmoty",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternativa: Krystalizace temné hmoty",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternativa: Past pro temnou hmotu",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
       "name": "Buňka singularity",
-      "description": "Používá se k narušení prostoru a času. Nezbytný k napájení portálů."
+      "description": "Používá se k narušení prostoru a času. Nezbytná k napájení portálů.",
+      "schemas": [
+        {
+          "name": "Buňka singularity",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
       "name": "Neuronový kvantový procesor",
-      "description": "Neuronový kvantový procesor využívá kombinaci architektury neuronových sítí a technik kvantových výpočtů k dosažení mimořádného výkonu. Tato technologie přinesla společnosti FICSIT jedny z největších pokroků v oblasti umělé inteligence a relativistického inženýrství."
+      "description": "Neuronový kvantový procesor využívá kombinaci architektury neuronových sítí a technik kvantových výpočtů k dosažení mimořádného výkonu. Tato technologie přinesla společnosti FICSIT jedny z největších pokroků v oblasti umělé inteligence a relativistického inženýrství.",
+      "schemas": [
+        {
+          "name": "Neuronový kvantový procesor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
       "name": "Mimozemská energetická matrice",
-      "description": "Tato složitá matrice kondenzované hmoty se používá ke zvýšení výkonu mimozemského rozšiřovače energie. Původně vyvinutá ve snaze vytvořit lidskou verzi Spinelianu, mimozemská energetická matrice sama o sobě nedokáže udržet mimodimenzionální energetické spojení. Může však efektivně stabilizovat energetický tok Spinelianu."
+      "description": "Tato složitá matrice kondenzované hmoty se používá ke zvýšení výkonu mimozemského rozšiřovače energie. Původně vyvinutá ve snaze vytvořit lidskou verzi Spinelianu, mimozemská energetická matrice sama o sobě nedokáže udržet mimodimenzionální energetické spojení. Může však efektivně stabilizovat energetický tok Spinelianu.",
+      "schemas": [
+        {
+          "name": "Mimozemská energetická matrice",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "Prázdný kanystr",
-      "description": "Používá se pro zabalování tekutin."
+      "description": "Používá se pro zabalování tekutin pro přepravu.",
+      "schemas": [
+        {
+          "name": "Prázdný kanystr",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Rozbalit kapalné biopalivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Rozbalit kyselinu sírovou",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Rozbalit palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Rozbalit ropu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Rozbalit roztok aluminy",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Rozbalit turbopalivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Rozbalit vodu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Rozbalit zbytkovou těžkou ropu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternativa: Ocelový kanystr",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 9,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Alternativa: Potažený železný kanystr",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 10,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "Prázdná tekutinová lahev",
-      "description": "Slouží k zabalování plynů a těkavých kapalin pro přepravu."
+      "description": "Slouží k zabalování plynů a těkavých kapalin pro přepravu.",
+      "schemas": [
+        {
+          "name": "Prázdná tekutinová lahev",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        },
+        {
+          "name": "Rozbalit dusík",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Rozbalit ionizované palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Rozbalit kyselinu dusičnou",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Rozbalit raketové palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "Kostka pro přeměnu tlaku",
-      "description": "Přeměňuje odchozí síly ve vnitřní tlak. Potřebná pro pojmutí nestabilní, vysoko-energetické hmoty."
+      "description": "Přeměňuje odchozí síly ve vnitřní tlak. Potřebná pro pojmutí nestabilní, vysoko-energetické hmoty.",
+      "schemas": [
+        {
+          "name": "Kostka pro přeměnu tlaku",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "Zabalená voda",
-      "description": "Voda, zabalena pro alternativní dopravu."
+      "description": "Voda, zabalena pro alternativní dopravu.",
+      "schemas": [
+        {
+          "name": "Zabalená voda",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "Zabalený roztok aluminy",
-      "description": "Roztok aluminy, zabalený pro alternativní dopravu."
+      "description": "Roztok aluminy, zabalený pro alternativní dopravu.",
+      "schemas": [
+        {
+          "name": "Zabalený roztok aluminy",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "Zabalená kyselina sírová",
-      "description": "Kyselina sírová, zabalena pro alternativní dopravu."
+      "description": "Kyselina sírová, zabalena pro alternativní dopravu.",
+      "schemas": [
+        {
+          "name": "Zabalená kyselina sírová",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "Zabalená kyselina dusičná",
-      "description": "Kyselina dusičná, zabalena pro alternativní dopravu."
+      "description": "Kyselina dusičná, zabalena pro alternativní dopravu.",
+      "schemas": [
+        {
+          "name": "Zabalená kyselina dusičná",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "Zabalený dusík",
-      "description": "Dusík, zabalený pro alternativní dopravu."
+      "description": "Dusík, zabalený pro alternativní dopravu.",
+      "schemas": [
+        {
+          "name": "Zabalený dusík",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "Listí",
@@ -407,11 +2249,11 @@
     },
     "Desc_Mycelia_C": {
       "name": "Podhoubí",
-      "description": "Používají se na výrobu. Může pohánět vozidla a spalovače biomasy."
+      "description": "Používá se na výrobu. Může pohánět vozidla a spalovače biomasy."
     },
     "Desc_FlowerPetals_C": {
       "name": "Okvětní lístky",
-      "description": "Používají se na výrobu. Místní barevné okvětní lístky."
+      "description": "Používá se na výrobu. Místní barevné okvětní lístky."
     },
     "Desc_Wood_C": {
       "name": "Dřevo",
@@ -419,63 +2261,275 @@
     },
     "Desc_GenericBiomass_C": {
       "name": "Biomasa",
-      "description": "Používá se především jako palivo. Spalovače biomasy a vozidla ji mohou využít jako zdroj energie. Biomasa je mnohem energeticky účinnější než surový biologický materiál."
+      "description": "Používá se především jako palivo. Spalovače biomasy a vozidla ji mohou využít jako zdroj energie. Biomasa je mnohem energeticky účinnější než surová biologická hmota.",
+      "schemas": [
+        {
+          "name": "Biomasa (dřevo)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biomasa (listí)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Biomasa (mimozemský protein)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biomasa (podhoubí)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Lisované uhlí",
-      "description": "Mnohem efektivnější alternativa uhlí. Používá se jako palivo pro vozidla a uhelné generátory."
+      "description": "Mnohem efektivnější alternativa uhlí. Používá se jako palivo pro vozidla a uhelné generátory.",
+      "schemas": [
+        {
+          "name": "Alternativa: Lisované uhlí",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "1::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "Ionizované palivo",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Raketové palivo",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Alternativa: Dusíkové raketové palivo",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Alternativa: Temné iontové palivo",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "Zabalená ropa",
-      "description": "Ropa, zabalena pro alternativní dopravu. Dá se použít jako palivo pro vozidla."
+      "description": "Ropa, zabalena pro alternativní dopravu. Dá se použít jako palivo pro vozidla.",
+      "schemas": [
+        {
+          "name": "Zabalená ropa",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "Zabalená zbytková těžká ropa",
-      "description": "Zbytková těžká ropa, zabalena pro alternativní dopravu. Dá se použít jako palivo pro vozidla."
+      "description": "Zbytková těžká ropa, zabalena pro alternativní dopravu. Dá se použít jako palivo pro vozidla.",
+      "schemas": [
+        {
+          "name": "Zabalená zbytková těžká ropa",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "Pevné biopalivo",
-      "description": "Energeticky nejefektivnější forma pevné biomasy. Dá se použít jako palivo pro motorovou pilu."
+      "description": "Energeticky nejefektivnější forma pevné biomasy. Dá se použít jako palivo pro motorovou pilu.",
+      "schemas": [
+        {
+          "name": "Pevné biopalivo",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "Zabalené palivo",
-      "description": "Palivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack."
+      "description": "Palivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Zabalené palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "Alternativa: Zředěné palivo",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "Zabalené kapalné biopalivo",
-      "description": "Kapalné biopalivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack."
+      "description": "Kapalné biopalivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Zabalené kapalné biopalivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "Zabalené turbopalivo",
-      "description": "Turbopalivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack."
+      "description": "Turbopalivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Zabalené turbopalivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
       "name": "Zabalené raketové palivo",
-      "description": "Raketové palivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack."
+      "description": "Raketové palivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Zabalené raketové palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
       "name": "Zabalené ionizované palivo",
-      "description": "Ionizované palivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack."
+      "description": "Ionizované palivo, zabaleno pro alternativní dopravu. Dá se použít jako palivo pro vozidla a jetpack.",
+      "schemas": [
+        {
+          "name": "Zabalené ionizované palivo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Uranová palivová tyč",
-      "description": "Používány jako palivo pro jaderné elektrárny. Zdroj energie, jenž dostal FICSIT na mapu. Doslova. Varování: Spalováním vzniká radioaktivní uranový jaderný odpad. Varování: Středně radioaktivní."
+      "description": "Slouží jako palivo pro jaderné elektrárny. Varování: Spalováním vzniká radioaktivní uranový jaderný odpad. Varování: Středně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Uranová palivová tyč",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternativa: Uranová palivová jednotka",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Plutoniová palivová tyč",
-      "description": "Používány jako palivo pro jaderné elektrárny. Zdroj energie, jenž dostal FICSIT na mapu. Doslova. Varování: Spalováním vzniká radioaktivní plutoniový jaderný odpad. Varování: SILNĚ radioaktivní."
+      "description": "Slouží jako palivo pro jaderné elektrárny. Varování: Spalováním vzniká radioaktivní plutoniový jaderný odpad. Varování: VYSOCE radioaktivní.",
+      "schemas": [
+        {
+          "name": "Plutoniová palivová tyč",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternativa: Plutoniová palivová jednotka",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "Střelný prach",
-      "description": "Výbušný prášek, který se běžně používá ve výbušninách a nábojích."
+      "description": "Výbušný prášek, který se běžně používá ve výbušninách a nábojích.",
+      "schemas": [
+        {
+          "name": "Střelný prach",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "Alternativa: Jemný střelný prach",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "Bezdýmný střelný prach",
-      "description": "Výbušný prášek, který se běžně používá k výrobě moderního střeliva."
+      "description": "Výbušný prášek, který se běžně používá k výrobě moderního střeliva.",
+      "schemas": [
+        {
+          "name": "Bezdýmný střelný prach",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "Plynový filtr",
-      "description": "Filtruje jedy a nečistoty ze vzduchu. Používá se v plynové masce."
+      "description": "Filtruje jedy a nečistoty ze vzduchu. Používá se v plynové masce.",
+      "schemas": [
+        {
+          "name": "Plynový filtr",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Barevná kazeta",
@@ -487,95 +2541,328 @@
     },
     "Desc_HazmatFilter_C": {
       "name": "Jódový filtr",
-      "description": "Absorbuje radioaktivní částice. Používá se v hazmat obleku."
+      "description": "Absorbuje radioaktivní částice. Používá se v hazmat obleku.",
+      "schemas": [
+        {
+          "name": "Jódový filtr",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "Železný roxor",
-      "description": "Může být vystřelen z roxorové pistole za účelem sebeobrany."
+      "description": "Může být vystřelen z roxorové pistole za účelem sebeobrany.",
+      "schemas": [
+        {
+          "name": "Železný roxor",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "Omračující roxor",
-      "description": "Zasáhne cíl elektrickým proudem a na krátkou dobu jej omráčí. Doba omráčení: 5 sekund"
+      "description": "Zasáhne cíl elektrickým šokem a na krátkou dobu jej omráčí. Doba omráčení: 5 sekund",
+      "schemas": [
+        {
+          "name": "Omračující roxor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
       "name": "Brokový roxor",
-      "description": "Při výstřelu se rozdělí na smrtící kusy s velkým rozsahem, ale menším dosahem."
+      "description": "Při výstřelu se rozdělí na smrtící kusy s velkým rozptylem, ale omezeným dostřelem.",
+      "schemas": [
+        {
+          "name": "Brokový roxor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "Výbušný roxor",
-      "description": "Při dopadu vybuchuje s dosti ničivým účinkem."
+      "description": "Při dopadu vybuchuje s dosti ničivým účinkem.",
+      "schemas": [
+        {
+          "name": "Výbušný roxor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "Munice do pušky",
-      "description": "Běžná munice do pušky. Vhodná pro nastavování dominance."
+      "description": "Běžná munice do pušky. Vhodná pro nastolování dominance.",
+      "schemas": [
+        {
+          "name": "Munice do pušky",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Samonaváděcí munice do pušky",
-      "description": "Systém navádění střel zabudovaný do této munice umožňuje přesně zasáhnout jakýkoli cíl v oblasti zaměřování. Zvláště užitečné při řešení nenadálých hrozeb nebo pro pionýry, kteří se nepotřebují obtěžovat mířením."
+      "description": "Systém navádění střel zabudovaný do této munice umožňuje přesně zasáhnout jakýkoli cíl v oblasti zaměřování. Zvláště užitečné při řešení nenadálých hrozeb nebo pro pionýry, kteří se nepotřebují obtěžovat mířením.",
+      "schemas": [
+        {
+          "name": "Samonaváděcí munice do pušky",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "Turbo munice do pušky",
-      "description": "Lehké, kompaktní, ale ne moc přesné. Tato munice poskytuje extrémní kapacitu a rychlost střelby za cenu přesnosti."
+      "description": "Lehké, kompaktní, ale ne moc přesné. Tato munice poskytuje extrémní kapacitu a rychlost střelby za cenu přesnosti.",
+      "schemas": [
+        {
+          "name": "Turbo munice do pušky",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "Turbo munice do pušky",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "Nobelisk",
-      "description": "Jednoduchá výbušnina, užitečná na odpalování popraskaných balvanů, vegetace nebo jiných překážek."
+      "description": "Jednoduchá výbušnina, užitečná na odpalování popraskaných balvanů, vegetace nebo jiných překážek.",
+      "schemas": [
+        {
+          "name": "Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "Plynový Nobelisk",
-      "description": "Místo běžného výbuchu vytváří oblak smrtícího plynu."
+      "description": "Místo běžného výbuchu vytváří oblak smrtícího plynu.",
+      "schemas": [
+        {
+          "name": "Plynový Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "Tlakový Nobelisk",
-      "description": "Místo běžného výbuchu vytváří silnou tlakovou vlnu."
+      "description": "Místo běžného výbuchu vytváří silnou tlakovou vlnu.",
+      "schemas": [
+        {
+          "name": "Tlakový Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "Kazetový Nobelisk",
-      "description": "Rozděluje se na více menších výbuchů. Praktický zvláště pro čištění velkých oblastí od vegetace a dalších nepříjemností."
+      "description": "Rozděluje se na více menších výbuchů. Praktický zvláště pro čištění velkých oblastí od vegetace a dalších nepříjemností.",
+      "schemas": [
+        {
+          "name": "Kazetový Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "Jaderný Nobelisk",
-      "description": "Používá jadernou štěpnou reakci pro vytvoření obrovské exploze. VAROVÁNÍ: Zajistěte, že veškerý majetek společnosti FICSIT je před explozí mimo oblast výbuchu."
+      "description": "Používá jadernou štěpnou reakci pro vytvoření obrovské exploze. VAROVÁNÍ: Zajisti, že je veškerý majetek společnosti FICSIT před explozí mimo oblast výbuchu.",
+      "schemas": [
+        {
+          "name": "Jaderný Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Elektromagnetická řídicí tyč",
-      "description": "Regulují výdej energie pomocí elektromagnetismu."
+      "description": "Regulují výdej energie pomocí elektromagnetismu.",
+      "schemas": [
+        {
+          "name": "Elektromagnetická řídicí tyč",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "Alternativa: Elektromagnetická spojovací tyč",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
       "name": "Uranový článek",
-      "description": "Používá se k výrobě uranových palivových tyčí pro jaderné elektrárny. Varování: Mírně radioaktivní."
+      "description": "Používá se k výrobě uranových palivových tyčí pro jaderné elektrárny. Vyrábí se z uranové rudy. Varování: Mírně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Uranový článek",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Alternativa: Obohacený uranový článek",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
       "name": "Neštěpitelný uran",
-      "description": "Izotop uran-238 není štěpitelný, což znamená, že se nedá použít pro jaderné štěpné reakce. Může ale být přeměněn na štěpitelné plutonium v urychlovači částic. Varování: Mírně radioaktivní."
+      "description": "Izotop uran-238 není štěpitelný, což znamená, že se nedá použít pro jaderné štěpné reakce. Může ale být přeměněn na štěpitelné plutonium v urychlovači částic. Varování: Mírně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Neštěpitelný uran",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Alternativa: Neobohacený uran",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Plutoniová peleta",
-      "description": "Vyrábí se v urychlovači částic přeměnou neštěpitelného uranu. Slouží pro výrobu plutoniových článků na plutoniové jaderné tyče. Spotřeba energie: 250-750 MW (500 MW v průměru). Varování: Středně radioaktivní."
+      "description": "Vyrábí se v urychlovači částic přeměnou neštěpitelného uranu. Slouží pro výrobu plutoniových článků na plutoniové jaderné tyče. Spotřeba energie: 250-750 MW (500 MW v průměru). Varování: Středně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Plutoniová peleta",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "Plutoniový článek",
-      "description": "Plutonium Pellets encased in concrete. Používají se na výrobu plutoniových palivových tyčí pro jadernou energii. Spotřeba energie: 250-750 MW (500 MW v průměru). Caution: Moderately Radioactive."
+      "description": "Plutoniové pelety zalité v betonu. Používají se na výrobu plutoniových palivových tyčí pro jadernou energii. Spotřeba energie: 250-750 MW (500 MW v průměru). Varování: Středně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Plutoniový článek",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Alternativa: Instantní plutoniový článek",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonium",
-      "description": "Používání a výroba tohoto materiálu je na Zemi přísně zakázána. Ve vesmíru ale žádná pravidla nejsou, pouze efektivita. Spotřeba energie: 500-1500 MW (1000 MW v průměru). Varování: Středně radioaktivní."
+      "description": "Používání a výroba tohoto materiálu je na Zemi přísně zakázáné. Ve vesmíru ale žádná pravidla nejsou, pouze efektivita. Spotřeba energie: 500-1500 MW (1000 MW v průměru). Varování: Středně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Ficsonium",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Ficsoniová palivová tyč",
-      "description": "Používány jako palivo pro jaderné elektrárny. Zdroj energie, jenž dostal FICSIT na mapu. Doslova. Ten kráter tam pořád je. Varování: Středně radioaktivní."
+      "description": "Slouží jako palivo pro jaderné elektrárny. Zdroj energie, jenž dostal FICSIT na mapu. Doslova. Ten kráter tam pořád je. Varování: Středně radioaktivní.",
+      "schemas": [
+        {
+          "name": "Ficsoniová palivová tyč",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "Uranový jaderný odpad",
-      "description": "Vedlejší produkt spalování uranových palivových tyčí v jaderné elektrárně. Je možné z něj extrahovat neštěpitelný uran. Zacházejte s ním opatrně. Neštěpný uran může být extrahován. Zacházejte s opatrností. Varování: SILNĚ radioaktivní."
+      "description": "Vedlejší produkt spalování uranových palivových tyčí v jaderné elektrárně. Je možné z něj extrahovat neštěpitelný uran. Zacházejte s ním opatrně. Neštěpný uran může být extrahován. Zacházejte s opatrností. Varování: VYSOCE radioaktivní.",
+      "schemas": [
+        {
+          "name": "Uranový jaderný odpad",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "Plutoniový jaderný odpad",
-      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. Varování: EXTRÉMNĚ radioaktivní."
+      "description": "Vedlejší produkt spalování plutoniových palivových tyčí v jaderné elektrárně. Musí být uskladněn na bezpečném místě. Zacházej s ním opatrně. Varování: EXTRÉMNĚ radioaktivní.",
+      "schemas": [
+        {
+          "name": "Plutoniový jaderný odpad",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "Modrý energetický slimák",
-      "description": "Zvláštní slimák vyzařující neznámou slabou energii."
+      "description": "Zvláštní slimák vyzařující slabou, neznámou energii."
     },
     "Desc_Crystal_mk2_C": {
       "name": "Žlutý energetický slimák",
@@ -583,11 +2870,41 @@
     },
     "Desc_Crystal_mk3_C": {
       "name": "Fialový energetický slimák",
-      "description": "Zvláštní slimák vyzařující neznámou silnou energii."
+      "description": "Zvláštní slimák vyzařující silnou, neznámou energii."
     },
     "Desc_CrystalShard_C": {
       "name": "Energetický střep",
-      "description": "Power Slug mucus compressed into a solid crystal-like shard. Vyzařuje zvláštní energii."
+      "description": "Power Slug mucus compressed into a solid crystal-like shard. Vyzařuje zvláštní energii.",
+      "schemas": [
+        {
+          "name": "Energetický střep (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Energetický střep (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Energetický střep (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Umělý energetický střep",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT kupón",
@@ -595,51 +2912,180 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Logické pláty",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektová součástka #1. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly.",
+      "schemas": [
+        {
+          "name": "Logické pláty",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Alternativa: Plastové logické pláty",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Univerzální konstrukce",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektová součástka #2. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly.",
+      "schemas": [
+        {
+          "name": "Univerzální konstrukce",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Alternativa: Pružná konstrukce",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "Automatická kabeláž",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektová součástka #3. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly.",
+      "schemas": [
+        {
+          "name": "Automatická kabeláž",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Alternativa: Automatické vysokorychlostní vedení",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Modulární motor",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektová součástka #4. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly.",
+      "schemas": [
+        {
+          "name": "Modulární motor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Adaptivní řídicí jednotka",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektová součástka #5. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly.",
+      "schemas": [
+        {
+          "name": "Adaptivní řídicí jednotka",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Systém pro řízení výroby",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. Tento velice rychlý a přesný výpočetní systém je specificky uzpůsoben pro řízení fází Projektu Assembly."
+      "description": "Projektová součástka #6. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly. Tento velice rychlý a přesný výpočetní systém je specificky uzpůsoben pro řízení fází Projektu Assembly.",
+      "schemas": [
+        {
+          "name": "Systém pro řízení výroby",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Generátor magnetického pole",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. Tyto modulární generátory používají supravodivé magnety a velké množství elektřiny, aby vytvořili lehce rozšířitelné a velmi silné magnetické pole."
+      "description": "Projektová součástka #7. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly. Tyto modulární generátory používají supravodivé magnety a velké množství elektřiny, aby vytvořili lehce rozšířitelné a velmi silné magnetické pole.",
+      "schemas": [
+        {
+          "name": "Generátor magnetického pole",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Raketa s termálním pohonem",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Používá extrémní teploty pro výrobu vysoce natlakované plazmy potřebné k uvedení Projektu Assembly do pohybu."
+      "description": "Projektová součástka #8. Odešli skrz vesmírný výtah pro dokončení fází Projektu Assembly. Používá extrémní teploty pro výrobu vysoce natlakované plazmy potřebné k uvedení Projektu Assembly do pohybu.",
+      "schemas": [
+        {
+          "name": "Raketa s termálním pohonem",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Jaderné těstoviny",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Spotřeba energie: 500-1500 MW (1000 MW v průměru). Jaderné těstoviny jsou extrémně hustá degenerovaná hmota, která vzniká, když extrémní tlakové síly stlačí protony a elektrony dohromady na neutrony. Je teoretizováno, že se přírodně vyskytuje v kůře neutronových hvězd."
+      "description": "Projektová součástka #9. Odešlete skrz vesmírný výtah pro dokončení fází Projektu Assembly. Spotřeba energie: 500-1500 MW (1000 MW v průměru). Spotřeba energie: 500-1500 MW (1000 MW v průměru). Jaderné těstoviny jsou extrémně hustá degenerovaná hmota, která vzniká, když extrémní tlakové síly stlačí protony a elektrony dohromady na neutrony. Je teoretizováno, že se přírodně vyskytuje v kůře neutronových hvězd.",
+      "schemas": [
+        {
+          "name": "Jaderné těstoviny",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Biochemická tiskárna",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Několikaletý náskok před konkurencí. Tato špičková 3D tiskárna se využívá k výrobě syntetických biologických zdrojů."
+      "description": "Projektová součástka #10. Doručte vesmírným výtahem k dokončení fází projektu Assembly. Několikaletý náskok před konkurencí. Tato špičková 3D tiskárna se využívá k výrobě syntetických biologických zdrojů.",
+      "schemas": [
+        {
+          "name": "Biochemická tiskárna",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Balistický warp pohon",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. K aktivaci nadsvětelných pohonů je potřeba velké množství síly, takže jejich umístění na rakety bylo logickým dalším krokem. Navíc se výsledky výrazně zlepšily, když se pozorovatelé při aktivaci nadsvětelných pohonů vzdálili."
+      "description": "Projektová součástka #11. Doručte vesmírným výtahem k dokončení fází projektu Assembly. K aktivaci nadsvětelných pohonů je potřeba velké množství síly, takže jejich umístění na rakety bylo logickým dalším krokem. Navíc se výsledky výrazně zlepšily, když se pozorovatelé při aktivaci nadsvětelných pohonů vzdálili.",
+      "schemas": [
+        {
+          "name": "Balistický warp pohon",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "Server pro rozšíření AI",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Růst je metrikou, podle které měříme úspěch."
+      "description": "Projektová součástka #12. Doručte vesmírným výtahem k dokončení fází projektu Assembly. Spotřeba energie: 0-2000MW (1000MW v průměru). Růst je metrikou, podle které měříme úspěch.",
+      "schemas": [
+        {
+          "name": "Server pro rozšíření AI",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -746,7 +3192,7 @@
       "name": "Dílenský ponk"
     },
     "Build_Workshop_C": {
-      "name": "Dílna"
+      "name": "Dílna na vybavení"
     },
     "Build_StoragePlayer_C": {
       "name": "Osobní skříňka"
@@ -764,19 +3210,19 @@
       "name": "Zásobník tekutin"
     },
     "Build_IndustrialTank_C": {
-      "name": "Průmyslové skladiště tekutin"
+      "name": "Průmyslový zásobník tekutin"
     },
     "Build_CentralStorage_C": {
       "name": "Dimenzionální zásobovač"
     },
     "Build_StackableShelf_C": {
-      "name": "Basic Shelf Unit"
+      "name": "Jednoduchý regál"
     },
     "Build_TruckStation_C": {
       "name": "Nákladní stanice"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "Tekutinová nákladní stanice"
     },
     "Build_DroneStation_C": {
       "name": "Dronový heliport"

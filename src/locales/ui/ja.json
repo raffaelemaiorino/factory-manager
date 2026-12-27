@@ -827,6 +827,25 @@
     "backspaceAria": "1桁削除",
     "clipboardAria": "クリップボード",
     "copy": "コピー",
-    "paste": "貼り付け"
+    "paste": "貼り付け",
+    "mcTitle": "メモリクリア",
+    "mrTitle": "メモリ呼び出し",
+    "mPlusTitle": "メモリに加算",
+    "mMinusTitle": "メモリから減算",
+    "msTitle": "メモリに保存"
+  },
+  "splash": {
+    "preparing": "データを準備しています…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager を起動できませんでした"
+  },
+  "dialogs": {
+    "allFiles": "すべてのファイル",
+    "exportPng": "ツリーをPNGで書き出す",
+    "exportProduction": "生産プランを書き出す",
+    "importProduction": "生産プランを読み込む",
+    "exportEnergy": "電力プランを書き出す",
+    "importEnergy": "電力プランを読み込む"
   }
 }

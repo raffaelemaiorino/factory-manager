@@ -9,6 +9,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.12.22] - 2026-12-26
+
+### Fixed
+- The catalog shows item descriptions and recipe names in the selected language instead of the Italian fallback
+- Splash, file dialogs, startup errors, and calculator tooltips follow the interface language
+- Database error messages are translated; vehicles use the localized name when available
+
+## [3.12.21] - 2026-12-26
+
+### Changed
+- Updated Electron to 45.8.2.
+- Graph exports to PNG now use `html-to-image` 2.3.15.
+
+### Security
+- Updated build dependencies, including the `semver` fix for GHSA-rfgr-cjwv-66j6.
+
 ## [3.12.20] - 2026-12-06
 
 ### Changed

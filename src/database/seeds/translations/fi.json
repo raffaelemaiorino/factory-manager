@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/fi/items",
     "buildings": "https://satisfactory-calculator.com/fi/buildings"
   },
-  "importedAt": "2026-07-20T19:07:38.706Z",
+  "importedAt": "2026-12-26T20:03:22.463Z",
   "itemCategories": {
     "minerali": "Malmit",
     "lingotti": "Harkot",
@@ -39,95 +39,559 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Kalkkikivi",
-      "description": "Käytetään valmistamiseen. Perusresurssi, jota käytetään pääosin vakaisiin Perustuksiin."
+      "description": "Käytetään valmistamiseen. Perusresurssi, jota käytetään pääosin vakaisiin Perustuksiin.",
+      "schemas": [
+        {
+          "name": "Kalkkikivi (Rikki)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "Rautamalmi",
-      "description": "Käytetään valmistamiseen. Välttämätön perusresurssi."
+      "description": "Käytetään valmistamiseen. Välttämätön perusresurssi.",
+      "schemas": [
+        {
+          "name": "Rautamalmi (Kalkkikivi)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "Kuparimalmi",
-      "description": "Käytetään valmistamiseen. Perusresurssi, jota käytetään pääosin sähköistyksiin."
+      "description": "Käytetään valmistamiseen. Perusresurssi, jota käytetään pääosin sähköistyksiin.",
+      "schemas": [
+        {
+          "name": "Kupari (Kvartsi)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        },
+        {
+          "name": "Kupari (Rikki)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "Caterium-malmi",
-      "description": "Sulatetaan Cateriumharkoiksi, joita pääosin käytetään kehittyneessä elektroniikassa."
+      "description": "Sulatetaan Cateriumharkoiksi, joita pääosin käytetään kehittyneessä elektroniikassa.",
+      "schemas": [
+        {
+          "name": "Caterium malmi (Kupari)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        },
+        {
+          "name": "Caterium malmi (kvartsi)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "Hiili",
-      "description": "Käytetään pääasiassa polttoaineena ajoneuvoissa ja hiiligeneraattoreissa sekä teräksen tuottamiseen."
+      "description": "Käytetään pääasiassa polttoaineena ajoneuvoissa ja hiiligeneraattoreissa sekä teräksen tuottamiseen.",
+      "schemas": [
+        {
+          "name": "Hiili (Kalkkikivi)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "Hilli (Rauta)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Biohiili",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Puuhiili",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Raakakvartsi",
-      "description": "Voidaan prosessoida Kvartsikiteiksi ja Piidioksidiksi. Jotka molemmat tarjoavat useita sovelletuksia."
+      "description": "Voidaan prosessoida Kvartsikiteiksi ja Piidioksidiksi. Jotka molemmat tarjoavat useita sovelletuksia.",
+      "schemas": [
+        {
+          "name": "Raakakvartsi (Bauksiitti)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "Raakakvartsi (Hiili)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "Rikki",
-      "description": "Ensisijaisesti käytetään Mustan Ruudin valmistukseen."
+      "description": "Ensisijaisesti käytetään Mustan Ruudin valmistukseen.",
+      "schemas": [
+        {
+          "name": "Rikki (Hiili)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        },
+        {
+          "name": "Rikki (Rauta)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "Bauksiitti",
-      "description": "Bauksiittia käytetään Alumiinioksidin tuottamiseen, joka voidaan jatkojalostaa Alumiiniromuksi jota tarvitaan Alumiiniharkkojen valmistukseen."
+      "description": "Bauksiittia käytetään Alumiinioksidin tuottamiseen, joka voidaan jatkojalostaa Alumiiniromuksi jota tarvitaan Alumiiniharkkojen valmistukseen.",
+      "schemas": [
+        {
+          "name": "Bauksiitti (Caterium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "Bauksiitti (Kupari)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
-      "name": "OAM",
+      "name": "SAM",
       "description": "Salaperäinen Avaruusmateria, yleisesti kutsutaan nimellä SAM, ei näytä seuraavan tunnettuja fysiikan lakeja. Kuiskaten uusista mahdollisuuksista."
     },
     "Desc_OreUranium_C": {
       "name": "Uraani",
-      "description": "Radioaktiivinen alkuaine. Käytetään Koteloitujen uraanikennojen ja Uraanipolttoainesauvojen valmistukseen. Varoitus: Kohtalaisen radioaktiivinen."
+      "description": "Radioaktiivinen alkuaine. Käytetään Koteloitujen uraanikennojen ja Uraanipolttoainesauvojen valmistukseen. Varoitus: Kohtalaisen radioaktiivinen.",
+      "schemas": [
+        {
+          "name": "Uraanimalmi (Bauksiitti)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "Rautaharkko",
-      "description": "Käytetään perustason osien valmistamiseen."
+      "description": "Käytetään perustason osien valmistamiseen.",
+      "schemas": [
+        {
+          "name": "Rautaharkko",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Perusrautaharkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Puhdas Rautaharkko",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Rautaseosharkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Uutettu Rautaharkko",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "Kupariharkko",
-      "description": "Käytetään perustason osien valmistamiseen."
+      "description": "Käytetään perustason osien valmistamiseen.",
+      "schemas": [
+        {
+          "name": "Kupariharkko",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Karkaistu Kupariharkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kupariseosharkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Puhdas Kupariharkko",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Uutettu Kupariharkko",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "Caterium-harkko",
-      "description": "Sulatetaan Cateriummalmista. Käytetään ensisijaisesti kehittyneessä elektroniikassa."
+      "description": "Sulatetaan Cateriummalmista. Käytetään ensisijaisesti kehittyneessä elektroniikassa.",
+      "schemas": [
+        {
+          "name": "Caterium-harkko",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Karkaistu Caterium-harkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Puhdas Caterium-harkko",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Uutettu Caterium-harkko",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "Teräsharkko",
-      "description": "Sulatetaan yhdistämällä Rautamalmia ja Hiiltä. Siitä voidaan valmistaa useita osia rakentamiseen."
+      "description": "Sulatetaan yhdistämällä Rautamalmia ja Hiiltä. Siitä voidaan valmistaa useita osia rakentamiseen.",
+      "schemas": [
+        {
+          "name": "Teräsharkko",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Koksiteräsharkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Tiivis Teräsharkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Tiivistetty Teräsharkko",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "Alumiiniharkko",
-      "description": "Sulatetaan Alumiinuromusta, joka on ensin jalostettu Alumiiniliuoksesta. Käytetään erikoistuneiden alumiinipohjaisten osien valmistuksessa."
+      "description": "Sulatetaan Alumiinuromusta, joka on ensin jalostettu Alumiiniliuoksesta. Käytetään erikoistuneiden alumiinipohjaisten osien valmistuksessa.",
+      "schemas": [
+        {
+          "name": "Alumiiniharkko",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Puhdas alumiiniharkko",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
       "name": "Ficsiteharkko",
-      "description": "Tuotetaan uudelleenrakentamalla muita metalleja molekyylitasolla Salaperäisen Avaruusmaterian avulla. FICSITin keinotekoisesti valmistama täydelliseksi rakennusmateriaaliksi, ja käytettäväksi huipputason prosesseissa."
+      "description": "Tuotetaan uudelleenrakentamalla muita metalleja molekyylitasolla Salaperäisen Avaruusmaterian avulla. FICSITin keinotekoisesti valmistama täydelliseksi rakennusmateriaaliksi, ja käytettäväksi huipputason prosesseissa.",
+      "schemas": [
+        {
+          "name": "Ficsite Harkko (Alumiini)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Harkko (Caterium)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Harkko (Rauta)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "Betoni",
-      "description": "Käytetään rakentamiseen. Hyvä vakaisiin perustuksiin."
+      "description": "Käytetään rakentamiseen. Hyvä vakaisiin perustuksiin.",
+      "schemas": [
+        {
+          "name": "Betoni",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Hieno betoni",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kumibetoni",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Märkä betoni",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "Kvartsikide",
-      "description": "Saadaan Raakakvartsista. Käytetään kehittyneen tutkateknologian ja korkealaatuisten näyttöjen valmistamiseen."
+      "description": "Saadaan Raakakvartsista. Käytetään kehittyneen tutkateknologian ja korkealaatuisten näyttöjen valmistamiseen.",
+      "schemas": [
+        {
+          "name": "Kvartsikide",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kvartsin Puhdistus",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Puhdas Kvartsikide",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Sulautettu Kvartsikide",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "Piidioksidi",
-      "description": "Saadaan Raakakvartsista. Käytetään yleisesti lasirakenteisiin, kehittyneisiin jalostusprosesseihin ja vaihtoehtoisiin elektroniikan valmistustapoihin."
+      "description": "Saadaan Raakakvartsista. Käytetään yleisesti lasirakenteisiin, kehittyneisiin jalostusprosesseihin ja vaihtoehtoisiin elektroniikan valmistustapoihin.",
+      "schemas": [
+        {
+          "name": "Alumiiniliuos",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Piidioksidi",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Halpa piidioksidi",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Tislattu Piidioksidi",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "Kuparijauhe",
-      "description": "Jauhettuja Kupariharkkoja. Kuparin luonnollisen korkea tiheys, yhdistettynä jauheen hienojakoisuuteen, tekee tästä tuotteesta erinomaista Ydinpastan valmistukseen Hiukkaskiihdyttimessä."
+      "description": "Jauhettuja Kupariharkkoja. Kuparin luonnollisen korkea tiheys, yhdistettynä jauheen hienojakoisuuteen, tekee tästä tuotteesta erinomaista Ydinpastan valmistukseen Hiukkaskiihdyttimessä.",
+      "schemas": [
+        {
+          "name": "Kuparijauhe",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "Polymeerihartsi",
-      "description": "Öljynjalostuksesta Polttoaineeksi syntyvä sivutuote. Käytetään usein Muovin ja Kumin valmistukseen."
+      "description": "Öljynjalostuksesta Polttoaineeksi syntyvä sivutuote. Käytetään usein Muovin ja Kumin valmistukseen.",
+      "schemas": [
+        {
+          "name": "Polttoaine",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Polyesterihartsi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Raskasöljyjäännös",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Öljykoksi",
-      "description": "Käytetään valmistamiseen. Hiilirikas Raskasöljyjäännöksestä tislattu materiaali. Käytetään vähemmän tehokkaana hiilen korvikkeena."
+      "description": "Käytetään valmistamiseen. Hiilirikas Raskasöljyjäännöksestä tislattu materiaali. Käytetään vähemmän tehokkaana hiilen korvikkeena.",
+      "schemas": [
+        {
+          "name": "Öljykoksi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
       "name": "Alumiiniromu",
-      "description": "Jalostettu Alumiiniliuoksesta. Voidaan sulattaa Alumiiniharkoiksi teollista käyttöä varten."
+      "description": "Jalostettu Alumiiniliuoksesta. Voidaan sulattaa Alumiiniharkoiksi teollista käyttöä varten.",
+      "schemas": [
+        {
+          "name": "Alumiiniromu",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Elektrodialumiiniromu",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Välitön Romu",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "Muukalaisproteiini",
@@ -135,63 +599,450 @@
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Muukalais DNA-Kapseli",
-      "description": "Muuntaa orgaaniset kemikaalit luettavaksi geeni-informaatioksi. Käytetään muukalaiselämänmuotojen tutkimukseen. Veny pidemmälle! Tieto on voimaa, ja voima on vain tehokkuutta vähemmillä askelilla. Muukalais DNA-Kapselien syöttäminen AWESOME-Nieluun tuottaa FICSITille tietoa, ja pioneereille FICSIT Kuponkeja."
+      "description": "Muuntaa orgaaniset kemikaalit luettavaksi geeni-informaatioksi. Käytetään muukalaiselämänmuotojen tutkimukseen. Veny pidemmälle! Tieto on voimaa, ja voima on vain tehokkuutta vähemmillä askelilla. Muukalais DNA-Kapselien syöttäminen AWESOME-Nieluun tuottaa FICSITille tietoa, ja pioneereille FICSIT Kuponkeja.",
+      "schemas": [
+        {
+          "name": "Muukalais DNA-Kapseli",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "Vesi",
-      "description": "Se on vettä."
+      "description": "Se on vettä.",
+      "schemas": [
+        {
+          "name": "Akku",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Alumiiniromu",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Halkeamaton Uraani",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Veden purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Alfahajoava uraani",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Elektrodialumiiniromu",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 5,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Tislattu Piidioksidi",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Välitön Romu",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "Raakaöljy",
-      "description": "Jalostetaan monenlaisiksi öljypohjaisiksi resursseiksi, kuten Polttoaineeksi ja Muoviksi."
+      "description": "Jalostetaan monenlaisiksi öljypohjaisiksi resursseiksi, kuten Polttoaineeksi ja Muoviksi.",
+      "schemas": [
+        {
+          "name": "Öljyn purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "Raskasöljyjäännös",
-      "description": "Muovin- ja kumintuotannon sivutuote. Voidaan jatkojalostaa polttoaineeksi ja öljykoksiksi."
+      "description": "Muovin- ja kumintuotannon sivutuote. Voidaan jatkojalostaa polttoaineeksi ja öljykoksiksi.",
+      "schemas": [
+        {
+          "name": "Kumi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Muovi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Pura raskasöljyjäännös",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Polyesterihartsi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Raskasöljyjäännös",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
       "name": "Polttoaine",
-      "description": "Voidaan käyttää sellaisenaan sähköntuotantoon, tai pakata Kanistereihin ajoneuvo- tai Rakettireppukäyttöä varten."
+      "description": "Voidaan käyttää sellaisenaan sähköntuotantoon, tai pakata Kanistereihin ajoneuvo- tai Rakettireppukäyttöä varten.",
+      "schemas": [
+        {
+          "name": "Polttoaine",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Polttoaineen purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Jäännöspolttoaine",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Laimennettu polttoaine",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "Biopolttoneste",
-      "description": "Biopolttonestettä voidaan käyttää sellaisenaan Polttoainegeneraattoreissa, tai pakata kanistereihin ajoneuvo- tai Rakettireppukäyttöä varten."
+      "description": "Biopolttonestettä voidaan käyttää sellaisenaan Polttoainegeneraattoreissa, tai pakata kanistereihin ajoneuvo- tai Rakettireppukäyttöä varten.",
+      "schemas": [
+        {
+          "name": "Biopolttoneste",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "Biopolttonesteen purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "Turbopolttoaine",
-      "description": "Tehokkaampi vaihtoehto Polttoaineelle. Voidaan käyttää sellaisenaan sähköntuotantoon, tai pakata Kanistereihin ajoneuvo- tai Rakettireppukäyttöä varten."
+      "description": "Tehokkaampi vaihtoehto Polttoaineelle. Voidaan käyttää sellaisenaan sähköntuotantoon, tai pakata Kanistereihin ajoneuvo- tai Rakettireppukäyttöä varten.",
+      "schemas": [
+        {
+          "name": "Turbopolttoaine",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Turbopolttoaineen purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Raskas turbopolttoaine",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Turbopolttoaineseos",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Alumiiniliuos",
-      "description": "Alumiinioksidiliuos, eristetty bauksiitista. Voidaan jatkojalostaa Alumiiniromuksi Alumiiniharkkojen valmistamista varten."
+      "description": "Alumiinioksidiliuos, eristetty bauksiitista. Voidaan jatkojalostaa Alumiiniromuksi Alumiiniharkkojen valmistamista varten.",
+      "schemas": [
+        {
+          "name": "Alumiiniliuos",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Pura Alumiiniliuos",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Löysä Alumiiniliuos",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "Rikkihappo",
-      "description": "Vahva happo joka tuotetaan yhdistämällä rikkiä ja vettä monimutkaisessa reaktiossa. Sitä käytetään ensisijaisesti jalostusprosesseissa ja akkutuotannossa."
+      "description": "Vahva happo joka tuotetaan yhdistämällä rikkiä ja vettä monimutkaisessa reaktiossa. Sitä käytetään ensisijaisesti jalostusprosesseissa ja akkutuotannossa.",
+      "schemas": [
+        {
+          "name": "Koteloitu Uraanikenno",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Pura rikkihappo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Rikkihappo",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "Typpihappo",
-      "description": "Typpikaasun ja veden reaktiotuote. Korkeat syövytys- ja hapetusominaisuudet tekevät siitä erinomaisen valinnan jalostus- ja polttoaineentuotantoprosesseihin."
+      "description": "Typpikaasun ja veden reaktiotuote. Korkeat syövytys- ja hapetusominaisuudet tekevät siitä erinomaisen valinnan jalostus- ja polttoaineentuotantoprosesseihin.",
+      "schemas": [
+        {
+          "name": "Pura typpihappo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Typpihappo",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
       "name": "Liuotettu Piidioksidi",
-      "description": "Veteen liuotettua Piidioksidia, tuotetaan vaihtoehtoisen Kvartsijalostuksen sivutuotteena. Piidioksidi voidaan uuttaa Vedestä jalostusprosessin viimeistelemiseksi."
+      "description": "Veteen liuotettua Piidioksidia, tuotetaan vaihtoehtoisen Kvartsijalostuksen sivutuotteena. Piidioksidi voidaan uuttaa Vedestä jalostusprosessin viimeistelemiseksi.",
+      "schemas": [
+        {
+          "name": "Vaihtoehtoinen: Kvartsin Puhdistus",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "Typpikaasu",
-      "description": "Monia eri käyttötapoja, kuten metallurgia, jäähdytys ja Typpihapon tuotanto. Massage-2(AB)b planeetalla sitä voidaan kerätä maanalaisista kaasulähteistä."
+      "description": "Monia eri käyttötapoja, kuten metallurgia, jäähdytys ja Typpihapon tuotanto. Massage-2(AB)b planeetalla sitä voidaan kerätä maanalaisista kaasulähteistä.",
+      "schemas": [
+        {
+          "name": "Pura Typpikaasu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Typpikaasu",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 1,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "Typpikaasu (Bauksiitti)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "Typpikaasu (Caterium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "Rakettipolttoaine",
-      "description": "Suuritehoinen paineistettu kaasupolttoaine. Voidaan käyttää sellaisenaan Polttoainegeneraattoreissa, tai pakata Kaasupulloihin ajoneuvo- tai Rakettireppukäyttöä varten."
+      "description": "Suuritehoinen paineistettu kaasupolttoaine. Voidaan käyttää sellaisenaan Polttoainegeneraattoreissa, tai pakata Kaasupulloihin ajoneuvo- tai Rakettireppukäyttöä varten.",
+      "schemas": [
+        {
+          "name": "Pura Rakettipolttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Rakettipolttoaine",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Nitro Rakettipolttoaine",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
       "name": "Ionisoitu Polttoaine",
-      "description": "Polttoaine jota on ionisoitu, uskomattoman tehokasta. Voidaan käyttää sellaisenaan Polttoainegeneraattoreissa, tai pakata Kaasupulloihin ajoneuvo- tai Rakettireppukäyttöä varten."
+      "description": "Polttoaine jota on ionisoitu, uskomattoman tehokasta. Voidaan käyttää sellaisenaan Polttoainegeneraattoreissa, tai pakata Kaasupulloihin ajoneuvo- tai Rakettireppukäyttöä varten.",
+      "schemas": [
+        {
+          "name": "Ionisoitu Polttoaine",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Pura Ionisoitu Polttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pimeäionipolttoaine",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
       "name": "Pimeä Ainejäännös",
-      "description": "Kvanttienkooderin prosessien sivutuote tai vaihtoehtoisesti tuotettavissa Muuntimella. Useat tieteenalat vielä väittelevät Pimeän Aineen olemuksesta ja ominaisuuksista. Sillä välin FICSIT on löytänyt useita sovelluksia sille aika-avaruuden manipuloinnissa."
+      "description": "Kvanttienkooderin prosessien sivutuote tai vaihtoehtoisesti tuotettavissa Muuntimella. Useat tieteenalat vielä väittelevät Pimeän Aineen olemuksesta ja ominaisuuksista. Sillä välin FICSIT on löytänyt useita sovelluksia sille aika-avaruuden manipuloinnissa.",
+      "schemas": [
+        {
+          "name": "Ficsoniumpolttoainesauva",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "Kvanttihermoprosessori",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Muukalaisteknologian Tehomatriisi",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 2,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "Pimeä Ainejäännös",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "Superpositio-oskillaattori",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Synteettinen Energiasiru",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "Tekoälyn Laajennuspalvelin",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
       "name": "Virittynyt Fotoninen Aine",
@@ -199,211 +1050,1202 @@
     },
     "Desc_IronRod_C": {
       "name": "Rautatanko",
-      "description": "Käytetään valmistamiseen. Yksi perusosista."
+      "description": "Käytetään valmistamiseen. Yksi perusosista.",
+      "schemas": [
+        {
+          "name": "Rautatanko",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Alumiinitanko",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Terästanko",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
       "name": "Ruuvi",
-      "description": "Käytetään valmistamiseen. Yksi perusosista."
+      "description": "Käytetään valmistamiseen. Yksi perusosista.",
+      "schemas": [
+        {
+          "name": "Ruuvi",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Teräsruuvi",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Valuruuvi",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "Rautalevy",
-      "description": "Käytetään valmistamiseen. Yksi perusosista."
+      "description": "Käytetään valmistamiseen. Yksi perusosista.",
+      "schemas": [
+        {
+          "name": "Rautalevy",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pinnoitettu Rautalevy",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Valettu Teräslevy",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Vahvistettu Rautalevy",
-      "description": "Käytetään valmistamiseen. Vahvempi ja kestävämpi Rautalevy."
+      "description": "Käytetään valmistamiseen. Vahvempi ja kestävämpi Rautalevy.",
+      "schemas": [
+        {
+          "name": "Vahvistettu Rautalevy",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Liimattu Rautalevy",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pistehitsattu Rautalevy",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pultattu Rautalevy",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "Kuparipelti",
-      "description": "Käytetään valmistamiseen. Käytetään pääasiassa putkistoihin sen korkean korroosionkestävyyden vuoksi."
+      "description": "Käytetään valmistamiseen. Käytetään pääasiassa putkistoihin sen korkean korroosionkestävyyden vuoksi.",
+      "schemas": [
+        {
+          "name": "Kuparipelti",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Höyrytetty Kuparilevy",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Duralumiinilevy",
-      "description": "Käytetään tuotteissa jotka vaativat suurta lämmönjohtokykyä ja lujuutta. Ohut, kevyt ja kestävä."
+      "description": "Käytetään tuotteissa jotka vaativat suurta lämmönjohtokykyä ja lujuutta. Ohut, kevyt ja kestävä.",
+      "schemas": [
+        {
+          "name": "Duralumiinilevy",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "Alumiinikotelo",
-      "description": "Alumiiniharkoista valettu monipuolinen astia."
+      "description": "Alumiiniharkoista valettu monipuolinen astia.",
+      "schemas": [
+        {
+          "name": "Alumiinikotelo",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Duralumiinikotelo",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "Teräsputki",
-      "description": "Ensisijaisesti käytetään hieman kehittyneempien rakennusten rakentamiseen."
+      "description": "Ensisijaisesti käytetään hieman kehittyneempien rakennusten rakentamiseen.",
+      "schemas": [
+        {
+          "name": "Teräsputki",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Rautaputki",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Valettu Teräsputki",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "Teräspalkki",
-      "description": "Ensisijaisesti käytetään hieman kehittyneempien rakennusten rakentamiseen."
+      "description": "Ensisijaisesti käytetään hieman kehittyneempien rakennusten rakentamiseen.",
+      "schemas": [
+        {
+          "name": "Teräspalkki",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Alumiinipalkki",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Valupalkki",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "Koteloitu teollisuuspalkki",
-      "description": "Samanaikaisesti hyödyntää betonin puristus- ja teräksen vetolujuutta. Käytetään eniten vakaisiin perustuksiin rakennuksille."
+      "description": "Samanaikaisesti hyödyntää betonin puristus- ja teräksen vetolujuutta. Käytetään eniten vakaisiin perustuksiin rakennuksille.",
+      "schemas": [
+        {
+          "name": "Koteloitu teollisuuspalkki",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Koteloitu teollinen putki",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
-      "name": "Modulaarinen kehys",
-      "description": "Käytetään valmistamiseen. Monikäyttöinen rakennuslohko."
+      "name": "Moduulikehys",
+      "description": "Käytetään valmistamiseen. Monikäyttöinen rakennuslohko.",
+      "schemas": [
+        {
+          "name": "Moduulikehys",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pultattu kehys",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Teräspinnoitettu kehys",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "Raskas Moduulikehys",
-      "description": "Tukevampi monikäyttökehys."
+      "description": "Tukevampi monikäyttökehys.",
+      "schemas": [
+        {
+          "name": "Raskas Moduulikehys",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Raskas joustava kehys",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Raskas koteloitu kehys",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "Sulautettu Moduulikehys",
-      "description": "Korroosionkestävä, nitrattu, erittäin tukeva mutta kevyt moduulikehys."
+      "description": "Korroosionkestävä, nitrattu, erittäin tukeva mutta kevyt moduulikehys.",
+      "schemas": [
+        {
+          "name": "Sulautettu Moduulikehys",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Lämpösulautettu Kehys",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "Ficsite Kolmio",
-      "description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. Its performance is so exceptional, it basically solved structural engineering."
+      "description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. Its performance is so exceptional, it basically solved structural engineering.",
+      "schemas": [
+        {
+          "name": "Ficsite Kolmio",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "Kangas",
-      "description": "Käytetään varusteiden valmistamiseen. Joustava mutta kestävä kangas."
+      "description": "Käytetään varusteiden valmistamiseen. Joustava mutta kestävä kangas.",
+      "schemas": [
+        {
+          "name": "Kangas",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternate: Polyester Fabric",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "Muovi",
-      "description": "Monipuolinen ja helppo valmistaa, laajasti käytetty materiaali."
+      "description": "Monipuolinen ja helppo valmistaa, laajasti käytetty materiaali.",
+      "schemas": [
+        {
+          "name": "Muovi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Jäännösmuovi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kierrätetty muovi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "Kumi",
-      "description": "Todella joustava ja suurikitkainen materiaali."
+      "description": "Todella joustava ja suurikitkainen materiaali.",
+      "schemas": [
+        {
+          "name": "Kumi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Jäännöskumi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kierrätetty kumi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "Roottori",
-      "description": "Käytetään valmistamiseen. Moottorin liikkuvat osat."
+      "description": "Käytetään valmistamiseen. Moottorin liikkuvat osat.",
+      "schemas": [
+        {
+          "name": "Roottori",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kupariroottori",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Teräsroottori",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "Staattori",
-      "description": "Käytetään valmistamiseen. Moottorin liikkumattomat osat."
+      "description": "Käytetään valmistamiseen. Moottorin liikkumattomat osat.",
+      "schemas": [
+        {
+          "name": "Staattori",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pikajohto-staattori",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "Akku",
-      "description": "Käytetään pääasiassa polttoaineena lennokeille ja ajoneuvoille."
+      "description": "Käytetään pääasiassa polttoaineena lennokeille ja ajoneuvoille.",
+      "schemas": [
+        {
+          "name": "Akku",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Klassinen akku",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "Moottori",
-      "description": "Tuottaa mekaanista voimaa liikuttamaan asioita, koneista ajonevoihin."
+      "description": "Tuottaa mekaanista voimaa liikuttamaan asioita, koneista ajonevoihin.",
+      "schemas": [
+        {
+          "name": "Moottori",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Sähkömoottori",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Tarkkuusmoottori",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "Jäähdytyselementti",
-      "description": "Käytetään hävittämään lämpöä nopeammin."
+      "description": "Käytetään hävittämään lämpöä nopeammin.",
+      "schemas": [
+        {
+          "name": "Jäähdytyselementti",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Lämmönvaihdin",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "Jäähdytysjärjestelmä",
-      "description": "Estää kehittyneitä osia ja rakennuksia ylittämästä tehokkaan toiminnan lämpötilarajoja."
+      "description": "Estää kehittyneitä osia ja rakennuksia ylittämästä tehokkaan toiminnan lämpötilarajoja.",
+      "schemas": [
+        {
+          "name": "Jäähdytysjärjestelmä",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Jäähdytin",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "Turbomoottori",
-      "description": "Monimutkaisempi ja tehokkaampi versio tavallisesta Moottorista."
+      "description": "Monimutkaisempi ja tehokkaampi versio tavallisesta Moottorista.",
+      "schemas": [
+        {
+          "name": "Turbomoottori",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Turbo Sähkömoottori",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Turbopainemoottori",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "Johto",
-      "description": "Käytetään valmistamiseen. Yksi perusosista."
+      "description": "Käytetään valmistamiseen. Yksi perusosista.",
+      "schemas": [
+        {
+          "name": "Johto",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Caterium-johto",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Rautalanka",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Sulautettu Johto",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "Kaapeli",
-      "description": "Käytetään valmistamiseen. Käytetään pääasiassa sähkölinjojen rakentamiseen."
+      "description": "Käytetään valmistamiseen. Käytetään pääasiassa sähkölinjojen rakentamiseen.",
+      "schemas": [
+        {
+          "name": "Kaapeli",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Eristetty kaapeli",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pikajohto-kaapeli",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pinnoitettu kaapeli",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
       "name": "Pikajohto",
-      "description": "Cateriumin korkea sähkönjohtavuus ja korroosionkesto tekevät siitä ihanteellisen pieneen, kehittyneeseen elektroniikkaan."
+      "description": "Cateriumin korkea sähkönjohtavuus ja korroosionkesto tekevät siitä ihanteellisen pieneen, kehittyneeseen elektroniikkaan.",
+      "schemas": [
+        {
+          "name": "Pikajohto",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Sulautettu Pikajohto",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "Piirilevy",
-      "description": "Kehittynyttä elektroniikkaa jolla on lukuisia käyttötarkoituksia."
+      "description": "Kehittynyttä elektroniikkaa jolla on lukuisia käyttötarkoituksia.",
+      "schemas": [
+        {
+          "name": "Piirilevy",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Cateriumpiirilevy",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Elektrodipiirilevy",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Piipiirilevy",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "Tekoälyn Rajoitin",
-      "description": "Kontrolloi teköälyä ja estää sitä kehittymästä haitalliseksi. Superkehittynyttä elektroniikkaa."
+      "description": "Kontrolloi teköälyä ja estää sitä kehittymästä haitalliseksi. Superkehittynyttä elektroniikkaa.",
+      "schemas": [
+        {
+          "name": "Tekoälyn Rajoitin",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Muovinen Tekoälyn Rajoitin",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "Suurnopeusliitin",
-      "description": "Yhdistää useita kaapeleita ja johtoja tehokkaalla tavalla. Käyttää standardijakoa joten sillä on monia vaihtelevia sovelluksia."
+      "description": "Yhdistää useita kaapeleita ja johtoja tehokkaalla tavalla. Käyttää standardijakoa joten sillä on monia vaihtelevia sovelluksia.",
+      "schemas": [
+        {
+          "name": "Suurnopeusliitin",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Piinen Suurnopeusliitin",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "Elvytetty SAM",
-      "description": "Aktiivista Salaperäistä Avaruusmateriaa suljetussa muodossa. Kunnollinen elektromagneettinen eristys vaaditaan, koska se näyttää voivan manipuloida atomien välisiä sidoksia kaikesta materiasta jonka kanssa on kosketuksissa."
+      "description": "Aktiivista Salaperäistä Avaruusmateriaa suljetussa muodossa. Kunnollinen elektromagneettinen eristys vaaditaan, koska se näyttää voivan manipuloida atomien välisiä sidoksia kaikesta materiasta jonka kanssa on kosketuksissa.",
+      "schemas": [
+        {
+          "name": "Elvytetty SAM",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "SAM Värähtelijä",
-      "description": "SAM Värähtelijä pystyy säätämään ja ohjaamaan Elvytetyn SAM:n käyttäytymistä vaihtelevilla sähkövarausten taajuuksilla. Tämä kontrolli helpottaa teknologoita kuten materia-energiamuunnos ja spatiotemporaalinen aineen manipulointi."
+      "description": "SAM Värähtelijä pystyy säätämään ja ohjaamaan Elvytetyn SAM:n käyttäytymistä vaihtelevilla sähkövarausten taajuuksilla. Tämä kontrolli helpottaa teknologoita kuten materia-energiamuunnos ja spatiotemporaalinen aineen manipulointi.",
+      "schemas": [
+        {
+          "name": "SAM Värähtelijä",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "Tietokone",
-      "description": "Monimutkainen logiikkakone, jota käytetään ohjaamaan kehittyneitä toimintoja muissa koneissa."
+      "description": "Monimutkainen logiikkakone, jota käytetään ohjaamaan kehittyneitä toimintoja muissa koneissa.",
+      "schemas": [
+        {
+          "name": "Tietokone",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Caterium-tietokone",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kidetietokone",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
       "name": "Supertietokone",
-      "description": "Tietokoneen kehittyneempi versio."
+      "description": "Tietokoneen kehittyneempi versio.",
+      "schemas": [
+        {
+          "name": "Supertietokone",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Superpositiotietokone",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Ylikellotettu Tietokone",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
-      "name": "Radio-ohjaus yksikkö",
-      "description": "Vahvistaa ja ohjaa radiosignaaleja."
+      "name": "Radio-ohjausyksikkö",
+      "description": "Vahvistaa ja ohjaa radiosignaaleja.",
+      "schemas": [
+        {
+          "name": "Radio-ohjausyksikkö",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Radio-ohjausjärjestelmä",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Radioyhteysyksikkö",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "Kideoskillaattori",
-      "description": "Elektroninen värähtelijäpiiri joka käyttää värähtelevän kristallin mekaanista resonanssia tarkkataajuisen elektronisen signaalin luomiseen."
+      "description": "Elektroninen värähtelijäpiiri joka käyttää värähtelevän kristallin mekaanista resonanssia tarkkataajuisen elektronisen signaalin luomiseen.",
+      "schemas": [
+        {
+          "name": "Kideoskillaattori",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Eristetty Kideoskillaattori",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Superpositio-oskillaattori",
-      "description": "Värätelijäpiiri joka käyttää värähtelevän kristallin mekaanista resonanssia luomaan naruvärehtelyä tarkalla taajuudella. Käytetään usein teleportaatioteknologiassa ja ulottuvuuksien manipulointiin."
+      "description": "Värätelijäpiiri joka käyttää värähtelevän kristallin mekaanista resonanssia luomaan naruvärehtelyä tarkalla taajuudella. Käytetään usein teleportaatioteknologiassa ja ulottuvuuksien manipulointiin.",
+      "schemas": [
+        {
+          "name": "Superpositio-oskillaattori",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
       "name": "Timantit",
-      "description": "Keinotekoisia Timantteja tuotettuna Hiilestä altistamalla se äärimäiselle kuumuudelle ja paineelle. Käytetään Aikakristallien ja Pimeäainekristallien valmistuksessa. Virrankulutus: 250-750 MW (keskimäärin 500 MW)."
+      "description": "Keinotekoisia Timantteja tuotettuna Hiilestä altistamalla se äärimäiselle kuumuudelle ja paineelle. Käytetään Aikakristallien ja Pimeäainekristallien valmistuksessa. Power Usage: 250-750 MW (500 MW average).",
+      "schemas": [
+        {
+          "name": "Timantit",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Koksitimantit",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pinkit Timantit",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Sameat Timantit",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Turbotimantit",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 4,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Öljypohjaiset Timantit",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
       "name": "Aikakristalli",
-      "description": "Aikakristallit ovat Muuntimessa subatomisella tasolla uudelleenkonfiguroituja Timantteja että ne säilyttäisivät aikajaksollisen itsejärjestävän rakenteen. Tämä sallii niiden käytön kvanttiprosesseissa ja varastointiteknologiassa."
+      "description": "Aikakristallit ovat Muuntimessa subatomisella tasolla uudelleenkonfiguroituja Timantteja että ne säilyttäisivät aikajaksollisen itsejärjestävän rakenteen. Tämä sallii niiden käytön kvanttiprosesseissa ja varastointiteknologiassa.",
+      "schemas": [
+        {
+          "name": "Aikakristalli",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
       "name": "Pimeäainekristalli",
-      "description": "Tiivistettyä Pimeän Aineenjäännöstä eristettynä kristallisäiliöön. Tässä säilöntämuodossa Pimeää Ainetta voidaan käyttää luotettavasti muihin tuotantoprosesseihin. Virrankäyttö: 500-1500 MW (keskimäärin 1000 MW)."
+      "description": "Tiivistettyä Pimeän Aineenjäännöstä eristettynä kristallisäiliöön. Tässä säilöntämuodossa Pimeää Ainetta voidaan käyttää luotettavasti muihin tuotantoprosesseihin. Tehontarve: 500-1500 MW (1000 MW keskimäärin)",
+      "schemas": [
+        {
+          "name": "Pimeäainekristalli",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Kristallisoitu Pimeä aine",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pyydystetty Pimeä Aine",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
       "name": "Singulariteettikenno",
-      "description": "Käytetään aika-avaruuden pilkkomiseen. Tarvitaan Portaalien ylläpitämiseen."
+      "description": "Käytetään aika-avaruuden pilkkomiseen. Tarvitaan Portaalien ylläpitämiseen.",
+      "schemas": [
+        {
+          "name": "Singulariteettikenno",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
       "name": "Kvanttihermoprosessori",
-      "description": "Kvanttihermoprosessori hyödyntää hermoverkkoarkkitehtuurin ja kvanttitietokoneen yhdistelmää saavuttaakseen ennennäkemättömän suorituskyvyn. Tämä teknologia on mahdollistanut FICSITin suurimmat saavutukset tekoälyn käytössä, ja suhteellisuusteoriaa hyödyntävässä suunnittelussa."
+      "description": "Kvanttihermoprosessori hyödyntää hermoverkkoarkkitehtuurin ja kvanttitietokoneen yhdistelmää saavuttaakseen ennennäkemättömän suorituskyvyn. Tämä teknologia on mahdollistanut FICSITin suurimmat saavutukset tekoälyn käytössä, ja suhteellisuusteoriaa hyödyntävässä suunnittelussa.",
+      "schemas": [
+        {
+          "name": "Kvanttihermoprosessori",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
       "name": "Muukalaisteknologian Tehomatriisi",
-      "description": "Tätä monimutkaista tiivisainematriisia käytetään parantamaan Tehonlisääjän tuottoa. Alunperin kehitetty yrityksissä luoda ihmisen tekemä Somersloop, Muukalaisten Tehomatriisi ei voi ylläpitää yliulotteista energiayhteyttä yksinään. Se voi kuitenkin tehokkaasti stabiloida Somersloopin energiavirran."
+      "description": "Tätä monimutkaista tiivisainematriisia käytetään parantamaan Tehonlisääjän tuottoa. Alunperin kehitetty yrityksissä luoda ihmisen tekemä Somersloop, Muukalaisten Tehomatriisi ei voi ylläpitää yliulotteista energiayhteyttä yksinään. Se voi kuitenkin tehokkaasti stabiloida Somersloopin energiavirran.",
+      "schemas": [
+        {
+          "name": "Muukalaisteknologian Tehomatriisi",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "Tyhjä Kanisteri",
-      "description": "Käytetään nesteiden pakkaamiseen kuljetusta varten."
+      "description": "Käytetään nesteiden pakkaamiseen kuljetusta varten.",
+      "schemas": [
+        {
+          "name": "Biopolttonesteen purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Polttoaineen purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Pura Alumiiniliuos",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Pura raskasöljyjäännös",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Pura rikkihappo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Turbopolttoaineen purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Tyhjä Kanisteri",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 6,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Veden purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Öljyn purku",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pinnoitettu Rautakanisteri",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 9,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Teräskanisteri",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 10,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "Tyhjä Kaasupullo",
-      "description": "Käytetään kaasujen ja epävakaiden nesteiden kuljettamiseen."
+      "description": "Käytetään kaasujen ja epävakaiden nesteiden kuljettamiseen.",
+      "schemas": [
+        {
+          "name": "Pura Ionisoitu Polttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Pura Rakettipolttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Pura Typpikaasu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Pura typpihappo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Tyhjä Kaasupullo",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 4,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "Paineenmuokkauskuutio",
-      "description": "Muuttaa ulospäin suuntautuvan voiman sisäiseksi paineeksi. Tarvitaan epästabiilin ja korkeaenergisen materian varastointiin."
+      "description": "Muuttaa ulospäin suuntautuvan voiman sisäiseksi paineeksi. Tarvitaan epästabiilin ja korkeaenergisen materian varastointiin.",
+      "schemas": [
+        {
+          "name": "Paineenmuokkauskuutio",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "Pakattu vesi",
-      "description": "Vettä, pakattuna vaihtoehtoisia kuljetusmuotoja varten."
+      "description": "Vettä, pakattuna vaihtoehtoisia kuljetusmuotoja varten.",
+      "schemas": [
+        {
+          "name": "Pakattu vesi",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "Pakattu alumiiniliuos",
-      "description": "Alumiiniliuosta, pakattuna vaihtoehtoisia kuljetusmuotoja varten."
+      "description": "Alumiiniliuosta, pakattuna vaihtoehtoisia kuljetusmuotoja varten.",
+      "schemas": [
+        {
+          "name": "Pakattu alumiiniliuos",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "Pakattu rikkihappo",
-      "description": "Rikkihappoa, pakattuna vaihtoehtoisia kuljetusmuotoja varten."
+      "description": "Rikkihappoa, pakattuna vaihtoehtoisia kuljetusmuotoja varten.",
+      "schemas": [
+        {
+          "name": "Pakattu rikkihappo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "Pakattu typpihappo",
-      "description": "Typpihappoa, pakattuna vaihtoehtoisia kuljetusmuotoja varten."
+      "description": "Typpihappoa, pakattuna vaihtoehtoisia kuljetusmuotoja varten.",
+      "schemas": [
+        {
+          "name": "Pakattu typpihappo",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "Pakattu Typpikaasu",
-      "description": "Typpikaasua, pakattuna vaihtoehtoisia kuljetusmuotoja varten."
+      "description": "Typpikaasua, pakattuna vaihtoehtoisia kuljetusmuotoja varten.",
+      "schemas": [
+        {
+          "name": "Pakattu Typpikaasu",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "Lehdet",
-      "description": "Käytetään pääasiassa polttoaineena. Biomassapolttimet ja ajoneuvot voivat käyttää lehtiä polttoaineena."
+      "description": "Ensisijaisesti käytetään polttoaineena. Biomassapolttimet ja ajoneuvot voivat käyttää lehtiä polttoaineena."
     },
     "Desc_Mycelia_C": {
       "name": "Sienirihmasto",
@@ -415,67 +2257,279 @@
     },
     "Desc_Wood_C": {
       "name": "Puu",
-      "description": "Käytetään pääasiassa polttoaineena. Biomassapolttimet ja ajoneuvot voivat käyttää Puuta polttoaineena."
+      "description": "Ensisijaisesti käytetään polttoaineena. Biomassapolttimet ja ajoneuvot voivat käyttää Puuta polttoaineena."
     },
     "Desc_GenericBiomass_C": {
       "name": "Biomassa",
-      "description": "Käytetään pääasiassa polttoaineena. Biomassapolttimet ja ajoneuvot voivat käyttää sitä energianlähteenä. Biomassa on paljon energiatehokkaampaa kuin jalostamaton biologinen aines."
+      "description": "Ensisijaisesti käytetään polttoaineena. Biomassapolttimet ja ajoneuvot voivat käyttää sitä energianlähteenä. Biomassa on paljon energiatehokkaampaa kuin jalostamaton biologinen aines.",
+      "schemas": [
+        {
+          "name": "Biomassa (Lehdet)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Biomassa (Muukalaisproteiini)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biomassa (Puu)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biomassa (Sienirihmasto)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Tiivistetty hiili",
-      "description": "Huomattavasti tehokkaampi vaihtoehto hiilelle. Voidaan käyttää polttoaineena ajoneuvoissa ja hiiligeneraattoreissa."
+      "description": "Huomattavasti tehokkaampi vaihtoehto hiilelle. Voidaan käyttää polttoaineena ajoneuvoissa ja hiiligeneraattoreissa.",
+      "schemas": [
+        {
+          "name": "Ionisoitu Polttoaine",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Rakettipolttoaine",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Tiivistetty hiili",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "0::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Nitro Rakettipolttoaine",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Pimeäionipolttoaine",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "Pakattu öljy",
-      "description": "Raakaöljyä pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa."
+      "description": "Raakaöljyä pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa.",
+      "schemas": [
+        {
+          "name": "Pakattu öljy",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "Pakattu raskasöljyjäännös",
-      "description": "Raskasöljyjäännös pakattuna vaihtoehtoiseen kuljetukseen. Voidaan käyttää polttoaineena ajoneuvoissa."
+      "description": "Raskasöljyjäännös pakattuna vaihtoehtoiseen kuljetukseen. Voidaan käyttää polttoaineena ajoneuvoissa.",
+      "schemas": [
+        {
+          "name": "Pakattu raskasöljyjäännös",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "Kiinteä biopolttoaine",
-      "description": "Kiinteän biomassan energiatehokkain muoto. Voidaan käyttää Moottorisahan polttoaineena."
+      "description": "Kiinteän biomassan energiatehokkain muoto. Voidaan käyttää Moottorisahan polttoaineena.",
+      "schemas": [
+        {
+          "name": "Kiinteä biopolttoaine",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
-      "name": "Pakattu Polttoaine",
-      "description": "Polttoainetta pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa ja Rakettirepussa."
+      "name": "Pakattu polttoaine",
+      "description": "Polttoainetta pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa ja Rakettirepussa.",
+      "schemas": [
+        {
+          "name": "Pakattu polttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Laimennettu pakattu polttoaine",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "Pakattu biopolttoneste",
-      "description": "Nestemmäistä Biopolttoainetta pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa ja Rakettirepussa."
+      "description": "Nestemmäistä Biopolttoainetta pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa ja Rakettirepussa.",
+      "schemas": [
+        {
+          "name": "Pakattu biopolttoneste",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "Pakattu Turbopolttoaine",
-      "description": "Turbo polttoainetta pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa ja Rakettirepussa."
+      "description": "Turbo polttoainetta pakattuna vaihtoehtoista kuljetusmuotoa varten. Voidaan käyttää polttoaineena ajoneuvoissa ja Rakettirepussa.",
+      "schemas": [
+        {
+          "name": "Pakattu Turbopolttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
       "name": "Pakattu Rakettipolttoaine",
-      "description": "Rakettipolttoainetta , pakattuna vaihtoehtoista kuljetusmuotoa varten. Käy polttoaineeksi ajoneuvoihin tai Rakettireppuun."
+      "description": "Rakettipolttoainetta , pakattuna vaihtoehtoista kuljetusmuotoa varten. Käy polttoaineeksi ajoneuvoihin tai Rakettireppuun.",
+      "schemas": [
+        {
+          "name": "Pakattu Rakettipolttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
       "name": "Pakattu Ionisoitu Polttoaine",
-      "description": "Ionisoitua Polttoainetta, pakattuna vaihtoehtoista kuljetusmuotoa varten. Käy polttoaineeksi ajoneuvoihin tai Rakettireppuun."
+      "description": "Ionisoitua Polttoainetta, pakattuna vaihtoehtoista kuljetusmuotoa varten. Käy polttoaineeksi ajoneuvoihin tai Rakettireppuun.",
+      "schemas": [
+        {
+          "name": "Pakattu Ionisoitu Polttoaine",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Uraanipolttoainesauva",
-      "description": "Käytetään Ydinvoimalan polttoaineena. Ei tuota jätettä. Varoitus: Tuottaa radioaktiivista Uraanijätettä kulutettaessa. Varoitus: Kohtalaisen radioaktiivinen."
+      "description": "Käytetään Ydinvoimalan polttoaineena. Varoitus: Tuottaa radioaktiivista Uraanijätettä kulutettaessa. Varoitus: Kohtalaisen radioaktiivinen.",
+      "schemas": [
+        {
+          "name": "Uraanipolttoainesauva",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Ydinpolttoaineyksikkö",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Plutonium-polttoainesauva",
-      "description": "Käytetään Ydinvoimalan polttoaineena. Ei tuota jätettä. Varoitus: Tuottaa radioaktiivista Plutoniumjätettä kulutettaessa. Varoitus: ERITTÄIN Radioaktiivista."
+      "description": "Käytetään Ydinvoimalan polttoaineena. Varoitus: Tuottaa radioaktiivista Plutoniumjätettä kulutettaessa. Varoitus: ERITTÄIN Radioaktiivista.",
+      "schemas": [
+        {
+          "name": "Plutonium-polttoainesauva",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Plutonium-polttoaineyksikkö",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "Mustaruuti",
-      "description": "Räjähtävää jauhetta jota käytetään yleisesti yksinkertaisien räjähteiden valmistuksessa."
+      "description": "Räjähtävää jauhetta jota käytetään yleisesti yksinkertaisien räjähteiden valmistuksessa.",
+      "schemas": [
+        {
+          "name": "Mustaruuti",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Hieno mustaruuti",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "Savuton ruuti",
-      "description": "Räjähtävää jauhetta jota käytetään yleisesti nykyaikaisten tuliaseiden valmistuksessa."
+      "description": "Räjähtävää jauhetta jota käytetään yleisesti nykyaikaisten tuliaseiden valmistuksessa.",
+      "schemas": [
+        {
+          "name": "Savuton ruuti",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "Kaasusuodatin",
-      "description": "Suodattaa myrkyt ja saasteet ilmasta kaasumaskin kanssa käyttäessä."
+      "description": "Suodattaa myrkyt ja saasteet ilmasta kaasumaskin kanssa käyttäessä.",
+      "schemas": [
+        {
+          "name": "Kaasusuodatin",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Väripatruuna",
@@ -487,91 +2541,324 @@
     },
     "Desc_HazmatFilter_C": {
       "name": "Jodioitu Suodatin",
-      "description": "Imee radioaktiivisia hiukkasia itseensä Suojapuvun kanssa käytettynä."
+      "description": "Imee radioaktiivisia hiukkasia itseensä Suojapuvun kanssa käytettynä.",
+      "schemas": [
+        {
+          "name": "Jodioitu Suodatin",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "Rautainen harjateräs",
-      "description": "Voidaan ampua Harjateräsaseella itsepuolustustarkoituksiin."
+      "description": "Voidaan ampua Harjateräsaseella itsepuolustustarkoituksiin.",
+      "schemas": [
+        {
+          "name": "Rautainen harjateräs",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "Tainnuttava harjateräs",
-      "description": "Antaa kohteelle sähköiskun osumasta, tainnuttaen lyhyeksi ajaksi. Tainnutusaika: 5 sekuntia"
+      "description": "Antaa kohteelle sähköiskun osumasta, tainnuttaen lyhyeksi ajaksi. Tainnutusaika: 5 sekuntia",
+      "schemas": [
+        {
+          "name": "Tainnuttava harjateräs",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
       "name": "Pirstaleharjateräs",
-      "description": "Murtuu kappaleiksi ammuttaessa, levittäen tappavia sirpaleita laajalle mutta lyhyelle alueelle."
+      "description": "Murtuu kappaleiksi ammuttaessa, levittäen tappavia sirpaleita laajalle mutta lyhyelle alueelle.",
+      "schemas": [
+        {
+          "name": "Pirstaleharjateräs",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "Räjähtävä harjateräs",
-      "description": "Räjähtää iskeytyessä aiheuttaen raskasta vahinkoa."
+      "description": "Räjähtää iskeytyessä aiheuttaen raskasta vahinkoa.",
+      "schemas": [
+        {
+          "name": "Räjähtävä harjateräs",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "Kiväärin ammukset",
-      "description": "Vakiomallisia Kiväärin ammuksia, hyviä hallitsevan aseman luomiseen."
+      "description": "Vakiomallisia Kiväärin ammuksia, hyviä hallitsevan aseman luomiseen.",
+      "schemas": [
+        {
+          "name": "Kiväärin ammukset",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Kiväärin Täsmäammukset",
-      "description": "Näihin ammuksiin on sisäänrakennettu hakeutumisominaisuus joka ohjaa luodin mihin tahansa kohteeseen tähtäimen alueella. Erittäin kätevä hoideltaessa ketteriä kohteita, tai Pioneereille jotka eivät viitsi tähdätä kunnolla."
+      "description": "Näihin ammuksiin on sisäänrakennettu hakeutumisominaisuus joka ohjaa luodin mihin tahansa kohteeseen tähtäimen alueella. Erittäin kätevä hoideltaessa ketteriä kohteita, tai Pioneereille jotka eivät viitsi tähdätä kunnolla.",
+      "schemas": [
+        {
+          "name": "Kiväärin Täsmäammukset",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "Kiväärin Turboammukset",
-      "description": "Kevyitä, kompakteja, ja räjähdysherkkiä. Nämä ammukset tarjoavat äärimmäisen kapasiteetin ja tulinopeuden tarkkuuden kustannuksella."
+      "description": "Kevyitä, kompakteja, ja räjähdysherkkiä. Nämä ammukset tarjoavat äärimmäisen kapasiteetin ja tulinopeuden tarkkuuden kustannuksella.",
+      "schemas": [
+        {
+          "name": "Kiväärin Turboammukset",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "Kiväärin Turboammukset",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "Nobelisk",
-      "description": "Yksinkertainen räjähde joka on kätevä kivien, kasvien ja muiden esteiden raivaamiseen."
+      "description": "Yksinkertainen räjähde joka on kätevä kivien, kasvien ja muiden esteiden raivaamiseen.",
+      "schemas": [
+        {
+          "name": "Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "Kaasu-Nobelisk",
-      "description": "Muodostaa tappavan kaasupilven räjähdyksen sijaan."
+      "description": "Muodostaa tappavan kaasupilven räjähdyksen sijaan.",
+      "schemas": [
+        {
+          "name": "Kaasu-Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "Pulssi-Nobelisk",
-      "description": "Muodostaa voimakkaan shokkiaallon normaalin räjähdyksen sijään."
+      "description": "Muodostaa voimakkaan shokkiaallon normaalin räjähdyksen sijään.",
+      "schemas": [
+        {
+          "name": "Pulssi-Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "Rypäle-Nobelisk",
-      "description": "Räjähtää useiksi pienemmiksi räjähdyksiksi. Kätevä raivattaessa kasvillisuutta ja muita epämukavuustekijöitä isoilta aloilta."
+      "description": "Räjähtää useiksi pienemmiksi räjähdyksiksi. Kätevä raivattaessa kasvillisuutta ja muita epämukavuustekijöitä isoilta aloilta.",
+      "schemas": [
+        {
+          "name": "Rypäle-Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "Atomi-Nobelisk",
-      "description": "Käyttää ydinfissioreaktiota massiivisen räjähdyksen aikaansaamiseksi. VAROITUS: Varmista että kaikki FICSITin omaisuus on pois räjähdysalueelta ennen laukaisua."
+      "description": "Käyttää ydinfissioreaktiota massiivisen räjähdyksen aikaansaamiseksi. VAROITUS: Varmista että kaikki FICSITin omaisuus on pois räjähdysalueelta ennen laukaisua.",
+      "schemas": [
+        {
+          "name": "Atomi-Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Sähkömagneettinen Säätösauva",
-      "description": "Säätää tehoa sähkömagnetismin avulla."
+      "description": "Säätää tehoa sähkömagnetismin avulla.",
+      "schemas": [
+        {
+          "name": "Sähkömagneettinen Säätösauva",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Sähkömagneettinen Kytkentäsauva",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
       "name": "Koteloitu Uraanikenno",
-      "description": "Käytetään Uraanipolttoainesauvojen valmistukseen Ydinvoimalan sähköntuotantoa varten. Tehty Uraanimalmista. Varoitus: Lievästi radioaktiivista."
+      "description": "Käytetään Uraanipolttoainesauvojen valmistukseen Ydinvoimalan sähköntuotantoa varten. Tehty Uraanimalmista. Varoitus: Lievästi radioaktiivista.",
+      "schemas": [
+        {
+          "name": "Koteloitu Uraanikenno",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Infusoitu Uraanikenno",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
       "name": "Halkeamaton Uraani",
-      "description": "Uraanin isotooppi U-238 on ei-halkeava, eli sitä ei sellaisenaan voida käyttää ydinfissioon. Se voidaan kuitenkin muuntaa halkeavaksi Plutoniumiksi Hiukkaskiihdyttimessä. Varoitus: Lievästi radioaktiivista."
+      "description": "Uraanin isotooppi U-238 on ei-halkeava, eli sitä ei sellaisenaan voida käyttää ydinfissioon. Se voidaan kuitenkin muuntaa halkeavaksi Plutoniumiksi Hiukkaskiihdyttimessä. Varoitus: Lievästi radioaktiivista.",
+      "schemas": [
+        {
+          "name": "Halkeamaton Uraani",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Vaihtoehtoinen: Alfahajoava uraani",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Plutoniumpelletti",
-      "description": "Tuotetaan muuntamalla Halkeamatonta Uraania Hiukkaskiihdyttimessä. Käytetään Koteloitujen Plutoniumkennojen valmistamiseen Plutoniumpolttoainesauvoja varten. Käytetään Koteloitujen Plutoniumkennojen valmistamiseen Plutoniumpolttoainesauvoja varten. Virrankulutus: 250-750 MW (keskimäärin 500 MW). Varoitus: Kohtalaisen radioaktiivinen."
+      "description": "Tuotetaan muuntamalla Halkeamatonta Uraania Hiukkaskiihdyttimessä. Käytetään Koteloitujen Plutoniumkennojen valmistamiseen Plutoniumpolttoainesauvoja varten. Käytetään Koteloitujen Plutoniumkennojen valmistamiseen Plutoniumpolttoainesauvoja varten. Power Usage: 250-750 MW (500 MW average). Varoitus: Kohtalaisen radioaktiivinen.",
+      "schemas": [
+        {
+          "name": "Plutoniumpelletti",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "Koteloitu plutonium-kenno",
-      "description": "Plutoniumpellettejä koteloituna betoniin. Käytetään Plutonium-polttoainesauvojen valmistukseen Ydinvoimalakäyttöön. Virrankulutus: 250-750 MW (keskimäärin 500 MW). Caution: Moderately Radioactive."
+      "description": "Plutonium Pellets encased in concrete. Used to produce Plutonium Fuel Rods for Nuclear Power production. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Koteloitu plutonium-kenno",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Välitön Plutoniumkenno",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonium",
-      "description": "Tämän materiaalin käyttö ja valmistus on tiukasti kielletty. Maapallolla siis. Avaruudessa ei ole sääntöjä, vain tehokuutta. Virrankäyttö: 500-1500 MW (keskimäärin 1000 MW). Varoitus: Kohtalaisen radioaktiivinen."
+      "description": "Tämän materiaalin käyttö ja valmistus on tiukasti kielletty. Maapallolla siis. Avaruudessa ei ole sääntöjä, vain tehokuutta. Tehontarve: 500-1500 MW (1000 MW keskimäärin) Varoitus: Kohtalaisen radioaktiivinen.",
+      "schemas": [
+        {
+          "name": "Ficsonium",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Ficsoniumpolttoainesauva",
-      "description": "Käytetään Ydinvoimalan polttoaineena. Ei tuota jätettä. Voimanlähde joka asetti FICSITin kartalle. Kirjaimellisesti. Kraateri on vieläkin siellä. Varoitus: Kohtalaisen radioaktiivinen."
+      "description": "Käytetään Ydinvoimalan polttoaineena. Voimanlähde joka asetti FICSITin kartalle. Kirjaimellisesti. Kraateri on vieläkin siellä. Varoitus: Kohtalaisen radioaktiivinen.",
+      "schemas": [
+        {
+          "name": "Ficsoniumpolttoainesauva",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "Uraanijäte",
-      "description": "Uraanipolttoainesauvojen käytöstä Ydinvoimaloissa syntyvä sivutuote. Halkeamatonta uraania voidaan uuttaa. Käsittele varovasti. Varoitus: ERITTÄIN Radioaktiivista."
+      "description": "Uraanipolttoainesauvojen käytöstä Ydinvoimaloissa syntyvä sivutuote. Halkeamatonta uraania voidaan uuttaa. Käsittele varovasti. Varoitus: ERITTÄIN Radioaktiivista.",
+      "schemas": [
+        {
+          "name": "Uraanijäte",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "Plutoniumjäte",
-      "description": "Plutoniumpolttoainesauvojen käytöstä Ydinvoimaloissa syntyvä sivutuote. Säilö turvalliseen paikkaan. Käsittele varovasti. Varoitus: ERITTÄIN Radioaktiivisia."
+      "description": "Plutoniumpolttoainesauvojen käytöstä Ydinvoimaloissa syntyvä sivutuote. Säilö turvalliseen paikkaan. Käsittele varovasti. Varoitus: ERITTÄIN Radioaktiivisia.",
+      "schemas": [
+        {
+          "name": "Plutoniumjäte",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "Sininen energiaetana",
@@ -587,7 +2874,37 @@
     },
     "Desc_CrystalShard_C": {
       "name": "Energiasiru",
-      "description": "Energiaetanoista saatava lima tiivistettynä kiinteäksi kristallimaiseksi siruksi. Se säteilee outoa energiaa."
+      "description": "Energiaetanoista saatava lima tiivistettynä kiinteäksi kristallimaiseksi siruksi. Se säteilee outoa energiaa.",
+      "schemas": [
+        {
+          "name": "Energiasiru (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Energiasiru (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Energiasiru (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Synteettinen Energiasiru",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT Kuponki",
@@ -595,51 +2912,180 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Älypinnoite",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektiosa #1. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi.",
+      "schemas": [
+        {
+          "name": "Älypinnoite",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Muovinen älypinnoite",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Muuntuva Runkorakenne",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektiosa #2. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi.",
+      "schemas": [
+        {
+          "name": "Muuntuva Runkorakenne",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Joustava Kehys",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "Automaattikaapelointi",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektiosa #3. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi.",
+      "schemas": [
+        {
+          "name": "Automaattikaapelointi",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Vaihtoehtoinen: Automaattinen nopea kaapelointi",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Modulaarinen Moottori",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektiosa #4. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi.",
+      "schemas": [
+        {
+          "name": "Modulaarinen Moottori",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Muuntuva Ohjausyksikkö",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Projektiosa #5. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi.",
+      "schemas": [
+        {
+          "name": "Muuntuva Ohjausyksikkö",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Kokoamisen Ohjausyksikkö",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. Tämä äärimmäisen nopea ja tarkka laskentayksikkö on erityisesti tarkoitettu ohjaamaan Kokoonpanoprojektin: Kokoonpanovaihetta."
+      "description": "Projektiosa #6. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi. Tämä äärimmäisen nopea ja tarkka laskentayksikkö on erityisesti tarkoitettu ohjaamaan Kokoonpanoprojektin: Kokoonpanovaihetta.",
+      "schemas": [
+        {
+          "name": "Kokoamisen Ohjausyksikkö",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Magneettikentänkehitin",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. Nämä modulaariset kehittimet käyttävät suprajohtavia magneetteja ja suuria sähkövirtoja luomaan voimakkaan ja helposti laajennettavan magneettikentän."
+      "description": "Projektiosa #7. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi. Nämä modulaariset kehittimet käyttävät suprajohtavia magneetteja ja suuria sähkövirtoja luomaan voimakkaan ja helposti laajennettavan magneettikentän.",
+      "schemas": [
+        {
+          "name": "Magneettikentänkehitin",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Lämpövoimaraketti",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Käyttää äärimmäistä lämpötilaa luomaan korkeapainesta plasmaa Kokoonpanoprojektin liikuttamiseksi."
+      "description": "Projektiosa #8. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi. Käyttää äärimmäistä lämpötilaa luomaan korkeapainesta plasmaa Kokoonpanoprojektin liikuttamiseksi.",
+      "schemas": [
+        {
+          "name": "Lämpövoimaraketti",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Ydinpasta",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Virrankäyttö: 500-1500 MW (keskimäärin 1000 MW). Ydinpasta on erittäin tiheää rappeutunutta materiaa, synnytetty pakottamalla protonit ja elektronit yhteen neutroneiksi äärimmäisessä paineessa. On esitetty teoria että luonnossa sitä esiintyy vain neutronitähtien kuorissa."
+      "description": "Projektiosa #9. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi. Tehontarve: 500-1500 MW (1000 MW keskimäärin) Ydinpasta on erittäin tiheää rappeutunutta materiaa, synnytetty pakottamalla protonit ja elektronit yhteen neutroneiksi äärimmäisessä paineessa. On esitetty teoria että luonnossa sitä esiintyy vain neutronitähtien kuorissa.",
+      "schemas": [
+        {
+          "name": "Ydinpasta",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Biokemikaalinen veistäjä",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Vuosia edellä kilpailijoita, tätä lippulaivamallin 3D-tulostinta käytetään synteettisten biologisten resurssien tuotantoon."
+      "description": "Projektiosa #10. Toimita Avaruushissillä Kokoonpanoprojektin vaiheiden suorittamiseksi. Vuosia edellä kilpailijoita, tätä lippulaivamallin 3D-tulostinta käytetään synteettisten biologisten resurssien tuotantoon.",
+      "schemas": [
+        {
+          "name": "Biokemikaalinen veistäjä",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Ballistinen Poimuajomoottori",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation."
+      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation.",
+      "schemas": [
+        {
+          "name": "Ballistinen Poimuajomoottori",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "Tekoälyn Laajennuspalvelin",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success."
+      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success.",
+      "schemas": [
+        {
+          "name": "Tekoälyn Laajennuspalvelin",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -659,7 +3105,7 @@
       "name": "Vesipumppu"
     },
     "Build_FrackingSmasher_C": {
-      "name": "Resurssilähteen Paineistaja"
+      "name": "Resurssilähteen paineistaja"
     },
     "Build_FrackingExtractor_C": {
       "name": "Resurssilähteen Keräin"
@@ -740,7 +3186,7 @@
       "name": "AWESOME Nielu"
     },
     "Build_ResourceSinkShop_C": {
-      "name": "MAHTAVA-kauppa"
+      "name": "AWESOME-kauppa"
     },
     "Build_WorkBench_C": {
       "name": "Työpöytä"
@@ -791,7 +3237,7 @@
       "name": "Näkötorni"
     },
     "Build_RadarTower_C": {
-      "name": "Tutkatornit"
+      "name": "Tutkatorni"
     }
   },
   "unmatched": {

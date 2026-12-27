@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/ar/items",
     "buildings": "https://satisfactory-calculator.com/ar/buildings"
   },
-  "importedAt": "2026-07-20T19:01:21.182Z",
+  "importedAt": "2026-12-26T20:00:32.288Z",
   "itemCategories": {
     "minerali": "Ores",
     "lingotti": "سبائك",
@@ -39,35 +39,163 @@
   "items": {
     "Desc_Stone_C": {
       "name": "الحجر الجيري",
-      "description": "يُستخدم في التصنيع. مورد أساسي يُستخدم بشكل رئيسي في الأسس الثابتة."
+      "description": "يُستخدم في التصنيع. مورد أساسي يُستخدم بشكل رئيسي في الأسس الثابتة.",
+      "schemas": [
+        {
+          "name": "الحجر الجيري (الكبريت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "خام الحديد",
-      "description": "يُستخدم في التصنيع. مورد أساسي يعد الأكثر أهمية."
+      "description": "يُستخدم في التصنيع. مورد أساسي يعد الأكثر أهمية.",
+      "schemas": [
+        {
+          "name": "خام الحديد (الحجر الجيري)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "خام النحاس",
-      "description": "يُستخدم في التصنيع. مورد أساسي يُستخدم بشكل رئيسي في مجال الكهرباء."
+      "description": "يُستخدم في التصنيع. مورد أساسي يُستخدم بشكل رئيسي في مجال الكهرباء.",
+      "schemas": [
+        {
+          "name": "خام النحاس (كبريت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        },
+        {
+          "name": "خام النحاس (كوارتز)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "خام الكاتريوم",
-      "description": "يُصهر إلى سبائك الكاتيريوم، التي تُستخدم بشكل رئيسي في الإلكترونيات المتقدمة."
+      "description": "يُصهر إلى سبائك الكاتيريوم، التي تُستخدم بشكل رئيسي في الإلكترونيات المتقدمة.",
+      "schemas": [
+        {
+          "name": "خام الكاتيريوم (النحاس)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        },
+        {
+          "name": "خام الكاتيريوم (كوارتز)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "الفحم",
-      "description": "يستخدم بشكل رئيسي كوقود للمركبات والمولدات التي تعمل بالفحم، أو في إنتاج الفولاذ."
+      "description": "يستخدم بشكل رئيسي كوقود للمركبات والمولدات التي تعمل بالفحم، أو في إنتاج الفولاذ.",
+      "schemas": [
+        {
+          "name": "البديل: الفحم الحيوي",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "البديل: الفحم النباتي",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "الفحم (الحجر الجيري)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "الفحم (الحديد)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "الكوارتز الخام",
-      "description": "يمكن تحويله إلى بلورات الكوارتز والسيليكا، وكلاهما لهما استخدامات متعددة."
+      "description": "يمكن تحويله إلى بلورات الكوارتز والسيليكا، وكلاهما لهما استخدامات متعددة.",
+      "schemas": [
+        {
+          "name": "الكوارتز الخام (البوكسيت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "الكوارتز الخام (الفحم)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "الكبريت",
-      "description": "يُستخدم بشكل أساسي في إنتاج المسحوق الأسود."
+      "description": "يُستخدم بشكل أساسي في إنتاج المسحوق الأسود.",
+      "schemas": [
+        {
+          "name": "الكبريت (الحديد)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        },
+        {
+          "name": "الكبريت (الفحم)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "البوكسيت",
-      "description": "يستخدم لإنتاج الألومينا، التي يمكن تنقيتها لاحقًا إلى خردة الألومنيوم المطلوبة لإنتاج سبائك الألومنيوم."
+      "description": "يستخدم لإنتاج الألومينا، التي يمكن تنقيتها لاحقًا إلى خردة الألومنيوم المطلوبة لإنتاج سبائك الألومنيوم.",
+      "schemas": [
+        {
+          "name": "بوكسيت (الكاتيريوم)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "بوكسيت (النحاس)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
       "name": "المعدن الغريب",
@@ -75,59 +203,395 @@
     },
     "Desc_OreUranium_C": {
       "name": "يورانيوم",
-      "description": "عنصر مشع. يُستخدم لإنتاج خلايا اليورانيوم المغلفة لصنع قضبان وقود اليورانيوم. تحذير: مستوى الإشعاع معتدل."
+      "description": "عنصر مشع. يُستخدم لإنتاج خلايا اليورانيوم المغلفة لصنع قضبان وقود اليورانيوم. تحذير: مستوى الإشعاع معتدل.",
+      "schemas": [
+        {
+          "name": "خام اليورانيوم (البوكسيت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "سبيكة الحديد",
-      "description": "تُستخدم في تصنيع معظم الأجزاء الأساسية."
+      "description": "تُستخدم في تصنيع معظم الأجزاء الأساسية.",
+      "schemas": [
+        {
+          "name": "سبيكة الحديد",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "البديل: سبيكة الحديد العادي",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "البديل: سبيكة الحديد المخلوط",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "البديل: سبيكة الحديد المُستخلص",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        },
+        {
+          "name": "البديل: سبيكة الحديد النقي",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "سبيكة النحاس",
-      "description": "تُستخدم في تصنيع معظم الأجزاء الأساسية."
+      "description": "تُستخدم في تصنيع معظم الأجزاء الأساسية.",
+      "schemas": [
+        {
+          "name": "سبيكة النحاس",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "البديل: سبيكة النحاس المخلوط",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "البديل: سبيكة النحاس المقوى",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "البديل: سبيكة النحاس المُستخلص",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "بديل: سبيكة النحاس النقي",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "سبيكة الكاتريوم",
-      "description": "Smelted from Caterium Ore. Primarily used for advanced electronics."
+      "description": "Smelted from Caterium Ore. Primarily used for advanced electronics.",
+      "schemas": [
+        {
+          "name": "سبيكة الكاتريوم",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "البديل: سبيكة الكاتيريوم المستخلص",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "البديل: سبيكة الكاتيريوم المقوى",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "البديل: سبيكة الكاتيريوم النقي",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "سبيكة الفولاذ",
-      "description": "مصنوعة من صهر مزيج من خام الحديد والفحم. يمكن تحويلها إلى عدة قطع تُستخدم في البناء."
+      "description": "مصنوعة من صهر مزيج من خام الحديد والفحم. يمكن تحويلها إلى عدة قطع تُستخدم في البناء.",
+      "schemas": [
+        {
+          "name": "سبيكة الفولاذ",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "البديل: سبيكة الفولاذ المضغوط",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        },
+        {
+          "name": "البديل: سبيكة فولاذ فحم الكوك",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "البديل: سبيكة فولاذية صلبة",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "سبيكة الألومنيوم",
-      "description": "يتم صهرها من خردة الألمنيوم، التي تُكرّر من محلول الألومينا. تُستخدم لإنتاج قطع متخصصة تعتمد على الألمنيوم."
+      "description": "يتم صهرها من خردة الألمنيوم، التي تُكرّر من محلول الألومينا. تُستخدم لإنتاج قطع متخصصة تعتمد على الألمنيوم.",
+      "schemas": [
+        {
+          "name": "سبيكة الألومنيوم",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "البديل: سبيكة الألومنيوم النقي",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
       "name": "سبيكة Ficsite",
-      "description": "يتم إنتاجها من خلال إعادة بناء المعادن الأخرى على المستوى الجزيئي باستخدام مادة فضائية غريبة. تم تطويرها بواسطة FICSIT لتكون أفضل مادة للبناء، ولتستخدم في العمليات الأكثر تطوراً."
+      "description": "يتم إنتاجها من خلال إعادة بناء المعادن الأخرى على المستوى الجزيئي باستخدام مادة فضائية غريبة. تم تطويرها بواسطة FICSIT لتكون أفضل مادة للبناء، ولتستخدم في العمليات الأكثر تطوراً.",
+      "schemas": [
+        {
+          "name": "سبيكة Ficsite (الألومنيوم)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "سبيكة Ficsite (الحديد)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "سبيكة Ficsite (الكاتيريوم)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "الخرسانة",
-      "description": "تستخدم في البناء. جيدة لبناء للأساسات المستقرة."
+      "description": "تستخدم في البناء. جيدة لبناء للأساسات المستقرة.",
+      "schemas": [
+        {
+          "name": "الخرسانة",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "البديل: الخرسانة الرطبة",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        },
+        {
+          "name": "البديل: الخرسانة المطاطية",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        },
+        {
+          "name": "البديل: الخرسانة الناعمة",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "بلورات الكوارتز",
-      "description": "مشتق من الكوارتز الخام. تستخدم في إنتاج تكنولوجيا الرادار المتقدمة وشاشات العرض عالية الجودة."
+      "description": "مشتق من الكوارتز الخام. تستخدم في إنتاج تكنولوجيا الرادار المتقدمة وشاشات العرض عالية الجودة.",
+      "schemas": [
+        {
+          "name": "بلورات الكوارتز",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "البديل: بلورات الكوارتز المُدمجة",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "البديل: بلورات الكوارتز النقي",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "البديل: تكرير الكوارتز",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "السيليكا",
-      "description": "مشتق من الكوارتز الخام. يُستخدم عادةً في إنشاء الهياكل الزجاجية، وفي عمليات التكرير المتقدمة، وفي الإنتاج البديل للإلكترونيات."
+      "description": "مشتق من الكوارتز الخام. يُستخدم عادةً في إنشاء الهياكل الزجاجية، وفي عمليات التكرير المتقدمة، وفي الإنتاج البديل للإلكترونيات.",
+      "schemas": [
+        {
+          "name": "السيليكا",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "محلول الألومينا",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "البديل: السيليكا الرخيصة",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "البديل: السيليكا المكررة",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "مسحوق النحاس",
-      "description": "نحاس مسحوق من السبائك. الكثافة الطبيعية العالية للنحاس، جنبًا إلى جنب مع نعومة المسحوق، تجعل هذا المكون مثاليًا لإنتاج المعكرونة النووية في مسرع الجسيمات."
+      "description": "نحاس مسحوق من السبائك. الكثافة الطبيعية العالية للنحاس، جنبًا إلى جنب مع نعومة المسحوق، تجعل هذا المكون مثاليًا لإنتاج المعكرونة النووية في مسرع الجسيمات.",
+      "schemas": [
+        {
+          "name": "مسحوق النحاس",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "مادة البوليمر",
-      "description": "منتج ثانوي لعملية تكرير النفط الخام إلى وقود. يُستخدم عادةً في تصنيع البلاستيك والمطاط."
+      "description": "منتج ثانوي لعملية تكرير النفط الخام إلى وقود. يُستخدم عادةً في تصنيع البلاستيك والمطاط.",
+      "schemas": [
+        {
+          "name": "الوقود",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "البديل: بقايا الزيت الثقيل",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "البديل: مادة البوليمر",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "فحم الكوك البترولي",
-      "description": "يُستخدم في التصنيع. مادة غنية بالكربون مُقطرة من بقايا الزيت الثقيل. يتم استخدامه كبديل أقل كفاءة للفحم أو لتكرير الألومنيوم."
+      "description": "يُستخدم في التصنيع. مادة غنية بالكربون مُقطرة من بقايا الزيت الثقيل. يتم استخدامه كبديل أقل كفاءة للفحم أو لتكرير الألومنيوم.",
+      "schemas": [
+        {
+          "name": "فحم الكوك البترولي",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
       "name": "خردة الألمنيوم",
-      "description": "مُكررة من الألومينا. يمكن صهرها إلى سبائك الألمنيوم للاستخدامات الصناعية."
+      "description": "مُكررة من الألومينا. يمكن صهرها إلى سبائك الألمنيوم للاستخدامات الصناعية.",
+      "schemas": [
+        {
+          "name": "خردة الألمنيوم",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "البديل: الخردة الفورية",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "البديل: خردة الألومنيوم المتحللة كهربائياً",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "بروتين كائن فضائي",
@@ -135,275 +599,1653 @@
     },
     "Desc_AlienDNACapsule_C": {
       "name": "كبسولة حمض نووي لكائن فضائي",
-      "description": "يترجم المواد الكيميائية العضوية إلى معلومات جينية فضائية قابلة للقراءة. تُستخدم في دراسة الكائنات الفضائية. اذهب إلى أبعد من ذلك! المعرفة قوة، والقوة تعني الكفاءة مع خطوات أقل. إيداع كبسولات الحمض النووي الفضائي في حوض المكافآت يوفر لشركة FICSIT المعرفة، ويمنح المستكشفين قسائم."
+      "description": "يترجم المواد الكيميائية العضوية إلى معلومات جينية فضائية قابلة للقراءة. تُستخدم في دراسة الكائنات الفضائية. اذهب إلى أبعد من ذلك! المعرفة قوة، والقوة تعني الكفاءة مع خطوات أقل. إيداع كبسولات الحمض النووي الفضائي في حوض المكافآت يوفر لشركة FICSIT المعرفة، ويمنح المستكشفين قسائم.",
+      "schemas": [
+        {
+          "name": "كبسولة حمض نووي لكائن فضائي",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "ماء",
-      "description": "انه الماء."
+      "description": "انه الماء.",
+      "schemas": [
+        {
+          "name": "البطارية",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "اليورانيوم غير الانشطاري",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "تفريغ الماء",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "خردة الألمنيوم",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "البديل: الخردة الفورية",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "البديل: السيليكا المكررة",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 5,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "البديل: اليورانيوم المخصب",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        },
+        {
+          "name": "البديل: خردة الألومنيوم المتحللة كهربائياً",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 7,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "نفط خام",
-      "description": "يُكرر إلى جميع أنواع الموارد المعتمدة على النفط، مثل الوقود والبلاستيك."
+      "description": "يُكرر إلى جميع أنواع الموارد المعتمدة على النفط، مثل الوقود والبلاستيك.",
+      "schemas": [
+        {
+          "name": "تفريغ النفط",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "بقايا الزيت الثقيل",
-      "description": "منتج ثانوي عند إنتاج البلاستيك والمطاط. يمكن تكريره إلى وقود أو إلى فحم الكوك."
+      "description": "منتج ثانوي عند إنتاج البلاستيك والمطاط. يمكن تكريره إلى وقود أو إلى فحم الكوك.",
+      "schemas": [
+        {
+          "name": "البلاستيك",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "المطاط",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "تفريغ بقايا الزيت الثقيل",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "البديل: بقايا الزيت الثقيل",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "البديل: مادة البوليمر",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
       "name": "الوقود",
-      "description": "يمكن استخدام الوقود لتوليد الطاقة, أو تعبئته لاستخدامه كوقود للمركبات أو الحقيبة النفاثة."
+      "description": "يمكن استخدام الوقود لتوليد الطاقة, أو تعبئته لاستخدامه كوقود للمركبات أو الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "الوقود",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "تفريغ الوقود",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "البديل: الوقود المخفف",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "بقايا الوقود",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "الوقود الحيوي",
-      "description": "يمكن استخدام الوقود الحيوي السائل لتوليد الطاقة أو تعبئته لاستخدامه كوقود للمركبات."
+      "description": "يمكن استخدام الوقود الحيوي السائل لتوليد الطاقة أو تعبئته لاستخدامه كوقود للمركبات.",
+      "schemas": [
+        {
+          "name": "الوقود الحيوي",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "تفريغ الوقود الحيوي",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "الوقود الفائق",
-      "description": "بديل أكثر كفاءة من الوقود العادي. يمكن استخدامه لتوليد الطاقة, أو تعبئته واستخدامه كوقود للمركبات."
+      "description": "بديل أكثر كفاءة من الوقود العادي. يمكن استخدامه لتوليد الطاقة, أو تعبئته واستخدامه كوقود للمركبات.",
+      "schemas": [
+        {
+          "name": "الوقود الفائق",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "تفريغ الوقود الفائق",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "البديل: الوقود الفائق الثقيل",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        },
+        {
+          "name": "البديل: الوقود الفائق المخلوط",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "محلول الألومينا",
-      "description": "ألومينا مذابة، مستخرجة من البوكسيت. يمكن تنقيتها لاحقًا إلى خردة الألومنيوم لاستخدامها في إنتاج سبائك الألومنيوم."
+      "description": "ألومينا مذابة، مستخرجة من البوكسيت. يمكن تنقيتها لاحقًا إلى خردة الألومنيوم لاستخدامها في إنتاج سبائك الألومنيوم.",
+      "schemas": [
+        {
+          "name": "تفريغ محلول الألومينا",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "محلول الألومينا",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "البديل: ألومينا غير نقية",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "حمض الكبريتيك",
-      "description": "يتشكل عن طريق تفاعل معقد بين الكبريت والماء. يُستخدم بشكل أساسي في عمليات التكرير وإنتاج البطاريات."
+      "description": "يتشكل عن طريق تفاعل معقد بين الكبريت والماء. يُستخدم بشكل أساسي في عمليات التكرير وإنتاج البطاريات.",
+      "schemas": [
+        {
+          "name": "تفريغ حمض الكبريتيك",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "حمض الكبريتيك",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "خلية اليورانيوم المغلفة",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "حمض النيتريك",
-      "description": "يتم إنتاجه عندما يتفاعل غاز النيتروجين مع الماء. بسبب خصائصه العالية في التآكل والأكسدة، يُعتبر خياراً ممتازاً لعمليات التكرير وإنتاج الوقود."
+      "description": "يتم إنتاجه عندما يتفاعل غاز النيتروجين مع الماء. بسبب خصائصه العالية في التآكل والأكسدة، يُعتبر خياراً ممتازاً لعمليات التكرير وإنتاج الوقود.",
+      "schemas": [
+        {
+          "name": "تفريغ حمض النيتريك",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "حمض النيتريك",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
       "name": "السيليكا المذابة",
-      "description": "السيليكا المذابة في الماء، تُنتج كجزء من عملية التكرير البديلة للكوارتز الخام. يمكن استخراج السيليكا من الماء لإكمال عملية التكرير."
+      "description": "السيليكا المذابة في الماء، تُنتج كجزء من عملية التكرير البديلة للكوارتز الخام. يمكن استخراج السيليكا من الماء لإكمال عملية التكرير.",
+      "schemas": [
+        {
+          "name": "البديل: تكرير الكوارتز",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
-      "name": "غاز النتروجين",
-      "description": "له استخدامات متعددة، تشمل مجال المعادن، والتبريد، وإنتاج حمض النيتريك. على كوكب MASSAGE-2 (AB)b، يمكن استخراجه من آبار الغاز الجوفية."
+      "name": "غاز النيتروجين",
+      "description": "له استخدامات متعددة، تشمل مجال المعادن، والتبريد، وإنتاج حمض النيتريك. على كوكب MASSAGE-2 (AB)b، يمكن استخراجه من آبار الغاز الجوفية.",
+      "schemas": [
+        {
+          "name": "تفريغ غاز النيتروجين",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "غاز النيتروجين",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 1,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "غاز النيتروجين (البوكسيت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "غاز النيتروجين (الكاتيريوم)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "وقود الصواريخ",
-      "description": "وقود غازي مضغوط عالي الطاقة. يمكن استخدامه مباشرة لتشغيل المولدات التي تعمل بالوقود، أو تعبئته لاستخدامه كوقود للمركبات أو الحقيبة النفاثة."
+      "description": "وقود غازي مضغوط عالي الطاقة. يمكن استخدامه مباشرة لتشغيل المولدات التي تعمل بالوقود، أو تعبئته لاستخدامه كوقود للمركبات أو الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "تفريغ وقود الصواريخ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "وقود الصواريخ",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "البديل: وقود صواريخ النيتروجين",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
       "name": "الوقود المؤين",
-      "description": "وقود تم تأيينه، ما يسمح له بتوفير أداء مذهل. يمكن استخدامه مباشرة لتشغيل المولدات التي تعمل بالوقود، أو تعبئته لاستخدامه كوقود للمركبات أو الحقيبة النفاثة."
+      "description": "وقود تم تأيينه، ما يسمح له بتوفير أداء مذهل. يمكن استخدامه مباشرة لتشغيل المولدات التي تعمل بالوقود، أو تعبئته لاستخدامه كوقود للمركبات أو الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "الوقود المؤين",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "تفريغ الوقود المؤين",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "البديل: وقود الأيونات المظلمة",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
       "name": "بقايا المادة المظلمة",
-      "description": "يتم إنتاجها كمنتج ثانوي لعمليات الترميز الكمي، كما يمكن توليدها بشكل بديل في المحول. لا يزال العلماء في مختلف المجالات يناقشون الطبيعة والخصائص الغامضة للمادة المظلمة. في غضون ذلك، وجدت شركة FICSIT عدة استخدامات لها في التلاعب بالزمان والمكان."
+      "description": "يتم إنتاجها كمنتج ثانوي لعمليات الترميز الكمي، كما يمكن توليدها بشكل بديل في المحول. لا يزال العلماء في مختلف المجالات يناقشون الطبيعة والخصائص الغامضة للمادة المظلمة. في غضون ذلك، وجدت شركة FICSIT عدة استخدامات لها في التلاعب بالزمان والمكان.",
+      "schemas": [
+        {
+          "name": "المتذبذب التراكبي",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "المعالج العصبي الكمّي",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "بقايا المادة المظلمة",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "خادم الذكاء الاصطناعي",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "شظية الطاقة الاصطناعية",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "قضيب وقود فيكسونيوم",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "مصفوفة الطاقة الغريبة",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
       "name": "المادة الفوتونية النشطة",
       "description": "المادة الفوتونية النشطة ضرورية لجميع عمليات الإنتاج في محطة الترميز الكمي. تتشكل في المحول عن طريق تحفيز تفاعلات الفوتونات المكثفة عبر تعرضها للمعدن الفضائي في بيئة ذات طاقة عالية."
     },
     "Desc_IronRod_C": {
-      "name": "قضيب حديد",
-      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية."
+      "name": "أعمدة حديدية",
+      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية.",
+      "schemas": [
+        {
+          "name": "أعمدة حديدية",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "البديل: أعمدة ألمنيوم",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "البديل: أعمدة فولاذية",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
       "name": "البرغي",
-      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية."
+      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية.",
+      "schemas": [
+        {
+          "name": "البرغي",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "البديل: البرغي الفولاذي",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        },
+        {
+          "name": "البديل: البرغي المصبوب",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "لوح حديد",
-      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية."
+      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية.",
+      "schemas": [
+        {
+          "name": "لوح حديد",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "البديل: لوح حديد مطلي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "البديل: لوح فولاذي مصبوب",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "لوح حديد مقوى",
-      "description": "يُستخدم في التصنيع. لوح حديدي أقوى وأكثر متانة."
+      "description": "يُستخدم في التصنيع. لوح حديدي أقوى وأكثر متانة.",
+      "schemas": [
+        {
+          "name": "لوح حديد مقوى",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "البديل: اللوح الحديدي المثبت",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "البديل: اللوح الحديدي الملحوم",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "البديل: لوح حديدي مثبت بالبراغي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "صفيحة نحاسية",
-      "description": "يُستخدم في التصنيع. تستخدم بشكل أساسي في بناء خطوط الأنابيب بسبب مقاومتها العالية للتآكل."
+      "description": "يُستخدم في التصنيع. تستخدم بشكل أساسي في بناء خطوط الأنابيب بسبب مقاومتها العالية للتآكل.",
+      "schemas": [
+        {
+          "name": "صفيحة نحاسية",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "البديل: صفيحة نحاسية مضغوطة بالبخار",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "صفيحة كلد الألومنيوم",
-      "description": "تُستخدم في صناعة منتجات تحتاج إلى توصيل حراري ممتاز أو قوة خاصة عالية. تتميز بكونها رقيقة وخفيفة الوزن وذات متانة عالية."
+      "description": "تُستخدم في صناعة منتجات تحتاج إلى توصيل حراري ممتاز أو قوة خاصة عالية. تتميز بكونها رقيقة وخفيفة الوزن وذات متانة عالية.",
+      "schemas": [
+        {
+          "name": "صفيحة كلد الألومنيوم",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "غطاء الألومنيوم",
-      "description": "حاوية متعددة الاستخدامات مصبوبة من سبائك الألومنيوم."
+      "description": "حاوية متعددة الاستخدامات مصبوبة من سبائك الألومنيوم.",
+      "schemas": [
+        {
+          "name": "غطاء الألومنيوم",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "البديل: غطاء الألومنيوم المركب",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "أنبوب فولاذي",
-      "description": "تُستخدم بشكل أساسي عند إنشاء مجموعة من المباني أكثر تقدمًا."
+      "description": "تُستخدم بشكل أساسي عند بناء المباني الأكثر تطورُا.",
+      "schemas": [
+        {
+          "name": "أنبوب فولاذي",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "البديل: أنبوب حديدي",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "البديل: أنبوب فولاذي مقولب",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "العارضة الفولاذية",
-      "description": "تُستخدم بشكل أساسي عند إنشاء مجموعة من المباني أكثر تقدمًا."
+      "description": "تُستخدم بشكل أساسي عند بناء المباني الأكثر تطورُا.",
+      "schemas": [
+        {
+          "name": "العارضة الفولاذية",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "البديل: العارضة المُشكلة",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        },
+        {
+          "name": "البديل: عارضة من الألمنيوم",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "العارضة الصناعية المغلفة",
-      "description": "تجمع بين قوة الضغط للخرسانة وقوة الشد للفولاذ. تُستخدم غالبًا كأساس مستقر لبناء المباني."
+      "description": "تجمع بين قوة الضغط للخرسانة وقوة الشد للفولاذ. تُستخدم غالبًا كأساس مستقر لبناء المباني.",
+      "schemas": [
+        {
+          "name": "العارضة الصناعية المغلفة",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "البديل: الأنبوب الصناعي المغلف",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
       "name": "الإطار المعياري",
-      "description": "يُستخدم في التصنيع. يُعتبر وحدة بناء متعددة الاستخدامات."
+      "description": "يُستخدم في التصنيع. يُعتبر وحدة بناء متعددة الاستخدامات.",
+      "schemas": [
+        {
+          "name": "الإطار المعياري",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "البديل: الإطار الفولاذي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        },
+        {
+          "name": "البديل: الإطار المثبت بالبراغي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "الإطار المعياري الثقيل",
-      "description": "إطار أكثر متانة ومتعدد الاستخدامات."
+      "description": "إطار أكثر متانة ومتعدد الاستخدامات.",
+      "schemas": [
+        {
+          "name": "الإطار المعياري الثقيل",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "البديل: الإطار الثقيل المرن",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "البديل: الإطار المغلف الثقيل",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "الإطار المعياري المدمج",
-      "description": "إطار معياري مقاوم للتآكل، معالج بالنتريد، قوي للغاية وخفيف الوزن."
+      "description": "إطار معياري مقاوم للتآكل، معالج بالنتريد، قوي للغاية وخفيف الوزن.",
+      "schemas": [
+        {
+          "name": "الإطار المعياري المدمج",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "البديل: الإطار المعياري المدمج بالحرارة",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "مثلث Ficsite",
-      "description": "مثلث Ficsite، المصنوع من سبائك Ficsite، مصمم بشكل مثالي لتلبية جميع تحديات البناء. أداؤه استثنائي لدرجة أنه حل مشكلات الهندسة الإنشائية."
+      "description": "مثلث Ficsite، المصنوع من سبائك Ficsite، مصمم بشكل مثالي لتلبية جميع تحديات البناء. أداؤه استثنائي لدرجة أنه حل مشكلات الهندسة الإنشائية.",
+      "schemas": [
+        {
+          "name": "مثلث Ficsite",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "قماش",
-      "description": "يُستخدم في صناعة المعدات. نسيج مرن ولكن متين."
+      "description": "يُستخدم في صناعة المعدات. نسيج مرن ولكن متين.",
+      "schemas": [
+        {
+          "name": "قماش",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternate: Polyester Fabric",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "البلاستيك",
-      "description": "متعدد الاستخدامات وسهل التصنيع، هذه المادة لها مجموعة واسعة من الاستخدامات."
+      "description": "متعدد الاستخدامات وسهل التصنيع، هذه المادة لها مجموعة واسعة من الاستخدامات.",
+      "schemas": [
+        {
+          "name": "البلاستيك",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "البديل: البلاستيك المعاد تدويره",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        },
+        {
+          "name": "بقايا البلاستيك",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "المطاط",
-      "description": "مادة عالية المرونة وتتمتع بقدر كبير من الاحتكاك."
+      "description": "مادة عالية المرونة وتتمتع بقدر كبير من الاحتكاك.",
+      "schemas": [
+        {
+          "name": "المطاط",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "البديل: المطاط المعاد تدويره",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "بقايا المطاط",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "الجزء الدوار",
-      "description": "يُستخدم في التصنيع. الأجزاء المتحركة من المحرك."
+      "description": "يُستخدم في التصنيع. الأجزاء المتحركة من المحرك.",
+      "schemas": [
+        {
+          "name": "الجزء الدوار",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "البديل: الجزء الدوار النحاسي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "البديل: دوار فولاذي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "الجزء الثابت",
-      "description": "يُستخدم في التصنيع. الأجزاء الثابتة من المحرك."
+      "description": "يُستخدم في التصنيع. الأجزاء الثابتة من المحرك.",
+      "schemas": [
+        {
+          "name": "الجزء الثابت",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "البديل: الجزء الثابت بسلك فائق",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "البطارية",
-      "description": "تُستخدم بشكل أساسي كوقود للطائرات المسيرة والمركبات."
+      "description": "تُستخدم بشكل أساسي كوقود للطائرات المسيرة والمركبات.",
+      "schemas": [
+        {
+          "name": "البطارية",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "البديل: البطارية الكلاسيكية",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "المحرك",
-      "description": "يخلق قوة ميكانيكية تُستخدم لنقل الأشياء من الآلات إلى المركبات."
+      "description": "يخلق قوة ميكانيكية تُستخدم لنقل الأشياء من الآلات إلى المركبات.",
+      "schemas": [
+        {
+          "name": "المحرك",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "البديل: محرك عالي الدقة",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        },
+        {
+          "name": "البديل: محرك كهربائي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "المشتت الحراري",
-      "description": "يُستخدم لتبديد الحرارة بسرعة أكبر."
+      "description": "يُستخدم لتبديد الحرارة بسرعة أكبر.",
+      "schemas": [
+        {
+          "name": "المشتت الحراري",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "البديل: المبادل الحراري",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "نظام التبريد",
-      "description": "يحافظ على الأجزاء المتقدمة والمباني من تجاوز مستويات الحرارة المثلى."
+      "description": "يحافظ على الأجزاء المتقدمة والمباني من تجاوز مستويات الحرارة المثلى.",
+      "schemas": [
+        {
+          "name": "نظام التبريد",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "البديل: جهاز التبريد",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "المحرك التوربيني",
-      "description": "نسخة أكثر تعقيدًا وقوة من المحرك العادي."
+      "description": "نسخة أكثر تعقيدًا وقوة من المحرك العادي.",
+      "schemas": [
+        {
+          "name": "المحرك التوربيني",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "البديل: محرك توربيني عالي الضغط",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        },
+        {
+          "name": "البديل: محرك كهربائي توربيني",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "السلك",
-      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية."
+      "description": "يُستخدم في التصنيع. أحد أهم الأجزاء الأساسية.",
+      "schemas": [
+        {
+          "name": "السلك",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "البديل: السلك المُدمج",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "البديل: سلك الكاتيريوم",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "البديل: سلك حديدي",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "الكابل",
-      "description": "يُستخدم في التصنيع. يُستخدم في المقام الأول لبناء خطوط الطاقة."
+      "description": "يُستخدم في التصنيع. يُستخدم في المقام الأول لبناء خطوط الطاقة.",
+      "schemas": [
+        {
+          "name": "الكابل",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "البديل: الكابل الفائق التوصيل",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "البديل: الكابل المعزول",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "البديل: الكابل المغلف",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
       "name": "السلك الفائق التوصيل",
-      "description": "الموصلية العالية للكاتيريوم ومقاومته للتآكل تجعل منه مثاليًا للإلكترونيات الصغيرة والمتقدمة."
+      "description": "الموصلية العالية للكاتيريوم ومقاومته للتآكل تجعل منه مثاليًا للإلكترونيات الصغيرة والمتقدمة.",
+      "schemas": [
+        {
+          "name": "السلك الفائق التوصيل",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "البديل: السلك المُدمج الفائق التوصيل",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "شريحة دارة إلكترونية",
-      "description": "إلكترونيات متقدمة لها العديد من الاستخدامات المتنوعة."
+      "description": "إلكترونيات متقدمة لها العديد من الاستخدامات المتنوعة.",
+      "schemas": [
+        {
+          "name": "شريحة دارة إلكترونية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "البديل: دارة إلكترونية من السيليكون",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        },
+        {
+          "name": "البديل: دارة إلكترونية من الكاتيريوم",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "البديل: شريحة دارة إلكترونية قطبيه",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "محدد الذكاء الاصطناعي",
-      "description": "يتحكم في الذكاء الاصطناعي ويمنع تطوره بطرق ضارة. يتضمن إلكترونيات فائقة التقدم."
+      "description": "يتحكم في الذكاء الاصطناعي ويمنع تطوره بطرق ضارة. يتضمن إلكترونيات فائقة التقدم.",
+      "schemas": [
+        {
+          "name": "محدد الذكاء الاصطناعي",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "البديل: محدد الذكاء الاصطناعي البلاستيكي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "موصل عالي السرعة",
-      "description": "يربط بين العديد من الكابلات والأسلاك بطريقة فعالة. يعتمد على نمط قياسي، مما يجعله مناسبًا لمجموعة واسعة من الاستعمالات."
+      "description": "يربط بين العديد من الكابلات والأسلاك بطريقة فعالة. يعتمد على نمط قياسي، مما يجعله مناسبًا لمجموعة واسعة من الاستعمالات.",
+      "schemas": [
+        {
+          "name": "موصل عالي السرعة",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "البديل: موصل عالي السرعة من السيليكون",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "المعدن الغريب المُعاد تنشيطه",
-      "description": "الصيغة النشطة والمحتواة للمادة الفضائية الغريبة. تتطلب وجود حاوية كهرومغناطيسية مناسبة، لأن هذه المادة يبدو أنها قادرة على التلاعب بالروابط الذرية لأي مادة تتلامس معها."
+      "description": "الصيغة النشطة والمحتواة للمادة الفضائية الغريبة. تتطلب وجود حاوية كهرومغناطيسية مناسبة، لأن هذه المادة يبدو أنها قادرة على التلاعب بالروابط الذرية لأي مادة تتلامس معها.",
+      "schemas": [
+        {
+          "name": "المعدن الغريب المُعاد تنشيطه",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "مُعدل موجات المعدن الغريب",
-      "description": "مُعدل موجات المعدن الغريب قادر على تنظيم وتوجيه المعدن الغريب المُعاد تنشيطه من خلال تطبيق شحنات كهربائية بترددات مختلفة. هذه السيطرة تتيح تقنيات مثل تحويل المادة إلى طاقة والتلاعب بالمادة عبر الزمان والمكان."
+      "description": "مُعدل موجات المعدن الغريب قادر على تنظيم وتوجيه المعدن الغريب المُعاد تنشيطه من خلال تطبيق شحنات كهربائية بترددات مختلفة. هذه السيطرة تتيح تقنيات مثل تحويل المادة إلى طاقة والتلاعب بالمادة عبر الزمان والمكان.",
+      "schemas": [
+        {
+          "name": "مُعدل موجات المعدن الغريب",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "الحاسوب",
-      "description": "آلة منطقية معقدة تُستخدم للتحكم في سلوكيات متقدمة في الآلات الأخرى."
+      "description": "آلة منطقية معقدة تُستخدم للتحكم في سلوكيات متقدمة في الآلات الأخرى.",
+      "schemas": [
+        {
+          "name": "الحاسوب",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "البديل: الحاسوب البلوري",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        },
+        {
+          "name": "البديل: حاسوب الكاتيريوم",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
-      "name": "كمبيوتر فائق",
-      "description": "النسخة الحديثة من الكمبيوتر."
+      "name": "الحاسوب الفائق",
+      "description": "النسخة الحديثة من الكمبيوتر.",
+      "schemas": [
+        {
+          "name": "الحاسوب الفائق",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "البديل: حاسوب عالي الأداء",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "البديل: حاسوب فائق مكسور السرعة",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
       "name": "وحدة التحكم بالراديو",
-      "description": "يعزز إشارات الراديو ويوجهها."
+      "description": "يعزز إشارات الراديو ويوجهها.",
+      "schemas": [
+        {
+          "name": "وحدة التحكم بالراديو",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "البديل: نظام التحكم اللاسلكي",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        },
+        {
+          "name": "البديل: وحدة الاتصال اللاسلكي",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
-      "name": "البلورة المتذبذبة",
-      "description": "دائرة إلكترونية لمذبذب تعتمد على الرنين الميكانيكي لبلورة متذبذبة لإنتاج إشارة كهربائية بتردد دقيق."
+      "name": "المتذبذب البلوري",
+      "description": "دائرة إلكترونية لمذبذب تعتمد على الرنين الميكانيكي لبلورة متذبذبة لإنتاج إشارة كهربائية بتردد دقيق.",
+      "schemas": [
+        {
+          "name": "المتذبذب البلوري",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "البديل: المتذبذب البلوري المعزول",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "المتذبذب التراكبي",
-      "description": "An oscillator circuit that uses the mechanical resonance of a vibrating crystal to create a string vibration with a precise frequency. Often used in teleportation technology and dimensional manipulation."
+      "description": "An oscillator circuit that uses the mechanical resonance of a vibrating crystal to create a string vibration with a precise frequency. Often used in teleportation technology and dimensional manipulation.",
+      "schemas": [
+        {
+          "name": "المتذبذب التراكبي",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
       "name": "ألماس",
-      "description": "ألماس صناعي يتم إنتاجه من خلال تعريض الفحم لدرجات حرارة وضغط شديدين. يستخدم في إنتاج البلورات الزمنية وبلورات المادة المظلمة. استهلاك الطاقة: 250-750 ميغاواط (المتوسط ​​500 ميغاواط)."
+      "description": "ألماس صناعي يتم إنتاجه من خلال تعريض الفحم لدرجات حرارة وضغط شديدين. يستخدم في إنتاج البلورات الزمنية وبلورات المادة المظلمة. استهلاك الطاقة: 250-750 ميجاوات (المتوسط 500 ميجاوات).",
+      "schemas": [
+        {
+          "name": "ألماس",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "البديل: ألماس البترول",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "البديل: ألماس ضبابي",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "البديل: ألماس قائم على النفط",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        },
+        {
+          "name": "البديل: ألماس مُحسن",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 4,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        },
+        {
+          "name": "البديل: ألماس وردي",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 5,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
       "name": "البلورة الزمنية",
-      "description": "البلورات الزمنية هي نوع من الألماس الذي تم إعادة تكوينه على المستوى دون الذري في جهاز التحويل لتشكيل بنية ذاتية التنظيم ذات دورة زمنية. بفضل هذه الخاصية، يمكن استخدام البلورات الزمنية في تطوير تقنيات المعالجة والتخزين الكمّي."
+      "description": "البلورات الزمنية هي نوع من الألماس الذي تم إعادة تكوينه على المستوى دون الذري في جهاز التحويل لتشكيل بنية ذاتية التنظيم ذات دورة زمنية. بفضل هذه الخاصية، يمكن استخدام البلورات الزمنية في تطوير تقنيات المعالجة والتخزين الكمّي.",
+      "schemas": [
+        {
+          "name": "البلورة الزمنية",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
       "name": "بلورة المادة المظلمة",
-      "description": "بقايا المادة المظلمة المركزة، المعزولة داخل وعاء بلوري. يسمح هذا الشكل من الاحتواء باستخدام المادة المظلمة بشكل أفضل في عمليات إنتاج أخرى. استهلاك الطاقة: 500-1500 ميغاواط (المتوسط ​​1000 ميغاواط)."
+      "description": "بقايا المادة المظلمة المركزة، المعزولة داخل وعاء بلوري. يسمح هذا الشكل من الاحتواء باستخدام المادة المظلمة بشكل أفضل في عمليات إنتاج أخرى. استهلاك الطاقة: 500-1500 ميجاوات (المتوسط 1000 ميجاوات).",
+      "schemas": [
+        {
+          "name": "بلورة المادة المظلمة",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "البديل: المادة المظلمة المتبلورة",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "البديل: مصيدة المادة المظلمة",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
       "name": "الخلية الأحادية",
-      "description": "تُستخدم لتفكيك الزمان والمكان. ضرورية لتشغيل البوابات."
+      "description": "تُستخدم لتفكيك الزمان والمكان. ضرورية لتشغيل البوابات.",
+      "schemas": [
+        {
+          "name": "الخلية الأحادية",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
       "name": "المعالج العصبي الكمّي",
-      "description": "يستخدم المعالج العصبي الكمّي مزيجًا من بنية الشبكات العصبية وتقنيات الحوسبة الكمّية لتحقيق أداء غير مسبوق. وقد ساعدت هذه التقنية في تحقيق بعض من أكبر التقدمات في مجال الذكاء الاصطناعي والهندسة النسبية لشركة FICSIT."
+      "description": "يستخدم المعالج العصبي الكمّي مزيجًا من بنية الشبكات العصبية وتقنيات الحوسبة الكمّية لتحقيق أداء غير مسبوق. وقد ساعدت هذه التقنية في تحقيق بعض من أكبر التقدمات في مجال الذكاء الاصطناعي والهندسة النسبية لشركة FICSIT.",
+      "schemas": [
+        {
+          "name": "المعالج العصبي الكمّي",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
       "name": "مصفوفة الطاقة الغريبة",
-      "description": "تُستخدم هذه المصفوفة المعقدة من المادة المكثفة لتحسين أداء معزز الطاقة الغريبة. في البداية، تم تصميمها كبديل لبلورات سومرز، لكن مصفوفة الطاقة الغريبة الصناعية لا يمكنها الحفاظ على ارتباط الطاقة متعددة الأبعاد بشكل مستقل. ومع ذلك، فإنها قادرة على استقرار تدفق الطاقة الناتج عن بلورات سومرز بفعالية."
+      "description": "تُستخدم هذه المصفوفة المعقدة من المادة المكثفة لتحسين أداء معزز الطاقة الغريبة. في البداية، تم تصميمها كبديل لبلورات سومرز، لكن مصفوفة الطاقة الغريبة الصناعية لا يمكنها الحفاظ على ارتباط الطاقة متعددة الأبعاد بشكل مستقل. ومع ذلك، فإنها قادرة على استقرار تدفق الطاقة الناتج عن بلورات سومرز بفعالية.",
+      "schemas": [
+        {
+          "name": "مصفوفة الطاقة الغريبة",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "علبة فارغة",
-      "description": "تستخدم لتعبئة السوائل من أجل نقلها."
+      "description": "تستخدم لتعبئة السوائل من أجل نقلها.",
+      "schemas": [
+        {
+          "name": "تفريغ الماء",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "تفريغ النفط",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "تفريغ الوقود",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "تفريغ الوقود الحيوي",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "تفريغ الوقود الفائق",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "تفريغ بقايا الزيت الثقيل",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "تفريغ حمض الكبريتيك",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "تفريغ محلول الألومينا",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "علبة فارغة",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 8,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "البديل: علبة فولاذية",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 9,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        },
+        {
+          "name": "البديل: علبة معدنية مغلفة بالنحاس",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 10,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "خزان سوائل فارغ",
-      "description": "يتم استخدامه لتعبئة الغازات والسوائل المتبخرة من أجل نقلها."
+      "description": "يتم استخدامه لتعبئة الغازات والسوائل المتبخرة من أجل نقلها.",
+      "schemas": [
+        {
+          "name": "تفريغ الوقود المؤين",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "تفريغ حمض النيتريك",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "تفريغ غاز النيتروجين",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "تفريغ وقود الصواريخ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "خزان سوائل فارغ",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 4,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
-      "name": "مكعب مضغوط",
-      "description": "يحول القوة الخارجية إلى ضغط داخلي. يُستخدم لاحتواء المواد غير المستقرة ذات الطاقة العالية."
+      "name": "مكعب تحويل الضغط",
+      "description": "يحول القوة الخارجية إلى ضغط داخلي. يُستخدم لاحتواء المواد غير المستقرة ذات الطاقة العالية.",
+      "schemas": [
+        {
+          "name": "مكعب تحويل الضغط",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "المياه المعبأة",
-      "description": "الماء, المُعبأ للنقل بوسائل بديلة."
+      "description": "الماء, المُعبأ للنقل بوسائل بديلة.",
+      "schemas": [
+        {
+          "name": "المياه المعبأة",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "محلول الألومينا المعبأ",
-      "description": "محلول الألومينا, مُعبأ للنقل بوسائل بديلة."
+      "description": "محلول الألومينا, مُعبأ للنقل بوسائل بديلة.",
+      "schemas": [
+        {
+          "name": "محلول الألومينا المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "حمض الكبريتيك المعبأ",
-      "description": "حمض الكبريتيك, مُعبأ للنقل بوسائل بديلة."
+      "description": "حمض الكبريتيك, مُعبأ للنقل بوسائل بديلة.",
+      "schemas": [
+        {
+          "name": "حمض الكبريتيك المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "حمض النيتريك المعبأ",
-      "description": "حمض النيتريك, مُعبأ للنقل بوسائل بديلة."
+      "description": "حمض النيتريك, مُعبأ للنقل بوسائل بديلة.",
+      "schemas": [
+        {
+          "name": "حمض النيتريك المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "غاز النيتروجين المعبأ",
-      "description": "غاز النيتروجين, مُعبأ للنقل بوسائل بديلة."
+      "description": "غاز النيتروجين, مُعبأ للنقل بوسائل بديلة.",
+      "schemas": [
+        {
+          "name": "غاز النيتروجين المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "أوراق الشجر",
-      "description": "تستخدم بشكل أساسي كوقود. يمكن لمحارق الكتلة الحيوية والمركبات استخدام أوراق الأشجار كمصدر للطاقة."
+      "description": "يُستخدم بشكل أساسي كوقود. يمكن لمحارق الكتلة الحيوية والمركبات استخدام أوراق الأشجار كمصدر للطاقة."
     },
     "Desc_Mycelia_C": {
       "name": "فطر الميسيليا",
@@ -415,67 +2257,279 @@
     },
     "Desc_Wood_C": {
       "name": "الخشب",
-      "description": "تستخدم بشكل أساسي كوقود. يمكن لمحارق الكتلة الحيوية والمركبات استخدام الخشب كمصدر للطاقة."
+      "description": "يُستخدم بشكل أساسي كوقود. يمكن لمحارق الكتلة الحيوية والمركبات استخدام الخشب كمصدر للطاقة."
     },
     "Desc_GenericBiomass_C": {
-      "name": "الطاقة العضوية",
-      "description": "تستخدم بشكل أساسي كوقود. يمكن لمحارق الكتلة الحيوية والمركبات استخدامها للحصول على للطاقة. الكتلة الحيوية أكثر كفاءة في استهلاك الطاقة مقارنةً بالمواد البيولوجية الخام."
+      "name": "الكتلة الحيوية",
+      "description": "يُستخدم بشكل أساسي كوقود. يمكن لمحارق الكتلة الحيوية والمركبات استخدامها للحصول على للطاقة. الكتلة الحيوية أكثر كفاءة في استهلاك الطاقة مقارنةً بالمواد البيولوجية الخام.",
+      "schemas": [
+        {
+          "name": "الكتلة الحيوية (أوراق أشجار)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "الكتلة الحيوية (الخشب)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "الكتلة الحيوية (الميسيليا)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "الكتلة الحيوية (بروتين كائن فضائي)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "الفحم المضغوط",
-      "description": "بديل أكثر كفاءة بكثير من الفحم. يُستخدم كوقود للمركبات والمولدات التي تعمل بالفحم."
+      "description": "بديل أكثر كفاءة بكثير من الفحم. يُستخدم كوقود للمركبات والمولدات التي تعمل بالفحم.",
+      "schemas": [
+        {
+          "name": "البديل: الفحم المضغوط",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "1::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "الوقود المؤين",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "وقود الصواريخ",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "البديل: وقود الأيونات المظلمة",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        },
+        {
+          "name": "البديل: وقود صواريخ النيتروجين",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "النفط المعبأ",
-      "description": "نفط خام معبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات."
+      "description": "نفط خام معبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات.",
+      "schemas": [
+        {
+          "name": "النفط المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "بقايا الزيت الثقيل المعبأ",
-      "description": "بقايا الزيت الثقيل معبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات."
+      "description": "بقايا الزيت الثقيل معبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات.",
+      "schemas": [
+        {
+          "name": "بقايا الزيت الثقيل المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "الوقود الحيوي الصلب",
-      "description": "أكثر أشكال الكتل الحيوية الصلبة كفاءة في استخدام واستهلاك الطاقة. يمكن استخدامه كوقود للمنشار."
+      "description": "أكثر أشكال الكتل الحيوية الصلبة كفاءة في استخدام واستهلاك الطاقة. يمكن استخدامه كوقود للمنشار.",
+      "schemas": [
+        {
+          "name": "الوقود الحيوي الصلب",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "الوقود المعبأ",
-      "description": "وقود سائل, معبأ في حاويات لوسائل النقل. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة."
+      "description": "وقود سائل, معبأ في حاويات لوسائل النقل. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "الوقود المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "البديل: علبة وقود مخفف",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "الوقود الحيوي المعبأ",
-      "description": "وقود حيوي سائل, معبأ في حاويات لوسائل النقل. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة."
+      "description": "وقود حيوي سائل, معبأ في حاويات لوسائل النقل. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "الوقود الحيوي المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "الوقود الفائق المعبأ",
-      "description": "وقود توربيني معبأ في حاويات ليسهل نقله. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة."
+      "description": "وقود توربيني معبأ في حاويات ليسهل نقله. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "الوقود الفائق المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
       "name": "وقود الصواريخ المعبأ",
-      "description": "وقود صواريخ, مُعبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة."
+      "description": "وقود صواريخ, مُعبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "وقود الصواريخ المعبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
       "name": "وقود مؤين معبأ",
-      "description": "وقود مؤين, مُعبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة."
+      "description": "وقود مؤين, مُعبأ للنقل بوسائل بديلة. يمكن استخدامه كوقود للمركبات و الحقيبة النفاثة.",
+      "schemas": [
+        {
+          "name": "وقود مؤين معبأ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "قضبان وقود اليورانيوم",
-      "description": "يُستخدم كوقود لمحطات الطاقة النووية. تحذير: تُنتج نفايات يورانيوم مشعة عند الاستهلاك. تحذير: مستوى الإشعاع معتدل."
+      "description": "تُستخدم كوقود لمحطات الطاقة النووية. تحذير: تُنتج نفايات يورانيوم مشعة عند الاستهلاك. تحذير: مستوى الإشعاع معتدل.",
+      "schemas": [
+        {
+          "name": "قضبان وقود اليورانيوم",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "البديل: وحدة وقود اليورانيوم",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "قضبان وقود البلوتونيوم",
-      "description": "يُستخدم كوقود لمحطات الطاقة النووية. تحذير: تُنتج نفايات بلوتونيوم مشعة عند استهلاكها. تحذير: مستوى الإشعاع مرتفع."
+      "description": "تُستخدم كوقود لمحطات الطاقة النووية. تحذير: تُنتج نفايات بلوتونيوم مشعة عند استهلاكها. تحذير: مستوى الإشعاع مرتفع.",
+      "schemas": [
+        {
+          "name": "قضبان وقود البلوتونيوم",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "البديل: وحدة وقود البلوتونيوم",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "المسحوق الأسود",
-      "description": "مسحوق متفجر يُستخدم عادة في إنتاج المتفجرات البسيطة."
+      "description": "مسحوق متفجر يُستخدم عادة في إنتاج المتفجرات البسيطة.",
+      "schemas": [
+        {
+          "name": "المسحوق الأسود",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "البديل: المسحوق الأسود الناعم",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "البارود الخالي من الدخان",
-      "description": "مسحوق متفجر يُستخدم عادة في تصنيع الأسلحة النارية الحديثة."
+      "description": "مسحوق متفجر يُستخدم عادة في تصنيع الأسلحة النارية الحديثة.",
+      "schemas": [
+        {
+          "name": "البارود الخالي من الدخان",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "فلتر الغاز",
-      "description": "يصفّي السموم والملوثات من الهواء عند استخدامه مع قناع الغاز."
+      "description": "يصفّي السموم والملوثات من الهواء عند استخدامه مع قناع الغاز.",
+      "schemas": [
+        {
+          "name": "فلتر الغاز",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "خرطوشة الألوان",
@@ -487,91 +2541,324 @@
     },
     "Desc_HazmatFilter_C": {
       "name": "فلتر مشبع باليود",
-      "description": "يمتص الجزيئات المشعة عند استخدامه مع بدلة المواد الخطرة."
+      "description": "يمتص الجزيئات المشعة عند استخدامه مع بدلة المواد الخطرة.",
+      "schemas": [
+        {
+          "name": "فلتر مشبع باليود",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "أسياخ الحديد",
-      "description": "يمكن إطلاقها باستخدام بندقية الأسياخ لأغراض الدفاع عن النفس."
+      "description": "يمكن إطلاقها باستخدام بندقية الأسياخ لأغراض الدفاع عن النفس.",
+      "schemas": [
+        {
+          "name": "أسياخ الحديد",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "أسياخ الحديد الكهربائية",
-      "description": "يصعق الهدف عند الإصابة، ويشله لفترة قصيرة. مدة الصعق: 5 ثواني"
+      "description": "تسبب صدمة كهربائية للهدف عند الإصابة، مما يؤدي إلى شل حركته لفترة قصيرة. مدة الصعق: 5 ثواني",
+      "schemas": [
+        {
+          "name": "أسياخ الحديد الكهربائية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
       "name": "أسياخ الحديد المتشظية",
-      "description": "تتكسر عند إطلاقها، مما يطلق شظايا مميتة ذات انتشار واسع ولكن بمدى محدود."
+      "description": "تتكسر عند إطلاقها، مما يطلق شظايا مميتة ذات انتشار واسع ولكن بمدى محدود.",
+      "schemas": [
+        {
+          "name": "أسياخ الحديد المتشظية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "أسياخ الحديد المتفجرة",
-      "description": "تنفجر عند الاصطدام وتسبب أضرارا جسيمة."
+      "description": "تنفجر عند الاصطدام وتسبب أضرارا جسيمة.",
+      "schemas": [
+        {
+          "name": "أسياخ الحديد المتفجرة",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "ذخيرة البندقية",
-      "description": "تستخدم ذخيرة البندقية القياسية لإثبات التفوق على العدو."
+      "description": "تستخدم ذخيرة البندقية القياسية لإثبات التفوق على العدو.",
+      "schemas": [
+        {
+          "name": "ذخيرة البندقية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "ذخيرة بندقية موجهة",
-      "description": "نظام توجيه الطلقات المدمج في هذه الذخيرة يسمح لها بضرب أي هدف بدقة داخل منطقة المؤشر. مفيد بشكل خاص ضد التهديدات سريعة الحركة، أو للرواد الذين لا يستطيعون التصويب نحو الهدف بشكل جيد."
+      "description": "نظام توجيه الطلقات المدمج في هذه الذخيرة يسمح لها بضرب أي هدف بدقة داخل منطقة المؤشر. مفيد بشكل خاص ضد التهديدات سريعة الحركة، أو للرواد الذين لا يستطيعون التصويب نحو الهدف بشكل جيد.",
+      "schemas": [
+        {
+          "name": "ذخيرة بندقية موجهة",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "ذخيرة بندقية فائقة",
-      "description": "خفيفة الوزن، مدمجة، وغير مستقرة. توفر هذه الطلقات سعة عالية ومعدل إطلاق نار مرتفع على حساب الدقة."
+      "description": "خفيفة الوزن، مدمجة، وغير مستقرة. توفر هذه الطلقات سعة عالية ومعدل إطلاق نار مرتفع على حساب الدقة.",
+      "schemas": [
+        {
+          "name": "ذخيرة بندقية فائقة",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "ذخيرة بندقية فائقة",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
-      "name": "نوفل",
-      "description": "قنبلة متفجرة بسيطة مفيدة لإزالة الصخور والنباتات والعوائق الأخرى."
+      "name": "قنبلة نوفل",
+      "description": "قنبلة متفجرة بسيطة مفيدة لإزالة الصخور والنباتات والعوائق الأخرى.",
+      "schemas": [
+        {
+          "name": "قنبلة نوفل",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "قنبلة نوفل الغازية",
-      "description": "تخلق سحابة غاز قاتلة بدلاً من الانفجار العادي."
+      "description": "تخلق سحابة غاز قاتلة بدلاً من الانفجار العادي.",
+      "schemas": [
+        {
+          "name": "قنبلة نوفل الغازية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "قنبلة نوفل النبضية",
-      "description": "تُنتج موجة صادمة قوية بدلاً من الانفجار العادي."
+      "description": "تُنتج موجة صادمة قوية بدلاً من الانفجار العادي.",
+      "schemas": [
+        {
+          "name": "قنبلة نوفل النبضية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "قنبلة نوفل العنقودية",
-      "description": "تنفجر إلى عدة انفجارات أصغر. مفيدة لتطهير مساحات كبيرة من النباتات وغيرها من العوائق."
+      "description": "تنفجر إلى عدة انفجارات أصغر. مفيدة لتطهير مساحات كبيرة من النباتات وغيرها من العوائق.",
+      "schemas": [
+        {
+          "name": "قنبلة نوفل العنقودية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "قنبلة نوفل النووية",
-      "description": "Uses a nuclear fission reaction to generate a massive explosion. تنبيه: قبل التفجير، تأكد من عدم وجود منشآت FICSIT في منطقة الانفجار."
+      "description": "تستخدم تفاعل الانشطار النووي لتوليد انفجار ضخم. تحذير: تأكد من خلو منطقة الانفجار من جميع ممتلكات شركة FICSIT قبل التفجير.",
+      "schemas": [
+        {
+          "name": "قنبلة نوفل النووية",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "قضيب التحكم الكهرومغناطيسي",
-      "description": "ينظم تدفق الطاقة من خلال الكهرومغناطيسية."
+      "description": "ينظم تدفق الطاقة من خلال الكهرومغناطيسية.",
+      "schemas": [
+        {
+          "name": "قضيب التحكم الكهرومغناطيسي",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "البديل: قضيب التوصيل الكهرومغناطيسي",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
       "name": "خلية اليورانيوم المغلفة",
-      "description": "تُستخدم لإنتاج قضبان وقود اليورانيوم لإنتاج الطاقة النووية. مصنوعة من خام اليورانيوم. تحذير: مستوى الإشعاع منخفض."
+      "description": "تُستخدم لإنتاج قضبان وقود اليورانيوم لإنتاج الطاقة النووية. مصنوعة من خام اليورانيوم. تحذير: مستوى الإشعاع منخفض.",
+      "schemas": [
+        {
+          "name": "خلية اليورانيوم المغلفة",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "البديل: خلية اليورانيوم المشبع",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
       "name": "اليورانيوم غير الانشطاري",
-      "description": "اليورانيوم-238 هو نظير غير انشطاري، ما يعني أنه لا يمكن استخدامه في الانشطار النووي. لكن يمكن تحويله إلى بلوتونيوم انشطاري في المسرّع الجزيئي. تحذير: مستوى الإشعاع منخفض."
+      "description": "اليورانيوم-238 هو نظير غير انشطاري، ما يعني أنه لا يمكن استخدامه في الانشطار النووي. لكن يمكن تحويله إلى بلوتونيوم انشطاري في المسرّع الجزيئي. تحذير: مستوى الإشعاع منخفض.",
+      "schemas": [
+        {
+          "name": "اليورانيوم غير الانشطاري",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "البديل: اليورانيوم المخصب",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "حبيبات البلوتونيوم",
-      "description": "يتم إنتاجها في مسرّع الجسيمات من خلال تحويل اليورانيوم الغير قابل للانشطار. تُستخدم لإنتاج خلايا البلوتونيوم المغلفة لإنتاج قضبان وقود البلوتونيوم. استهلاك الطاقة: 250-750 ميغاواط (المتوسط ​​500 ميغاواط). تحذير: مستوى الإشعاع معتدل."
+      "description": "يتم إنتاجها في مسرّع الجسيمات من خلال تحويل اليورانيوم الغير قابل للانشطار. تُستخدم لإنتاج خلايا البلوتونيوم المغلفة لإنتاج قضبان وقود البلوتونيوم. استهلاك الطاقة: 250-750 ميجاوات (المتوسط 500 ميجاوات). تحذير: مستوى الإشعاع معتدل.",
+      "schemas": [
+        {
+          "name": "حبيبات البلوتونيوم",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "خلية البلوتونيوم المغلفة",
-      "description": "حبيبات البلوتونيوم المغلفة بالخرسانة. تُستخدم في إنتاج قضبان وقود البلوتونيوم لتوليد الطاقة النووية. استهلاك الطاقة: 250-750 ميغاواط (المتوسط ​​500 ميغاواط). تحذير: مستوى الإشعاع معتدل."
+      "description": "حبيبات البلوتونيوم المغلفة بالخرسانة. تُستخدم في إنتاج قضبان وقود البلوتونيوم لتوليد الطاقة النووية. استهلاك الطاقة: 250-750 ميجاوات (المتوسط 500 ميجاوات). تحذير: مستوى الإشعاع معتدل.",
+      "schemas": [
+        {
+          "name": "خلية البلوتونيوم المغلفة",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "البديل: خلية البلوتونيوم الفورية",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "فيكسونيوم",
-      "description": "استخدام وإنتاج هذه المادة محظور تماماً. على الأرض، بالطبع. لا توجد قواعد في الفضاء، فقط الكفاءة. استهلاك الطاقة: 500-1500 ميغاواط (المتوسط ​​1000 ميغاواط). تحذير: مستوى الإشعاع معتدل."
+      "description": "استخدام وإنتاج هذه المادة محظور تماماً. على الأرض، بالطبع. لا توجد قواعد في الفضاء، فقط الكفاءة. استهلاك الطاقة: 500-1500 ميجاوات (المتوسط 1000 ميجاوات). تحذير: مستوى الإشعاع معتدل.",
+      "schemas": [
+        {
+          "name": "فيكسونيوم",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "قضيب وقود فيكسونيوم",
-      "description": "يُستخدم كوقود لمحطات الطاقة النووية. كان مصدر الطاقة الذي وضع FICSIT على الخريطة. حرفياً. الفوهة لا تزال موجودة. تحذير: مستوى الإشعاع معتدل."
+      "description": "تُستخدم كوقود لمحطات الطاقة النووية. كان مصدر الطاقة الذي وضع FICSIT على الخريطة. حرفياً. الفوهة لا تزال موجودة. تحذير: مستوى الإشعاع معتدل.",
+      "schemas": [
+        {
+          "name": "قضيب وقود فيكسونيوم",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "نفايات اليورانيوم",
-      "description": "المنتج الثانوي الناتج عن استخدام قضبان وقود اليورانيوم في محطة الطاقة النووية. يمكن استخلاص اليورانيوم غير القابل للانشطار. تعامل معه بحذر. تحذير: مستوى الإشعاع مرتفع."
+      "description": "المنتج الثانوي الناتج عن استخدام قضبان وقود اليورانيوم في محطة الطاقة النووية. يمكن استخلاص اليورانيوم غير القابل للانشطار. تعامل معه بحذر. تحذير: مستوى الإشعاع مرتفع.",
+      "schemas": [
+        {
+          "name": "نفايات اليورانيوم",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "نفايات البلوتونيوم",
-      "description": "المنتج الثانوي الناتج عن استخدام قضبان وقود البلوتونيوم في محطة الطاقة النووية. يجب تخزينه في مكان آمن والتعامل معه بحذر. تحذير: مستوى الإشعاع مرتفع للغاية."
+      "description": "المنتج الثانوي الناتج عن استخدام قضبان وقود البلوتونيوم في محطة الطاقة النووية. يجب تخزينه في مكان آمن والتعامل معه بحذر. تحذير: مستوى الإشعاع مرتفع للغاية.",
+      "schemas": [
+        {
+          "name": "نفايات البلوتونيوم",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "بزاقة الطاقة الزرقاء",
@@ -587,7 +2874,37 @@
     },
     "Desc_CrystalShard_C": {
       "name": "شظية طاقة",
-      "description": "مخاط بزاقة الطاقة مضغوط في شظية صلبة تشبه البلورة. ينبعث منها طاقة غريبة."
+      "description": "مخاط بزاقة الطاقة مضغوط في شظية صلبة تشبه البلورة. ينبعث منها طاقة غريبة.",
+      "schemas": [
+        {
+          "name": "شظية الطاقة الاصطناعية",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "شظية طاقة (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "شظية طاقة (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "شظية طاقة (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "قسيمة FICSIT",
@@ -595,51 +2912,180 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "الصفيحة الذكية",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "الجزء 1# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع.",
+      "schemas": [
+        {
+          "name": "الصفيحة الذكية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "البديل: الصفيحة الذكية البلاستيكية",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "الهيكل المتعدد الاستخدامات",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "الجزء 2# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع.",
+      "schemas": [
+        {
+          "name": "الهيكل المتعدد الاستخدامات",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "البديل: الهيكل المرن",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "الأسلاك الآلية",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "الجزء 3# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع.",
+      "schemas": [
+        {
+          "name": "الأسلاك الآلية",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "البديل: الأسلاك الآلية السريعة",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "المحرك المعياري",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "الجزء 4# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع.",
+      "schemas": [
+        {
+          "name": "المحرك المعياري",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "وحدة التحكم الذكية",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "الجزء 5# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع.",
+      "schemas": [
+        {
+          "name": "وحدة التحكم الذكية",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "نظام إدارة التجميع",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. تم تصميم هذا النظام الحاسوبي السريع والدقيق بشكل خاص لإدارة مشروع التجميع: مرحلة التجميع."
+      "description": "الجزء 6# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع. تم تصميم هذا النظام الحاسوبي السريع والدقيق بشكل خاص لإدارة مشروع التجميع: مرحلة التجميع.",
+      "schemas": [
+        {
+          "name": "نظام إدارة التجميع",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "مولد المجال المغناطيسي",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. تستخدم هذه المولدات المعيارية مغناطيسات فائقة التوصيل وكميات هائلة من الطاقة لإنتاج مجال مغناطيسي قوي وقابل للتمدد بسهولة."
+      "description": "الجزء 7# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع. تستخدم هذه المولدات المعيارية مغناطيسات فائقة التوصيل وكميات هائلة من الطاقة لإنتاج مجال مغناطيسي قوي وقابل للتمدد بسهولة.",
+      "schemas": [
+        {
+          "name": "مولد المجال المغناطيسي",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "صاروخ الدفع الحراري",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. يستخدم الحرارة الشديدة لتوليد البلازما عالية الضغط واللازمة لتشغيل مشروع التجميع."
+      "description": "الجزء 8# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع. يستخدم الحرارة الشديدة لتوليد البلازما عالية الضغط واللازمة لتشغيل مشروع التجميع.",
+      "schemas": [
+        {
+          "name": "صاروخ الدفع الحراري",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
-      "name": "عجينة نووية",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. استهلاك الطاقة: 500-1500 ميغاواط (المتوسط ​​1000 ميغاواط). المعكرونة النووية هي مادة متدهورة ذات كثافة عالية للغاية، تتشكل تحت ضغط شديد يقوم بضغط البروتونات والإلكترونات معًا لتكوين النيوترونات. يُعتقد أنها توجد بشكل طبيعي ضمن قشرة النجوم النيوترونية."
+      "name": "المعكرونة النووية",
+      "description": "الجزء 9# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع. استهلاك الطاقة: 500-1500 ميجاوات (المتوسط 1000 ميجاوات). المعكرونة النووية هي مادة متدهورة ذات كثافة عالية للغاية، تتشكل تحت ضغط شديد يقوم بضغط البروتونات والإلكترونات معًا لتكوين النيوترونات. يُعتقد أنها توجد بشكل طبيعي ضمن قشرة النجوم النيوترونية.",
+      "schemas": [
+        {
+          "name": "المعكرونة النووية",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "الطابعة البيوكيميائية",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. تسبق منافساتها بسنوات، تُستخدم هذه الطابعة ثلاثية الأبعاد المتقدمة في تصنيع الموارد البيولوجية الصناعية."
+      "description": "الجزء 10# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع. تسبق منافساتها بسنوات، تُستخدم هذه الطابعة ثلاثية الأبعاد المتقدمة في تصنيع الموارد البيولوجية الصناعية.",
+      "schemas": [
+        {
+          "name": "الطابعة البيوكيميائية",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "محرك التلاعب الباليستي",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. تتطلب محركات التلاعب كمية كبيرة من الطاقة لتفعيلها، لذا كان من المنطقي تثبيت هذه المحركات على الصواريخ. بالإضافة إلى ذلك، تم تحسين نتائج المراقبة بشكل كبير عندما تم إزالة أجهزة المراقبة من محركات التلاعب أثناء التفعيل."
+      "description": "الجزء 11# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع. تتطلب محركات التلاعب كمية كبيرة من الطاقة لتفعيلها، لذا كان من المنطقي تثبيت هذه المحركات على الصواريخ. بالإضافة إلى ذلك، تم تحسين نتائج المراقبة بشكل كبير عندما تم إزالة أجهزة المراقبة من محركات التلاعب أثناء التفعيل.",
+      "schemas": [
+        {
+          "name": "محرك التلاعب الباليستي",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "خادم الذكاء الاصطناعي",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). النمو هو المعيار الذي نقيس به النجاح."
+      "description": "الجزء 12# من المشروع. قم بشحنه عبر مصعد الفضاء لإكمال مراحل مشروع التجميع. استهلاك الطاقة: 0-2000 ميجاوات (المتوسط 1000 ميجاوات). النمو هو المعيار الذي نقيس به النجاح.",
+      "schemas": [
+        {
+          "name": "خادم الذكاء الاصطناعي",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -776,7 +3222,7 @@
       "name": "محطة الشاحنات"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "محطة شاحنات السوائل"
     },
     "Build_DroneStation_C": {
       "name": "محطة الطائرات"

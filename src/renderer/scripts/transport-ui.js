@@ -190,24 +190,24 @@
     return Promise.resolve();
   }
 
-  function localeIsIt() {
-    return (window.I18nUI?.getLocale?.() || 'it').toLowerCase().startsWith('it');
+  function vehicleLocaleCode() {
+    return (window.I18nUI?.getLocale?.() || 'en').toLowerCase().split(/[_-]/)[0];
   }
 
-  /** IT → nome italiano; altre lingue → inglese (nomi ufficiali Satisfactory). */
   function vehicleDisplayName(vehicle) {
     if (!vehicle) return '';
-    if (localeIsIt()) {
-      return vehicle.name_it || vehicle.name || vehicle.slug || '';
-    }
-    return vehicle.name_en || vehicle.name || vehicle.slug || '';
+    const locale = vehicleLocaleCode();
+    if (locale === 'it') return vehicle.name_it || vehicle.name || vehicle.slug || '';
+    return vehicle.names?.[locale] || vehicle.name_en || vehicle.name || vehicle.slug || '';
   }
 
   function vehicleUnitLabel(vehicle, count) {
     if (!vehicle) return t('transport.unitsGeneric', { count });
-    const label = localeIsIt()
-      ? vehicle.unit_label_it || vehicleDisplayName(vehicle)
-      : vehicle.unit_label_en || vehicleDisplayName(vehicle);
+    const locale = vehicleLocaleCode();
+    const label =
+      locale === 'it'
+        ? vehicle.unit_label_it || vehicleDisplayName(vehicle)
+        : vehicle.unit_labels?.[locale] || vehicle.unit_label_en || vehicleDisplayName(vehicle);
     return `${count} ${label}`;
   }
 

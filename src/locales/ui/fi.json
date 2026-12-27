@@ -827,6 +827,25 @@
     "backspaceAria": "Poista numero",
     "clipboardAria": "Leikepöytä",
     "copy": "Kopioi",
-    "paste": "Liitä"
+    "paste": "Liitä",
+    "mcTitle": "Tyhjennä muisti",
+    "mrTitle": "Palauta muisti",
+    "mPlusTitle": "Lisää muistiin",
+    "mMinusTitle": "Vähennä muistista",
+    "msTitle": "Tallenna muistiin"
+  },
+  "splash": {
+    "preparing": "Valmistellaan tietoja…"
+  },
+  "boot": {
+    "failedTitle": "Factory Managerin käynnistys epäonnistui"
+  },
+  "dialogs": {
+    "allFiles": "Kaikki tiedostot",
+    "exportPng": "Vie puu PNG-kuvana",
+    "exportProduction": "Vie tuotantosuunnitelma",
+    "importProduction": "Tuo tuotantosuunnitelma",
+    "exportEnergy": "Vie energiasuunnitelma",
+    "importEnergy": "Tuo energiasuunnitelma"
   }
 }

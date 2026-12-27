@@ -827,6 +827,25 @@
     "backspaceAria": "Cijfer wissen",
     "clipboardAria": "Klembord",
     "copy": "Kopiëren",
-    "paste": "Plakken"
+    "paste": "Plakken",
+    "mcTitle": "Geheugen wissen",
+    "mrTitle": "Geheugen oproepen",
+    "mPlusTitle": "Bij geheugen optellen",
+    "mMinusTitle": "Van geheugen aftrekken",
+    "msTitle": "In geheugen opslaan"
+  },
+  "splash": {
+    "preparing": "Gegevens voorbereiden…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager kon niet starten"
+  },
+  "dialogs": {
+    "allFiles": "Alle bestanden",
+    "exportPng": "Boom als PNG exporteren",
+    "exportProduction": "Productieplan exporteren",
+    "importProduction": "Productieplan importeren",
+    "exportEnergy": "Energieplan exporteren",
+    "importEnergy": "Energieplan importeren"
   }
 }

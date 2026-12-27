@@ -827,6 +827,25 @@
     "backspaceAria": "حذف رقم",
     "clipboardAria": "کلیپ‌بورد",
     "copy": "کپی",
-    "paste": "چسباندن"
+    "paste": "چسباندن",
+    "mcTitle": "پاک کردن حافظه",
+    "mrTitle": "بازیابی حافظه",
+    "mPlusTitle": "افزودن به حافظه",
+    "mMinusTitle": "کسر از حافظه",
+    "msTitle": "ذخیره در حافظه"
+  },
+  "splash": {
+    "preparing": "در حال آماده‌سازی داده‌ها…"
+  },
+  "boot": {
+    "failedTitle": "راه‌اندازی Factory Manager ناموفق بود"
+  },
+  "dialogs": {
+    "allFiles": "همه فایل‌ها",
+    "exportPng": "خروجی درخت PNG",
+    "exportProduction": "خروجی طرح تولید",
+    "importProduction": "ورود طرح تولید",
+    "exportEnergy": "خروجی طرح انرژی",
+    "importEnergy": "ورود طرح انرژی"
   }
 }

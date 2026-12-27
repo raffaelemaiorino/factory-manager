@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/zh/items",
     "buildings": "https://satisfactory-calculator.com/zh/buildings"
   },
-  "importedAt": "2026-07-20T19:22:06.602Z",
+  "importedAt": "2026-12-26T19:57:04.932Z",
   "itemCategories": {
     "minerali": "矿石",
     "lingotti": "金属锭",
@@ -28,7 +28,7 @@
   },
   "buildingCategories": {
     "estrazione": "开采",
-    "produzione": "生产量",
+    "produzione": "生产",
     "generatori": "发电机",
     "speciali": "特殊",
     "postazioni-di-lavoro": "工坊",
@@ -39,7 +39,7 @@
   "items": {
     "Desc_Stone_C": {
       "name": "石灰石",
-      "description": "用于制作。 基础资源，主要用于铺设牢固的地基。",
+      "description": "制造用原料。 基础资源，主要用于铺设牢固的地基。",
       "schemas": [
         {
           "name": "石灰石（硫磺）",
@@ -52,7 +52,7 @@
     },
     "Desc_OreIron_C": {
       "name": "铁矿石",
-      "description": "用于制作。 最重要的基础资源。",
+      "description": "制造用原料。 最重要的基础资源。",
       "schemas": [
         {
           "name": "铁矿石（石灰石）",
@@ -65,7 +65,7 @@
     },
     "Desc_OreCopper_C": {
       "name": "铜矿石",
-      "description": "用于制作。 基础资源，主要用于电力设施。",
+      "description": "制造用原料。 基础资源，主要用于电力设施。",
       "schemas": [
         {
           "name": "铜矿石（石英）",
@@ -104,7 +104,38 @@
       ]
     },
     "Desc_Coal_C": {
-      "name": "煤"
+      "name": "煤",
+      "description": "主要用作载具和煤炭发电机的燃料，除此以外还是生产钢铁的原料之一。",
+      "schemas": [
+        {
+          "name": "替代：木炭",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "替代：生物煤",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "煤（石灰石）",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "煤（铁）",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "粗石英",
@@ -225,10 +256,79 @@
       ]
     },
     "Desc_CopperIngot_C": {
-      "name": "铜锭"
+      "name": "铜锭",
+      "description": "用于制造最基础的零部件。",
+      "schemas": [
+        {
+          "name": "铜锭",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "替代：回火铜锭",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "替代：滤化铜锭",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "替代：铜合金锭",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "替代：高纯度铜锭",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
-      "name": "钦金锭"
+      "name": "钦金锭",
+      "description": "通过钦金矿石熔炼而成。主要用于制作先进电子元器件。",
+      "schemas": [
+        {
+          "name": "钦金锭",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "替代：回火钦金锭",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "替代：滤化钦金锭",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "替代：高纯度钦金锭",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "钢锭",
@@ -253,7 +353,7 @@
           "is_alternative": 1,
           "building_slug": "foundry",
           "sort_order": 2,
-          "fingerprint": "1::foundry::ore-iron:2:0::steel-ingot:4:0"
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
         },
         {
           "name": "替代：高碳钢锭",
@@ -323,14 +423,14 @@
           "fingerprint": "0::constructor::stone:3:0::cement:1:0"
         },
         {
-          "name": "替代: 塑性混凝土",
+          "name": "替代：塑性混凝土",
           "is_alternative": 1,
           "building_slug": "refinery",
           "sort_order": 1,
           "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
         },
         {
-          "name": "替代: 橡胶混凝土",
+          "name": "替代：橡胶混凝土",
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 2,
@@ -346,10 +446,72 @@
       ]
     },
     "Desc_QuartzCrystal_C": {
-      "name": "石英晶体"
+      "name": "石英晶体",
+      "description": "由粗石英制取，用于生产先进雷达科技和高质量显示屏。",
+      "schemas": [
+        {
+          "name": "石英晶体",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "替代：熔合石英晶体",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "替代：石英净化",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "替代：纯石英晶体",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
-      "name": "二氧化硅"
+      "name": "二氧化硅",
+      "description": "由粗石英制取，常用于玻璃构件生产、进阶精炼加工和电子元件的替代生产方式。",
+      "schemas": [
+        {
+          "name": "二氧化硅",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "氧化铝溶液",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "替代：提纯二氧化硅",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "替代：粗制二氧化硅",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "铜粉",
@@ -392,11 +554,11 @@
       ]
     },
     "Desc_PetroleumCoke_C": {
-      "name": "油焦",
-      "description": "用于制作。 从重油残渣中提炼出的富碳物质。 可当作能效较低的煤炭替代品或用于铝精炼。",
+      "name": "石油焦",
+      "description": "制造用原料。 从重油残渣中提炼出的富碳物质。 可当作能效较低的煤炭替代品或用于铝精炼。",
       "schemas": [
         {
-          "name": "油焦",
+          "name": "石油焦",
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
@@ -432,7 +594,8 @@
       ]
     },
     "Desc_AlienProtein_C": {
-      "name": "外星生物蛋白质"
+      "name": "外星生物蛋白质",
+      "description": "使用精美的打包盒封装的外星生命体碎肉。 用于医疗和外星生命体研究。"
     },
     "Desc_AlienDNACapsule_C": {
       "name": "外星DNA胶囊",
@@ -463,7 +626,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 1,
-          "fingerprint": "0::blender::alumina-solution:2:1|aluminum-casing:1:0::battery:1:0"
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
         },
         {
           "name": "碎铝渣",
@@ -477,7 +640,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 3,
-          "fingerprint": "0::blender::silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
         },
         {
           "name": "替代: 速成型碎铝渣",
@@ -618,7 +781,38 @@
       ]
     },
     "Desc_LiquidTurboFuel_C": {
-      "name": "涡轮燃油"
+      "name": "涡轮燃油",
+      "description": "一种更高效的燃油替代品。能够直接用于发电，也可以在灌装后用作载具的燃料。",
+      "schemas": [
+        {
+          "name": "导出涡轮燃油",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "涡轮燃油",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "替代：混合涡轮燃油",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        },
+        {
+          "name": "替代：重质涡轮燃油",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "氧化铝溶液",
@@ -784,7 +978,7 @@
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 1,
-          "fingerprint": "0::refinery::rocket-fuel:16:1::ionized-fuel:16:1|compacted-coal:2:0"
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
         },
         {
           "name": "替代：暗离子燃料",
@@ -807,7 +1001,7 @@
           "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
         },
         {
-          "name": "叠加振荡器",
+          "name": "叠加态振荡器",
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 1,
@@ -825,7 +1019,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 3,
-          "fingerprint": "0::quantum-encoder::quantum-energy:24:1::dark-energy:24:1"
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
         },
         {
           "name": "暗物质残渣",
@@ -846,27 +1040,148 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 6,
-          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::dark-energy:20:1"
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
         }
       ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "激发态光子物质"
+      "name": "激发态光子物质",
+      "description": "量子编码站中的所有生产配方都需要用到激发态光子物质。 通过在转化站的高能环境中促使光子与SAM物质进行剧烈反应后的最终产物。"
     },
     "Desc_IronRod_C": {
-      "name": "铁棒"
+      "name": "铁棒",
+      "description": "制造用原料。 最基础的零件之一。",
+      "schemas": [
+        {
+          "name": "铁棒",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "替代：钢棒",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        },
+        {
+          "name": "替代：铝棒",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
-      "name": "螺丝"
+      "name": "螺丝",
+      "description": "制造用原料。 最基础的零件之一。",
+      "schemas": [
+        {
+          "name": "螺丝",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "替代：钢制螺丝",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        },
+        {
+          "name": "替代：铸铁螺丝",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
-      "name": "铁板"
+      "name": "铁板",
+      "description": "制造用原料。 最基础的零件之一。",
+      "schemas": [
+        {
+          "name": "铁板",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "替代：铸钢板",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        },
+        {
+          "name": "替代：镀层铁板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
-      "name": "强化铁板"
+      "name": "强化铁板",
+      "description": "制造用原料。 一种更坚固耐用的铁板。",
+      "schemas": [
+        {
+          "name": "强化铁板",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "替代：拼接铁板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "替代：粘合铁板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "替代：铆接铁板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
-      "name": "铜板"
+      "name": "铜板",
+      "description": "制造用原料。 因其高耐腐蚀性，主要用于制造管道。",
+      "schemas": [
+        {
+          "name": "铜板",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "替代：热压铜板",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "复合铝板",
@@ -882,7 +1197,24 @@
       ]
     },
     "Desc_AluminumCasing_C": {
-      "name": "铝制外壳"
+      "name": "铝制外壳",
+      "description": "使用铝锭铸造而成的多用途容器。",
+      "schemas": [
+        {
+          "name": "铝制外壳",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "替代：复合铝外壳",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "钢管",
@@ -912,7 +1244,31 @@
       ]
     },
     "Desc_SteelPlate_C": {
-      "name": "钢梁"
+      "name": "钢梁",
+      "description": "主要用于制作一系列较为先进的建筑。",
+      "schemas": [
+        {
+          "name": "钢梁",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "替代：浇铸梁",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        },
+        {
+          "name": "替代：铝制梁",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "钢筋混凝土梁",
@@ -936,7 +1292,7 @@
     },
     "Desc_ModularFrame_C": {
       "name": "模块化框架",
-      "description": "用于制作。 多功能建筑方块。",
+      "description": "制造用原料。 多功能建筑方块。",
       "schemas": [
         {
           "name": "模块化框架",
@@ -957,15 +1313,56 @@
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 2,
-          "fingerprint": "1::assembler::iron-screw:56:0::modular-frame:2:0"
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
         }
       ]
     },
     "Desc_ModularFrameHeavy_C": {
-      "name": "重型模块化框架"
+      "name": "重型模块化框架",
+      "description": "一种更结实的多用途框架。",
+      "schemas": [
+        {
+          "name": "重型模块化框架",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "替代：重型封闭式框架",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        },
+        {
+          "name": "替代：重型柔韧框架",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
-      "name": "焊接模块化框架"
+      "name": "焊接模块化框架",
+      "description": "经过渗氮硬化工艺处理过的耐腐蚀性模块化框架，坚固却轻便。",
+      "schemas": [
+        {
+          "name": "焊接模块化框架",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "替代：热熔框架",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "F金三角",
@@ -992,7 +1389,7 @@
           "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
         },
         {
-          "name": "替代: 聚酯布料",
+          "name": "替代：聚酯织物",
           "is_alternative": 1,
           "building_slug": "refinery",
           "sort_order": 1,
@@ -1039,7 +1436,7 @@
           "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
         },
         {
-          "name": "替代: 再生橡胶",
+          "name": "替代：再生橡胶",
           "is_alternative": 1,
           "building_slug": "refinery",
           "sort_order": 1,
@@ -1055,11 +1452,35 @@
       ]
     },
     "Desc_Rotor_C": {
-      "name": "转子"
+      "name": "转子",
+      "description": "制造用原料。 马达的移动部件。",
+      "schemas": [
+        {
+          "name": "转子",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "替代：钢制转子",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        },
+        {
+          "name": "替代：铜制转子",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "定子",
-      "description": "用于制作。 马达的静止部件。",
+      "description": "制造用原料。 马达的静止部件。",
       "schemas": [
         {
           "name": "定子",
@@ -1086,22 +1507,63 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::alumina-solution:2:1|aluminum-casing:1:0::battery:1:0"
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
         },
         {
           "name": "替代：传统电池",
           "is_alternative": 1,
           "building_slug": "manufacturer",
           "sort_order": 1,
-          "fingerprint": "1::manufacturer::sulfur:6:0|plastic:8:0|wire:12:0::battery:4:0"
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
         }
       ]
     },
     "Desc_Motor_C": {
-      "name": "马达"
+      "name": "马达",
+      "description": "产生的机械力能够用于驱动从机械装置到载具的一系列物品。",
+      "schemas": [
+        {
+          "name": "马达",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "替代：牢固马达",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        },
+        {
+          "name": "替代：电磁马达",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
-      "name": "散热器"
+      "name": "散热器",
+      "description": "用于更快地散热。",
+      "schemas": [
+        {
+          "name": "散热器",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "替代：热交换器",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "冷却系统",
@@ -1115,28 +1577,162 @@
           "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
         },
         {
-          "name": "替代: 冷却装置",
+          "name": "替代：冷却装置",
           "is_alternative": 1,
           "building_slug": "blender",
           "sort_order": 1,
-          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|nitrogen-gas:24:1::cooling-system:2:0"
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
         }
       ]
     },
     "Desc_MotorLightweight_C": {
-      "name": "涡轮马达"
+      "name": "涡轮马达",
+      "description": "更加复杂，功效也更加强劲的马达。",
+      "schemas": [
+        {
+          "name": "涡轮马达",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "替代：涡轮增压马达",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        },
+        {
+          "name": "替代：涡轮电磁马达",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
-      "name": "电线"
+      "name": "电线",
+      "description": "制造用原料。 最基础的零件之一。",
+      "schemas": [
+        {
+          "name": "电线",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "替代: 钦金电线",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "替代：熔合电线",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "替代：铁制电线",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
-      "name": "电缆"
+      "name": "电缆",
+      "description": "制造用原料。 主要用于建造电源线。",
+      "schemas": [
+        {
+          "name": "电缆",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "替代：急速电缆",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "替代：绝缘电缆",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "替代：镀层电缆",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
-      "name": "急速电线"
+      "name": "急速电线",
+      "description": "钦金的高导电率和耐腐蚀性使其成为了制作小型先进电子产品的理想选择。",
+      "schemas": [
+        {
+          "name": "急速电线",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "替代：熔合急速电线",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
-      "name": "电路板"
+      "name": "电路板",
+      "description": "拥有五花八门的用途的先进电子元器件。",
+      "schemas": [
+        {
+          "name": "电路板",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "替代：电极电路板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "替代：硅基电路板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        },
+        {
+          "name": "替代：钦金电路板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "AI限制器",
@@ -1159,7 +1755,24 @@
       ]
     },
     "Desc_HighSpeedConnector_C": {
-      "name": "高速连接器"
+      "name": "高速连接器",
+      "description": "以极为高效的方式连接大量电缆与电线。采用标准化设计，因此在各个领域都有着极高的适用性。",
+      "schemas": [
+        {
+          "name": "高速连接器",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "替代：硅基高速连接器",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "活性SAM物质",
@@ -1188,23 +1801,112 @@
       ]
     },
     "Desc_Computer_C": {
-      "name": "计算机"
+      "name": "计算机",
+      "description": "复杂的逻辑机器，用于在其他机器设备中实现高级的行为控制。",
+      "schemas": [
+        {
+          "name": "计算机",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "替代：晶体计算机",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        },
+        {
+          "name": "替代：钦金计算机",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
-      "name": "超级计算机"
+      "name": "超级计算机",
+      "description": "下一代的计算机。",
+      "schemas": [
+        {
+          "name": "超级计算机",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "替代：超状态计算机",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "替代：超频超级计算机",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
-      "name": "无线电控制单元"
+      "name": "无线电控制单元",
+      "description": "能增强并引导无线电信号。",
+      "schemas": [
+        {
+          "name": "无线电控制单元",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "替代：无线电控制系统",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        },
+        {
+          "name": "替代：无线电连接单元",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
-      "name": "晶体振荡器"
+      "name": "晶体振荡器",
+      "description": "晶体振荡器式电路，利用振荡晶体的机械共振产生具有精确频率的电信号。",
+      "schemas": [
+        {
+          "name": "晶体振荡器",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "替代：绝缘晶体振荡器",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
-      "name": "叠加振荡器",
+      "name": "叠加态振荡器",
       "description": "这种振荡电路能够通过水晶震荡时的机械共振产生精确频率的弦震动。常用于传送科技以及操纵维度。",
       "schemas": [
         {
-          "name": "叠加振荡器",
+          "name": "叠加态振荡器",
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 0,
@@ -1214,7 +1916,7 @@
     },
     "Desc_Diamond_C": {
       "name": "钻石",
-      "description": "通过对煤炭施加极端高温与高压得到的人造钻石。 用于生产时间水晶与暗物质水晶。 用电量: 250-750 MW( 平均500 MW)。",
+      "description": "通过对煤炭施加极端高温与高压得到的人造钻石。 用于生产时间水晶与暗物质水晶。 耗电水平：250-750MW（平均500MW）。",
       "schemas": [
         {
           "name": "钻石",
@@ -1275,7 +1977,7 @@
     },
     "Desc_DarkMatter_C": {
       "name": "暗物质晶体",
-      "description": "晶体形态的容器能够安全隔离高浓度的暗物质残渣。这种储存手段使得暗物质能够被稳定用于其他制造加工流程。 耗电量: 500-1500 MW (平均 1000MW)。",
+      "description": "晶体形态的容器能够安全隔离高浓度的暗物质残渣。这种储存手段使得暗物质能够被稳定用于其他制造加工流程。 耗电水平：500-1500MW（平均1000MW）。",
       "schemas": [
         {
           "name": "暗物质晶体",
@@ -1335,7 +2037,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 0,
-          "fingerprint": "0::quantum-encoder::quantum-energy:24:1::dark-energy:24:1"
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
         }
       ]
     },
@@ -1407,7 +2109,7 @@
           "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
         },
         {
-          "name": "替代: 钢罐",
+          "name": "替代：钢桶",
           "is_alternative": 1,
           "building_slug": "constructor",
           "sort_order": 9,
@@ -1547,11 +2249,11 @@
     },
     "Desc_Mycelia_C": {
       "name": "菌丝体",
-      "description": "用于制作。 生物质燃烧器和载具也可以直接使用菌丝体作为燃料。"
+      "description": "制造用原料。 生物质燃烧器和载具也可以直接使用菌丝体作为燃料。"
     },
     "Desc_FlowerPetals_C": {
       "name": "花瓣",
-      "description": "用于制作。 五颜六色的天然花瓣。"
+      "description": "制造用原料。 五颜六色的天然花瓣。"
     },
     "Desc_Wood_C": {
       "name": "木材",
@@ -1614,7 +2316,7 @@
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 2,
-          "fingerprint": "0::refinery::rocket-fuel:16:1::ionized-fuel:16:1|compacted-coal:2:0"
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
         },
         {
           "name": "替代：暗离子燃料",
@@ -1744,10 +2446,44 @@
       ]
     },
     "Desc_NuclearFuelRod_C": {
-      "name": "铀燃料棒"
+      "name": "铀燃料棒",
+      "description": "核电站燃料。 警告：被消耗时会产生具有放射性的铀废料。 警告：具有中度放射性。",
+      "schemas": [
+        {
+          "name": "铀燃料棒",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "替代：铀燃料单元",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
-      "name": "钚燃料棒"
+      "name": "钚燃料棒",
+      "description": "核电站燃料。 警告：被消耗时会产生具有放射性的钚废料。 警告：具有较高的放射性。",
+      "schemas": [
+        {
+          "name": "钚燃料棒",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "替代：钚燃料单元",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "黑火药",
@@ -1765,7 +2501,7 @@
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 1,
-          "fingerprint": "1::assembler::compacted-coal:2:0::gunpowder:6:0"
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
         }
       ]
     },
@@ -1783,7 +2519,17 @@
       ]
     },
     "Desc_Filter_C": {
-      "name": "气体过滤器"
+      "name": "气体过滤器",
+      "description": "搭配防毒面具一起使用能够过滤掉空气中的各类毒素与污染物。",
+      "schemas": [
+        {
+          "name": "气体过滤器",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "彩色子弹",
@@ -1794,7 +2540,17 @@
       "description": "计 划 移 除 该物品将(可能) 在未来的更新中移除。 当前仅在一个替代配方的原材料中使用到。"
     },
     "Desc_HazmatFilter_C": {
-      "name": "碘化过滤器"
+      "name": "碘化过滤器",
+      "description": "搭配防护服一起使用时能够有效吸收环境中的辐射微粒。",
+      "schemas": [
+        {
+          "name": "碘化过滤器",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "铁棒弹",
@@ -1870,7 +2626,7 @@
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
-          "fingerprint": "0::assembler::cartridge-standard:20:0::cartridge-smart-projectile:10:0"
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
         }
       ]
     },
@@ -1934,10 +2690,30 @@
       ]
     },
     "Desc_NobeliskCluster_C": {
-      "name": "集束诺氏雷筒"
+      "name": "集束诺氏雷筒",
+      "description": "触发后将引发多次小规模爆炸。能够有效清除大面积的植被以及其他障碍物。",
+      "schemas": [
+        {
+          "name": "集束诺氏雷筒",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
-      "name": "核子诺氏雷筒"
+      "name": "核子诺氏雷筒",
+      "description": "利用核裂变效应引发一场巨大的爆炸。 警告: 引爆前请确保所有FICSIT资产已安全撤离出爆炸区域。",
+      "schemas": [
+        {
+          "name": "核子诺氏雷筒",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "电磁控制杆",
@@ -1988,7 +2764,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
         },
         {
           "name": "替代：富铀",
@@ -2001,7 +2777,7 @@
     },
     "Desc_PlutoniumPellet_C": {
       "name": "钚丸",
-      "description": "通过在粒子加速站转化非裂变贫铀生成。 用于生产钚燃料棒所需的封装钚棒。 用电量: 250-750 MW( 平均500 MW)。 警告：具有中度放射性。",
+      "description": "通过在粒子加速站转化非裂变贫铀生成。 用于生产钚燃料棒所需的封装钚棒。 耗电水平：250-750MW（平均500MW）。 警告：具有中度放射性。",
       "schemas": [
         {
           "name": "钚丸",
@@ -2014,7 +2790,7 @@
     },
     "Desc_PlutoniumCell_C": {
       "name": "封装钚棒",
-      "description": "封装在混凝土中的钚丸。 用于生产核电站需要的钚燃料棒。 用电量: 250-750 MW( 平均500 MW)。 警告：具有中度放射性。",
+      "description": "封装在混凝土中的钚丸。 用于生产核电站需要的钚燃料棒。 耗电水平：250-750MW（平均500MW）。 警告：具有中度放射性。",
       "schemas": [
         {
           "name": "封装钚棒",
@@ -2034,7 +2810,7 @@
     },
     "Desc_Ficsonium_C": {
       "name": "镄",
-      "description": "这种物质的生产与使用都是被严令禁止的……不过那是在地球上，在太空这个无主之地，效率为王。 耗电量: 500-1500 MW (平均 1000MW)。 警告：具有中度放射性。",
+      "description": "这种物质的生产与使用都是被严令禁止的......不过那是在地球上，在太空这个无主之地，效率为王。 耗电水平：500-1500MW（平均1000MW）。 警告：具有中度放射性。",
       "schemas": [
         {
           "name": "镄",
@@ -2047,22 +2823,42 @@
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "镄燃料棒",
-      "description": "能够用作核电站的燃料。 正是这种惊天动地的能源使得FICSIT得以青史留名。真的不开玩笑，当时留下的爆炸坑依旧历历在目。 警告：具有中度放射性。",
+      "description": "核电站燃料。 正是这种惊天动地的能源使得FICSIT得以青史留名。真的不开玩笑，当时留下的爆炸坑依旧历历在目。 警告：具有中度放射性。",
       "schemas": [
         {
           "name": "镄燃料棒",
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 0,
-          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::dark-energy:20:1"
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
         }
       ]
     },
     "Desc_NuclearWaste_C": {
-      "name": "铀废料"
+      "name": "铀废料",
+      "description": "核电站消耗铀燃料棒的副产物。 可从中提取贫铀。请谨慎处理。 警告：具有较高的放射性。",
+      "schemas": [
+        {
+          "name": "铀废料",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
-      "name": "钚废料"
+      "name": "钚废料",
+      "description": "核电站消耗钚燃料棒的副产物。 需要存放至安全区域。请谨慎处理。 警告：具有极高的放射性。",
+      "schemas": [
+        {
+          "name": "钚废料",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "蓝色能量蛞蝓",
@@ -2077,24 +2873,106 @@
       "description": "某种奇怪的蛞蝓生物，散发着强大的神秘能量。"
     },
     "Desc_CrystalShard_C": {
-      "name": "能量碎片"
+      "name": "能量碎片",
+      "description": "将能量蛞蝓产生的粘液压缩而成的固体晶体碎片。 散发着奇异的能量。",
+      "schemas": [
+        {
+          "name": "合成能量碎片",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "能量碎片 (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "能量碎片 (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "能量碎片（1）",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT兑换券",
       "description": "通过AWESOME回收器获得的特殊FICSIT奖励计划兑换券。可在AWESOME商店中兑换奖励里程碑及其他奖品。"
     },
     "Desc_SpaceElevatorPart_1_C": {
-      "name": "智能嵌板"
+      "name": "智能嵌板",
+      "description": "项目组件＃1。送往太空电梯以完成【组装项目】阶段。",
+      "schemas": [
+        {
+          "name": "智能嵌板",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "替代：塑料智能嵌板",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
-      "name": "多功能框架"
+      "name": "多功能框架",
+      "description": "项目组件＃2。送往太空电梯以完成【组装项目】阶段。",
+      "schemas": [
+        {
+          "name": "多功能框架",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "替代：灵活型框架",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
-      "name": "自动线路"
+      "name": "自动化线缆",
+      "description": "项目组件＃3。送往太空电梯以完成【组装项目】阶段。",
+      "schemas": [
+        {
+          "name": "自动化线缆",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "替代：自动化高速线缆",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "模块化引擎",
-      "description": "项目组件＃4. 送往太空电梯以完成【组装项目】的阶段。",
+      "description": "项目组件＃4。送往太空电梯以完成【组装项目】阶段。",
       "schemas": [
         {
           "name": "模块化引擎",
@@ -2107,7 +2985,7 @@
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "自适应控制单元",
-      "description": "项目组件＃5. 送往太空电梯以完成【组装项目】的阶段。",
+      "description": "项目组件＃5。送往太空电梯以完成【组装项目】阶段。",
       "schemas": [
         {
           "name": "自适应控制单元",
@@ -2119,53 +2997,73 @@
       ]
     },
     "Desc_SpaceElevatorPart_7_C": {
-      "name": "组装编导系统"
+      "name": "组装编导系统",
+      "description": "项目组件＃6。送往太空电梯以完成【组装项目】阶段。 专门为引导【组装项目】阶段：组装阶段所设计的计算机系统，拥有优异的运算速度与精准性。",
+      "schemas": [
+        {
+          "name": "组装编导系统",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "磁场发生器",
-      "description": "项目组件＃7. 送往太空电梯以完成【组装项目】的阶段。 这些模块化的发生器能够利用超导磁体与大量的电力来产生一个可扩展的强大磁场。",
+      "description": "项目组件＃7。送往太空电梯以完成【组装项目】阶段。 这些模块化的发生器能够利用超导磁体与大量的电力来产生一个可扩展的强大磁场。",
       "schemas": [
         {
           "name": "磁场发生器",
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
-          "fingerprint": "0::assembler::electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "热能推进火箭",
-      "description": "项目组件＃8. 送往太空电梯以完成【组装项目】的阶段。 利用极端高温环境下产生的高压等离子工质来推动组装项目。",
+      "description": "项目组件＃8。送往太空电梯以完成【组装项目】阶段。 利用极端高温环境下产生的高压等离子工质来推动组装项目。",
       "schemas": [
         {
           "name": "热能推进火箭",
           "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
-          "fingerprint": "0::manufacturer::motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_9_C": {
-      "name": "核意面"
+      "name": "核意面",
+      "description": "项目组件＃9。送往太空电梯以完成【组装项目】阶段。 耗电水平：500-1500MW（平均1000MW）。 当质子与光子在极端压力的环境下与中子融合之后，便形成了“核意面”这种密度极高的简并物质。理论上在自然条件下，这种物质只存在于中子星的地壳之中。",
+      "schemas": [
+        {
+          "name": "核意面",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "生化塑造器",
-      "description": "项目组件＃10. 送往太空电梯以完成【组装项目】的阶段。 这款最顶尖的3D打印设备已经达到了竞争对手们望尘莫及的先进水平，能够用于合成生物资源。",
+      "description": "项目组件＃10。送往太空电梯以完成【组装项目】阶段。 这款最顶尖的3D打印设备已经达到了竞争对手们望尘莫及的先进水平，能够用于合成生物资源。",
       "schemas": [
         {
           "name": "生化塑造器",
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "弹道跃迁引擎",
-      "description": "项目组件＃11. 送往太空电梯以完成【组装项目】的阶段。 启动跃迁引擎需要极大的推力，因此火箭成为了最理想的推进手段。除此以外，只需要确保围观群众不要在发射场凑热闹，跃迁引擎的成功率将能够大大提升。",
+      "description": "项目组件＃11。送往太空电梯以完成【组装项目】阶段。 启动跃迁引擎需要极大的推力，因此火箭成为了最理想的推进手段。除此以外，只需要确保围观群众不要在发射场凑热闹，跃迁引擎的成功率将能够大大提升。",
       "schemas": [
         {
           "name": "弹道跃迁引擎",
@@ -2178,7 +3076,7 @@
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "AI拓展伺服器",
-      "description": "项目组件＃12. 送往太空电梯以完成【组装项目】的阶段。 用电量: 0-2000 MW( 平均1000 MW)。 发展是衡量成功的唯一标准。",
+      "description": "项目组件＃12。送往太空电梯以完成【组装项目】阶段。 耗电水平：0 -2000MW（平均1000MW）。 发展是衡量成功的唯一标准。",
       "schemas": [
         {
           "name": "AI拓展伺服器",
@@ -2246,7 +3144,7 @@
       "name": "转化站"
     },
     "Build_GeneratorBiomass_Automated_C": {
-      "name": "生物质燃烧器"
+      "name": "生物质燃烧炉"
     },
     "Build_GeneratorCoal_C": {
       "name": "煤炭发电机"
@@ -2324,7 +3222,7 @@
       "name": "卡车站"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "液体卡车站"
     },
     "Build_DroneStation_C": {
       "name": "无人机平台"

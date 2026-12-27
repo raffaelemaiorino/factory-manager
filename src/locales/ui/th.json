@@ -827,6 +827,25 @@
     "backspaceAria": "ลบหนึ่งหลัก",
     "clipboardAria": "คลิปบอร์ด",
     "copy": "คัดลอก",
-    "paste": "วาง"
+    "paste": "วาง",
+    "mcTitle": "ล้างหน่วยความจำ",
+    "mrTitle": "เรียกหน่วยความจำ",
+    "mPlusTitle": "บวกเข้าหน่วยความจำ",
+    "mMinusTitle": "ลบออกจากหน่วยความจำ",
+    "msTitle": "บันทึกลงหน่วยความจำ"
+  },
+  "splash": {
+    "preparing": "กำลังเตรียมข้อมูล…"
+  },
+  "boot": {
+    "failedTitle": "เริ่ม Factory Manager ไม่สำเร็จ"
+  },
+  "dialogs": {
+    "allFiles": "ไฟล์ทั้งหมด",
+    "exportPng": "ส่งออกต้นไม้เป็น PNG",
+    "exportProduction": "ส่งออกแผนการผลิต",
+    "importProduction": "นำเข้าแผนการผลิต",
+    "exportEnergy": "ส่งออกแผนพลังงาน",
+    "importEnergy": "นำเข้าแผนพลังงาน"
   }
 }

@@ -32,10 +32,12 @@ async function boot() {
     // Without this, a rejection anywhere above is an unhandled promise
     // rejection and the app silently never finishes starting up.
     console.error('Factory Manager failed to start:', err);
+    const failedTitle = typeof t === 'function' ? t('boot.failedTitle') : 'boot.failedTitle';
+    const closeLabel = typeof t === 'function' ? t('common.close') : 'common.close';
     showAlert({
-      title: 'Factory Manager failed to start',
+      title: failedTitle === 'boot.failedTitle' ? 'Factory Manager failed to start' : failedTitle,
       message: err && err.message ? err.message : String(err),
-      okLabel: 'Close',
+      okLabel: closeLabel === 'common.close' ? 'Close' : closeLabel,
     });
   }
 }

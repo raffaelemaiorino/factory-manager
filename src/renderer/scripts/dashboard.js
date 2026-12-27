@@ -300,19 +300,19 @@ function getTransportPlanHealth(plan) {
 
 function vehicleDisplayName(vehicle) {
   if (!vehicle) return '';
-  const locale = (window.I18nUI?.getLocale?.() || 'it').toLowerCase();
-  if (locale.startsWith('it')) {
+  const locale = (window.I18nUI?.getLocale?.() || 'en').toLowerCase().split(/[_-]/)[0];
+  if (locale === 'it') {
     return vehicle.name_it || vehicle.name || vehicle.slug || '';
   }
-  return vehicle.name_en || vehicle.name || vehicle.slug || '';
+  return vehicle.names?.[locale] || vehicle.name_en || vehicle.name || vehicle.slug || '';
 }
 
 function formatTransportUnitLabel(vehicle, count) {
-  const locale = (window.I18nUI?.getLocale?.() || 'it').toLowerCase();
-  const isIt = locale.startsWith('it');
+  const locale = (window.I18nUI?.getLocale?.() || 'en').toLowerCase().split(/[_-]/)[0];
+  const isIt = locale === 'it';
   const unit = isIt
     ? vehicle?.unit_label_it || vehicleDisplayName(vehicle) || t('transport.unitsGeneric', { count: '' }).trim()
-    : vehicle?.unit_label_en || vehicleDisplayName(vehicle) || t('transport.unitsGeneric', { count: '' }).trim();
+    : vehicle?.unit_labels?.[locale] || vehicle?.unit_label_en || vehicleDisplayName(vehicle) || t('transport.unitsGeneric', { count: '' }).trim();
   if (vehicle?.unit_label_it || vehicle?.unit_label_en || vehicle?.name || vehicle?.name_en || vehicle?.name_it) {
     return `${count} ${unit}`;
   }

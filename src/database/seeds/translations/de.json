@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/de/items",
     "buildings": "https://satisfactory-calculator.com/de/buildings"
   },
-  "importedAt": "2026-07-20T19:04:01.058Z",
+  "importedAt": "2026-12-26T19:38:04.425Z",
   "itemCategories": {
     "minerali": "Erze",
     "lingotti": "Barren",
@@ -16,14 +16,14 @@
     "componenti-standard": "Standardteile",
     "componenti-industriali": "Industrieteile",
     "componenti-elettronici": "Elektronik",
-    "comunicazioni": "Kommunikationen",
+    "comunicazioni": "Kommunikation",
     "tecnologia-quantistica": "Quantentechnologie",
     "contenitori": "Behältnisse",
     "carburante": "Treibstoffe",
     "consumato": "verbraucht",
     "munizioni": "Munition",
     "nucleare": "Nuklear",
-    "rifiuti": "Müll",
+    "rifiuti": "Abfall",
     "speciali": "Spezial"
   },
   "buildingCategories": {
@@ -39,7 +39,7 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Kalkstein",
-      "description": "Verwendet zur Herstellung. Grundlegende Ressource, die hauptsächlich für stabile Fundamente verwendet wird.",
+      "description": "Wird für die Fertigung verwendet. Grundlegende Ressource, die hauptsächlich für stabile Fundamente verwendet wird.",
       "schemas": [
         {
           "name": "Kalkstein (Schwefel)",
@@ -52,7 +52,7 @@
     },
     "Desc_OreIron_C": {
       "name": "Eisenerz",
-      "description": "Verwendet zur Herstellung. Wesentlichste Grundressource.",
+      "description": "Wird für die Fertigung verwendet. Wesentlichste Grundressource.",
       "schemas": [
         {
           "name": "Eisenerz (Kalkstein)",
@@ -65,7 +65,7 @@
     },
     "Desc_OreCopper_C": {
       "name": "Kupfererz",
-      "description": "Verwendet zur Herstellung. Eine grundlegende Ressource, hauptsächlich für Elektrizität verwendet.",
+      "description": "Wird für die Fertigung verwendet. Eine grundlegende Ressource, hauptsächlich für Elektrizität verwendet.",
       "schemas": [
         {
           "name": "Kupfererz (Quarz)",
@@ -84,7 +84,7 @@
       ]
     },
     "Desc_OreGold_C": {
-      "name": "Cateriumerz",
+      "name": "Caterium-Erz",
       "description": "Wird zu Caterium-Barren geschmolzen, die primär für fortschrittliche Elektronik verwendet werden.",
       "schemas": [
         {
@@ -203,7 +203,7 @@
     },
     "Desc_OreUranium_C": {
       "name": "Uran",
-      "description": "Ein radioaktives Element. Wird benutzt um ummantelte Uranzellen für Uranbrennstäbe herzustellen. Achtung: Moderat Radioaktiv.",
+      "description": "Ein radioaktives Element. Wird benutzt, um ummantelte Uranzellen für Uranbrennstäbe herzustellen. Achtung: Moderat Radioaktiv.",
       "schemas": [
         {
           "name": "Uranerz (Bauxit)",
@@ -297,11 +297,11 @@
       ]
     },
     "Desc_GoldIngot_C": {
-      "name": "Cateriumbarren",
+      "name": "Caterium-Barren",
       "description": "Aus Caterium-Erz geschmolzen. Primär für fortschrittliche Elektronik verwendet.",
       "schemas": [
         {
-          "name": "Cateriumbarren",
+          "name": "Caterium-Barren",
           "is_alternative": 0,
           "building_slug": "smelter",
           "sort_order": 0,
@@ -322,7 +322,7 @@
           "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
         },
         {
-          "name": "Alternativ: Reiner Cateriumbarren",
+          "name": "Alternativ: Reiner Caterium-Barren",
           "is_alternative": 1,
           "building_slug": "refinery",
           "sort_order": 3,
@@ -386,10 +386,10 @@
     },
     "Desc_FicsiteIngot_C": {
       "name": "Ficsit-Barren",
-      "description": "Hergestellt durch Rekonstruktion anderer Metalle auf molekularer Ebene mit Hilfe von Seltsamer Alien-Materie. Von FICSIT zum perfekten Baumaterial synthetisiert, kommt es in den meisten High-End-Verfahren zum Einsatz.",
+      "description": "Hergestellt durch Rekonstruktion anderer Metalle auf molekularer Ebene mithilfe von Seltsamer Alien-Materie. Von FICSIT zum perfekten Baumaterial synthetisiert, kommt es in den meisten High-End-Verfahren zum Einsatz.",
       "schemas": [
         {
-          "name": "Ficsit-Barren (Aluminum)",
+          "name": "Ficsit-Barren (Aluminium)",
           "is_alternative": 0,
           "building_slug": "converter",
           "sort_order": 0,
@@ -480,18 +480,18 @@
       ]
     },
     "Desc_Silica_C": {
-      "name": "Sand",
+      "name": "Quarzsand",
       "description": "Gewonnen aus Rohquarz. Wird häufig zur Herstellung von Glasstrukturen, fortgeschrittenen Raffinerieverfahren und zur alternativen Herstellung von Elektronik verwendet.",
       "schemas": [
         {
-          "name": "Aluoxid-Lösung",
+          "name": "Aluminiumoxidlösung",
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
           "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
         },
         {
-          "name": "Sand",
+          "name": "Quarzsand",
           "is_alternative": 0,
           "building_slug": "constructor",
           "sort_order": 1,
@@ -514,11 +514,11 @@
       ]
     },
     "Desc_CopperDust_C": {
-      "name": "Kupfer Pulver",
+      "name": "Kupferpulver",
       "description": "Zermahlene Kupferbarren. Die hohe Eigendichte des Kupfers in Verbindung mit der Körnigkeit des Pulvers macht es perfekt für die Fertigung von Nuklearer Pasta im Teilchenbeschleuniger.",
       "schemas": [
         {
-          "name": "Kupfer Pulver",
+          "name": "Kupferpulver",
           "is_alternative": 0,
           "building_slug": "constructor",
           "sort_order": 0,
@@ -531,7 +531,7 @@
       "description": "Ein Nebenprodukt aus der Raffinierung von Rohöl zu Treibstoff. Es wird oft zur Herstellung von Kunststoff und Gummi verwendet.",
       "schemas": [
         {
-          "name": "Treib",
+          "name": "Treibstoff",
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
@@ -555,7 +555,7 @@
     },
     "Desc_PetroleumCoke_C": {
       "name": "Petrolkoks",
-      "description": "Verwendet zur Herstellung. Ein kohlenstoffreiches Material, das aus Schwerölrückständen destilliert wird. Wird als weniger effizienter Kohleersatz verwendet.",
+      "description": "Wird für die Fertigung verwendet. Ein kohlenstoffreiches Material, das aus Schwerölrückständen destilliert wird. Wird als weniger effizienter Kohleersatz verwendet.",
       "schemas": [
         {
           "name": "Petrolkoks",
@@ -594,7 +594,8 @@
       ]
     },
     "Desc_AlienProtein_C": {
-      "name": "Alien-Protein"
+      "name": "Alien-Protein",
+      "description": "Zermahlene Alien Überreste in einem netten kleinen Paket. Wird für medizinische Zwecke und Forschung an Alien-Organismen verwendet."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Alien DNA-Kapsel",
@@ -726,11 +727,11 @@
       ]
     },
     "Desc_LiquidFuel_C": {
-      "name": "Treib",
+      "name": "Treibstoff",
       "description": "Kann direkt zur Stromerzeugung verwendet oder als Treibstoff für Fahrzeuge oder das Jetpack abgefüllt werden.",
       "schemas": [
         {
-          "name": "Treib",
+          "name": "Treibstoff",
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
@@ -814,18 +815,18 @@
       ]
     },
     "Desc_AluminaSolution_C": {
-      "name": "Aluoxid-Lösung",
+      "name": "Aluminiumoxidlösung",
       "description": "Gelöstes Aluminiumoxid, das aus Bauxit gewonnen wurde. Kann weiter zu Aluminiumschrott für die Produktion von Aluminiumbarren verarbeitet werden.",
       "schemas": [
         {
-          "name": "Aluoxid-Lösung",
+          "name": "Aluminiumoxidlösung",
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
           "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
         },
         {
-          "name": "Aluoxid-Lösung entpacken",
+          "name": "Aluminiumoxidlösung entpacken",
           "is_alternative": 0,
           "building_slug": "packager",
           "sort_order": 1,
@@ -1044,11 +1045,12 @@
       ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Angeregte Photonische Materie"
+      "name": "Angeregte Photonische Materie",
+      "description": "Angeregte Photonische Materie ist für sämtliche Produktionsprozesse im Quantenkodierer unerlässlich. Wird im Konverter gebildet, indem intensive Photonen-Wechselwirkungen durch die Einwirkung von SAM in einer hochenergetischen Umgebung ausgelöst werden."
     },
     "Desc_IronRod_C": {
       "name": "Eisenstange",
-      "description": "Verwendet zur Herstellung. Eines der grundlegendsten Teile.",
+      "description": "Wird für die Fertigung verwendet. Eines der grundlegendsten Teile.",
       "schemas": [
         {
           "name": "Eisenstange",
@@ -1075,7 +1077,7 @@
     },
     "Desc_IronScrew_C": {
       "name": "Schrauben",
-      "description": "Verwendet zur Herstellung. Eines der grundlegendsten Teile.",
+      "description": "Wird für die Fertigung verwendet. Eines der grundlegendsten Teile.",
       "schemas": [
         {
           "name": "Schrauben",
@@ -1102,7 +1104,7 @@
     },
     "Desc_IronPlate_C": {
       "name": "Eisenplatte",
-      "description": "Verwendet zur Herstellung. Eines der grundlegendsten Teile.",
+      "description": "Wird für die Fertigung verwendet. Eines der grundlegendsten Teile.",
       "schemas": [
         {
           "name": "Eisenplatte",
@@ -1129,7 +1131,7 @@
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Verstärkte Eisenplatte",
-      "description": "Verwendet zur Herstellung. Robustere und langlebigere Eisenplatte.",
+      "description": "Wird für die Fertigung verwendet. Robustere und langlebigere Eisenplatte.",
       "schemas": [
         {
           "name": "Verstärkte Eisenplatte",
@@ -1163,7 +1165,7 @@
     },
     "Desc_CopperSheet_C": {
       "name": "Kupferblech",
-      "description": "Verwendet zur Herstellung. Wird aufgrund seiner Korrosionsbeständigkeit hauptsächlich für Pipelines verwendet.",
+      "description": "Wird für die Fertigung verwendet. Wird aufgrund seiner Korrosionsbeständigkeit hauptsächlich für Pipelines verwendet.",
       "schemas": [
         {
           "name": "Kupferblech",
@@ -1182,11 +1184,11 @@
       ]
     },
     "Desc_AluminumPlate_C": {
-      "name": "Alclad-Aluminiumplatte",
+      "name": "Alclad-Aluminiumblech",
       "description": "Wird für die Herstellung von Produkten verwendet, die eine hohe Wärmeleitfähigkeit oder eine hohe spezifische Festigkeit erfordern. Dünn, leicht und sehr haltbar.",
       "schemas": [
         {
-          "name": "Alclad-Aluminiumplatte",
+          "name": "Alclad-Aluminiumblech",
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
@@ -1290,7 +1292,7 @@
     },
     "Desc_ModularFrame_C": {
       "name": "Modularer Rahmen",
-      "description": "Verwendet zur Herstellung. Ein Mehrzweckbaustein.",
+      "description": "Wird für die Fertigung verwendet. Ein Mehrzweckbaustein.",
       "schemas": [
         {
           "name": "Modularer Rahmen",
@@ -1377,7 +1379,7 @@
     },
     "Desc_Fabric_C": {
       "name": "Gewebe",
-      "description": "Wird für die Fertigung von Ausrüstung verwendet. Flexibles, aber langlebiges Gewebe.",
+      "description": "Wird für die Herstellung von Ausrüstung verwendet. Flexibles, aber langlebiges Gewebe.",
       "schemas": [
         {
           "name": "Gewebe",
@@ -1451,7 +1453,7 @@
     },
     "Desc_Rotor_C": {
       "name": "Rotor",
-      "description": "Verwendet zur Herstellung. Bewegliche Teile eines Motors.",
+      "description": "Wird für die Fertigung verwendet. Bewegliche Teile eines Motors.",
       "schemas": [
         {
           "name": "Rotor",
@@ -1478,7 +1480,7 @@
     },
     "Desc_Stator_C": {
       "name": "Stator",
-      "description": "Verwendet zur Herstellung. Die unbeweglichen Teile in Motoren.",
+      "description": "Wird für die Fertigung verwendet. Die unbeweglichen Teile in Motoren.",
       "schemas": [
         {
           "name": "Stator",
@@ -1612,7 +1614,7 @@
     },
     "Desc_Wire_C": {
       "name": "Draht",
-      "description": "Verwendet zur Herstellung. Eines der grundlegendsten Teile.",
+      "description": "Wird für die Fertigung verwendet. Eines der grundlegendsten Teile.",
       "schemas": [
         {
           "name": "Draht",
@@ -1646,7 +1648,7 @@
     },
     "Desc_Cable_C": {
       "name": "Kabel",
-      "description": "Verwendet zur Herstellung. Wird hauptsächlich für den Bau von Stromleitungen verwendet.",
+      "description": "Wird für die Fertigung verwendet. Wird hauptsächlich für den Bau von Stromleitungen verwendet.",
       "schemas": [
         {
           "name": "Kabel",
@@ -1717,7 +1719,7 @@
           "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
         },
         {
-          "name": "Alternativ: Elektroden-Platine",
+          "name": "Alternativ: Elektroden-Leiterplatte",
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 2,
@@ -1864,14 +1866,14 @@
           "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
         },
         {
-          "name": "Alternativ: Funksteuerungs-system",
+          "name": "Alternativ: Funksteuerungssystem",
           "is_alternative": 1,
           "building_slug": "manufacturer",
           "sort_order": 1,
           "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
         },
         {
-          "name": "Alternativ: Funkverbindungs-einheit",
+          "name": "Alternativ: Funkverbindungseinheit",
           "is_alternative": 1,
           "building_slug": "manufacturer",
           "sort_order": 2,
@@ -1901,7 +1903,7 @@
     },
     "Desc_QuantumOscillator_C": {
       "name": "Überlagerungsoszillator",
-      "description": "Ein Oszillatorschaltkreis, welcher die mechanische Resonanz eines Schwingquarzes verwendet, um eine Saitenschwingung mit einer genauen Frequenz zu erzeugen. Wird häufig in der Teleportationstechnologie und bei der Dimensionsmanipulation verwendet.",
+      "description": "Ein Oszillatorschaltkreis, welcher die mechanische Resonanz eines Schwingquarzes verwendet, um eine Saitenvibration mit einer genauen Frequenz zu erzeugen. Wird häufig in der Teleportationstechnologie und bei der Dimensionsmanipulation verwendet.",
       "schemas": [
         {
           "name": "Überlagerungsoszillator",
@@ -1914,7 +1916,7 @@
     },
     "Desc_Diamond_C": {
       "name": "Diamanten",
-      "description": "Synthetische Diamanten werden hergestellt, indem Kohle extremer Hitze und Druck ausgesetzt wird. Wird bei der Herstellung von Zeitkristallen und Dunkle-Materie-Kristallen verwendet. Stromverbrauch: 250-750 MW (durchschnittlich 500 MW).",
+      "description": "Synthetische Diamanten werden hergestellt, indem Kohle extremer Hitze und Druck ausgesetzt wird. Wird bei der Herstellung von Zeitkristallen und Dunkle-Materie-Kristallen verwendet. Energieverbrauch: 250–750 MW (durchschnittlich 500 MW).",
       "schemas": [
         {
           "name": "Diamanten",
@@ -1975,7 +1977,7 @@
     },
     "Desc_DarkMatter_C": {
       "name": "Dunkle-Materie-Kristall",
-      "description": "Konzentrierter Rückstand Dunkler Materie, der in einem kristallinen Gefäß isoliert ist. Diese Form der Eindämmung ermöglicht die zuverlässige Verwendung Dunkler Materie in anderen Produktionsprozessen. Stromverbrauch: 500-1500 MW (im Durchschnitt 1000 MW).",
+      "description": "Konzentrierter Rückstand Dunkler Materie, der in einem kristallinen Gefäß isoliert ist. Diese Form der Eindämmung ermöglicht die zuverlässige Verwendung Dunkler Materie in anderen Produktionsprozessen. Energieverbrauch: 500–1.500 MW (durchschnittlich 1.000 MW).",
       "schemas": [
         {
           "name": "Dunkle-Materie-Kristall",
@@ -2044,7 +2046,7 @@
       "description": "Wird zum Verpacken von Flüssigkeiten für den Transport benutzt.",
       "schemas": [
         {
-          "name": "Aluoxid-Lösung entpacken",
+          "name": "Aluminiumoxidlösung entpacken",
           "is_alternative": 0,
           "building_slug": "packager",
           "sort_order": 0,
@@ -2164,11 +2166,11 @@
       ]
     },
     "Desc_PressureConversionCube_C": {
-      "name": "Druckumwandlungs-Block",
+      "name": "Druckumwandlungswürfel",
       "description": "Wandelt ausgehende Kraft zu internem Druck um. Wird benötigt, um instabile, hochenergetische Materie zu halten.",
       "schemas": [
         {
-          "name": "Druckumwandlungs-Block",
+          "name": "Druckumwandlungswürfel",
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
@@ -2177,11 +2179,11 @@
       ]
     },
     "Desc_PackagedWater_C": {
-      "name": "Verpacktes Wasser",
+      "name": "Abgefülltes Wasser",
       "description": "Wasser, abgefüllt für alternativen Transport.",
       "schemas": [
         {
-          "name": "Verpacktes Wasser",
+          "name": "Abgefülltes Wasser",
           "is_alternative": 0,
           "building_slug": "packager",
           "sort_order": 0,
@@ -2190,11 +2192,11 @@
       ]
     },
     "Desc_PackagedAlumina_C": {
-      "name": "Abgefüllte Aluoxid-Lösung",
-      "description": "Aluoxid-Lösung, abgefüllt für alternativen Transport.",
+      "name": "Abgefüllte Aluminiumoxidlösung",
+      "description": "Aluminiumoxidlösung-Lösung, abgefüllt für alternativen Transport.",
       "schemas": [
         {
-          "name": "Abgefüllte Aluoxid-Lösung",
+          "name": "Abgefüllte Aluminiumoxidlösung",
           "is_alternative": 0,
           "building_slug": "packager",
           "sort_order": 0,
@@ -2247,18 +2249,49 @@
     },
     "Desc_Mycelia_C": {
       "name": "Myzelium",
-      "description": "Verwendet zur Herstellung. Biomassegeneratoren und Fahrzeuge können auch Myzelium zur Stromerzeugung verwenden."
+      "description": "Wird für die Fertigung verwendet. Biomassegeneratoren und Fahrzeuge können auch Myzelium zur Stromerzeugung verwenden."
     },
     "Desc_FlowerPetals_C": {
       "name": "Blütenblätter",
-      "description": "Verwendet zur Herstellung. Bunte Blumenblätter aus der Gegend."
+      "description": "Wird für die Fertigung verwendet. Bunte Blumenblätter aus der Gegend."
     },
     "Desc_Wood_C": {
       "name": "Holz",
       "description": "Hauptsächlich als Treibstoff verwendet. Biomassegeneratoren und Fahrzeuge können aus Holz Energie erzeugen."
     },
     "Desc_GenericBiomass_C": {
-      "name": "Biomasse"
+      "name": "Biomasse",
+      "description": "Hauptsächlich als Treibstoff verwendet. Biomassegeneratoren und Fahrzeuge können damit Energie erzeugen. Biomasse ist viel energieeffizienter als biologische Rohstoffe.",
+      "schemas": [
+        {
+          "name": "Biomasse (Alien-Protein)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biomasse (Blätter)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Biomasse (Holz)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biomasse (Myzelium)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Verdichtete Kohle",
@@ -2302,11 +2335,11 @@
       ]
     },
     "Desc_PackagedOil_C": {
-      "name": "Verpacktes Öl",
+      "name": "Abgefülltes Öl",
       "description": "Rohöl, verpackt für alternativen Transport. Kann als Treibstoff für Fahrzeuge verwendet werden.",
       "schemas": [
         {
-          "name": "Verpacktes Öl",
+          "name": "Abgefülltes Öl",
           "is_alternative": 0,
           "building_slug": "packager",
           "sort_order": 0,
@@ -2414,7 +2447,7 @@
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Uranbrennstab",
-      "description": "Dient als Treibstoff für Kernkraftwerke. Achtung: Produziert radioaktiven Uranmüll, nachdem es verbraucht wurde. Achtung: Moderat Radioaktiv.",
+      "description": "Wird als Treibstoff für das Atomkraftwerk verwendet. Achtung: Produziert radioaktiven Uranmüll, nachdem es verbraucht wurde. Achtung: Moderat Radioaktiv.",
       "schemas": [
         {
           "name": "Uranbrennstab",
@@ -2434,7 +2467,7 @@
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Plutoniumbrennstab",
-      "description": "Dient als Treibstoff für Kernkraftwerke. Achtung: Produziert radioaktiven Plutoniummüll, nachdem es verbraucht wurde. Achtung: HÖCHST radioaktiv.",
+      "description": "Wird als Treibstoff für das Atomkraftwerk verwendet. Achtung: Produziert radioaktiven Plutoniummüll, nachdem es verbraucht wurde. Achtung: HÖCHST radioaktiv.",
       "schemas": [
         {
           "name": "Plutoniumbrennstab",
@@ -2573,7 +2606,7 @@
     },
     "Desc_CartridgeStandard_C": {
       "name": "Gewehrmunition",
-      "description": "Standard Gewehrmunition, nützlich, um Dominanz aufzubauen.",
+      "description": "Standard-Gewehrmunition, nützlich, um Dominanz aufzubauen.",
       "schemas": [
         {
           "name": "Gewehrmunition",
@@ -2671,7 +2704,7 @@
     },
     "Desc_NobeliskNuke_C": {
       "name": "Nuklear-Nobelisk",
-      "description": "Verwendet eine Kernspaltungsreaktion um eine massive Explosion zu erzeugen. WARNUNG: Stelle sicher, dass sich sämtliches FICSIT-Eigentum vor der Detonation außerhalb der Explosionszone befindet.",
+      "description": "Nutzt eine Kernspaltungsreaktion, um eine gewaltige Explosion hervorzurufen. WARNUNG: Stelle sicher, dass sich sämtliches FICSIT-Eigentum vor der Detonation außerhalb der Explosionszone befindet.",
       "schemas": [
         {
           "name": "Nuklear-Nobelisk",
@@ -2683,11 +2716,11 @@
       ]
     },
     "Desc_ElectromagneticControlRod_C": {
-      "name": "Elektromagnetischer Steuerstab",
+      "name": "Elektromagnetische Steuerstange",
       "description": "Regelt die Leistungsabgabe durch Elektromagnetismus.",
       "schemas": [
         {
-          "name": "Elektromagnetischer Steuerstab",
+          "name": "Elektromagnetische Steuerstange",
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
@@ -2744,7 +2777,7 @@
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Plutoniumpellet",
-      "description": "Wird im Teilchenbeschleuniger durch Umwandlung von nicht spaltbarem Uran erzeugt. Kann zum Produzieren von ummantelten Plutoniumzellen für Plutoniumbrennstäbe genutzt werden. Stromverbrauch: 250-750 MW (durchschnittlich 500 MW). Achtung: Moderat Radioaktiv.",
+      "description": "Wird im Teilchenbeschleuniger durch Umwandlung von nicht spaltbarem Uran erzeugt. Kann zum Produzieren von ummantelten Plutoniumzellen für Plutoniumbrennstäbe genutzt werden. Energieverbrauch: 250–750 MW (durchschnittlich 500 MW). Achtung: Moderat Radioaktiv.",
       "schemas": [
         {
           "name": "Plutoniumpellet",
@@ -2757,7 +2790,7 @@
     },
     "Desc_PlutoniumCell_C": {
       "name": "Ummantelte Plutoniumzelle",
-      "description": "In Beton eingeschlossene Plutoniumpellets. Zur Herstellung von Plutoniumbrennstäben für die Erzeugung von Atomkraft. Stromverbrauch: 250-750 MW (durchschnittlich 500 MW). Achtung: Mäßig radioaktiv.",
+      "description": "In Beton eingeschlossene Plutoniumpellets. Zur Herstellung von Plutoniumbrennstäben für die Erzeugung von Atomkraft. Energieverbrauch: 250–750 MW (durchschnittlich 500 MW). Achtung: Mäßig radioaktiv.",
       "schemas": [
         {
           "name": "Ummantelte Plutoniumzelle",
@@ -2777,7 +2810,7 @@
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonium",
-      "description": "Die Verwendung und Herstellung dieses Materials ist strengstens untersagt. Auf der Erde jedenfalls. Im Weltraum gibt es keine Regeln, nur Effizienz. Stromverbrauch: 500-1500 MW (im Durchschnitt 1000 MW). Achtung: Moderat Radioaktiv.",
+      "description": "Die Verwendung und Herstellung dieses Materials ist strengstens untersagt. Auf der Erde jedenfalls. Im Weltraum gibt es keine Regeln, nur Effizienz. Energieverbrauch: 500–1.500 MW (durchschnittlich 1.000 MW). Achtung: Moderat Radioaktiv.",
       "schemas": [
         {
           "name": "Ficsonium",
@@ -2790,7 +2823,7 @@
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Ficsonium-Brennstab",
-      "description": "Dient als Treibstoff für Kernkraftwerke. Die Energiequelle, die FICSIT auf den Plan rief. Buchstäblich. Der Krater ist immer noch da. Achtung: Moderat Radioaktiv.",
+      "description": "Wird als Treibstoff für das Atomkraftwerk verwendet. Die Energiequelle, die FICSIT auf den Plan rief. Buchstäblich. Der Krater ist immer noch da. Achtung: Moderat Radioaktiv.",
       "schemas": [
         {
           "name": "Ficsonium-Brennstab",
@@ -2879,7 +2912,7 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Intelligente Beschichtung",
-      "description": "Projektteil #1. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen.",
+      "description": "Projektteil #1. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen.",
       "schemas": [
         {
           "name": "Intelligente Beschichtung",
@@ -2899,7 +2932,7 @@
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Mehrzweckgerüst",
-      "description": "Projektteil #2. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen.",
+      "description": "Projektteil #2. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen.",
       "schemas": [
         {
           "name": "Mehrzweckgerüst",
@@ -2919,7 +2952,7 @@
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "Automatische Verkabelung",
-      "description": "Projektteil #3. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen.",
+      "description": "Projektteil #3. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen.",
       "schemas": [
         {
           "name": "Automatische Verkabelung",
@@ -2939,7 +2972,7 @@
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Modularer Motor",
-      "description": "Projektteil #4. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen.",
+      "description": "Projektteil #4. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen.",
       "schemas": [
         {
           "name": "Modularer Motor",
@@ -2952,7 +2985,7 @@
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Adaptive Steuereinheit",
-      "description": "Projektteil #5. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen.",
+      "description": "Projektteil #5. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen.",
       "schemas": [
         {
           "name": "Adaptive Steuereinheit",
@@ -2965,7 +2998,7 @@
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Montage-Leitsystem",
-      "description": "Projektteil #6. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen. Diese extrem schnellen und präzisen Rechensysteme sind speziell dazu entworfen, die Montage-Phase des Montageprojekts zu leiten.",
+      "description": "Projektteil #6. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen. Diese extrem schnellen und präzisen Rechensysteme sind speziell dazu entworfen, die Montage-Phase des Montageprojekts zu leiten.",
       "schemas": [
         {
           "name": "Montage-Leitsystem",
@@ -2978,7 +3011,7 @@
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Magnetfeld-Generator",
-      "description": "Projektteil #7. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen. Diese modularen Generatoren nutzen supraleitende Magneten und enorme Mengen an Energie, um ein leistungsfähiges und einfach erweiterbares Magnetfeld zu erzeugen.",
+      "description": "Projektteil #7. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen. Diese modularen Generatoren nutzen supraleitende Magneten und enorme Mengen an Energie, um ein leistungsfähiges und einfach erweiterbares Magnetfeld zu erzeugen.",
       "schemas": [
         {
           "name": "Magnetfeld-Generator",
@@ -2991,7 +3024,7 @@
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Thermaler Raketenantrieb",
-      "description": "Projektteil #8. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen. Verwendet extreme Hitze, um Hochdruckplasma zu erzeugen, das der Einleitung des Montageprojekts dient.",
+      "description": "Projektteil #8. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen. Verwendet extreme Hitze, um Hochdruckplasma zu erzeugen, das der Einleitung des Montageprojekts dient.",
       "schemas": [
         {
           "name": "Thermaler Raketenantrieb",
@@ -3004,7 +3037,7 @@
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Nukleare Pasta",
-      "description": "Projektteil #9. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen. Stromverbrauch: 500-1500 MW (im Durchschnitt 1000 MW). Nukleare Pasta ist extrem dichte entartete Materie, welche entsteht, wenn enorme Druckkräfte Protonen und Elektronen zu Neutronen verdichten. Es wird vermutet, dass sie in der Kruste von Neutronensternen natürlich vorkommt.",
+      "description": "Projektteil #9. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen. Energieverbrauch: 500–1.500 MW (durchschnittlich 1.000 MW). Nukleare Pasta ist extrem dichte entartete Materie, welche entsteht, wenn enorme Druckkräfte Protonen und Elektronen zu Neutronen verdichten. Es wird vermutet, dass sie in der Kruste von Neutronensternen natürlich vorkommt.",
       "schemas": [
         {
           "name": "Nukleare Pasta",
@@ -3017,7 +3050,7 @@
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Biochemischer Modellierer",
-      "description": "Projektteil #10. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen. Dieser erstklassige 3D-Drucker ist seinen Mitbewerbern um Jahre voraus und wird für die Produktion synthetischer Bio-Rohstoffe eingesetzt.",
+      "description": "Projektteil #10. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen. Dieser erstklassige 3D-Drucker ist seinen Mitbewerbern um Jahre voraus und wird für die Produktion synthetischer Bio-Rohstoffe eingesetzt.",
       "schemas": [
         {
           "name": "Biochemischer Modellierer",
@@ -3030,7 +3063,7 @@
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Ballistischer Warpantrieb",
-      "description": "Projektteil #11. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen. Es sind enorme Kräfte zur Aktivierung der Warpantriebe erforderlich, daher war es nur logisch, sie an Raketen zu befestigen. Darüber hinaus verbesserten sich die Ergebnisse immens, als die Beobachter bei der Aktivierung weiter von den Warp-Antrieben entfernt waren.",
+      "description": "Projektteil #11. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen. Es sind enorme Kräfte zur Aktivierung der Warpantriebe erforderlich, daher war es nur logisch, sie an Raketen zu befestigen. Darüber hinaus verbesserten sich die Ergebnisse immens, als die Beobachter bei der Aktivierung weiter von den Warp-Antrieben entfernt waren.",
       "schemas": [
         {
           "name": "Ballistischer Warpantrieb",
@@ -3043,7 +3076,7 @@
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "KI-Erweiterungsserver",
-      "description": "Projektteil #12. Schicken Sie sie mit dem Weltraumaufzug, um die Phasen der Projektmontage abzuschließen. Stromverbrauch: 0-2000 MW (durchschnittlich 1000 MW). Wachstum ist letztlich das Maß des Erfolgs.",
+      "description": "Projektteil #12. Schicke es mit dem Weltraumlift, um Phasen des Montageprojekts abzuschließen. Energieverbrauch: 0–2.000 MW (durchschnittlich 1.000 MW). Wachstum ist letztlich das Maß des Erfolgs.",
       "schemas": [
         {
           "name": "KI-Erweiterungsserver",
@@ -3057,13 +3090,13 @@
   },
   "buildings": {
     "Build_MinerMk1_C": {
-      "name": "Miner MK 1"
+      "name": "Miner Mk.1"
     },
     "Build_MinerMk2_C": {
-      "name": "Miner MK 2"
+      "name": "Miner Mk.2"
     },
     "Build_MinerMk3_C": {
-      "name": "Miner MK 3"
+      "name": "Miner Mk.3"
     },
     "Build_OilPump_C": {
       "name": "Ölpumpe"
@@ -3138,7 +3171,7 @@
       "name": "MAM"
     },
     "Build_PortalPotty_C": {
-      "name": "SPWN"
+      "name": "STAN"
     },
     "Build_SpaceElevator_C": {
       "name": "Weltraumlift"
@@ -3189,7 +3222,7 @@
       "name": "Lkw-Station"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "Tanklaster-Station"
     },
     "Build_DroneStation_C": {
       "name": "Drohnenlandeplatz"

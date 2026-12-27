@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/es/items",
     "buildings": "https://satisfactory-calculator.com/es/buildings"
   },
-  "importedAt": "2026-07-20T19:05:50.672Z",
+  "importedAt": "2026-12-26T19:40:02.882Z",
   "itemCategories": {
     "minerali": "Minerales",
     "lingotti": "Lingotes",
@@ -594,7 +594,8 @@
       ]
     },
     "Desc_AlienProtein_C": {
-      "name": "Proteína alienígena"
+      "name": "Proteína alienígena",
+      "description": "Restos de alienígena molidos en un pequeño y práctico paquete. Se utiliza con fines medicinales y en la investigación de organismos alienígenas."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Cápsula de ADN de alienígena",
@@ -689,18 +690,18 @@
       "description": "Un subproducto de la producción de plástico y caucho. Puede refinarse en combustible y coque de petróleo.",
       "schemas": [
         {
+          "name": "Caucho",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
           "name": "Extraer residuo de petróleo pesado",
           "is_alternative": 0,
           "building_slug": "packager",
-          "sort_order": 0,
-          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
-        },
-        {
-          "name": "Goma",
-          "is_alternative": 0,
-          "building_slug": "refinery",
           "sort_order": 1,
-          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
         },
         {
           "name": "Plástico",
@@ -1044,7 +1045,8 @@
       ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Materia fotónica excitada"
+      "name": "Materia fotónica excitada",
+      "description": "La materia fotónica excitada es esencial para todos los procesos de producción en el codificador cuántico. Se crea en el convertidor al inducir intensas interacciones de fotones mediante la exposición a SAM en un entorno de alta energía."
     },
     "Desc_IronRod_C": {
       "name": "Barra de hierro",
@@ -1162,11 +1164,11 @@
       ]
     },
     "Desc_CopperSheet_C": {
-      "name": "Lámina de Cobre",
+      "name": "Lámina de cobre",
       "description": "Material de fabricación. Se usa principalmente para tuberías debido a su alta resistencia a la corrosión.",
       "schemas": [
         {
-          "name": "Lámina de Cobre",
+          "name": "Lámina de cobre",
           "is_alternative": 0,
           "building_slug": "constructor",
           "sort_order": 0,
@@ -1423,11 +1425,11 @@
       ]
     },
     "Desc_Rubber_C": {
-      "name": "Goma",
+      "name": "Caucho",
       "description": "Un material muy flexible y que tiene mucha fricción.",
       "schemas": [
         {
-          "name": "Goma",
+          "name": "Caucho",
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
@@ -1810,27 +1812,27 @@
           "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
         },
         {
-          "name": "Alternativa: Ordenador de Cristal",
-          "is_alternative": 1,
-          "building_slug": "assembler",
-          "sort_order": 1,
-          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
-        },
-        {
           "name": "Alternativa: Ordenador de caterio",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 2,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Alternativa: Ordenador de cristal",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
         }
       ]
     },
     "Desc_ComputerSuper_C": {
-      "name": "Supercomputadora",
+      "name": "Superordenador",
       "description": "La versión más avanzada de un ordenador.",
       "schemas": [
         {
-          "name": "Supercomputadora",
+          "name": "Superordenador",
           "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
@@ -1914,7 +1916,7 @@
     },
     "Desc_Diamond_C": {
       "name": "Diamantes",
-      "description": "Diamantes sintéticos producidos al exponer el carbón a calor y presión extremos. Utilizados en la producción de cronocristales y cristales de materia oscura. Uso de la energía: 250-750 MW (500 MW de media).",
+      "description": "Diamantes sintéticos producidos al exponer el carbón a calor y presión extremos. Utilizados en la producción de cronocristales y cristales de materia oscura. Consumo de energía: 250-750 MW (500 MW de media).",
       "schemas": [
         {
           "name": "Diamantes",
@@ -1975,7 +1977,7 @@
     },
     "Desc_DarkMatter_C": {
       "name": "Cristal de materia oscura",
-      "description": "Residuo de materia oscura concentrado que se aísla dentro de un recipiente cristalino. Esta forma de contención permite utilizar la materia oscura de forma estable en otros procesos de producción. Consumo de Energía: 500-1500 MW (1000 MW de media).",
+      "description": "Residuo de materia oscura concentrado que se aísla dentro de un recipiente cristalino. Esta forma de contención permite utilizar la materia oscura de forma estable en otros procesos de producción. Consumo de energía: 500-1500 MW (1000 MW de media).",
       "schemas": [
         {
           "name": "Cristal de materia oscura",
@@ -2177,11 +2179,11 @@
       ]
     },
     "Desc_PackagedWater_C": {
-      "name": "Agua Envasado",
+      "name": "Agua envasada",
       "description": "Agua, envasada para transporte alternativo.",
       "schemas": [
         {
-          "name": "Agua Envasado",
+          "name": "Agua envasada",
           "is_alternative": 0,
           "building_slug": "packager",
           "sort_order": 0,
@@ -2243,7 +2245,7 @@
     },
     "Desc_Leaves_C": {
       "name": "Hojas",
-      "description": "Se usa principalmente como combustible.￼ Los quemadores de biomasa y los vehículos pueden usarlas como fuente de energía."
+      "description": "Se usa principalmente como combustible. Los quemadores de biomasa y los vehículos pueden usarlas como fuente de energía."
     },
     "Desc_Mycelia_C": {
       "name": "Micelios",
@@ -2255,10 +2257,41 @@
     },
     "Desc_Wood_C": {
       "name": "Madera",
-      "description": "Se usa principalmente como combustible.￼ Los quemadores de biomasa y los vehículos pueden usar madera como fuente de energía."
+      "description": "Se usa principalmente como combustible. Los quemadores de biomasa y los vehículos pueden usar madera como fuente de energía."
     },
     "Desc_GenericBiomass_C": {
-      "name": "Biomasa"
+      "name": "Biomasa",
+      "description": "Se usa principalmente como combustible. Los quemadores de Biomasa y vehículos pueden usarla como fuente de energía.￼ En términos energéticos, la biomasa es mucho más eficiente que las materias primas biológicas.",
+      "schemas": [
+        {
+          "name": "Biomasa (hojas)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Biomasa (madera)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biomasa (micelios)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "Biomasa (proteína alienígena)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Carbón compactado",
@@ -2671,7 +2704,7 @@
     },
     "Desc_NobeliskNuke_C": {
       "name": "Nobelisco nuclear",
-      "description": "Usa una reacción de fusión nuclear para generar una explosión masiva. ADVERTENCIA: Asegúrese de que toda propiedad de FICSIT se encuentre fuera del radio de la explosión antes de la detonación.",
+      "description": "Utiliza una reacción de fisión nuclear para generar una explosión masiva. ADVERTENCIA: Comprueba que no haya propiedades de FICSIT en el radio de la explosión antes de la detonación.",
       "schemas": [
         {
           "name": "Nobelisco nuclear",
@@ -2694,7 +2727,7 @@
           "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
         },
         {
-          "name": "Alternativa: Barra de Control Electromagnética",
+          "name": "Alternativa: Barra de control electromagnética",
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 1,
@@ -2744,7 +2777,7 @@
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Gránulo de plutonio",
-      "description": "Producido en el acelerador de partículas a través de la conversión de uranio no fisible. Utilizado para producir células de plutonio revestidas para barras de combustible de plutonio. Uso de la energía: 250-750 MW (500 MW de media). Precaución: Moderadamente radiactivo.",
+      "description": "Producido en el acelerador de partículas a través de la conversión de uranio no fisible. Utilizado para producir células de plutonio revestidas para barras de combustible de plutonio. Consumo de energía: 250-750 MW (500 MW de media). Precaución: Moderadamente radiactivo.",
       "schemas": [
         {
           "name": "Gránulo de plutonio",
@@ -2757,7 +2790,7 @@
     },
     "Desc_PlutoniumCell_C": {
       "name": "Célula de plutonio revestida",
-      "description": "Gránulos de plutonio revestidos de hormigón. Se utilizan para producir barras de combustible de plutonio para la producción de energía nuclear. Uso de la energía: 250-750 MW (500 MW de media). Precaución: Moderadamente radiactivo.",
+      "description": "Gránulos de plutonio revestidos de hormigón. Se utilizan para producir barras de combustible de plutonio para la producción de energía nuclear. Consumo de energía: 250-750 MW (500 MW de media). Precaución: Moderadamente radiactivo.",
       "schemas": [
         {
           "name": "Célula de plutonio revestida",
@@ -2777,7 +2810,7 @@
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonio",
-      "description": "El uso y producción de este material está estrictamente prohibido. En la Tierra, claro. No hay reglas en el espacio, solo eficiencia. Consumo de Energía: 500-1500 MW (1000 MW de media). Precaución: Moderadamente radiactivo.",
+      "description": "El uso y producción de este material está estrictamente prohibido. En la Tierra, claro. No hay reglas en el espacio, solo eficiencia. Consumo de energía: 500-1500 MW (1000 MW de media). Precaución: Moderadamente radiactivo.",
       "schemas": [
         {
           "name": "Ficsonio",
@@ -2879,7 +2912,7 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Placas inteligentes",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "description": "Pieza del proyecto n.º 1. Envíala con el ascensor espacial para completar fases del Proyecto Montaje.",
       "schemas": [
         {
           "name": "Placas inteligentes",
@@ -2899,7 +2932,7 @@
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Estructura versátil",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "description": "Pieza del proyecto n.º 2. Envíala con el ascensor espacial para completar fases del Proyecto Montaje.",
       "schemas": [
         {
           "name": "Estructura versátil",
@@ -2918,11 +2951,11 @@
       ]
     },
     "Desc_SpaceElevatorPart_3_C": {
-      "name": "Cableado automático",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "name": "Cableado automatizado",
+      "description": "Pieza del proyecto n.º 3. Envíala con el ascensor espacial para completar fases del Proyecto Montaje.",
       "schemas": [
         {
-          "name": "Cableado automático",
+          "name": "Cableado automatizado",
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
@@ -2939,7 +2972,7 @@
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Motor modular",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "description": "Pieza del proyecto n.º 4. Envíala con el ascensor espacial para completar fases del Proyecto Montaje.",
       "schemas": [
         {
           "name": "Motor modular",
@@ -2952,7 +2985,7 @@
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Unidad de control adaptativa",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "description": "Pieza del proyecto n.º 5. Envíala con el ascensor espacial para completar fases del Proyecto Montaje.",
       "schemas": [
         {
           "name": "Unidad de control adaptativa",
@@ -2965,7 +2998,7 @@
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Sistema director de montaje",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. Este sistema de computación extremadamente rápido y preciso está diseñado específicamente para dirigir la fase de ensamblaje del Proyecto Montaje.",
+      "description": "Pieza del proyecto n.º 6. Envíala con el ascensor espacial para completar las fases del Proyecto Montaje. Este sistema de computación extremadamente rápido y preciso está diseñado específicamente para dirigir la fase de ensamblaje del Proyecto Montaje.",
       "schemas": [
         {
           "name": "Sistema director de montaje",
@@ -2978,7 +3011,7 @@
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Generador de campos magnéticos",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. Estos generadores modulares utilizan imanes superconductores y grandes cantidades de electricidad para producir un campo magnético potente y fácilmente ampliable.",
+      "description": "Pieza del proyecto n.º 7. Envíala con el ascensor espacial para completar las fases del Proyecto Montaje. Estos generadores modulares utilizan imanes superconductores y grandes cantidades de electricidad para producir un campo magnético potente y fácilmente ampliable.",
       "schemas": [
         {
           "name": "Generador de campos magnéticos",
@@ -2991,7 +3024,7 @@
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Cohete de propulsión térmica",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Utiliza calor extremo para producir el plasma de alta presión necesario para poner en movimiento el Proyecto Montaje.",
+      "description": "Pieza del proyecto n.º 8. Envíala con el ascensor espacial para completar las fases del Proyecto Montaje. Utiliza calor extremo para producir el plasma de alta presión necesario para poner en movimiento el Proyecto Montaje.",
       "schemas": [
         {
           "name": "Cohete de propulsión térmica",
@@ -3004,7 +3037,7 @@
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Pasta nuclear",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Consumo de Energía: 500-1500 MW (1000 MW de media). La pasta nuclear es una materia degenerada extremadamente densa, que se forma cuando la presión extrema obliga a los protones y electrones a formar neutrones. Se cree que existe de forma natural en la corteza de las estrellas de neutrones.",
+      "description": "Pieza del proyecto n.º 9. Envíala con el ascensor espacial para completar fases del Proyecto Montaje. Consumo de energía: 500-1500 MW (1000 MW de media). La pasta nuclear es una materia degenerada extremadamente densa, que se forma cuando la presión extrema obliga a los protones y electrones a formar neutrones. Se cree que existe de forma natural en la corteza de las estrellas de neutrones.",
       "schemas": [
         {
           "name": "Pasta nuclear",
@@ -3017,7 +3050,7 @@
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Escultor bioquímico",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Esta impresora 3D extremadamente avanzada, que le lleva años a la competencia, se utiliza para la producción de recursos biológicos sintéticos.",
+      "description": "Pieza del proyecto n.º 10. Envíala con el ascensor espacial para completar las fases del Proyecto Montaje. Esta impresora 3D extremadamente avanzada, que le lleva años a la competencia, se utiliza para la producción de recursos biológicos sintéticos.",
       "schemas": [
         {
           "name": "Escultor bioquímico",
@@ -3030,7 +3063,7 @@
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Unidad de deformación balística",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. Se requiere una gran cantidad de fuerza para que se activen las unidades de deformación, por lo que fijarlas a cohetes era el siguiente paso lógico. Además, los resultados mejoraron enormemente con una separación mayor entre los observadores y las unidades de deformación.",
+      "description": "Pieza del proyecto n. º 11. Envíala con el ascensor espacial para completar las fases del Proyecto Montaje. Se requiere una gran cantidad de fuerza para que se activen las unidades de deformación, por lo que fijarlas a cohetes era el siguiente paso lógico. Además, los resultados mejoraron enormemente con una separación mayor entre los observadores y las unidades de deformación.",
       "schemas": [
         {
           "name": "Unidad de deformación balística",
@@ -3043,7 +3076,7 @@
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "Servidor de expansión de IA",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Consumo de Energía: 0-2000 MW (1000 MW de media). El crecimiento es el criterio con el que medimos el éxito.",
+      "description": "Pieza del proyecto n.º 12. Envíala con el ascensor espacial para completar las fases del Proyecto Montaje. Consumo de energía: 0-2000 MW (promedio de 1000 MW). El crecimiento es el criterio con el que medimos el éxito.",
       "schemas": [
         {
           "name": "Servidor de expansión de IA",
@@ -3057,13 +3090,13 @@
   },
   "buildings": {
     "Build_MinerMk1_C": {
-      "name": "Cantera Mk.1"
+      "name": "Taladro Mk.1"
     },
     "Build_MinerMk2_C": {
       "name": "Taladro Mk.2"
     },
     "Build_MinerMk3_C": {
-      "name": "Cantera Mk.3"
+      "name": "Taladro Mk.3"
     },
     "Build_OilPump_C": {
       "name": "Extractor de petróleo"
@@ -3102,7 +3135,7 @@
       "name": "Mezcladora"
     },
     "Build_HadronCollider_C": {
-      "name": "Acelerador de Partículas"
+      "name": "Acelerador de partículas"
     },
     "Build_QuantumEncoder_C": {
       "name": "Codificador cuántico"
@@ -3111,7 +3144,7 @@
       "name": "Transformador"
     },
     "Build_GeneratorBiomass_Automated_C": {
-      "name": "Incinerador de Biomasa"
+      "name": "Quemador de biomasa"
     },
     "Build_GeneratorCoal_C": {
       "name": "Generador de carbón"
@@ -3126,7 +3159,7 @@
       "name": "Central nuclear"
     },
     "Build_PowerStorageMk1_C": {
-      "name": "Acumulador de Energía"
+      "name": "Acumulador de energía"
     },
     "Build_AlienPowerBuilding_C": {
       "name": "Amplificador de energía alienígena"
@@ -3138,7 +3171,7 @@
       "name": "MAM"
     },
     "Build_PortalPotty_C": {
-      "name": "SPWN"
+      "name": "RPRS"
     },
     "Build_SpaceElevator_C": {
       "name": "Ascensor espacial"
@@ -3150,10 +3183,10 @@
       "name": "Diseñador de planos Mk.2"
     },
     "Build_ResourceSink_C": {
-      "name": "Triturador AWESOME"
+      "name": "Triturador FLIPANTE"
     },
     "Build_ResourceSinkShop_C": {
-      "name": "Tienda AWESOME"
+      "name": "Tienda FLIPANTE"
     },
     "Build_WorkBench_C": {
       "name": "Banco de trabajo"
@@ -3189,7 +3222,7 @@
       "name": "Estación de camiones"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "Estación de camiones cisterna"
     },
     "Build_DroneStation_C": {
       "name": "Estación de drones"
@@ -3204,7 +3237,7 @@
       "name": "Torre de vigía"
     },
     "Build_RadarTower_C": {
-      "name": "Torre del radar"
+      "name": "Torre de radar"
     }
   },
   "unmatched": {

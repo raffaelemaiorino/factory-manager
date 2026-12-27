@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/ja/items",
     "buildings": "https://satisfactory-calculator.com/ja/buildings"
   },
-  "importedAt": "2026-07-20T19:11:16.366Z",
+  "importedAt": "2026-12-26T19:45:44.806Z",
   "itemCategories": {
     "minerali": "鉱石",
     "lingotti": "インゴット",
@@ -104,7 +104,38 @@
       ]
     },
     "Desc_Coal_C": {
-      "name": "石炭"
+      "name": "石炭",
+      "description": "主に車両や石炭発電機の燃料として、そして鋼鉄の生産に使用される。",
+      "schemas": [
+        {
+          "name": "代替: バイオ炭",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "代替: 木炭",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "石炭（石灰岩）",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "石炭（鉄）",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "未加工石英",
@@ -172,7 +203,7 @@
     },
     "Desc_OreUranium_C": {
       "name": "ウラン",
-      "description": "放射性元素。 ウラン燃料棒用のウランセルの製造に使用される。 注意: 中程度の放射能がある",
+      "description": "放射性元素。 ウラン燃料棒用のウランセルの製造に使用される。 注意: 中程度の放射能がある。",
       "schemas": [
         {
           "name": "ウラン鉱石（ボーキサイト）",
@@ -225,10 +256,79 @@
       ]
     },
     "Desc_CopperIngot_C": {
-      "name": "銅のインゴット"
+      "name": "銅のインゴット",
+      "description": "作成に使用する最も基本的な部品。",
+      "schemas": [
+        {
+          "name": "銅のインゴット",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "代替: 抽出銅のインゴット",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "代替: 焼き戻し銅のインゴット",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "代替: 純銅のインゴット",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        },
+        {
+          "name": "代替: 銅合金のインゴット",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 4,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
-      "name": "カテリウムのインゴット"
+      "name": "カテリウムのインゴット",
+      "description": "カテリウム鉱石から製錬され、主に高度な電子機器に使用される。",
+      "schemas": [
+        {
+          "name": "カテリウムのインゴット",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "代替: 抽出カテリウムのインゴット",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "代替: 焼き戻しカテリウムのインゴット",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "代替: 純カテリウムのインゴット",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "鋼鉄のインゴット",
@@ -253,7 +353,7 @@
           "is_alternative": 1,
           "building_slug": "foundry",
           "sort_order": 2,
-          "fingerprint": "1::foundry::ore-iron:2:0::steel-ingot:4:0"
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
         },
         {
           "name": "代替: 高密度鋼のインゴット",
@@ -346,10 +446,72 @@
       ]
     },
     "Desc_QuartzCrystal_C": {
-      "name": "石英結晶"
+      "name": "石英結晶",
+      "description": "未加工石英を原料としている。高度なレーダー技術や高品質なディスプレイ画面の製造に使用される。",
+      "schemas": [
+        {
+          "name": "石英結晶",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "代替: 精製石英",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "代替: 純石英結晶",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "代替: 融合石英結晶",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
-      "name": "シリカ"
+      "name": "シリカ",
+      "description": "未加工石英を原料としている。一般的には、ガラス建築物の作成、高度な精製プロセス、および電子機器の代替生産に使用される。",
+      "schemas": [
+        {
+          "name": "アルミナ溶液",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "シリカ",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "代替: 廉価シリカ",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "代替: 蒸留シリカ",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "銅粉",
@@ -393,7 +555,7 @@
     },
     "Desc_PetroleumCoke_C": {
       "name": "石油コークス",
-      "description": "作成に使用する。 廃重油から蒸留される炭素を多く含む素材。 Used as a less efficient coal replacement.",
+      "description": "作成に使用する。 廃重油から蒸留される炭素を多く含む素材。 より効率的な石炭代替として使用されます。",
       "schemas": [
         {
           "name": "石油コークス",
@@ -432,7 +594,8 @@
       ]
     },
     "Desc_AlienProtein_C": {
-      "name": "エイリアンのタンパク質"
+      "name": "エイリアンのタンパク質",
+      "description": "エイリアンの遺骸を粉砕した、きれいな小さいパッケージ。 医療用や異星生物の研究に使用する。"
     },
     "Desc_AlienDNACapsule_C": {
       "name": "エイリアンのDNAカプセル",
@@ -463,7 +626,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 1,
-          "fingerprint": "0::blender::alumina-solution:2:1|aluminum-casing:1:0::battery:1:0"
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
         },
         {
           "name": "未包装の水",
@@ -477,7 +640,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 3,
-          "fingerprint": "0::blender::silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
         },
         {
           "name": "代替: 即席スクラップ",
@@ -618,7 +781,38 @@
       ]
     },
     "Desc_LiquidTurboFuel_C": {
-      "name": "ターボ燃料"
+      "name": "ターボ燃料",
+      "description": "より効率的な燃料の代替品。そのまま発電機に使用したり、パッケージ化して車両の燃料として使用したりできる。",
+      "schemas": [
+        {
+          "name": "ターボ燃料",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "未包装ターボ燃料",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "代替: ターボ重油",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        },
+        {
+          "name": "代替: 混合ターボ燃料",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "アルミナ溶液",
@@ -777,7 +971,7 @@
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
-          "fingerprint": "0::refinery::rocket-fuel:16:1::ionized-fuel:16:1|compacted-coal:2:0"
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
         },
         {
           "name": "開封されたイオン燃料",
@@ -811,7 +1005,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 1,
-          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::dark-energy:20:1"
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
         },
         {
           "name": "ダークマターの残留物",
@@ -839,7 +1033,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 5,
-          "fingerprint": "0::quantum-encoder::quantum-energy:24:1::dark-energy:24:1"
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
         },
         {
           "name": "重ね合わせ発振器",
@@ -851,22 +1045,143 @@
       ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "励起フォトニック物質"
+      "name": "励起フォトニック物質",
+      "description": "励起フォトニック物質は量子エンコーダーの製造に欠かせない。 高エネルギー環境下でSAMに暴露され、激しい光子相互作用を誘発することによって変換機で形成される。"
     },
     "Desc_IronRod_C": {
-      "name": "鉄のロッド"
+      "name": "鉄のロッド",
+      "description": "作成に使用する。 最も基本的な部品の一つ。",
+      "schemas": [
+        {
+          "name": "鉄のロッド",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "代替: アルミ棒",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "代替: 鋼鉄のロッド",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
-      "name": "ネジ"
+      "name": "ネジ",
+      "description": "作成に使用する。 最も基本的な部品の一つ。",
+      "schemas": [
+        {
+          "name": "ネジ",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "代替: 鋳造ネジ",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        },
+        {
+          "name": "代替: 鋼鉄のネジ",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
-      "name": "鉄板"
+      "name": "鉄板",
+      "description": "作成に使用する。 最も基本的な部品の一つ。",
+      "schemas": [
+        {
+          "name": "鉄板",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "代替: 被覆鉄板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "代替: 鋳造鋼板",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
-      "name": "強化鉄板"
+      "name": "強化鉄板",
+      "description": "作成に使用する。 より頑丈で耐久性のある鉄板。",
+      "schemas": [
+        {
+          "name": "強化鉄板",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "代替: ネジ留め鉄板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "代替: 接着鉄板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "代替: 縫合鉄板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
-      "name": "銅板"
+      "name": "銅板",
+      "description": "作成に使用する。 耐腐食性が高いため、主にパイプラインに使用される。",
+      "schemas": [
+        {
+          "name": "銅板",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "代替: 蒸気加熱銅板",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "アルクラッド・アルミシート",
@@ -882,7 +1197,24 @@
       ]
     },
     "Desc_AluminumCasing_C": {
-      "name": "アルミ筐体"
+      "name": "アルミ筐体",
+      "description": "アルミのインゴットから鋳造された汎用性の高い容器。",
+      "schemas": [
+        {
+          "name": "アルミ筐体",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "代替：アルクラッド筐体",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "鋼管",
@@ -912,7 +1244,31 @@
       ]
     },
     "Desc_SteelPlate_C": {
-      "name": "鋼梁"
+      "name": "鋼梁",
+      "description": "主に少し高度な建物を建設する際に使用される。",
+      "schemas": [
+        {
+          "name": "鋼梁",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "代替: アルミ梁",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "代替: 成形された梁",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "コンクリート被覆型鋼梁",
@@ -950,7 +1306,7 @@
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 1,
-          "fingerprint": "1::assembler::iron-screw:56:0::modular-frame:2:0"
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
         },
         {
           "name": "代替: 鋼鉄のフレーム",
@@ -962,10 +1318,51 @@
       ]
     },
     "Desc_ModularFrameHeavy_C": {
-      "name": "ヘビー・モジュラー・フレーム"
+      "name": "ヘビー・モジュラー・フレーム",
+      "description": "より頑強な、多目的フレーム。",
+      "schemas": [
+        {
+          "name": "ヘビー・モジュラー・フレーム",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "代替: ヘビー・フレキシブル・フレーム",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "代替: 被覆型ヘビー・フレーム",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
-      "name": "溶融モジュラー・フレーム"
+      "name": "溶融モジュラー・フレーム",
+      "description": "耐久性に優れた窒化物硬化処理を施し、高い堅牢性と軽量化を実現したモジュラー・フレーム。",
+      "schemas": [
+        {
+          "name": "溶融モジュラー・フレーム",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "代替: 熱溶融フレーム",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "FICSITEの三角板",
@@ -992,7 +1389,7 @@
           "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
         },
         {
-          "name": "代替: ポリエステル生地",
+          "name": "代替: ポリエステル布地",
           "is_alternative": 1,
           "building_slug": "refinery",
           "sort_order": 1,
@@ -1055,7 +1452,31 @@
       ]
     },
     "Desc_Rotor_C": {
-      "name": "ローター"
+      "name": "ローター",
+      "description": "作成に使用する。 モーターの回転部分。",
+      "schemas": [
+        {
+          "name": "ローター",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "代替: 銅のローター",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "代替: 鋼鉄のローター",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "固定子",
@@ -1086,22 +1507,63 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::alumina-solution:2:1|aluminum-casing:1:0::battery:1:0"
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
         },
         {
           "name": "代替: クラシック・バッテリー",
           "is_alternative": 1,
           "building_slug": "manufacturer",
           "sort_order": 1,
-          "fingerprint": "1::manufacturer::sulfur:6:0|plastic:8:0|wire:12:0::battery:4:0"
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
         }
       ]
     },
     "Desc_Motor_C": {
-      "name": "モーター"
+      "name": "モーター",
+      "description": "機械力を作り出し、機械や車両などを動かすのに使われる。",
+      "schemas": [
+        {
+          "name": "モーター",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "代替: 精密モーター",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        },
+        {
+          "name": "代替: 電動モーター",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
-      "name": "ヒートシンク"
+      "name": "ヒートシンク",
+      "description": "熱を素早く発散するために使用する。",
+      "schemas": [
+        {
+          "name": "ヒートシンク",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "代替: 熱交換器",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "冷却システム",
@@ -1119,24 +1581,158 @@
           "is_alternative": 1,
           "building_slug": "blender",
           "sort_order": 1,
-          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|nitrogen-gas:24:1::cooling-system:2:0"
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
         }
       ]
     },
     "Desc_MotorLightweight_C": {
-      "name": "ターボ・モーター"
+      "name": "ターボ・モーター",
+      "description": "通常のモーターより複雑で強力なバージョン。",
+      "schemas": [
+        {
+          "name": "ターボ・モーター",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "代替: ターボ・プレッシャー・モーター",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        },
+        {
+          "name": "代替: ターボ電動モーター",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
-      "name": "ワイヤー"
+      "name": "ワイヤー",
+      "description": "作成に使用する。 最も基本的な部品の一つ。",
+      "schemas": [
+        {
+          "name": "ワイヤー",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "代替: カテリウム・ワイヤー",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "代替: 溶融ワイヤー",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "代替: 鉄のワイヤー",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
-      "name": "ケーブル"
+      "name": "ケーブル",
+      "description": "作成に使用する。 主に電線の材料となる。",
+      "schemas": [
+        {
+          "name": "ケーブル",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "代替: クイックワイヤー・ケーブル",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "代替: 絶縁ケーブル",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "代替: 被覆ケーブル",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
-      "name": "クイックワイヤー"
+      "name": "クイックワイヤー",
+      "description": "カテリウムは高い導電率と腐食への耐性を持つため、小型の先進的な電子機器の材料として理想的である。",
+      "schemas": [
+        {
+          "name": "クイックワイヤー",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "代替: 溶融クイックワイヤー",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
-      "name": "回路基板"
+      "name": "回路基板",
+      "description": "さまざまな用途に使える高度な電子機器。",
+      "schemas": [
+        {
+          "name": "回路基板",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "代替: カテリウム回路基板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "代替: シリコン回路基板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        },
+        {
+          "name": "代替: 黒鉛電極・回路基板",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "AIリミッター",
@@ -1159,7 +1755,24 @@
       ]
     },
     "Desc_HighSpeedConnector_C": {
-      "name": "高速コネクター"
+      "name": "高速コネクター",
+      "description": "複数のケーブルやワイヤーを効率よく接続。標準的なパターンを使用しているため、さまざまな用途に使用できる。",
+      "schemas": [
+        {
+          "name": "高速コネクター",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "代替: シリコン高速コネクター",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "活性SAM",
@@ -1188,16 +1801,105 @@
       ]
     },
     "Desc_Computer_C": {
-      "name": "コンピューター"
+      "name": "コンピューター",
+      "description": "他の機械の高度な動作を制御するために使用される複雑な論理機械。",
+      "schemas": [
+        {
+          "name": "コンピューター",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "代替: カテリウム・コンピューター",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "代替: クリスタル・コンピューター",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
-      "name": "スーパーコンピューター"
+      "name": "スーパーコンピューター",
+      "description": "コンピューターの次世代バージョン。",
+      "schemas": [
+        {
+          "name": "スーパーコンピューター",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "代替: オーバークロック・スーパーコンピューター",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        },
+        {
+          "name": "代替: 超性能コンピューター",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
-      "name": "無線制御ユニット"
+      "name": "無線制御ユニット",
+      "description": "無線信号を増幅し、指向性を持たせる。",
+      "schemas": [
+        {
+          "name": "無線制御ユニット",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "代替: 無線制御システム",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        },
+        {
+          "name": "代替: 無線接続ユニット",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
-      "name": "水晶発振器"
+      "name": "水晶発振器",
+      "description": "振動する水晶の機械的な共振を利用して正確な周波数の電気信号を生成する電子発振器回路。",
+      "schemas": [
+        {
+          "name": "水晶発振器",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "代替: 絶縁水晶発振器",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "重ね合わせ発振器",
@@ -1214,7 +1916,7 @@
     },
     "Desc_Diamond_C": {
       "name": "ダイヤモンド",
-      "description": "石炭を極度の熱と圧力にさらすことで生成される合成ダイヤモンド。 時の結晶とダークマターの結晶の製造に使用される。 電力使用量: 250～750MW (平均500MW)",
+      "description": "石炭を極度の熱と圧力にさらすことで生成される合成ダイヤモンド。 時の結晶とダークマターの結晶の製造に使用される。 電力使用量: 250～750MW (平均500MW)。",
       "schemas": [
         {
           "name": "ダイヤモンド",
@@ -1275,7 +1977,7 @@
     },
     "Desc_DarkMatter_C": {
       "name": "ダークマターの結晶",
-      "description": "ダークマターの残留物を結晶容器内に隔離して濃縮したもの。この封じ込めにより、ダークマターを他の製造工程で確実に利用できる。 電力使用量: 500-1500MW(平均1000MW)",
+      "description": "ダークマターの残留物を結晶容器内に隔離して濃縮したもの。この封じ込めにより、ダークマターを他の製造工程で確実に利用できる。 電力使用量: 500～1500MW（平均1000MW）。",
       "schemas": [
         {
           "name": "ダークマターの結晶",
@@ -1335,7 +2037,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 0,
-          "fingerprint": "0::quantum-encoder::quantum-energy:24:1::dark-energy:24:1"
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
         }
       ]
     },
@@ -1543,7 +2245,7 @@
     },
     "Desc_Leaves_C": {
       "name": "葉",
-      "description": "主に燃料として使用される。 バイオマス・バーナーおよび車両は葉を動力として使用できる。"
+      "description": "主に燃料として使用する。 バイオマス・バーナーおよび車両は葉を動力として使用できる。"
     },
     "Desc_Mycelia_C": {
       "name": "菌糸",
@@ -1555,11 +2257,11 @@
     },
     "Desc_Wood_C": {
       "name": "木",
-      "description": "主に燃料として使用される。 バイオマス・バーナーおよび車両は木を動力として使用できる。"
+      "description": "主に燃料として使用する。 バイオマス・バーナーおよび車両は木を動力として使用できる。"
     },
     "Desc_GenericBiomass_C": {
       "name": "バイオマス",
-      "description": "主に燃料として使用される。 バイオマス・バーナーや自動車の動力源にもなる。 バイオマスは、未加工の生体物質よりもはるかにエネルギー効率が高い。",
+      "description": "主に燃料として使用する。 バイオマス・バーナーや自動車の動力源にもなる。 バイオマスは、未加工の生体物質よりもはるかにエネルギー効率が高い。",
       "schemas": [
         {
           "name": "バイオマス(エイリアンのタンパク質)",
@@ -1600,7 +2302,7 @@
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
-          "fingerprint": "0::refinery::rocket-fuel:16:1::ionized-fuel:16:1|compacted-coal:2:0"
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
         },
         {
           "name": "ロケット燃料",
@@ -1744,10 +2446,44 @@
       ]
     },
     "Desc_NuclearFuelRod_C": {
-      "name": "ウラン燃料棒"
+      "name": "ウラン燃料棒",
+      "description": "原子力発電所の燃料として使用される。 注意: 放射性物質を含むウラン廃棄物が発生する。 注意: 中程度の放射能がある。",
+      "schemas": [
+        {
+          "name": "ウラン燃料棒",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "代替: ウラン燃料ユニット",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
-      "name": "プルトニウム燃料棒"
+      "name": "プルトニウム燃料棒",
+      "description": "原子力発電所の燃料として使用される。 注意: 放射性物質を含むプルトニウム廃棄物が発生する。 厳重注意: 高レベルの放射能がある。",
+      "schemas": [
+        {
+          "name": "プルトニウム燃料棒",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "代替: プルトニウム燃料ユニット",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "黒色火薬",
@@ -1765,7 +2501,7 @@
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 1,
-          "fingerprint": "1::assembler::compacted-coal:2:0::gunpowder:6:0"
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
         }
       ]
     },
@@ -1783,7 +2519,17 @@
       ]
     },
     "Desc_Filter_C": {
-      "name": "ガスフィルター"
+      "name": "ガスフィルター",
+      "description": "ガスマスクと併用することで、空気中の有害物質や汚染物質をろ過する。",
+      "schemas": [
+        {
+          "name": "ガスフィルター",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "カラー弾薬",
@@ -1794,7 +2540,17 @@
       "description": "削除申請中 このアイテムは将来のアップデートで削除される可能性があります。 現在は代替レシピの材料としてのみ使用されています。"
     },
     "Desc_HazmatFilter_C": {
-      "name": "ヨウ素充填フィルター"
+      "name": "ヨウ素充填フィルター",
+      "description": "化学防護服と併用することで、放射性粒子を吸収する。",
+      "schemas": [
+        {
+          "name": "ヨウ素充填フィルター",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "鉄筋",
@@ -1870,7 +2626,7 @@
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
-          "fingerprint": "0::assembler::cartridge-standard:20:0::cartridge-smart-projectile:10:0"
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
         }
       ]
     },
@@ -1934,10 +2690,30 @@
       ]
     },
     "Desc_NobeliskCluster_C": {
-      "name": "クラスター・ノーベリスク"
+      "name": "クラスター・ノーベリスク",
+      "description": "複数の小さな爆発に分割して爆発さする。広い範囲の草木や不都合を解消するのに有効。",
+      "schemas": [
+        {
+          "name": "クラスター・ノーベリスク",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
-      "name": "ニューク・ノーベリスク"
+      "name": "ニューク・ノーベリスク",
+      "description": "核分裂反応を利用して大爆発を起こす。 警告: 爆発前に全てのFICSIT所有物を爆発範囲から排除すること。",
+      "schemas": [
+        {
+          "name": "ニューク・ノーベリスク",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "電磁制御棒",
@@ -1988,7 +2764,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
         },
         {
           "name": "代替: 親物質性ウラン",
@@ -2001,7 +2777,7 @@
     },
     "Desc_PlutoniumPellet_C": {
       "name": "プルトニウム・ペレット",
-      "description": "粒子加速器で非核分裂性ウランを変換して製造される。 プルトニウム燃料棒の被覆型プルトニウムセルの製造に使用される。 電力使用量: 250～750MW (平均500MW) 注意: 中程度の放射能がある",
+      "description": "粒子加速器で非核分裂性ウランを変換して製造される。 プルトニウム燃料棒の被覆型プルトニウムセルの製造に使用される。 電力使用量: 250～750MW (平均500MW)。 注意: 中程度の放射能がある。",
       "schemas": [
         {
           "name": "プルトニウム・ペレット",
@@ -2014,7 +2790,7 @@
     },
     "Desc_PlutoniumCell_C": {
       "name": "被覆型プルトニウム・セル",
-      "description": "プルトニウム・ペレットをコンクリートに封入して作られる。 原子力発電所のプルトニウム燃料棒の製造に使用される。 電力使用量: 250～750MW (平均500MW) 注意: 中程度の放射能がある。",
+      "description": "プルトニウム・ペレットをコンクリートに封入して作られる。 原子力発電所のプルトニウム燃料棒の製造に使用される。 電力使用量: 250～750MW (平均500MW)。 注意: 中程度の放射能がある。",
       "schemas": [
         {
           "name": "被覆型プルトニウム・セル",
@@ -2034,7 +2810,7 @@
     },
     "Desc_Ficsonium_C": {
       "name": "FICSONIUM",
-      "description": "この素材の使用および製造は固く禁じられているが、それは地球上でのこと。宇宙におけるルールはただ一つ、効率だ。 電力使用量: 500-1500MW(平均1000MW) 注意: 中程度の放射能がある",
+      "description": "この素材の使用および製造は固く禁じられているが、それは地球上でのこと。宇宙におけるルールはただ一つ、効率だ。 電力使用量: 500～1500MW（平均1000MW）。 注意: 中程度の放射能がある。",
       "schemas": [
         {
           "name": "FICSONIUM",
@@ -2047,25 +2823,45 @@
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "FICSONIUM燃料棒",
-      "description": "原子力発電所の燃料として使用される。 FICSIT社を文字通り地図に載せた動力源。クレーターはまだそこにある。 注意: 中程度の放射能がある",
+      "description": "原子力発電所の燃料として使用される。 FICSIT社を文字通り地図に載せた動力源。クレーターはまだそこにある。 注意: 中程度の放射能がある。",
       "schemas": [
         {
           "name": "FICSONIUM燃料棒",
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 0,
-          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::dark-energy:20:1"
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
         }
       ]
     },
     "Desc_NuclearWaste_C": {
-      "name": "ウラン廃棄物"
+      "name": "ウラン廃棄物",
+      "description": "原子力発電所でウラン燃料棒を消費する際に発生する副産物。 非核分裂性ウランを抽出することができる。取り扱いには注意が必要。 厳重注意: 高レベルの放射能がある。",
+      "schemas": [
+        {
+          "name": "ウラン廃棄物",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
-      "name": "プルトニウム廃棄物"
+      "name": "プルトニウム廃棄物",
+      "description": "原子力発電所でプルトニウム燃料棒を消費する際に発生する副産物。 安全な場所に保管する必要がある。取り扱いには注意が必要。 厳重注意: 最高クラスの放射能がある。",
+      "schemas": [
+        {
+          "name": "プルトニウム廃棄物",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
-      "name": "青いパワー・スラッグ",
+      "name": "青のパワー・スラッグ",
       "description": "弱い未知の力を放つ、奇妙なナメクジ。"
     },
     "Desc_Crystal_mk2_C": {
@@ -2077,24 +2873,106 @@
       "description": "強い未知の力を放つ、奇妙なナメクジ。"
     },
     "Desc_CrystalShard_C": {
-      "name": "パワー・シャード"
+      "name": "パワー・シャード",
+      "description": "パワー・スラッグの粘液を圧縮し、硬いクリスタル状のかけらにしたもの。 奇妙な力を放出する。",
+      "schemas": [
+        {
+          "name": "パワー・シャード (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "パワー・シャード(2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "パワー・シャード(5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "合成パワー・シャード",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT クーポン",
       "description": "AWESOMEシンクから手に入るFICSITのボーナスプログラムクーポン。 AWESOMEショップでボーナスマイルストーンや報酬と交換できる。"
     },
     "Desc_SpaceElevatorPart_1_C": {
-      "name": "スマート・プレート"
+      "name": "スマート・プレート",
+      "description": "プロジェクト・パーツの第1弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。",
+      "schemas": [
+        {
+          "name": "スマート・プレート",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "代替: プラスチック・スマート・プレート",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
-      "name": "多目的フレームワーク"
+      "name": "多目的フレームワーク",
+      "description": "プロジェクト・パーツの第2弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。",
+      "schemas": [
+        {
+          "name": "多目的フレームワーク",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "代替: フレキシブル・フレームワーク",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
-      "name": "自動ワイヤー"
+      "name": "自動ワイヤー",
+      "description": "プロジェクト・パーツの第3弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。",
+      "schemas": [
+        {
+          "name": "自動ワイヤー",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "代替: 自動スピードワイヤー",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "モジュラーエンジン",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "description": "プロジェクト・パーツの第4弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。",
       "schemas": [
         {
           "name": "モジュラーエンジン",
@@ -2107,7 +2985,7 @@
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "自律制御ユニット",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "description": "プロジェクト・パーツの第5弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。",
       "schemas": [
         {
           "name": "自律制御ユニット",
@@ -2119,53 +2997,73 @@
       ]
     },
     "Desc_SpaceElevatorPart_7_C": {
-      "name": "組立指揮システム"
+      "name": "組立指揮システム",
+      "description": "プロジェクト・パーツの第6弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。 非常に高速で精密なコンピューターシステムは、プロジェクト・アセンブリの組立フェーズを指示するために特別に設計されたものである。",
+      "schemas": [
+        {
+          "name": "組立指揮システム",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "磁界発生装置",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. このモジュール式発電機は、超電導磁石と膨大な電力を利用して、容易に拡張可能な強力な磁界を作り出す。",
+      "description": "プロジェクト・パーツの第7弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。 このモジュール式発電機は、超電導磁石と膨大な電力を利用して、容易に拡張可能な強力な磁界を作り出す。",
       "schemas": [
         {
           "name": "磁界発生装置",
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
-          "fingerprint": "0::assembler::electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "熱推進型ロケット",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. 「プロジェクト・アセンブリ」の始動に必要な高圧プラズマを生成するために、極度の熱を使用する。",
+      "description": "プロジェクト・パーツの第8弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。 「プロジェクト・アセンブリ」の始動に必要な高圧プラズマを生成するために、極度の熱を使用する。",
       "schemas": [
         {
           "name": "熱推進型ロケット",
           "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
-          "fingerprint": "0::manufacturer::motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_9_C": {
-      "name": "核パスタ"
+      "name": "核パスタ",
+      "description": "プロジェクト・パーツの第9弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。 電力使用量: 500～1500MW（平均1000MW）。 核パスタは非常に高密度な縮退物質であり、陽子と電子が極度の圧力で結合して中性子になったものである。中性子星の地殻の中に自然に存在すると考えられている。",
+      "schemas": [
+        {
+          "name": "核パスタ",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "生化学スカルプター",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. 競合他社より何年も先を行くこの最高級3Dプリンターは、合成生物資源の生産に使用される。",
+      "description": "プロジェクト・パーツの第10弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。 競合他社より何年も先を行くこの最高級3Dプリンターは、合成生物資源の生産に使用される。",
       "schemas": [
         {
           "name": "生化学スカルプター",
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "弾道ワープドライブ",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. ワープドライブの起動には膨大な力が必要なため、ロケットを使用するのは論理的な次のステップだった。さらに、起動時に観測者がワープドライブから離れると、結果は劇的に向上した。",
+      "description": "プロジェクト・パーツの第11弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。 ワープドライブの起動には膨大な力が必要なため、ロケットを使用するのは論理的な次のステップだった。さらに、起動時に観測者がワープドライブから離れると、結果は劇的に向上した。",
       "schemas": [
         {
           "name": "弾道ワープドライブ",
@@ -2178,7 +3076,7 @@
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "AI拡張サーバー",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). 成長とは、私たちが成功を測るための指標である。",
+      "description": "プロジェクト・パーツの第12弾。軌道エレベーターで輸送し、「プロジェクト・アセンブリ」のフェーズを完了させる。 電力使用量: 0～2000 MW（平均1000 MW）。 成長とは、私たちが成功を測るための指標である。",
       "schemas": [
         {
           "name": "AI拡張サーバー",
@@ -2324,7 +3222,7 @@
       "name": "トラック・ステーション"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "液体トラック・ステーション"
     },
     "Build_DroneStation_C": {
       "name": "ドローンポート"

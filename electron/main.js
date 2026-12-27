@@ -139,32 +139,46 @@ const {
   getAppSettings,
   setAppSettings,
 } = require('../src/database');
-const { loadUiMessages } = require('../src/locales/ui');
+const { loadUiMessages, t } = require('../src/locales/ui');
+const { localizeDbError } = require('../src/locales/ui/db-errors');
 
 let mainWindow;
 let userDataPath;
 
-function createSplashWindow() {
-  const splash = new BrowserWindow({
-    width: 440,
-    height: 200,
-    frame: false,
-    resizable: false,
-    maximizable: false,
-    minimizable: false,
-    fullscreenable: false,
-    alwaysOnTop: true,
-    center: true,
-    backgroundColor: '#0f1419',
-    show: true,
-    webPreferences: {
-      contextIsolation: true,
-      nodeIntegration: false,
-    },
-  });
+function currentUiLocale() {
+  try {
+    return getAppLocale() || 'en';
+  } catch {
+    return 'en';
+  }
+}
 
-  const html = `<!DOCTYPE html>
-<html lang="it">
+function ui(key, vars) {
+  return t(key, currentUiLocale(), vars);
+}
+
+const rawHandle = ipcMain.handle.bind(ipcMain);
+ipcMain.handle = (channel, listener) => {
+  rawHandle(channel, async (event, ...args) => {
+    try {
+      return await listener(event, ...args);
+    } catch (err) {
+      if (err?.message) err.message = localizeDbError(err.message, currentUiLocale());
+      throw err;
+    }
+  });
+};
+
+function escapeSplashText(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function splashHtml(locale, message) {
+  return `<!DOCTYPE html>
+<html lang="${escapeSplashText(locale || 'en')}">
 <head>
   <meta charset="UTF-8" />
   <style>
@@ -193,12 +207,32 @@ function createSplashWindow() {
 <body>
   <div class="box">
     <p class="title">Factory Manager</p>
-    <p class="msg">Preparazione dati in corso…</p>
+    <p class="msg">${escapeSplashText(message)}</p>
   </div>
 </body>
 </html>`;
+}
 
-  splash.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(html)}`);
+function createSplashWindow(message = 'Preparing data…') {
+  const splash = new BrowserWindow({
+    width: 440,
+    height: 200,
+    frame: false,
+    resizable: false,
+    maximizable: false,
+    minimizable: false,
+    fullscreenable: false,
+    alwaysOnTop: true,
+    center: true,
+    backgroundColor: '#0f1419',
+    show: true,
+    webPreferences: {
+      contextIsolation: true,
+      nodeIntegration: false,
+    },
+  });
+
+  splash.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(splashHtml('en', message))}`);
   return splash;
 }
 
@@ -247,10 +281,7 @@ function createWindow() {
   setTimeout(reveal, 10000);
 
   mainWindow.webContents.on('did-fail-load', (_event, code, desc) => {
-    dialog.showErrorBox(
-      'FACTORY MANAGER — errore caricamento',
-      `Impossibile caricare l'interfaccia (${code}): ${desc}`
-    );
+    dialog.showErrorBox(ui('errors.loadUiTitle'), ui('errors.loadUi', { code, detail: desc }));
   });
 
   if (process.argv.includes('--enable-logging')) {
@@ -263,18 +294,22 @@ app.whenReady().then(async () => {
   Menu.setApplicationMenu(null);
   userDataPath = app.getPath('userData');
 
-  const splash = createSplashWindow();
+  const splash = createSplashWindow(ui('splash.preparing'));
 
   try {
     migrateLegacyUserData(userDataPath);
     await initDatabase(userDataPath);
+    if (splash && !splash.isDestroyed()) {
+      splash.loadURL(
+        `data:text/html;charset=utf-8,${encodeURIComponent(
+          splashHtml(currentUiLocale(), ui('splash.preparing'))
+        )}`
+      );
+    }
   } catch (err) {
     if (splash && !splash.isDestroyed()) splash.destroy();
     const detail = err?.stack || err?.message || String(err);
-    dialog.showErrorBox(
-      'FACTORY MANAGER — errore avvio',
-      `Impossibile inizializzare l'applicazione.\n\n${detail}`
-    );
+    dialog.showErrorBox(ui('errors.startTitle'), `${ui('errors.startFailed')}\n\n${detail}`);
     app.quit();
     return;
   }
@@ -292,10 +327,7 @@ app.whenReady().then(async () => {
   // itself, or setup before the DB init try block) - without this, a failure
   // here is an unhandled rejection with no dialog shown to the user at all.
   const detail = err?.stack || err?.message || String(err);
-  dialog.showErrorBox(
-    'FACTORY MANAGER — errore avvio',
-    `Errore imprevisto durante l'avvio.\n\n${detail}`
-  );
+  dialog.showErrorBox(ui('errors.startTitle'), `${ui('errors.startUnexpected')}\n\n${detail}`);
   app.quit();
 });
 
@@ -363,7 +395,7 @@ async function saveSchemaJsonFile(title, defaultName, payload) {
     defaultPath: defaultName,
     filters: [
       { name: 'JSON', extensions: ['json'] },
-      { name: 'Tutti i file', extensions: ['*'] },
+      { name: ui('dialogs.allFiles'), extensions: ['*'] },
     ],
   });
 
@@ -384,12 +416,12 @@ function dataUrlToPngBuffer(dataUrl) {
   const raw = String(dataUrl ?? '');
   const match = raw.match(/^data:image\/png;base64,(.+)$/i);
   if (!match) {
-    throw new Error('PNG non valido');
+    throw new Error(ui('errors.invalidPng'));
   }
   const buffer = Buffer.from(match[1], 'base64');
   // ~25 MB decoded cap — guards pathological payloads from the renderer
   if (buffer.length > 25 * 1024 * 1024) {
-    throw new Error('Immagine troppo grande');
+    throw new Error(ui('errors.imageTooLarge'));
   }
   return buffer;
 }
@@ -397,11 +429,11 @@ function dataUrlToPngBuffer(dataUrl) {
 async function savePngFile(defaultName, dataUrl) {
   const base = sanitizeExportFileName(defaultName || 'factory-tree');
   const result = await dialog.showSaveDialog(mainWindow, {
-    title: 'Esporta albero PNG',
+    title: ui('dialogs.exportPng'),
     defaultPath: `${base}.png`,
     filters: [
       { name: 'PNG', extensions: ['png'] },
-      { name: 'Tutti i file', extensions: ['*'] },
+      { name: ui('dialogs.allFiles'), extensions: ['*'] },
     ],
   });
 
@@ -423,7 +455,7 @@ async function openSchemaJsonFile(title) {
     title,
     filters: [
       { name: 'JSON', extensions: ['json'] },
-      { name: 'Tutti i file', extensions: ['*'] },
+      { name: ui('dialogs.allFiles'), extensions: ['*'] },
     ],
     properties: ['openFile'],
   });
@@ -442,7 +474,7 @@ async function openSchemaJsonFile(title) {
     if (err?.message && /troppo grande|max \d+ MB/i.test(err.message)) {
       throw err;
     }
-    throw new Error('File JSON non valido');
+    throw new Error(ui('errors.invalidJson'));
   }
 
   return { canceled: false, filePath, payload };
@@ -459,13 +491,13 @@ ipcMain.handle('production:duplicate', (_event, id) => duplicateProductionChain(
 ipcMain.handle('production:export', async (_event, id) => {
   const payload = exportProductionChain(id, { appVersion });
   return saveSchemaJsonFile(
-    'Esporta schema di produzione',
+    ui('dialogs.exportProduction'),
     `${sanitizeExportFileName(payload.schema?.name)}.json`,
     payload
   );
 });
 ipcMain.handle('production:import', async () => {
-  const opened = await openSchemaJsonFile('Importa schema di produzione');
+  const opened = await openSchemaJsonFile(ui('dialogs.importProduction'));
   if (opened.canceled) return { canceled: true };
   const actualKind = detectSchemaFormatKind(opened.payload);
   if (actualKind && actualKind !== 'production') {
@@ -540,13 +572,13 @@ ipcMain.handle('energy:delete', (_event, id) => removeEnergyChain(id));
 ipcMain.handle('energy:export', async (_event, id) => {
   const payload = exportEnergyChain(id, { appVersion });
   return saveSchemaJsonFile(
-    'Esporta schema energia',
+    ui('dialogs.exportEnergy'),
     `${sanitizeExportFileName(payload.schema?.name)}.json`,
     payload
   );
 });
 ipcMain.handle('energy:import', async () => {
-  const opened = await openSchemaJsonFile('Importa schema energia');
+  const opened = await openSchemaJsonFile(ui('dialogs.importEnergy'));
   if (opened.canceled) return { canceled: true };
   const actualKind = detectSchemaFormatKind(opened.payload);
   if (actualKind && actualKind !== 'energy') {

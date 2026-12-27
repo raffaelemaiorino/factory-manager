@@ -263,10 +263,21 @@ async function main() {
     },
   };
 
+  const previousById = new Map();
+  if (fs.existsSync(OUTPUT_JSON)) {
+    try {
+      const previous = JSON.parse(fs.readFileSync(OUTPUT_JSON, 'utf8'));
+      for (const vehicle of previous.vehicles || []) previousById.set(vehicle.game_id, vehicle);
+    } catch {
+      previousById.clear();
+    }
+  }
+
   const transportVehicles = results
     .filter((r) => r.is_transport && r.cargo_kind !== 'none' && r.slug !== 'freight-wagon-fluid')
     .map((r) => {
       const meta = META[r.slug] || {};
+      const previous = previousById.get(r.game_id) || {};
       return {
         ...r,
         ...meta,
@@ -275,6 +286,8 @@ async function main() {
         name_it: meta.name_it || r.name_it || r.name,
         name_en: meta.name_en || r.name_en || r.name,
         aggregates_per_item: meta.aggregates_per_item ?? r.aggregates_per_item ?? false,
+        names: previous.names,
+        unit_labels: previous.unit_labels,
       };
     });
 

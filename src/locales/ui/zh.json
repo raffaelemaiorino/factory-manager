@@ -827,6 +827,25 @@
     "backspaceAria": "删除一位",
     "clipboardAria": "剪贴板",
     "copy": "复制",
-    "paste": "粘贴"
+    "paste": "粘贴",
+    "mcTitle": "清除内存",
+    "mrTitle": "读取内存",
+    "mPlusTitle": "内存加",
+    "mMinusTitle": "内存减",
+    "msTitle": "存入内存"
+  },
+  "splash": {
+    "preparing": "正在准备数据…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager 启动失败"
+  },
+  "dialogs": {
+    "allFiles": "所有文件",
+    "exportPng": "导出树状图 PNG",
+    "exportProduction": "导出生产方案",
+    "importProduction": "导入生产方案",
+    "exportEnergy": "导出电力方案",
+    "importEnergy": "导入电力方案"
   }
 }

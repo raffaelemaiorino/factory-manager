@@ -827,6 +827,25 @@
     "backspaceAria": "Radera siffra",
     "clipboardAria": "Urklipp",
     "copy": "Kopiera",
-    "paste": "Klistra in"
+    "paste": "Klistra in",
+    "mcTitle": "Rensa minne",
+    "mrTitle": "Hämta minne",
+    "mPlusTitle": "Addera till minne",
+    "mMinusTitle": "Subtrahera från minne",
+    "msTitle": "Spara i minne"
+  },
+  "splash": {
+    "preparing": "Förbereder data…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager kunde inte starta"
+  },
+  "dialogs": {
+    "allFiles": "Alla filer",
+    "exportPng": "Exportera träd som PNG",
+    "exportProduction": "Exportera produktionsplan",
+    "importProduction": "Importera produktionsplan",
+    "exportEnergy": "Exportera energiplan",
+    "importEnergy": "Importera energiplan"
   }
 }

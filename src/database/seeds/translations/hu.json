@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/hu/items",
     "buildings": "https://satisfactory-calculator.com/hu/buildings"
   },
-  "importedAt": "2026-07-20T19:10:21.495Z",
+  "importedAt": "2026-12-26T20:05:14.685Z",
   "itemCategories": {
     "minerali": "Ércek",
     "lingotti": "Öntvények",
@@ -27,7 +27,7 @@
     "speciali": "Speciális"
   },
   "buildingCategories": {
-    "estrazione": "Extraction",
+    "estrazione": "Kitermelés",
     "produzione": "Termelés",
     "generatori": "Generátorok",
     "speciali": "Speciális",
@@ -39,95 +39,559 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Mészkő",
-      "description": "Barkácsoláshoz használható. Alapvető erőforrás, amelyet elsősorban stabil alapokhoz használnak."
+      "description": "Gyártási alapanyag. Alapvető erőforrás, amelyet elsősorban stabil alapokhoz használnak.",
+      "schemas": [
+        {
+          "name": "Mészkő (kén)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "Vasérc",
-      "description": "Barkácsoláshoz használható. A legalapvetőbb nyersanyag."
+      "description": "Gyártási alapanyag. A legalapvetőbb nyersanyag.",
+      "schemas": [
+        {
+          "name": "Vasérc (mészkő)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "Rézérc",
-      "description": "Barkácsoláshoz használható. Alapvető nyersanyag, amelyet elsősorban elektromossághoz használnak."
+      "description": "Gyártási alapanyag. Alapvető nyersanyag, amelyet elsősorban elektromossághoz használnak.",
+      "schemas": [
+        {
+          "name": "Rézérc (kvarc)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        },
+        {
+          "name": "Rézérc (kén)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "Katériumérc",
-      "description": "Katériumöntvénnyé olvasztják, amelyet elsősorban fejlett elektronikához használnak."
+      "description": "Katériumöntvénnyé olvasztják, amelyet elsősorban fejlett elektronikához használnak.",
+      "schemas": [
+        {
+          "name": "Katériumérc (kvarc)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        },
+        {
+          "name": "Katériumérc (réz)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "Szén",
-      "description": "Elsősorban járművek és szénerőművek üzemanyagaként, valamint az acélgyártásban használatos."
+      "description": "Elsősorban járművek és szénerőművek üzemanyagaként, valamint az acélgyártásban használatos.",
+      "schemas": [
+        {
+          "name": "Alternatíva: Bioszén",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Alternatíva: Faszén",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "Szén (mészkő)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "Szén (vas)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Nyers kvarc",
-      "description": "Kvarckristályokká és szilícium-dioxiddá dolgozható fel; mindkettő számos felhasználási móddal rendelkezik."
+      "description": "Kvarckristályokká és szilícium-dioxiddá dolgozható fel; mindkettő számos felhasználási móddal rendelkezik.",
+      "schemas": [
+        {
+          "name": "Nyers kvarc (bauxit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "Nyers kvarc (szén)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "Kén",
-      "description": "Elsősorban puskapor előállítására használják."
+      "description": "Elsősorban puskapor előállítására használják.",
+      "schemas": [
+        {
+          "name": "Kén (szén)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        },
+        {
+          "name": "Kén (vas)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "Bauxit",
-      "description": "A bauxitot alumínium-oxid előállítására használják, amely tovább finomítható az alumíniumöntvények előállításához szükséges alumínium törmelékké."
+      "description": "A bauxitot alumínium-oxid előállítására használják, amely tovább finomítható az alumíniumöntvények előállításához szükséges alumínium törmelékké.",
+      "schemas": [
+        {
+          "name": "Bauxit (katérium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "Bauxit (réz)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
-      "name": "F.I.F.",
+      "name": "SAM",
       "description": "A Furcsa Földönkívüli Anyag (Strange Alien Matter), amelyet általában SAM-nek neveznek, úgy tűnik, nem követi a fizika ismert törvényeit. Új lehetőségekről suttog."
     },
     "Desc_OreUranium_C": {
       "name": "Urán",
-      "description": "A radioactive element. Uráncellák, majd abból urán üzemanyag-rudak előállításához használják. Vigyázat: mérsékelten radioaktív!"
+      "description": "Radioaktív elem. Uráncellák, majd abból urán üzemanyag-rudak előállításához használják. Vigyázat: mérsékelten radioaktív!",
+      "schemas": [
+        {
+          "name": "Uránérc (bauxit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "Vasöntvény",
-      "description": "A legtöbb alapvető alkatrész gyártásához használják."
+      "description": "A legtöbb alapvető alkatrész gyártásához használják.",
+      "schemas": [
+        {
+          "name": "Vasöntvény",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "Alternatíva: Alap vasöntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "Alternatíva: Lúgozott vasöntvény",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        },
+        {
+          "name": "Alternatíva: Tiszta vasöntvény",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        },
+        {
+          "name": "Alternatíva: Vasötvözet-öntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 4,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "Rézöntvény",
-      "description": "A legtöbb alapvető alkatrész gyártásához használják."
+      "description": "A legtöbb alapvető alkatrész gyártásához használják.",
+      "schemas": [
+        {
+          "name": "Rézöntvény",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Alternatíva: Hőkezelt rézöntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "Alternatíva: Lúgozott rézöntvény",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "Alternatíva: Rézötvözet-öntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Alternatíva: Tiszta rézöntvény",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "Katériumöntvény",
-      "description": "Katériumércből olvasztják. Elsősorban fejlett elektronikához használatos."
+      "description": "Katériumércből olvasztják. Elsősorban fejlett elektronikához használatos.",
+      "schemas": [
+        {
+          "name": "Katériumöntvény",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Alternatíva: Hőkezelt katériumöntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "Alternatíva: Lúgozott katériumöntvény",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "Alternatíva: Tiszta katériumöntvény",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "Acélöntvény",
-      "description": "Vasérc és szén kombinációjából öntve. Számos építési alkatrész készítéséhez használatos."
+      "description": "Vasérc és szén kombinációjából öntve. Számos építési alkatrész készítéséhez használatos.",
+      "schemas": [
+        {
+          "name": "Acélöntvény",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Alternatíva: Keményített acélöntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Alternatíva: Kokszolt acélöntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "Alternatíva: Tömörített acélöntvény",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "Alumíniumöntvény",
-      "description": "Alumíniumtörmelékből olvasztják, amit pedig alumínium-oxidból finomítanak. Alumínium alapú alkatrészek gyártásához használják."
+      "description": "Alumíniumtörmelékből olvasztják, amit pedig alumínium-oxidból finomítanak. Alumínium alapú alkatrészek gyártásához használják.",
+      "schemas": [
+        {
+          "name": "Alumíniumöntvény",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "Alternatíva: Tiszta alumíniumöntvény",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
       "name": "Ficsit öntvény",
-      "description": "Más fémek molekuláris szintű újraépítésével állítják elő a SAM segítségével. A FICSIT által szintetizált tökéletes építőanyag, amelyet a legmodernebb eljárásokban használnak."
+      "description": "Más fémek molekuláris szintű újraépítésével állítják elő a SAM segítségével. A FICSIT által szintetizált tökéletes építőanyag, amelyet a legmodernebb eljárásokban használnak.",
+      "schemas": [
+        {
+          "name": "Ficsit öntvény (alumínium)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsit öntvény (katérium)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsit öntvény (vas)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "Beton",
-      "description": "Építéshez használatos. Jó anyag stabil alapozáshoz."
+      "description": "Építéshez használatos. Jó anyag stabil alapozáshoz.",
+      "schemas": [
+        {
+          "name": "Beton",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "Alternatíva: Finomított beton",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "Alternatíva: Gumiborítású beton",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        },
+        {
+          "name": "Alternatíva: Vizes beton",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "Kvarckristály",
-      "description": "Nyers kvarcból származik. Fejlett radartechnológiában és minőségi kijelzőtáblák gyártásánál használják."
+      "description": "Nyers kvarcból származik. Fejlett radartechnológiában és minőségi kijelzőtáblák gyártásánál használják.",
+      "schemas": [
+        {
+          "name": "Kvarckristály",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Alternatíva: Tiszta kvarckristály",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "Alternatíva: Tisztított kvarc",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "Alternatíva: Összeolvasztott kvarckristály",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "Szilícium-dioxid",
-      "description": "Nyers kvarcból származik. Gyakran használják üvegszerkezeteknél, fejlett finomításnál és alternatív elektronika gyártásánál."
+      "description": "Nyers kvarcból származik. Gyakran használják üvegszerkezeteknél, fejlett finomításnál és alternatív elektronika gyártásánál.",
+      "schemas": [
+        {
+          "name": "Alumínium-oxid oldat",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Szilícium-dioxid",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "Alternatíva: Desztillált szilícium",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternatíva: Olcsó szilícium-dioxid",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "Rézpor",
-      "description": "Őrölt rézöntvény. A réz nagy természetes sűrűsége a por szemcsésségével kombinálva alkalmassá teszi a nukleáris tészta előállítására a részecskegyorsítóban."
+      "description": "Őrölt rézöntvény. A réz nagy természetes sűrűsége a por szemcsésségével kombinálva alkalmassá teszi a nukleáris tészta előállítására a részecskegyorsítóban.",
+      "schemas": [
+        {
+          "name": "Rézpor",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "Polimer gyanta",
-      "description": "A nyersolaj üzemanyaggá történő finomításának mellékterméke. Általában műanyag és gumi gyártására használják."
+      "description": "A nyersolaj üzemanyaggá történő finomításának mellékterméke. Általában műanyag és gumi gyártására használják.",
+      "schemas": [
+        {
+          "name": "Üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Alternatíva: Pakura",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Alternatíva: Polimer gyanta",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Ásványolajkoksz",
-      "description": "Barkácsoláshoz használható. Pakurából desztillált széndús anyag. Used as a less efficient coal replacement."
+      "description": "Gyártási alapanyag. Pakurából desztillált széndús anyag. Used as a less efficient coal replacement.",
+      "schemas": [
+        {
+          "name": "Ásványolajkoksz",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
       "name": "Alumíniumtörmelék",
-      "description": "Alumínium-oxidból finomítják. Alumíniumöntvénnyé olvasztható ipari felhasználásra."
+      "description": "Alumínium-oxidból finomítják. Alumíniumöntvénnyé olvasztható ipari felhasználásra.",
+      "schemas": [
+        {
+          "name": "Alumíniumtörmelék",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Alternatíva: Elektróda alumíniumtörmelék",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternatíva: Temérdek alumíniumtörmelék",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "Földönkívüli protein",
@@ -135,283 +599,1661 @@
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Földönkívüli DNS kapszula",
-      "description": "Translates organic chemicals into readable alien genetic information. Idegen organizmusok kutatására használják. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons."
+      "description": "A szerves kemikáliákat értelmezhető genetikai információkká alakítja. Földönkívüli organizmusok kutatásánál használható. Tedd meg azt az extra kilométert! A tudás hatalom, a hatalom pedig hatékonyság, csak kevesebb lépéssel. A földönkívüli DNS-kapszulák BARÓ zúzdába helyezésével a FICSIT tudást kap, az úttörők pedig kuponokat.",
+      "schemas": [
+        {
+          "name": "Földönkívüli DNS kapszula",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "Víz",
-      "description": "Víz."
+      "description": "Víz.",
+      "schemas": [
+        {
+          "name": "Akkumulátor",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Alumíniumtörmelék",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Nem hasadó urán",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Víz kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatíva: Desztillált szilícium",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternatíva: Dúsított nem hasadó urán",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 5,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        },
+        {
+          "name": "Alternatíva: Elektróda alumíniumtörmelék",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 6,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternatíva: Temérdek alumíniumtörmelék",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
-      "name": "Kőolaj",
-      "description": "Sokféle olaj-alapú nyersanyaggá finomítható, mint például üzemanyag és műanyag."
+      "name": "Nyersolaj",
+      "description": "Sokféle olaj-alapú nyersanyaggá finomítható, mint például üzemanyag és műanyag.",
+      "schemas": [
+        {
+          "name": "Olaj kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "Pakura",
-      "description": "A műanyag- és gumigyártás egyik mellékterméke. Tovább finomítható üzemanyaggá és olajkoksszá."
+      "description": "A műanyag- és gumigyártás egyik mellékterméke. Tovább finomítható üzemanyaggá és olajkoksszá.",
+      "schemas": [
+        {
+          "name": "Gumi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Műanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Pakura kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatíva: Pakura",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Alternatíva: Polimer gyanta",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
-      "name": "Üa.",
-      "description": "Az üzemanyag felhasználható áramtermelésre vagy kannába tölthető járművek és a hátirakéta üzemanyagának."
+      "name": "Üzemanyag",
+      "description": "Az üzemanyag felhasználható áramtermelésre vagy kannába tölthető járművek és a hátirakéta üzemanyagának.",
+      "schemas": [
+        {
+          "name": "Üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Üzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatíva: Hígított üzemanyag",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "Üzemanyag maradékból",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "Folyékony bioüzemanyag",
-      "description": "A folyékony bioüzemanyag felhasználható áramtermelésre vagy csomagolható járművek üzemanyagának."
+      "description": "A folyékony bioüzemanyag felhasználható áramtermelésre vagy kannába tölthető járművek üzemanyagának.",
+      "schemas": [
+        {
+          "name": "Folyékony bioüzemanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "Folyékony bioüzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "Turbóüzemanyag",
-      "description": "Az üzemanyag hatékonyabb alternatívája. Használható áramtermelésre, vagy kannába töltve járművek üzemanyagaként."
+      "description": "Az üzemanyag hatékonyabb alternatívája. Használható áramtermelésre, vagy kannába töltve járművek üzemanyagaként.",
+      "schemas": [
+        {
+          "name": "Turbóüzemanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Turbóüzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatíva: Kevert turbóüzemanyag",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        },
+        {
+          "name": "Alternatíva: Nehéz turbóüzemanyag",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Alumínium-oxid oldat",
-      "description": "Oldott alumínium-oxid bauxitból kivonva. Alumínium törmelékké finomítható alumíniumöntvény gyártásához."
+      "description": "Oldott alumínium-oxid bauxitból kivonva. Alumínium törmelékké finomítható alumíniumöntvény gyártásához.",
+      "schemas": [
+        {
+          "name": "Alumínium-oxid oldat",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Alumínium-oxid oldat kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatíva: Tiszta alumínium-oxid oldat",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "Kénsav",
-      "description": "A kén és a víz komplex reakcióban történő kombinálásával előállított ásványi sav. Elsősorban finomítási folyamatokban és akkumulátorgyártásban használják."
+      "description": "A kén és a víz komplex reakcióban történő kombinálásával előállított ásványi sav. Elsősorban finomítási folyamatokban és akkumulátorgyártásban használják.",
+      "schemas": [
+        {
+          "name": "Kénsav",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "Kénsav kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Uráncella",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "Salétromsav",
-      "description": "Nitrogén és víz reakciójával állítják elő. Magas maró képessége és oxidáló tulajdonságai miatt kiváló választás finomítási és üzemanyag-előállítási folyamatokhoz."
+      "description": "Nitrogén és víz reakciójával állítják elő. Erős maróképessége és oxidáló tulajdonságai miatt kiváló választás finomítási és üzemanyag-előállítási folyamatokhoz.",
+      "schemas": [
+        {
+          "name": "Salétromsav",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        },
+        {
+          "name": "Salétromsav kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
       "name": "Oldott szilícium",
-      "description": "Vízben oldott szilícium, amelyet a nyers kvarc alternatív finomításának részeként állítanak elő. A szilícium kinyerhető a vízből a finomítási folyamat befejezéséhez."
+      "description": "Vízben oldott szilícium, amelyet a nyers kvarc alternatív finomításának részeként állítanak elő. A szilícium kinyerhető a vízből a finomítási folyamat befejezéséhez.",
+      "schemas": [
+        {
+          "name": "Alternatíva: Tisztított kvarc",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "Nitrogén",
-      "description": "Számos különböző módon lehet hasznosítani, mint például a kohászat, hűtés és salétromsav előállítás. A Massage-2(AB)b-n föld alatti gázforrásokból lehet kitermelni."
+      "description": "Számos különböző módon lehet hasznosítani, mint például a kohászat, hűtés és salétromsav előállítás. A Massage-2(AB)b-n föld alatti gázforrásokból lehet kitermelni.",
+      "schemas": [
+        {
+          "name": "Nitrogén",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "Nitrogén kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Nitrogén (bauxit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "Nitrogén (katérium)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "Rakéta-üzemanyag",
-      "description": "Nagy impulzusú sűrített gáz üzemanyag. Használható üzemanyaggal működő generátorok működtetésére, vagy csomagolva járművek vagy hátirakéta üzemanyagaként."
+      "description": "Nagy impulzusú sűrített gáz üzemanyag. Használható üzemanyaggal működő generátorok működtetésére, vagy csomagolva járművek vagy hátirakéta üzemanyagaként.",
+      "schemas": [
+        {
+          "name": "Rakéta-üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Rakéta-üzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Alternatíva: Nitro rakéta-üzemanyag",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
       "name": "Ionizált üzemanyag",
-      "description": "Ionizált üzemanyag, amely hihetetlen teljesítményt biztosít. Használható üzemanyaggal működő generátorok működtetésére, vagy csomagolva járművek vagy hátirakéta üzemanyagaként."
+      "description": "Ionizált üzemanyag, amely hihetetlen teljesítményt biztosít. Használható üzemanyaggal működő generátorok működtetésére, vagy csomagolva járművek vagy hátirakéta üzemanyagaként.",
+      "schemas": [
+        {
+          "name": "Ionizált üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Ionizált üzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Alternatíva: Sötét-ionos üzemanyag",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
       "name": "Sötét anyag maradék",
-      "description": "A kvantum kódolási folyamat mellékterméke, valamint előállítható a konverterben. A tudomány különböző területei még vitatják a sötét anyag természetét és tulajdonságait. Eközben a FICSIT számos felhasználási módot talált rá a tér-idő manipulációban."
+      "description": "A kvantumkódolási folyamat mellékterméke, valamint előállítható a konverterben. A tudomány különböző területei még vitatják a sötét anyag természetét és tulajdonságait. Eközben a FICSIT számos felhasználási módot talált rá a tér-idő manipulációban.",
+      "schemas": [
+        {
+          "name": "Ficsónium üzemanyagrúd",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "Földönkívüli energiamátrix",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "M.I. bővítőszerver",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 2,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Neurális-kvantumprocesszor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Szintetikus energiaszilánk",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "Szuperpozíciós oszcillátor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Sötét anyag maradék",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 6,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Gerjesztett fotonikus Anyag",
-      "description": "A gerjesztett fotonikus anyag elengedhetetlen a kvantum kódoló összes gyártási folyamatához. A konverterben keletkezik, intenzív fotonkölcsönhatások kiváltásával SAM-nek való kitettség révén, nagy energiájú környezetben."
+      "name": "Gerjesztett fotonikus anyag",
+      "description": "A gerjesztett fotonikus anyag elengedhetetlen a kvantumkódoló összes gyártási folyamatához. A konverterben alakul ki, amikor nagy energiájú környezetben SAM-nak való kitettség révén intenzív fotoninterakciók jönnek létre."
     },
     "Desc_IronRod_C": {
-      "name": "Vas Rúd",
-      "description": "Barkácsoláshoz használható. Az egyik legalapvetőbb alkatrész."
+      "name": "Vasrúd",
+      "description": "Gyártási alapanyag. Az egyik legalapvetőbb alkatrész.",
+      "schemas": [
+        {
+          "name": "Vasrúd",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Alternatíva: Acélrúd",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        },
+        {
+          "name": "Alternatíva: Alumíniumrúd",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
       "name": "Csavar",
-      "description": "Barkácsoláshoz használható. Az egyik legalapvetőbb alkatrész."
+      "description": "Gyártási alapanyag. Az egyik legalapvetőbb alkatrész.",
+      "schemas": [
+        {
+          "name": "Csavar",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Alternatíva: Acélcsavar",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        },
+        {
+          "name": "Alternatíva: Öntött csavar",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "Vaslemez",
-      "description": "Barkácsoláshoz használható. Az egyik legalapvetőbb alkatrész."
+      "description": "Gyártási alapanyag. Az egyik legalapvetőbb alkatrész.",
+      "schemas": [
+        {
+          "name": "Vaslemez",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Alternatíva: Bevonatolt vaslemez",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "Alternatíva: Öntött acéllemez",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Megerősített vaslemez",
-      "description": "Barkácsoláshoz használható. A simánál strapabíróbb és tartósabb vaslemez."
+      "description": "Gyártási alapanyag. A simánál strapabíróbb és tartósabb vaslemez.",
+      "schemas": [
+        {
+          "name": "Megerősített vaslemez",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternatíva: Csavarozott vaslemez",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Alternatíva: Hegesztett vaslemez",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Alternatíva: Ragasztott vaslemez",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "Hengerelt rézlemez",
-      "description": "Barkácsoláshoz használható. Elsősorban csővezetékek építésére használatos a magas korrózióállósága miatt."
+      "description": "Gyártási alapanyag. Elsősorban csővezetékek építésére használatos a magas korrózióállósága miatt.",
+      "schemas": [
+        {
+          "name": "Hengerelt rézlemez",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Alternatíva: Gőzölt rézlemez",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Rozsdamentes alumíniumlemez",
-      "description": "Nagy hővezetést vagy nagy fajlagos szilárdságot igénylő termékek előállításához használják. Vékony, könnyű és rendkívül tartós."
+      "description": "Nagy hővezetést vagy nagy fajlagos szilárdságot igénylő termékek előállításához használják. Vékony, könnyű és rendkívül tartós.",
+      "schemas": [
+        {
+          "name": "Rozsdamentes alumíniumlemez",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "Alumínium ház",
-      "description": "Sokoldalú tároló alumíniumöntvényből készítve."
+      "description": "Sokoldalú tároló alumíniumöntvényből készítve.",
+      "schemas": [
+        {
+          "name": "Alumínium ház",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Alternatíva: Rozsdamentes ház",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "Acélcső",
-      "description": "Elsősorban kevéssé fejlettebb épületek építésénél használatos."
+      "description": "Elsősorban kevéssé fejlettebb épületek építésénél használatos.",
+      "schemas": [
+        {
+          "name": "Acélcső",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "Alternatíva: vascső",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "Alternatíva: öntött acélcső",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "Acélgerenda",
-      "description": "Elsősorban kevéssé fejlettebb épületek építésénél használatos."
+      "description": "Elsősorban kevéssé fejlettebb épületek építésénél használatos.",
+      "schemas": [
+        {
+          "name": "Acélgerenda",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Alternatíva: alumínium-gerenda",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Alternatíva: öntött gerenda",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "Vasbeton gerenda",
-      "description": "A beton nyomószilárdságát kombinálja az acél húzószilárdságával. Legtöbbször stabil alapként használják építmények építésénél."
+      "description": "A beton nyomószilárdságát kombinálja az acél húzószilárdságával. Legtöbbször stabil alapként használják építmények építésénél.",
+      "schemas": [
+        {
+          "name": "Vasbeton gerenda",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternatíva: Vasbeton csőgerenda",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
       "name": "Moduláris váz",
-      "description": "Barkácsoláshoz használható. Többcélú építőelem."
+      "description": "Gyártási alapanyag. Többcélú építőelem.",
+      "schemas": [
+        {
+          "name": "Moduláris váz",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "Alternatíva: Acél moduláris váz",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        },
+        {
+          "name": "Alternatíva: Csavarozott moduláris váz",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "Nehéz moduláris váz",
-      "description": "Egy jóval strapabíróbb többfunkciós váz."
+      "description": "Egy jóval strapabíróbb többfunkciós váz.",
+      "schemas": [
+        {
+          "name": "Nehéz moduláris váz",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternatíva: Nehéz rugalmas váz",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternatíva: Nehéz vasbeton váz",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "Összeolvasztott moduláris váz",
-      "description": "Korrózióálló, nitrid edzett, rendkívül robusztus, ugyanakkor könnyű moduláris váz."
+      "description": "Korrózióálló, nitrid edzett, rendkívül robusztus, ugyanakkor könnyű moduláris váz.",
+      "schemas": [
+        {
+          "name": "Összeolvasztott moduláris váz",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Alternatíva: Hő-olvasztott moduláris váz",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "Ficsit háromszög",
-      "description": "A Ficsit öntvényből készült Ficsit háromszög tökéletes forma minden építési kihíváshoz. Teljesítménye annyira kivételes, hogy gyakorlatilag megoldotta a szerkezetépítést."
+      "description": "A Ficsit öntvényből készült Ficsit háromszög tökéletes forma minden építési kihíváshoz. Teljesítménye annyira kivételes, hogy gyakorlatilag megoldotta a szerkezetépítést.",
+      "schemas": [
+        {
+          "name": "Ficsit háromszög",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "Szövet",
-      "description": "Különféle felszerelés előállítására alkalmas. Rugalmas, de tartós szövet."
+      "description": "Különféle felszerelés előállítására alkalmas. Rugalmas, de tartós szövet.",
+      "schemas": [
+        {
+          "name": "Szövet",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternatíva: Műszálas szövet",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "Műanyag",
-      "description": "Könnyen előállítható, felhasználási területei széles skálán mozognak."
+      "description": "Könnyen előállítható, felhasználási területei széles skálán mozognak.",
+      "schemas": [
+        {
+          "name": "Műanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Alternatíva: Újrahasznosított műanyag",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        },
+        {
+          "name": "Műanyag maradékból",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "Gumi",
-      "description": "Nagyon rugalmas anyag, aminek nagy a súrlódása."
+      "description": "Nagyon rugalmas anyag, aminek nagy a súrlódása.",
+      "schemas": [
+        {
+          "name": "Gumi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternatíva: Újrahasznosított gumi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "Gumi maradékból",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "Forgórész",
-      "description": "Barkácsoláshoz használható. A motor forgórésze."
+      "description": "Gyártási alapanyag. A motor forgórésze.",
+      "schemas": [
+        {
+          "name": "Forgórész",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Alternatíva: Acél forgórész",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        },
+        {
+          "name": "Alternatíva: Réz forgórész",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "Állórész",
-      "description": "Barkácsoláshoz használható. A motor állórésze."
+      "description": "Gyártási alapanyag. A motor állórésze.",
+      "schemas": [
+        {
+          "name": "Állórész",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "Alternatíva: Gyorshuzal állórész",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "Akkumulátor",
-      "description": "Elsősorban drónok és járművek üzemanyagaként használatos."
+      "description": "Elsősorban drónok és járművek üzemanyagaként használatos.",
+      "schemas": [
+        {
+          "name": "Akkumulátor",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Alternatíva: Hagyományos akkumulátor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "Motor",
-      "description": "Az elektromosságot mozgási energiává alakítja, amellyel különféle berendezések és járművek hajthatóak meg."
+      "description": "Az elektromosságot mozgási energiává alakítja, amellyel különféle berendezések és járművek hajthatóak meg.",
+      "schemas": [
+        {
+          "name": "Motor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Alternatíva: Elektromos motor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        },
+        {
+          "name": "Alternatíva: Merev motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "Hűtőborda",
-      "description": "Gyorsabb hőelosztásra használják."
+      "description": "Gyorsabb hőelosztásra használják.",
+      "schemas": [
+        {
+          "name": "Hűtőborda",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternatíva: Hőcserélő",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "Hűtőrendszer",
-      "description": "Arra használják, hogy a fejlett alkatrészek és építmények hőmérsékletét hatékony szinten tartsák."
+      "description": "Arra használják, hogy a fejlett alkatrészek és építmények hőmérsékletét hatékony szinten tartsák.",
+      "schemas": [
+        {
+          "name": "Hűtőrendszer",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Alternatíva: Hűtőberendezés",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "Turbómotor",
-      "description": "Egy komplexebb és erősebb változata a sima motornak."
+      "description": "Egy komplexebb és erősebb változata a sima motornak.",
+      "schemas": [
+        {
+          "name": "Turbómotor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Alternatíva: Elektromos turbómotor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        },
+        {
+          "name": "Alternatíva: Nyomatékos turbómotor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "Huzal",
-      "description": "Barkácsoláshoz használható. Az egyik legalapvetőbb alkatrész."
+      "description": "Gyártási alapanyag. Az egyik legalapvetőbb alkatrész.",
+      "schemas": [
+        {
+          "name": "Huzal",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Alternatív: Összeolvasztott vezeték",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "Alternatíva: Katériumhuzal",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "Alternatíva: Vashuzal",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "Kábel",
-      "description": "Barkácsoláshoz használható. Elsősorban villanyvezetékek építésére használatos."
+      "description": "Gyártási alapanyag. Elsősorban villanyvezetékek építésére használatos.",
+      "schemas": [
+        {
+          "name": "Kábel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Alternatíva: Bevonatolt vezeték",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "Alternatíva: Gyorshuzal vezeték",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "Alternatíva: Szigetelt vezeték",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
       "name": "Gyorshuzal",
-      "description": "A Katérium jó vezetőképessége és korróziónak való ellenállása ideálissá teszi kicsiny, összetett elektronikák készítésére."
+      "description": "A Katérium jó vezetőképessége és korróziónak való ellenállása ideálissá teszi kicsiny, összetett elektronikák készítésére.",
+      "schemas": [
+        {
+          "name": "Gyorshuzal",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Alternatíva: Összeolvasztott gyorshuzal",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
-      "name": "Nyomtatott Áramkör",
-      "description": "Fejlett elektronika, amelynek rengeteg különböző felhasználási módja van."
+      "name": "Nyomtatott áramkör",
+      "description": "Fejlett elektronika, amelynek rengeteg különböző felhasználási módja van.",
+      "schemas": [
+        {
+          "name": "Nyomtatott áramkör",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternatíva: Katérium nyomtatott áramkör",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Alternatíva: Szilícium nyomtatott áramkör",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        },
+        {
+          "name": "Alternatíva: Szénelektródás nyomtatott áramkör",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "M.I. szabályozó",
-      "description": "Az M.I.-k irányítására szolgál és azok káros irányba való fejlődését akadályozza meg. Szuper-fejlett elektronika."
+      "description": "Az M.I.-k irányítására szolgál és azok káros irányba való fejlődését akadályozza meg. Szuper-fejlett elektronika.",
+      "schemas": [
+        {
+          "name": "M.I. szabályozó",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "Alternatíva: műanyag M.I. szabályozó",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "Nagysebességű csatolóáramkör",
-      "description": "Sok kábelt és vezetéket csatlakoztat nagyon hatékonyan. Szabványos mintát használ, így sokféleképpen alkalmazható."
+      "description": "Sok kábelt és vezetéket csatlakoztat nagyon hatékonyan. Szabványos mintát használ, így sokféleképpen alkalmazható.",
+      "schemas": [
+        {
+          "name": "Nagysebességű csatolóáramkör",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Alternatíva: Szilícium nagysebességű csatolóáramkör",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "Újraélesztett SAM",
-      "description": "A Furcsa Idegen Fém aktív és elzárt alakja. Megfelelő elektromágneses elszigetelés szükséges, mivel úgy tűnik, hogy képes manipulálni minden anyag atomi kötéseit, amellyel kapcsolatba kerül."
+      "description": "A SAM aktív és elzárt alakja. Megfelelő elektromágneses elszigetelés szükséges, mivel úgy tűnik, hogy képes manipulálni minden anyag atomi kötéseit, amellyel kapcsolatba kerül.",
+      "schemas": [
+        {
+          "name": "Újraélesztett SAM",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
-      "name": "FIF fluktuátor",
-      "description": "A FIF fluktuátor változó frekvenciájú elektromos töltések alkalmazásával képes szabályozni és irányítani az újraélesztett FIF viselkedését. Ez olyan technológiákat tesz lehetővé, mint az anyag-energia átalakítás és a tér-időbeli anyagmanipuláció."
+      "name": "SAM fluktuátor",
+      "description": "A SAM fluktuátor változó frekvenciájú elektromos töltések alkalmazásával képes szabályozni és irányítani az újraélesztett SAM viselkedését. Ez olyan technológiákat tesz lehetővé, mint az anyag-energia átalakítás és a tér-időbeli anyagmanipuláció.",
+      "schemas": [
+        {
+          "name": "SAM fluktuátor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "Számítógép",
-      "description": "Egy fejlett elektronikai egység, amelyet a gépek fejlett viselkedésének szabályozására használnak."
+      "description": "Egy fejlett elektronikai egység, amelyet más gépek fejlett viselkedésének szabályozására használnak.",
+      "schemas": [
+        {
+          "name": "Számítógép",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Alternatíva: Katériumszámítógép",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Alternatíva: Kristályszámítógép",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
       "name": "Szuperszámítógép",
-      "description": "A sima számítógép következő generációs változata."
+      "description": "A sima számítógép következő generációs változata.",
+      "schemas": [
+        {
+          "name": "Szuperszámítógép",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternatíva: Szuperállapotú szuperszámítógép",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternatíva: Túlhajtott szuperszámítógép",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
       "name": "Rádiójel irányítóegység",
-      "description": "Megerősíti és irányítja a rádiójeleket."
+      "description": "Megerősíti és irányítja a rádiójeleket.",
+      "schemas": [
+        {
+          "name": "Rádiójel irányítóegység",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Alternatíva: Kvarc rádiójel irányítóegység",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        },
+        {
+          "name": "Alternatíva: Rádiójel irányítóegység",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "Kristályoszcillátor",
-      "description": "A kristályoszcillátor egy olyan elektromos rezgéskeltő, amely egy rezgő kristály mechanikai rezonanciáját felhasználva pontos frekvenciájú elektromos jelet hoz létre."
+      "description": "A kristályoszcillátor egy olyan elektromos rezgéskeltő, amely egy rezgő kristály mechanikai rezonanciáját felhasználva pontos frekvenciájú elektromos jelet hoz létre.",
+      "schemas": [
+        {
+          "name": "Kristályoszcillátor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Alternatíva: Szigetelt kristályoszcillátor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Szuperpozíciós oszcillátor",
-      "description": "Olyan rezgéskeltő, amely egy rezgő kristály mechanikai rezonanciáját precíz frekvenciájú húrrezgéssé alakítja. Leggyakoribb alkalmazási területe a teleportációs és a dimenzióközi anyagtovábbítás."
+      "description": "Olyan rezgéskeltő, amely egy rezgő kristály mechanikai rezonanciáját precíz frekvenciájú húrrezgéssé alakítja. Leggyakoribb alkalmazási területe a teleportációs és a dimenzióközi anyagtovábbítás.",
+      "schemas": [
+        {
+          "name": "Szuperpozíciós oszcillátor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
       "name": "Gyémántok",
-      "description": "Szintetikus gyémántok, amelyeket extrém hőnek és nyomásnak kitett szénből állítanak elő. Időkristályok és sötét anyag kristályok előállításához használják. Energiafelhasználás: 250–750 MW (átlagosan 500 MW)"
+      "description": "Szintetikus gyémántok, amelyeket extrém hőnek és nyomásnak kitett szénből állítanak elő. Időkristályok és sötét anyag kristályok előállításához használják. Energiafelhasználás: 250–750 MW (átlagosan 500 MW)",
+      "schemas": [
+        {
+          "name": "Gyémántok",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "Alternatíva: Olaj-alapú gyémántok",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        },
+        {
+          "name": "Alternatíva: Petróleum gyémántok",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "Alternatíva: Rózsaszín gyémántok",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "Alternatíva: Turbó gyémántok",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 4,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        },
+        {
+          "name": "Alternatíva: Zavaros gyémántok",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
       "name": "Időkristály",
-      "description": "Az időkristályok olyan gyémántok, amelyeket a konverterben szubatomi szinten újrakonfiguráltak, hogy megtartsák időnkénti önszerveződő szerkezetüket. Ez lehetővé teszi, hogy felhasználják őket kvantumfeldolgozási és tárolási technológiák fejlesztésében."
+      "description": "Az időkristályok olyan gyémántok, amelyeket a konverterben szubatomi szinten újrakonfiguráltak, hogy megtartsák periodikusan önszerveződő szerkezetüket. Ez lehetővé teszi, hogy felhasználják őket kvantumfeldolgozási és tárolási technológiák fejlesztésében.",
+      "schemas": [
+        {
+          "name": "Időkristály",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
       "name": "Sötét anyag kristály",
-      "description": "Koncentrált sötét anyag maradék, amelyet egy kristály belsejébe zártak. Ez az elszigetelési eljárás lehetővé teszi a sötét anyag megbízható felhasználását más gyártási folyamatokban. Energiahasználat: 500-1500 MW (1000 MW átlagosan)."
+      "description": "Koncentrált sötét anyag maradék, amelyet egy kristály belsejébe zártak. Ez az elszigetelési eljárás lehetővé teszi a sötét anyag megbízható felhasználását más gyártási folyamatokban. Energiahasználat: 500-1500 MW (1000 MW átlagosan).",
+      "schemas": [
+        {
+          "name": "Sötét anyag kristály",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternatíva: Kristályosított sötét anyag",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternatíva: Sötét anyag csapda",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
-      "name": "Szingularitási cella",
-      "description": "A tér és az idő lebontására szolgál. Portálok táplálásához szükséges."
+      "name": "Szingularitás cella",
+      "description": "A tér és az idő lebontására szolgál. Portálok táplálásához szükséges.",
+      "schemas": [
+        {
+          "name": "Szingularitás cella",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
       "name": "Neurális-kvantumprocesszor",
-      "description": "A neurális-kvantumprocesszor a neurális hálózati szerkezet és a kvantumszámítási technikák kombinációját alkalmazza, hogy soha nem látott teljesítményeket érjen el. Ez a technológia tette lehetővé a FICSIT legnagyobb előrelépéseit a mesterséges intelligencia és a relativisztikus tervezés terén."
+      "description": "A neurális-kvantumprocesszor a neurális hálózati szerkezet és a kvantumszámítási technikák kombinációját alkalmazza, hogy soha nem látott teljesítményt érjen el. Ez a technológia tette lehetővé a FICSIT legnagyobb előrelépéseit a mesterséges intelligencia és a relativisztikus tervezés terén.",
+      "schemas": [
+        {
+          "name": "Neurális-kvantumprocesszor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
-      "name": "Földönkívüli mátrix",
-      "description": "Ezt a bonyolult, sűrített anyagú mátrixot a Földönkívüli teljesítménynövelő erősségének fokozására használják. Eredetileg az ember alkotta somersloop létrehozására fejlesztették ki, de önmagában nem képes fenntartani az extra-dimenziós energiakapcsolatot. Azonban hatékonyan képes stabilizálni a somersloop energiaáramlását."
+      "name": "Földönkívüli energiamátrix",
+      "description": "Ezt a bonyolult, sűrített-anyag mátrixot a Földönkívüli teljesítménynövelő erősségének fokozására használják. Eredetileg az ember alkotta somersloop létrehozására fejlesztették ki, de önmagában nem képes fenntartani az extra-dimenziós energiakapcsolatot. Azonban hatékonyan képes stabilizálni a somersloop energiaáramlását.",
+      "schemas": [
+        {
+          "name": "Földönkívüli energiamátrix",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "Üres kanna",
-      "description": "Folyadékok csomagolására használják szállításhoz."
+      "description": "Folyadékok csomagolására használják szállításhoz.",
+      "schemas": [
+        {
+          "name": "Alumínium-oxid oldat kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Folyékony bioüzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Kénsav kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Olaj kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Pakura kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Turbóüzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Víz kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Üres kanna",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 7,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Üzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatíva: Acélkanna",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 9,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Alternatíva: Bevonatolt vaskanna",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 10,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "Üres folyadékpalack",
-      "description": "Gázok és illékony folyadékok csomagolására használják szállításhoz."
+      "description": "Gázok és illékony folyadékok csomagolására használják szállításhoz.",
+      "schemas": [
+        {
+          "name": "Ionizált üzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Nitrogén kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Rakéta-üzemanyag kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Salétromsav kicsomagolása",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Üres folyadékpalack",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 4,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "Nyomásátalakító kocka",
-      "description": "A kimenő erőt belső nyomássá alakítja át. Instabil, nagy energiájú anyagokat kell tartalmaznia."
+      "description": "A kimenő erőt belső nyomássá alakítja. Instabil, nagy energiájú anyagok tárolásához szükséges.",
+      "schemas": [
+        {
+          "name": "Nyomásátalakító kocka",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
-      "name": "Csomagolt víz",
-      "description": "Palackozott víz alternatív szállításra csomagolva."
+      "name": "Palackozott víz",
+      "description": "Palackozott víz alternatív szállításra csomagolva.",
+      "schemas": [
+        {
+          "name": "Palackozott víz",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "Palackozott alumínium-oxid oldat",
-      "description": "Palackozott alumínium-oxid oldat alternatív szállításra csomagolva."
+      "description": "Palackozott alumínium-oxid oldat alternatív szállításra csomagolva.",
+      "schemas": [
+        {
+          "name": "Palackozott alumínium-oxid oldat",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "Kannás kénsav",
-      "description": "Kannába töltött kénsav alternatív szállításra csomagolva."
+      "description": "Kannába töltött kénsav alternatív szállításra csomagolva.",
+      "schemas": [
+        {
+          "name": "Kannás kénsav",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "Kannás salétromsav",
-      "description": "Kannába töltött salétromsav alternatív szállításra csomagolva."
+      "description": "Kannába töltött salétromsav alternatív szállításra csomagolva.",
+      "schemas": [
+        {
+          "name": "Kannás salétromsav",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "Palackozott nitrogén",
-      "description": "Palackozott nitrogén alternatív szállításra csomagolva."
+      "description": "Palackozott nitrogén alternatív szállításra csomagolva.",
+      "schemas": [
+        {
+          "name": "Palackozott nitrogén",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "Levelek",
       "description": "Elsősorban üzemanyagként használatos. Biomassza generátorok és járművek energiaforrása."
     },
     "Desc_Mycelia_C": {
-      "name": "Micélium",
-      "description": "Barkácsoláshoz használható. Biomassza generátorok és járművek energiaforrása."
+      "name": "Gombafonal",
+      "description": "Gyártási alapanyag. Biomassza generátorok és járművek energiaforrása."
     },
     "Desc_FlowerPetals_C": {
       "name": "Virágszirmok",
-      "description": "Barkácsoláshoz használható. Színes virágszirmok."
+      "description": "Gyártási alapanyag. Színes virágszirmok."
     },
     "Desc_Wood_C": {
       "name": "Fa",
@@ -419,67 +2261,279 @@
     },
     "Desc_GenericBiomass_C": {
       "name": "Biomassza",
-      "description": "Elsősorban üzemanyagként használatos. Biomassza generátorok és járművek energiaforrása. A biomassza sokkal hatékonyabb, mint a feldolgozatlan biológiai alapanyag."
+      "description": "Elsősorban üzemanyagként használatos. Biomassza generátorok és járművek energiaforrása. A biomassza sokkal hatékonyabb, mint a feldolgozatlan biológiai alapanyag.",
+      "schemas": [
+        {
+          "name": "Biomassza (Földönkívüli protein)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biomassza (fa)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biomassza (gombafonal)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "Biomassza (levelek)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Tömörített szén",
-      "description": "A szén sokkal hatékonyabb alternatívája. Üzemanyagként járművekhez illetve szénerőművekben használható."
+      "description": "A szén sokkal hatékonyabb alternatívája. Üzemanyagként járművekhez illetve szénerőművekben használható.",
+      "schemas": [
+        {
+          "name": "Alternatíva: Tömörített szén",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "Ionizált üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Rakéta-üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Alternatíva: Nitro rakéta-üzemanyag",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Alternatíva: Sötét-ionos üzemanyag",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "Hordós olaj",
-      "description": "Nyersolaj, alternatív szállításhoz csomagolva. Járművek üzemanyagaként használható."
+      "description": "Nyersolaj, alternatív szállításhoz csomagolva. Járművek üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Hordós olaj",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "Hordós pakura",
-      "description": "Pakura, alternatív szállításhoz csomagolva. Járművek üzemanyagaként használható."
+      "description": "Pakura, alternatív szállításhoz csomagolva. Járművek üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Hordós pakura",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "Szilárd bioüzemanyag",
-      "description": "A szilárd biomassza legenergiahatékonyabb formája. A láncfűrész üzemanyagaként használható."
+      "description": "A szilárd biomassza legenergiahatékonyabb formája. A láncfűrész üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Szilárd bioüzemanyag",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "Kannás üzemanyag",
-      "description": "Üzemanyag, alternatív szállításhoz csomagolva. Járművek vagy Jetpack üzemanyagaként használható."
+      "description": "Üzemanyag, alternatív szállításhoz csomagolva. Járművek vagy Jetpack üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Kannás üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "Alternatíva: Hígított, kannás üzemanyag",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "Kannás folyékony bioüzemanyag",
-      "description": "Folyékony bioüzemanyag, alternatív szállításhoz csomagolva. Járművek vagy Jetpack üzemanyagaként használható."
+      "description": "Folyékony bioüzemanyag, alternatív szállításhoz csomagolva. Járművek vagy Jetpack üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Kannás folyékony bioüzemanyag",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "Kannás turbóüzemanyag",
-      "description": "Turbóüzemanyag, alternatív szállításhoz csomagolva. Járművek vagy Jetpack üzemanyagaként használható."
+      "description": "Turbóüzemanyag, alternatív szállításhoz csomagolva. Járművek vagy Jetpack üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Kannás turbóüzemanyag",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
-      "name": "Csomagolt rakéta-üzemanyag",
-      "description": "Rakéta-üzemanyag, alternatív szállításhoz csomagolva. Járművek vagy hátirakéta üzemanyagaként használható."
+      "name": "Palackozott rakéta-üzemanyag",
+      "description": "Rakéta-üzemanyag, alternatív szállításhoz csomagolva. Járművek vagy hátirakéta üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Palackozott rakéta-üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
-      "name": "Csomagolt ionizált üzemanyag",
-      "description": "Ionizált üzemanyag, alternatív szállításhoz csomagolva. Járművek vagy hátirakéta üzemanyagaként használható."
+      "name": "Palackozott ionizált üzemanyag",
+      "description": "Ionizált üzemanyag, alternatív szállításhoz csomagolva. Járművek vagy hátirakéta üzemanyagaként használható.",
+      "schemas": [
+        {
+          "name": "Palackozott ionizált üzemanyag",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Urán üzemanyagrúd",
-      "description": "Üzemanyagként használják atomerőművekben. Vigyázat: radioaktív uránhulladékot képez a felhasználásakor! Vigyázat: mérsékelten radioaktív!"
+      "description": "Üzemanyagként használják atomerőművekben. Vigyázat: radioaktív uránhulladékot képez a felhasználásakor! Vigyázat: mérsékelten radioaktív!",
+      "schemas": [
+        {
+          "name": "Urán üzemanyagrúd",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternatíva: Urán üzemanyagegység",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Plutónium üzemanyagrúd",
-      "description": "Üzemanyagként használják atomerőművekben. Vigyázat: radioaktív plutóniumhulladékot képez a felhasználásakor! Vigyázat: NAGYON radioaktív!"
+      "description": "Üzemanyagként használják atomerőművekben. Vigyázat: radioaktív plutóniumhulladékot képez a felhasználásakor! Vigyázat: NAGYON radioaktív!",
+      "schemas": [
+        {
+          "name": "Plutónium üzemanyagrúd",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternatíva: Plutónium üzemanyagegység",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "Puskapor",
-      "description": "Robbanópor, amelyet általában egyszerű robbanóanyagok előállítására használnak."
+      "description": "Robbanópor, amelyet általában egyszerű robbanóanyagok előállítására használnak.",
+      "schemas": [
+        {
+          "name": "Puskapor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "Alternatíva: Finomszemcsés lőpor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "Füst nélküli lőpor",
-      "description": "Robbanópor, amelyet általában egyszerű robbanóanyagok előállítására használnak."
+      "description": "Robbanópor, amelyet általában modern fegyverzet előállítására használnak.",
+      "schemas": [
+        {
+          "name": "Füst nélküli lőpor",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "Légszűrők",
-      "description": "A szűrők kiszűrik a levegőből a méreganyagokat és a szennyező anyagokat amikor gázmaszkba használják."
+      "description": "A szűrők kiszűrik a levegőből a méreg- és a szennyezőanyagokat amikor gázálarcban használják.",
+      "schemas": [
+        {
+          "name": "Légszűrők",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Festékpatron",
-      "description": "Minták szerkezetekre felvitelére használják a Testreszabóban. (Mintákat a SZUPER boltban lehet vásárolni.)"
+      "description": "Minták szerkezetekre felvitelére használják a Testreszabóban. (Mintákat a BARÓ boltban lehet vásárolni.)"
     },
     "BP_EquipmentDescriptorBeacon_C": {
       "name": "Jeladó",
@@ -487,91 +2541,324 @@
     },
     "Desc_HazmatFilter_C": {
       "name": "Jóddal dúsított légszűrő",
-      "description": "Elnyeli a radioaktív részecskéket, ha a vegyvédelmi ruhával együtt használják."
+      "description": "Elnyeli a radioaktív részecskéket, ha a vegyvédelmi ruhával együtt használják.",
+      "schemas": [
+        {
+          "name": "Jóddal dúsított légszűrő",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "Vastüske",
-      "description": "Kilőhető a Tüskevetőből önvédelmi céllal."
+      "description": "Kilőhető a Tüskevetőből önvédelmi céllal.",
+      "schemas": [
+        {
+          "name": "Vastüske",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "Sokkoló tüske",
-      "description": "Becsapódáskor megrázza a célpontot, ezzel rövid időre elkábítja. Kábítás időtartam: 5 másodperc"
+      "description": "Becsapódáskor megrázza a célpontot, ezzel rövid időre elkábítja. Kábítás időtartam: 5 másodperc",
+      "schemas": [
+        {
+          "name": "Sokkoló tüske",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
       "name": "Szilánkos tüske",
-      "description": "Ez a tüske halálos szilánkokra töredezik kilövéskor, széles sugárban, de korlátozott hatótávval."
+      "description": "Ez a tüske halálos szilánkokra töredezik kilövéskor, széles sugárban, de korlátozott hatótávval.",
+      "schemas": [
+        {
+          "name": "Szilánkos tüske",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "Robbanó tüske",
-      "description": "Becsapódáskor felrobban, erős ebzést okozva."
+      "description": "Becsapódáskor felrobban, erős ebzést okozva.",
+      "schemas": [
+        {
+          "name": "Robbanó tüske",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "Puskalőszer",
-      "description": "Szabványos kiszerelésű puskalőszer, hasznos a dominancia megteremtéséhez."
+      "description": "Szabványos kiszerelésű puskalőszer, hasznos a dominancia megteremtéséhez.",
+      "schemas": [
+        {
+          "name": "Puskalőszer",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Önvezető puskalőszer",
-      "description": "Az ebbe a lőszerbe épített rávezető rendszer segítségével a lövedék pontosan eltalálja a célpontot a hajszálkereszt területén belül. Különösen hasznos fürge fenyegetéseknél vagy olyan úttörőknek, akik nem kívánnak bajlódni a pontos célzással."
+      "description": "Az ebbe a lőszerbe épített rávezető rendszer segítségével a lövedék pontosan eltalálja a célpontot a hajszálkereszt területén belül. Különösen hasznos fürge fenyegetéseknél vagy olyan úttörőknek, akik nem kívánnak bajlódni a pontos célzással.",
+      "schemas": [
+        {
+          "name": "Önvezető puskalőszer",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "Turbó puskalőszer",
-      "description": "Könnyített, kompakt és illékony. Ezek a lövedékek rendkívüli kapacitást és tűzgyorsaságot nyújtanak a pontosság árán."
+      "description": "Könnyített, kompakt és illékony. Ezek a lövedékek rendkívüli kapacitást és tűzgyorsaságot nyújtanak a pontosság árán.",
+      "schemas": [
+        {
+          "name": "Turbó puskalőszer",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "Turbó puskalőszer",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "Nobeliszk",
-      "description": "Egyszerű robbanószer, hasznos sziklák, növényzet és más akadályok eltávolítására."
+      "description": "Egyszerű robbanószer, hasznos sziklák, növényzet és más akadályok eltávolítására.",
+      "schemas": [
+        {
+          "name": "Nobeliszk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "Gáz nobeliszk",
-      "description": "Halálos gázfelhőt hoz létre a szokásos robbanás helyett."
+      "description": "Halálos gázfelhőt hoz létre a szokásos robbanás helyett.",
+      "schemas": [
+        {
+          "name": "Gáz nobeliszk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "Impulzus nobeliszk",
-      "description": "Erős lökéshullámot generál a szokásos robbanás helyett."
+      "description": "Erős lökéshullámot generál a szokásos robbanás helyett.",
+      "schemas": [
+        {
+          "name": "Impulzus nobeliszk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
-      "name": "Fürt Nobeliszk",
-      "description": "Olyan nobeliszk, amely több kisebb robbanó darabra szóródik szét. Praktikus növényzet vagy egyéb kellemetlenség megtisztítására nagy területen."
+      "name": "Fürtös Nobeliszk",
+      "description": "Olyan nobeliszk, amely több kisebb robbanó darabra szóródik szét. Praktikus növényzet vagy egyéb kellemetlenség megtisztítására nagy területen.",
+      "schemas": [
+        {
+          "name": "Fürtös Nobeliszk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "Nukleáris nobeliszk",
-      "description": "Ez a nobeliszk maghasadást használ egy nagyméretű és erőteljes robbanáshoz. FIGYELEM: Légy biztos benne, hogy egyetlen FICSIT tulajdon sincs a robbanási zónában a detonáció előtt!"
+      "description": "Ez a nobeliszk maghasadást használ egy nagyméretű és erőteljes robbanáshoz. FIGYELEM: Légy biztos benne, hogy egyetlen FICSIT tulajdon sincs a robbanási zónában a detonáció előtt!",
+      "schemas": [
+        {
+          "name": "Nukleáris nobeliszk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Elektromágneses szabályozórúd",
-      "description": "Elektromágnesesség segítségével szabályozza az áramtermelést."
+      "description": "Elektromágnesesség segítségével szabályozza az áramtermelést.",
+      "schemas": [
+        {
+          "name": "Elektromágneses szabályozórúd",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "Alternatíva: Több elektromágneses szabályozórúd",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
       "name": "Uráncella",
-      "description": "Urán üzemanyagrudak gyártásához szükséges. Uránércből állítják elő. Vigyázat: enyhén radioaktív!"
+      "description": "Urán üzemanyagrudak gyártásához szükséges. Uránércből állítják elő. Vigyázat: enyhén radioaktív!",
+      "schemas": [
+        {
+          "name": "Uráncella",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Alternatíva: Dúsított uráncella",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
       "name": "Nem hasadó urán",
-      "description": "Az urán 238-as tömegszámú izotópja nem hasadó, vagyis nem használható maghasadásra. A részecskegyorsítóban azonban hasadó plutóniummá alakítható. Vigyázat: enyhén radioaktív!"
+      "description": "Az urán 238-as tömegszámú izotópja nem hasadó, vagyis nem használható maghasadásra. A részecskegyorsítóban azonban hasadó plutóniummá alakítható. Vigyázat: enyhén radioaktív!",
+      "schemas": [
+        {
+          "name": "Nem hasadó urán",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Alternatíva: Dúsított nem hasadó urán",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Plutónium pellet",
-      "description": "A részecskegyorsítóban állítják elő nem hasadó urán átalakításával. Plutóniumcellák, majd abból plutónium üzemanyagrudak előállításához használják. Energiafelhasználás: 250–750 MW (átlagosan 500 MW) Vigyázat: mérsékelten radioaktív!"
+      "description": "A részecskegyorsítóban állítják elő nem hasadó urán átalakításával. Plutóniumcellák, majd abból plutónium üzemanyagrudak előállításához használják. Energiafelhasználás: 250–750 MW (átlagosan 500 MW) Vigyázat: mérsékelten radioaktív!",
+      "schemas": [
+        {
+          "name": "Plutónium pellet",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "Plutóniumcella",
-      "description": "Plutonium Pellets encased in concrete. Plutónium üzemanyagrudak gyártására használják az atomenergia előállításához. Energiafelhasználás: 250–750 MW (átlagosan 500 MW) Caution: Moderately Radioactive."
+      "description": "Plutonium Pellets encased in concrete. Plutónium üzemanyagrudak gyártására használják az atomenergia előállításához. Energiafelhasználás: 250–750 MW (átlagosan 500 MW) Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutóniumcella",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Alternatíva: Temérdek plutóniumcella",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsónium",
-      "description": "Ennek az anyagnak a gyártása és használata szigorúan tiltott. Vagyis csak a Földön az. Az űrben nincsenek szabályok, csak hatékonyság. Energiahasználat: 500-1500 MW (1000 MW átlagosan). Vigyázat: mérsékelten radioaktív!"
+      "description": "Ennek az anyagnak a gyártása és használata szigorúan tiltott. Vagyis csak a Földön az. Az űrben nincsenek szabályok, csak hatékonyság. Energiahasználat: 500-1500 MW (1000 MW átlagosan). Vigyázat: mérsékelten radioaktív!",
+      "schemas": [
+        {
+          "name": "Ficsónium",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Ficsónium üzemanyagrúd",
-      "description": "Üzemanyagként használják atomerőművekben. Az az energiaforrás, ami felrakta a FICSIT-et a térképre. Szó szerint. A kráter még mindig ott van. Vigyázat: mérsékelten radioaktív!"
+      "description": "Üzemanyagként használják atomerőművekben. Az az energiaforrás, ami felrakta a FICSIT-et a térképre. Szó szerint. A kráter még mindig ott van. Vigyázat: mérsékelten radioaktív!",
+      "schemas": [
+        {
+          "name": "Ficsónium üzemanyagrúd",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "Uránhulladék",
-      "description": "Az atomerőmű urán üzemanyagrúd fogyasztásának mellékterméke. Non-fissile Uranium can be extracted. Handle with caution. Vigyázat: NAGYON radioaktív!"
+      "description": "Az atomerőmű urán üzemanyagrúd fogyasztásának mellékterméke. Non-fissile Uranium can be extracted. Handle with caution. Vigyázat: NAGYON radioaktív!",
+      "schemas": [
+        {
+          "name": "Uránhulladék",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "Plutóniumhulladék",
-      "description": "Az atomerőmű plutónium üzemanyagrúd fogyasztásának mellékterméke. Biztonságos helyen kell tárolni. Óvatosan kezelje! Vigyázat: RENDKÍVÜL radioaktív!"
+      "description": "Az atomerőmű plutónium üzemanyagrúd fogyasztásának mellékterméke. Biztonságos helyen kell tárolni. Óvatosan kezelje! Vigyázat: RENDKÍVÜL radioaktív!",
+      "schemas": [
+        {
+          "name": "Plutóniumhulladék",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "Kék energiacsiga",
@@ -587,7 +2874,37 @@
     },
     "Desc_CrystalShard_C": {
       "name": "Energiaszilánk",
-      "description": "Az energiacsigákból kinyert nyálka egy kristályszerű szilánkba tömörítve. Furcsa energiát sugároz."
+      "description": "Az energiacsigákból kinyert nyálka egy kristályszerű szilánkba tömörítve. Furcsa energiát sugároz.",
+      "schemas": [
+        {
+          "name": "Energiaszilánk (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Energiaszilánk (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Energiaszilánk (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Szintetikus energiaszilánk",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT-kupon",
@@ -595,51 +2912,180 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Okoslemez",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez!",
+      "schemas": [
+        {
+          "name": "Okoslemez",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Alternatíva: Műanyag okoslemez",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Multifunkciós váz",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez!",
+      "schemas": [
+        {
+          "name": "Multifunkciós váz",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Alternatíva: Rugalmas váz",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "Automatikus huzalozás",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez!",
+      "schemas": [
+        {
+          "name": "Automatikus huzalozás",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Alternatíva: Gyors automatikus huzalozás",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Moduláris motor",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez!",
+      "schemas": [
+        {
+          "name": "Moduláris motor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Alkalmazkodó irányítóegység",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez!",
+      "schemas": [
+        {
+          "name": "Alkalmazkodó irányítóegység",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Összeszerelés irányítórendszer",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. Ezt a rendkívül gyors és pontos számítási rendszert kifejezetten az Összeszerelés projekt összeszerelés szakaszának irányítására tervezték."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez! Ezt a rendkívül gyors és pontos számítási rendszert kifejezetten az Összeszerelés projekt összeszerelés szakaszának irányítására tervezték.",
+      "schemas": [
+        {
+          "name": "Összeszerelés irányítórendszer",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Mágneses mező generátor",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. Ezek a moduláris generátorok szupravezető mágnesekkel és hatalmas mennyiségű villamos energiával könnyen bővíthető és erős mágneses mezőt hoznak létre."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez! Ezek a moduláris generátorok szupravezető mágnesekkel és hatalmas mennyiségű villamos energiával könnyen bővíthető és erős mágneses mezőt hoznak létre.",
+      "schemas": [
+        {
+          "name": "Mágneses mező generátor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Termikus rakétahajtómű",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Rendkívüli hőt használ fel az Összeszerelés projekt mozgatásához szükséges nagynyomású plazma előállításához."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez! Rendkívüli hőt használ fel az Összeszerelés projekt mozgatásához szükséges nagynyomású plazma előállításához.",
+      "schemas": [
+        {
+          "name": "Termikus rakétahajtómű",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Nukleáris tészta",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Energiahasználat: 500-1500 MW (1000 MW átlagosan). A nukleáris tészta rendkívül sűrű degenerált anyag, amely akkor alakul ki, amikor az extrém nyomás a protonokat és elektronokat neutronokká kényszeríti. Feltételezik, hogy a természetben is létezik a neutroncsillagok kérgében."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez! Energiahasználat: 500-1500 MW (1000 MW átlagosan). A nukleáris tészta rendkívül sűrű degenerált anyag, amely akkor alakul ki, amikor az extrém nyomás a protonokat és elektronokat neutronokká kényszeríti. Feltételezik, hogy a természetben is létezik a neutroncsillagok kérgében.",
+      "schemas": [
+        {
+          "name": "Nukleáris tészta",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Biokémiai nyomtató",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Évekkel megelőzve korát, ezt a csúcskategóriás 3D nyomtatót szintetikus biológiai erőforrások előállítására használják."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez! A versenytársaknál évekkel előrébb járó, csúcskategóriás 3D-nyomtató szintetikus biológiai erőforrások előállítására szolgál.",
+      "schemas": [
+        {
+          "name": "Biokémiai nyomtató",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Ballisztikus térhajlító rakéta",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A térhajlító eszközök aktiválásához nagyon nagy erőre van szükség, ezért a következő logikus lépés az volt, hogy rakétákhoz rögzítettük őket. Ezenkívül, minél távolabb kerültek a megfigyelők a térhajlítóktól, annál jobban javultak az eredmények aktiváláskor."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez! A térhajlító eszközök aktiválásához nagyon nagy erőre van szükség, ezért a következő logikus lépés az volt, hogy rakétákhoz rögzítettük őket. Ezenkívül minél távolabb kerültek a megfigyelők a térhajlítóktól, annál inkább javultak az eredmények aktiváláskor.",
+      "schemas": [
+        {
+          "name": "Ballisztikus térhajlító rakéta",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "M.I. bővítőszerver",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). A növekedés az a mérőszám, amellyel a sikert mérjük."
+      "description": "projektalkatrész. Szállítsd el az Űrlifttel az Összeszerelés projekt fázisainak teljesítéséhez! Áramfogyasztás: 0-2000 MW (átlagosan 1000 MW). A növekedés az a mérőszám, amellyel a sikert mérjük.",
+      "schemas": [
+        {
+          "name": "M.I. bővítőszerver",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -704,7 +3150,7 @@
       "name": "Szénerőmű"
     },
     "Build_GeneratorFuel_C": {
-      "name": "Dízelgenerátor"
+      "name": "Üzemanyag-generátor"
     },
     "Build_GeneratorGeoThermal_C": {
       "name": "Geotermikus erőmű"
@@ -719,13 +3165,13 @@
       "name": "Földönkívüli teljesítménynövelő"
     },
     "Build_TradingPost_C": {
-      "name": "a HUB-ot"
+      "name": "A HUB"
     },
     "Build_Mam_C": {
-      "name": "MEB"
+      "name": "MAM"
     },
     "Build_PortalPotty_C": {
-      "name": "SPWN"
+      "name": "BUDI"
     },
     "Build_SpaceElevator_C": {
       "name": "Űrlift"
@@ -737,10 +3183,10 @@
       "name": "Tervrajztervező Mk.2"
     },
     "Build_ResourceSink_C": {
-      "name": "SZUPER zúzda"
+      "name": "BARÓ zúzda"
     },
     "Build_ResourceSinkShop_C": {
-      "name": "SZUPER bolt"
+      "name": "BARÓ bolt"
     },
     "Build_WorkBench_C": {
       "name": "Munkapad"
@@ -749,7 +3195,7 @@
       "name": "Műhely"
     },
     "Build_StoragePlayer_C": {
-      "name": "Személyes Tárolóláda"
+      "name": "Személyes tárolódoboz"
     },
     "Build_StorageMedkit_C": {
       "name": "Orvosi tárolódoboz"
@@ -773,13 +3219,13 @@
       "name": "Egyszerű polc"
     },
     "Build_TruckStation_C": {
-      "name": "Teherautó állomás"
+      "name": "Teherautó-állomás"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "Tartálykocsi-állomás"
     },
     "Build_DroneStation_C": {
-      "name": "Töltőállomás"
+      "name": "Drónkikötő"
     },
     "Build_TrainDockingStation_C": {
       "name": "Teherperon"

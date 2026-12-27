@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/uk/items",
     "buildings": "https://satisfactory-calculator.com/uk/buildings"
   },
-  "importedAt": "2026-07-20T19:21:12.342Z",
+  "importedAt": "2026-12-26T20:11:06.497Z",
   "itemCategories": {
     "minerali": "Руди",
     "lingotti": "Зливки",
@@ -39,35 +39,163 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Вапняк",
-      "description": "Використовується для виробництва. Базовий ресурс для міцних фундаментів."
+      "description": "Використовується для виробництва. Базовий ресурс для міцних фундаментів.",
+      "schemas": [
+        {
+          "name": "Вапняк (сірка)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "Залізна руда",
-      "description": "Використовується для виробництва. Найважливіший базовий ресурс."
+      "description": "Використовується для виробництва. Найважливіший базовий ресурс.",
+      "schemas": [
+        {
+          "name": "Залізна руда (вапняк)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "Мідна руда",
-      "description": "Використовується для виробництва. Базовий ресурс для побудови ліній електропередач."
+      "description": "Використовується для виробництва. Базовий ресурс для побудови ліній електропередач.",
+      "schemas": [
+        {
+          "name": "Мідна руда (кварц)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        },
+        {
+          "name": "Мідна руда (сірка)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "Катерієва руда",
-      "description": "Виплавляється в катерієві зливки, які використовуються для вдосконаленої електроніки."
+      "description": "Виплавляється в катерієві зливки, які використовуються для вдосконаленої електроніки.",
+      "schemas": [
+        {
+          "name": "Катерієва руда (кварц)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        },
+        {
+          "name": "Катерієва руда (мідь)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "Вугілля",
-      "description": "Здебільшого використовується як паливо для транспортних засобів і вугільних електростанцій, а також для виробництва сталі."
+      "description": "Здебільшого використовується як паливо для транспортних засобів і вугільних електростанцій, а також для виробництва сталі.",
+      "schemas": [
+        {
+          "name": "Біовугілля (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Вугілля (вапняк)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "Вугілля (залізо)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        },
+        {
+          "name": "Деревне вугілля (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Необроблений кварц",
-      "description": "Переробляється на кварцові кристали та кремній, які мають багато сфер застосувань."
+      "description": "Переробляється на кварцові кристали та кремній, які мають багато сфер застосувань.",
+      "schemas": [
+        {
+          "name": "Необроблений кварц (боксит)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "Необроблений кварц (вугілля)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "Сірка",
-      "description": "Зазвичай використовується для виготовлення пороху."
+      "description": "Зазвичай використовується для виготовлення пороху.",
+      "schemas": [
+        {
+          "name": "Сірка (вугілля)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        },
+        {
+          "name": "Сірка (залізо)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "Боксит",
-      "description": "Використовується для виготовлення глинозему, який потім можна переробити в алюмінієву стружку, щоби виготовити алюмінієвий зливок."
+      "description": "Використовується для виготовлення глинозему, який потім можна переробити в алюмінієву стружку, щоби виготовити алюмінієвий зливок.",
+      "schemas": [
+        {
+          "name": "Боксит (катерій)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "Боксит (мідь)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
       "name": "ДЧМ",
@@ -75,59 +203,395 @@
     },
     "Desc_OreUranium_C": {
       "name": "Уран",
-      "description": "Радіоактивний елемент. Радіоактивний елемент. Увага: посередньо радіоактивний."
+      "description": "Радіоактивний елемент. Використовується для створення уранових стрижнів та упакованих уранових елементів. Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Уранова руда (боксит)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "Залізний зливок",
-      "description": "Використовується для виготовлення більшості базових ресурсів."
+      "description": "Використовується для виробництва базових деталей.",
+      "schemas": [
+        {
+          "name": "Залізний зливок",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "Зливок вилуженого заліза (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        },
+        {
+          "name": "Зливок залізного сплаву (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "Зливок звичайного заліза (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "Зливок чистого заліза (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "Мідний зливок",
-      "description": "Використовується для виготовлення більшості базових ресурсів."
+      "description": "Використовується для виробництва базових деталей.",
+      "schemas": [
+        {
+          "name": "Мідний зливок",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Зливок вилуженої міді (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "Зливок загартованої міді (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "Зливок мідного сплаву (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Чистий мідний зливок (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "Катерієвий зливок",
-      "description": "Катерієві зливки виплавляють із катерієвої руди. Здебільшого їх використовують для виготовлення вдосконаленої електроніки."
+      "description": "Катерієві зливки виплавляють із катерієвої руди. Здебільшого їх використовують для виготовлення вдосконаленої електроніки.",
+      "schemas": [
+        {
+          "name": "Катерієвий зливок",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Зливок вилуженого катерію (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "Зливок загартованого катерію (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "Зливок чистого катерію (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "Сталевий зливок",
-      "description": "Виготовляється зі сплаву залізної руди й вугілля. З них можна виготовити декілька деталей, які використовуються в будівництві споруд."
+      "description": "Виготовляється зі сплаву залізної руди й вугілля. З них можна виготовити декілька деталей, які використовуються в будівництві споруд.",
+      "schemas": [
+        {
+          "name": "Сталевий зливок",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Коксовий сталевий зливок (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "Міцний сталевий зливок (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Стиснений сталевий зливок (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "Алюмінієвий зливок",
-      "description": "Виплавляється з алюмінієвої стружки, який рафінується з глиноземного розчину. Використовується для виробництва спеціалізованих деталей на основі алюмінію."
+      "description": "Виплавляється з алюмінієвої стружки, який рафінується з глиноземного розчину. Використовується для виробництва спеціалізованих деталей на основі алюмінію.",
+      "schemas": [
+        {
+          "name": "Алюмінієвий зливок",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "Зливок чистого алюмінію (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
       "name": "Фікситовий зливок",
-      "description": "Виготовляється шляхом перебудови інших металів на молекулярному рівні за допомогою дивної чужоземної матерії. Синтезований фіксит є бездоганним будівельним матеріалом і використовується в найсучасніших процесах."
+      "description": "Виготовляється шляхом перебудови інших металів на молекулярному рівні за допомогою дивної чужоземної матерії. Синтезований фіксит є бездоганним будівельним матеріалом і використовується в найсучасніших процесах.",
+      "schemas": [
+        {
+          "name": "Фікситовий зливок (алюміній)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Фікситовий зливок (залізо)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Фікситовий зливок (катерій)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "Бетон",
-      "description": "Використовується для будівництва. Добре для стабільних основ."
+      "description": "Використовується для будівництва. Добре підходить для міцних фундаментів.",
+      "schemas": [
+        {
+          "name": "Бетон",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "Вологий бетон (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        },
+        {
+          "name": "Відмінний бетон (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "Гумовий бетон (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "Кварцові кристали",
-      "description": "Виготовляється з необробленого кварцу. Використовується для створення передових радіолокаційних технологій та високоякісних екранів."
+      "description": "Виготовляється з необробленого кварцу. Використовується для створення передових радіолокаційних технологій та високоякісних екранів.",
+      "schemas": [
+        {
+          "name": "Кварцові кристали",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Очищення кварцу (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "Сплавлені кварцові кристали (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "Чисті кварцові кристали (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "Кремній",
-      "description": "Виготовляється з необробленого кварцу. Використовується для виготовлення різних скляних споруд, поліпшення процесу очищення й додаткових способів виготовлення електроніки."
+      "description": "Виготовляється з необробленого кварцу. Використовується для виготовлення різних скляних споруд, поліпшення процесу очищення й додаткових способів виготовлення електроніки.",
+      "schemas": [
+        {
+          "name": "Кремній",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "Розчин глинозему",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Дешевий кремній (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "Насичений кремній (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "Мідний порошок",
-      "description": "Розтерті мідні зливки. Гранульована щільна мідь стає чудовим складником ядерної пасти, створити яку можна в пришвидшувачі частинок."
+      "description": "Розтерті мідні зливки. Гранульована щільна мідь стає чудовим складником ядерної пасти, створити яку можна в пришвидшувачі частинок.",
+      "schemas": [
+        {
+          "name": "Мідний порошок",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "Полімерна смола",
-      "description": "Побічний продукт очищення нафти в паливо. Зазвичай використовується для виготовлення пластику й гуми."
+      "description": "Побічний продукт очищення нафти в паливо. Зазвичай використовується для виготовлення пластику й гуми.",
+      "schemas": [
+        {
+          "name": "Паливо",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Мазут (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Полімерна смола (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Нафтовий кокс",
-      "description": "Використовується для виробництва. Насичений вуглецем матеріал, добутий із мазуту. Використовується як менш ефективна заміна вугілля."
+      "description": "Використовується для виробництва. Насичений вуглецем матеріал, добутий із мазуту. Використовується як менш ефективна заміна вугілля.",
+      "schemas": [
+        {
+          "name": "Нафтовий кокс",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
-      "name": "Алюмінієвий брухт",
-      "description": "Це чистий алюміній, отриманий із глинозему. З неї можна виплавити алюмінієві зливки для промислового застосування."
+      "name": "Алюмінієва стружка",
+      "description": "Це чистий алюміній, отриманий із глинозему. З неї можна виплавити алюмінієві зливки для промислового застосування.",
+      "schemas": [
+        {
+          "name": "Алюмінієва стружка",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Електродна алюмінієва стружка (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Швидка стружка (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "Чужоземний білок",
@@ -135,63 +599,450 @@
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Капсула інопланетної ДНК",
-      "description": "Переводить органічні хімічні речовини у розбірливу генетичну інформацію інопланетних істот. Перетворює органічні хімічні речовини в дані про генетику інопланетних істот й використовується для їхнього дослідження. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons."
+      "description": "Переводить органічні хімічні речовини у розбірливу генетичну інформацію інопланетних істот. Перетворює органічні хімічні речовини в дані про генетику інопланетних істот й використовується для їхнього дослідження. Перетворює органічні хімічні речовини в дані про генетику інопланетних істот й використовується для їхнього дослідження.",
+      "schemas": [
+        {
+          "name": "Капсула інопланетної ДНК",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "Вода",
-      "description": "Це вода."
+      "description": "Це вода.",
+      "schemas": [
+        {
+          "name": "Акумулятор",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Алюмінієва стружка",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Вода (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Збіднений уран",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Електродна алюмінієва стружка (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Насичений кремній (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 5,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Родючий уран (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        },
+        {
+          "name": "Швидка стружка (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "Сира нафта",
-      "description": "Сира нафта переробляється на всі види нафтових ресурсів, як-от паливо та пластик."
+      "description": "Сира нафта переробляється на всі види нафтових ресурсів, як-от паливо та пластик.",
+      "schemas": [
+        {
+          "name": "Нафта (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "Мазут",
-      "description": "Побічний продукт виробництва пластику й гуми. Можна додатково переробити в паливо або нафтовий кокс."
+      "description": "Побічний продукт виробництва пластику й гуми. Можна додатково переробити в паливо або нафтовий кокс.",
+      "schemas": [
+        {
+          "name": "Гума",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Мазут (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Пластик",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Мазут (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Полімерна смола (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
       "name": "Паливо",
-      "description": "Використовується для перетворення на електроенергію або як паливо для транспортних засобів або реактивного ранця (потрібно упакувати в каністри)."
+      "description": "Використовується для перетворення на електроенергію або як паливо для транспортних засобів або реактивного ранця (потрібно упакувати в каністри).",
+      "schemas": [
+        {
+          "name": "Паливо",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Паливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Залишкове паливо",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        },
+        {
+          "name": "Розведене паливо (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "Рідке біопаливо",
-      "description": "Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри)."
+      "description": "Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри).",
+      "schemas": [
+        {
+          "name": "Рідке біопаливо",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "Рідке біопаливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "Турбопаливо",
-      "description": "Поліпшене паливо. Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри)."
+      "description": "Поліпшене паливо. Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри).",
+      "schemas": [
+        {
+          "name": "Турбопаливо",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Турбопаливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Важке турбопаливо (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        },
+        {
+          "name": "Розведене турбопаливо (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Розчин глинозему",
-      "description": "Розчинений глинозем, видобутий із бокситу. Можна додатково переробляти в алюмінієву стружку для подальшого виготовлення алюмінієвих зливків."
+      "description": "Розчинений глинозем, видобутий із бокситу. Можна додатково переробляти в алюмінієву стружку для подальшого виготовлення алюмінієвих зливків.",
+      "schemas": [
+        {
+          "name": "Розчин глинозему",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Розчин глинозему (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Вологий глинозем (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "Сірчана кислота",
-      "description": "Мінеральна кислота, яка виготовляється із сірки й води, що вступають у складну реакцію. Переважно використовується для виготовлення акумуляторів."
+      "description": "Мінеральна кислота, яка виготовляється із сірки й води, що вступають у складну реакцію. Переважно використовується для виготовлення акумуляторів.",
+      "schemas": [
+        {
+          "name": "Сірчана кислота",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "Сірчана кислота (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Упакований урановий елемент",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "Азотна кислота",
-      "description": "Виготовляється внаслідок реакції азоту з водою. Висока корозійність та окислювальні властивості дозволяють використовувати кислоту в процесах очищення й виробництві палива."
+      "description": "Виготовляється внаслідок реакції азоту з водою. Висока корозійність та окислювальні властивості дозволяють використовувати кислоту в процесах очищення й виробництві палива.",
+      "schemas": [
+        {
+          "name": "Азотна кислота",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        },
+        {
+          "name": "Азотна кислота (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
       "name": "Розчинений кремній",
-      "description": "Кремній, розчинений у воді, виготовляється як частина альтернативного очищення кварцу. Кремній можна видобути з води для завершення процесу очищення."
+      "description": "Кремній, розчинений у воді, виготовляється як частина альтернативного очищення кварцу. Кремній можна видобути з води для завершення процесу очищення.",
+      "schemas": [
+        {
+          "name": "Очищення кварцу (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "Азот",
-      "description": "Має різноманітне застосування, включаючи металургію, охолодження та виробництво азотної кислоти. На MASSAGE-2 (AB)b його можна видобувати з підземних газових свердловин."
+      "description": "Має різноманітне застосування, включаючи металургію, охолодження та виробництво азотної кислоти. На MASSAGE-2 (AB)b його можна видобувати з підземних газових свердловин.",
+      "schemas": [
+        {
+          "name": "Азот",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "Азот (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Азот (боксит)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "Азот (катерій)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "Ракетне паливо",
-      "description": "Високоімпульсне паливо на основі стисненого газу. Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри)."
+      "description": "Високоімпульсне паливо на основі стисненого газу. Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри).",
+      "schemas": [
+        {
+          "name": "Ракетне паливо",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Ракетне паливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Ракетне азотне паливо (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
       "name": "Іонізоване паливо",
-      "description": "Паливо можна іонізувати, щоб отримати ліпші результати. Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри)."
+      "description": "Паливо можна іонізувати, щоб отримати ліпші результати. Використовується для перетворення на електроенергію або як паливо для транспортних засобів (потрібно упакувати в каністри).",
+      "schemas": [
+        {
+          "name": "Іонізоване паливо",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Іонізоване паливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Темноіонне паливо (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
       "name": "Залишки темної матерії",
-      "description": "Утворюється як побічний продукт процесів квантового шифрування або альтернативно генерується в перетворювачі. У різних галузях науки досі точаться суперечки щодо природи та властивостей темної матерії. Тим часом FICSIT знайшов для неї кілька застосувань у маніпулюванні простором і часом."
+      "description": "Утворюється як побічний продукт процесів квантового шифрування або альтернативно генерується в перетворювачі. У різних галузях науки досі точаться суперечки щодо природи та властивостей темної матерії. Тим часом FICSIT знайшов для неї кілька застосувань у маніпулюванні простором і часом.",
+      "schemas": [
+        {
+          "name": "Залишки темної матерії",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "Матриця чужоземної енергії",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "Нейроквантовий процесор",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 2,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Сервер розширення ШІ",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Синтетичний енергетичний уламок",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "Суперпозиційний осцилятор",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Фіксонієвий паливний стрижень",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
       "name": "Збуджена фотонна матерія",
@@ -199,211 +1050,1202 @@
     },
     "Desc_IronRod_C": {
       "name": "Залізний стрижень",
-      "description": "Використовується для виробництва. Базовий виріб."
+      "description": "Використовується для виробництва. Базовий виріб.",
+      "schemas": [
+        {
+          "name": "Залізний стрижень",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Алюмінієвий стрижень (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "Сталевий стрижень (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
       "name": "Гвинти",
-      "description": "Використовується для виробництва. Базовий виріб."
+      "description": "Використовується для виробництва. Базовий виріб.",
+      "schemas": [
+        {
+          "name": "Гвинти",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Литі гвинти (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        },
+        {
+          "name": "Сталеві гвинти (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "Залізна плита",
-      "description": "Використовується для виробництва. Базовий виріб."
+      "description": "Використовується для виробництва. Базовий виріб.",
+      "schemas": [
+        {
+          "name": "Залізна плита",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Залізна облицьована плита (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "Сталева лита плита (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Армована залізна плита",
-      "description": "Використовується для виробництва. Міцніша і довговічніша залізна пластина."
+      "description": "Використовується для виробництва. Міцніша і довговічніша залізна пластина.",
+      "schemas": [
+        {
+          "name": "Армована залізна плита",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Збірна залізна плита (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Прошита залізна плита (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Скріплена залізна плита (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "Мідний лист",
-      "description": "Використовується для виробництва. В основному використовується для трубопроводів через високу стійкість до корозії."
+      "description": "Використовується для виробництва. Через високі протикорозійні показники застосовується в першу чергу у виготовленні трубопроводу.",
+      "schemas": [
+        {
+          "name": "Мідний лист",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Пропарений мідний лист (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Дюралюмінієвий лист",
-      "description": "Тонкий, легкий і дуже міцний лист, здебільшого використовується для виробів, які повинні бути легкими або мати високу теплопровідність."
+      "description": "Тонкий, легкий і дуже міцний лист, здебільшого використовується для виробів, які повинні бути легкими або мати високу теплопровідність.",
+      "schemas": [
+        {
+          "name": "Дюралюмінієвий лист",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "Алюмінієвий корпус",
-      "description": "Універсальний алюмінієвий корпус."
+      "description": "Універсальний алюмінієвий корпус.",
+      "schemas": [
+        {
+          "name": "Алюмінієвий корпус",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Дюралюмінієвий кожух (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "Сталева труба",
-      "description": "Здебільшого використовується в будівництві просунутих споруд."
+      "description": "Переважно використовується в будівництві трохи просунутіших споруд.",
+      "schemas": [
+        {
+          "name": "Сталева труба",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "Залізна труба (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "Лита сталева труба (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "Сталева балка",
-      "description": "Здебільшого використовується в будівництві просунутих споруд."
+      "description": "Переважно використовується в будівництві трохи просунутіших споруд.",
+      "schemas": [
+        {
+          "name": "Сталева балка",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Алюмінієва балка (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Лита балка (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "Промислова балка",
-      "description": "Промислові балки одночасно використовують міцність бетону на стиснення та границю міцності сталі. Здебільшого використовуються як стабільна основа для будівництва споруд."
+      "description": "Промислові балки одночасно використовують міцність бетону на стиснення та границю міцності сталі. Здебільшого використовуються як стабільна основа для будівництва споруд.",
+      "schemas": [
+        {
+          "name": "Промислова балка",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "Промислова труба (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
       "name": "Модульна рама",
-      "description": "Використовується для виробництва. Багатоцільовий блок для будівництва."
+      "description": "Використовується для виробництва. Багатоцільовий блок для будівництва.",
+      "schemas": [
+        {
+          "name": "Модульна рама",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "Загартована рама (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        },
+        {
+          "name": "Збірна рама (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "Важка модульна рама",
-      "description": "Ще міцніша багатоцільова рама."
+      "description": "Ще міцніша багатоцільова рама.",
+      "schemas": [
+        {
+          "name": "Важка модульна рама",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Важка гнучка рама (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Важка упакована рама (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "Сплавлена модульна рама",
-      "description": "Стійка до корозії, загартована нітридами, високоміцна, але легка модульна рама."
+      "description": "Стійка до корозії, загартована нітридами, високоміцна, але легка модульна рама.",
+      "schemas": [
+        {
+          "name": "Сплавлена модульна рама",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Термосплавна рама (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "Фікситовий тригон",
-      "description": "Виготовляється з фікситових зливків і бездоганно підходить для всіх будівельних викликів. Показники неймовірні. Проблеми будівельної інженерії вирішено назавжди."
+      "description": "Виготовляється з фікситових зливків і бездоганно підходить для всіх будівельних викликів. Показники неймовірні. Проблеми будівельної інженерії вирішено назавжди.",
+      "schemas": [
+        {
+          "name": "Фікситовий тригон",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "Тканина",
-      "description": "Використовується для виготовлення спорядження. Гнучка, але міцна тканина."
+      "description": "Використовується для виготовлення спорядження. Гнучка, але міцна тканина.",
+      "schemas": [
+        {
+          "name": "Тканина",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Тканина з поліестеру (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "Пластик",
-      "description": "Універсальний і простий у виготовленні матеріал, можна використовувати для багатьох речей."
+      "description": "Універсальний і простий у виготовленні матеріал, можна використовувати для багатьох речей.",
+      "schemas": [
+        {
+          "name": "Пластик",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Залишковий пластик",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        },
+        {
+          "name": "Перероблений пластик (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "Гума",
-      "description": "Дуже гнучкий матеріал, який має велике тертя."
+      "description": "Дуже гнучкий матеріал, який має велике тертя.",
+      "schemas": [
+        {
+          "name": "Гума",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Залишкова гума",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        },
+        {
+          "name": "Перероблена гума (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "Ротор",
-      "description": "Використовується для виробництва. Рухома деталь двигуна."
+      "description": "Використовується для виробництва. Рухома деталь двигуна.",
+      "schemas": [
+        {
+          "name": "Ротор",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Мідний ротор (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "Сталевий ротор (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "Статор",
-      "description": "Використовується для виробництва. Нерухома деталь двигуна."
+      "description": "Використовується для виробництва. Нерухома деталь двигуна.",
+      "schemas": [
+        {
+          "name": "Статор",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "Стартор із надпровідного дроту (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "Акумулятор",
-      "description": "В основному використовується як паливо для дронів та транспортних засобів."
+      "description": "Використовується переважно для живлення дронів і засобів пересування.",
+      "schemas": [
+        {
+          "name": "Акумулятор",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Звичайний акумулятор (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "Двигун",
-      "description": "Створює механічну силу, яка використовується для переміщення предметів від механізмів до транспорту."
+      "description": "Створює механічну силу, яка використовується для переміщення предметів від механізмів до транспорту.",
+      "schemas": [
+        {
+          "name": "Двигун",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Високоточний двигун (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        },
+        {
+          "name": "Електродвигун (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "Радіатор",
-      "description": "Використовується для швидшого розсіювання тепла."
+      "description": "Використовується для швидшого розсіювання тепла.",
+      "schemas": [
+        {
+          "name": "Радіатор",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Теплообмінник (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "Система охолодження",
-      "description": "Використовується для підтримування сталої температури деталей і будівель."
+      "description": "Використовується для підтримування сталої температури деталей і будівель.",
+      "schemas": [
+        {
+          "name": "Система охолодження",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Охолоджувач (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "Турбодвигун",
-      "description": "Складніша та потужніша версія звичайного двигуна."
+      "description": "Складніша та потужніша версія звичайного двигуна.",
+      "schemas": [
+        {
+          "name": "Турбодвигун",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Турбодвигун тиску (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        },
+        {
+          "name": "Турбоелектродвигун (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "Дріт",
-      "description": "Використовується для виробництва. Базовий виріб."
+      "description": "Використовується для виробництва. Базовий виріб.",
+      "schemas": [
+        {
+          "name": "Дріт",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Залізний дріт (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        },
+        {
+          "name": "Катерієвий дріт (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "Сплавлений дріт (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "Кабель",
-      "description": "Використовується для виробництва. В основному використовується для будівництва ліній електропередач."
+      "description": "Використовується для виробництва. Здебільшого використовується для побудови ліній електропередач.",
+      "schemas": [
+        {
+          "name": "Кабель",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Ізольований кабель (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "Захищений кабель (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "Кабель із надпровідного дроту (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
       "name": "Надпровідний дріт",
-      "description": "Висока електропровідність і стійкість до корозії робить його ідеальним компонентом для малої, удосконаленої електроніки."
+      "description": "Висока електропровідність і стійкість до корозії робить його ідеальним компонентом для малої, удосконаленої електроніки.",
+      "schemas": [
+        {
+          "name": "Надпровідний дріт",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Сплавлений надпровідний дріт (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "Плата",
-      "description": "Це вдосконалена електроніка, яку можна використовувати безліччю способів."
+      "description": "Це вдосконалена електроніка, яку можна використовувати безліччю способів.",
+      "schemas": [
+        {
+          "name": "Плата",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Електродна плата (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "Катерієва плата (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Кремнієва плата (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "Обмежувач ШІ",
-      "description": "Використовується для управління штучним інтелектом і не дозволяє йому розвиватися в поганий бік."
+      "description": "Використовується для управління штучним інтелектом і не дозволяє йому розвиватися в поганий бік.",
+      "schemas": [
+        {
+          "name": "Обмежувач ШІ",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "Пластиковий обмежувач ШІ (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "Швидкісний роз’єм",
-      "description": "Швидкісний роз’єм дуже ефективно дозволяє під’єднати кілька кабелів і дротів. Використовується стандартний шаблон, тому його застосування різноманітне."
+      "description": "Швидкісний роз'єм дуже ефективно дозволяє під'єднати кілька кабелів і дротів. Використовується стандартний шаблон, тому його застосування різноманітне.",
+      "schemas": [
+        {
+          "name": "Швидкісний роз’єм",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Кремнієвий швидкісний роз’єм (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "Активована ДЧМ",
-      "description": "Активована запечатана форма дивної чужоземної матерії. Необхідна належна електромагнітна ізоляція, оскільки матерія здатна маніпулювати атомними зв’язками будь-якої речовини, з якою контактує."
+      "description": "Активована запечатана форма дивної чужоземної матерії. Необхідна належна електромагнітна ізоляція, оскільки матерія здатна маніпулювати атомними зв'язками будь-якої речовини, з якою контактує.",
+      "schemas": [
+        {
+          "name": "Активована ДЧМ",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "Коливач ДЧМ",
-      "description": "Коливач ДЧМ може регулювати й управляти поведінкою активованої ДЧМ за допомогою електричних зарядів із різною частотою. Таке управління полегшує технології перетворення матерії в енергію та просторово-часові маніпуляції з матерією."
+      "description": "Коливач ДЧМ може регулювати й управляти поведінкою активованої ДЧМ за допомогою електричних зарядів із різною частотою. Таке управління полегшує технології перетворення матерії в енергію та просторово-часові маніпуляції з матерією.",
+      "schemas": [
+        {
+          "name": "Коливач ДЧМ",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "Комп’ютер",
-      "description": "Машина зі складними алгоритмами для управління розвиненою поведінкою інших механізмів."
+      "description": "Машина зі складними алгоритмами для управління розвиненою поведінкою інших механізмів.",
+      "schemas": [
+        {
+          "name": "Комп’ютер",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Катерієвий комп’ютер (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Кристалічний комп’ютер (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
       "name": "Суперкомп’ютер",
-      "description": "Комп’ютер наступного покоління."
+      "description": "Комп'ютер наступного покоління.",
+      "schemas": [
+        {
+          "name": "Суперкомп’ютер",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Потужний суперкомп’ютер (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "Розігнаний суперкомп’ютер (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
       "name": "Блок радіокерування",
-      "description": "Підсилює та направляє радіосигнали."
+      "description": "Підсилює та направляє радіосигнали.",
+      "schemas": [
+        {
+          "name": "Блок радіокерування",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Блок радіозв’язку (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        },
+        {
+          "name": "Система радіокерування (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "Кварцовий осцилятор",
-      "description": "Електронна схема осцилятора, яка використовує механічний резонанс вібраційного кристала для створення електричного сигналу з точною частотою."
+      "description": "Електронна схема осцилятора, яка використовує механічний резонанс вібраційного кристала для створення електричного сигналу з точною частотою.",
+      "schemas": [
+        {
+          "name": "Кварцовий осцилятор",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Ізольований кварцевий осцилятор (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Суперпозиційний осцилятор",
-      "description": "Схема осцилятора, яка використовує механічний резонанс вібраційного кристала для створення струнної вібрації з точною частотою. Часто використовується в телепортаційній технології та маніпуляціях з вимірами."
+      "description": "Схема осцилятора, яка використовує механічний резонанс вібраційного кристала для створення струнної вібрації з точною частотою. Часто використовується в телепортаційній технології та маніпуляціях з вимірами.",
+      "schemas": [
+        {
+          "name": "Суперпозиційний осцилятор",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
       "name": "Діаманти",
-      "description": "Синтетичні діаманти виготовляються піддаванням вугілля екстремальній температурі та тиску. Використовується для виробництва часових кристалів і кристалів темної матерії. Споживання: 250-750 МВт (500 МВт у середньому)."
+      "description": "Синтетичні діаманти виготовляються піддаванням вугілля екстремальній температурі та тиску. Використовується для виробництва часових кристалів і кристалів темної матерії. Використання енергії: 250–750 МВт (у середньому 500 МВт).",
+      "schemas": [
+        {
+          "name": "Діаманти",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "Газові діаманти (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "Нафтові діаманти (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "Нафтові діаманти (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        },
+        {
+          "name": "Рожеві діаманти (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "Турбовані діаманти (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
       "name": "Часовий кристал",
-      "description": "Часові кристали — це діаманти, яким у перетворювачі на субатомному рівні змінено структуру, щоби зберегти часову періодичну структуру, здатну до самоорганізації. Це дозволяє використовувати їх у розробці технологій квантової обробки та зберігання даних."
+      "description": "Часові кристали — це діаманти, яким у перетворювачі на субатомному рівні змінено структуру, щоби зберегти часову періодичну структуру, здатну до самоорганізації. Це дозволяє використовувати їх у розробці технологій квантової обробки та зберігання даних.",
+      "schemas": [
+        {
+          "name": "Часовий кристал",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
       "name": "Кристал темної матерії",
-      "description": "Концентровані залишки темної матерії, ізольовані в кристалічній посудині. Така форма утримання дозволяє надійно використовувати темну матерію в інших виробничих процесах. Споживання: 500-1500 МВт (1000 МВт у середньому)."
+      "description": "Концентровані залишки темної матерії, ізольовані в кристалічній посудині. Така форма утримання дозволяє надійно використовувати темну матерію в інших виробничих процесах. Енергоспоживання: 500–1 500 МВт (у середньому 1 000 МВт).",
+      "schemas": [
+        {
+          "name": "Кристал темної матерії",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "Кристалізація темної матерії (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "Пастка темної матерії (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
       "name": "Клітина сингулярності",
-      "description": "Використовується для зламу часу й простору. Використовується для живлення проходів."
+      "description": "Використовується для зламу часу й простору. Використовується для живлення проходів.",
+      "schemas": [
+        {
+          "name": "Клітина сингулярності",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
       "name": "Нейроквантовий процесор",
-      "description": "Нейроквантовий процесор використовує поєднання архітектури нейронних мереж і методів квантових обчислень, щоби досягти безпрецедентної продуктивності. Ця технологія уможливила деякі з найбільших досягнень FICSIT у галузі штучного інтелекту та релятивістської інженерії."
+      "description": "Нейроквантовий процесор використовує поєднання архітектури нейронних мереж і методів квантових обчислень, щоби досягти безпрецедентної продуктивності. Ця технологія уможливила деякі з найбільших досягнень FICSIT у галузі штучного інтелекту та релятивістської інженерії.",
+      "schemas": [
+        {
+          "name": "Нейроквантовий процесор",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
       "name": "Матриця чужоземної енергії",
-      "description": "Ця складна матриця зі стисненої речовини використовується для збільшення потужності чужоземного підсилювача енергії. Спочатку розроблена в рамках спроб створити людський варіант петлецвіту, матриця чужинської енергії не може підтримувати позапросторове енергетичне з’єднання самостійно. Однак вона може ефективно стабілізувати енергетичний потік петлецвіту."
+      "description": "Ця складна матриця зі стисненої речовини використовується для збільшення потужності чужоземного підсилювача енергії. Спочатку розроблена в рамках спроб створити людський варіант петлецвіту, матриця чужинської енергії не може підтримувати позапросторове енергетичне з'єднання самостійно. Однак вона може ефективно стабілізувати енергетичний потік петлецвіту.",
+      "schemas": [
+        {
+          "name": "Матриця чужоземної енергії",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "Порожня каністра",
-      "description": "Використовується для пакування рідини з метою транспортування."
+      "description": "Використовується для пакування рідини з метою транспортування.",
+      "schemas": [
+        {
+          "name": "Вода (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Мазут (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Нафта (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Паливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Порожня каністра",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 4,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Розчин глинозему (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Рідке біопаливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Сірчана кислота (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Турбопаливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Залізна облицьована каністра (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 9,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Сталева каністра (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 10,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "Порожній балон",
-      "description": "Використовується для перевезення газів або небезпечних речовин."
+      "description": "Використовується для перевезення газів або небезпечних речовин.",
+      "schemas": [
+        {
+          "name": "Іонізоване паливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Азот (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Азотна кислота (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Порожній балон",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        },
+        {
+          "name": "Ракетне паливо (розпакування)",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "Куб перетворення тиску",
-      "description": "Перетворює вихідну силу у внутрішній тиск. Необхідний для збереження нестійкої високоенергійної речовини."
+      "description": "Перетворює вихідну силу у внутрішній тиск. Необхідний для збереження нестійкої високоенергійної речовини.",
+      "schemas": [
+        {
+          "name": "Куб перетворення тиску",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "Бутильована вода",
-      "description": "Вода, упакована в каністри."
+      "description": "Вода, упакована в каністри.",
+      "schemas": [
+        {
+          "name": "Бутильована вода",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "Бутиль із розчином глинозему",
-      "description": "Розчин глинозему, упакований у бутлі."
+      "description": "Розчин глинозему, упакований у бутлі.",
+      "schemas": [
+        {
+          "name": "Бутиль із розчином глинозему",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "Каністра із сірчаною кислотою",
-      "description": "Сірчана кислота, упакована в каністри."
+      "description": "Сірчана кислота, упакована в каністри.",
+      "schemas": [
+        {
+          "name": "Каністра із сірчаною кислотою",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "Каністра з азотною кислотою",
-      "description": "Азотна кислота, упакована в каністри."
+      "description": "Азотна кислота, упакована в каністри.",
+      "schemas": [
+        {
+          "name": "Каністра з азотною кислотою",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "Балон з азотом",
-      "description": "Азот, упакований в балони."
+      "description": "Азот, упакований в балони.",
+      "schemas": [
+        {
+          "name": "Балон з азотом",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "Листя",
-      "description": "Переважно використовується як паливо. Спалювачі біомаси та транспортні засоби можуть використовувати для живлення."
+      "description": "Найчастіше використовується як паливо. Спалювачі біомаси та транспортні засоби можуть використовувати для живлення."
     },
     "Desc_Mycelia_C": {
       "name": "Грибниця",
@@ -415,67 +2257,279 @@
     },
     "Desc_Wood_C": {
       "name": "Деревина",
-      "description": "Переважно використовується як паливо. Спалювачі біомаси та транспортні засоби можуть використовувати як джерело живлення."
+      "description": "Найчастіше використовується як паливо. Спалювачі біомаси та транспортні засоби можуть використовувати як джерело живлення."
     },
     "Desc_GenericBiomass_C": {
       "name": "Біомаса",
-      "description": "Переважно використовується як паливо. Пальники біомаси та транспортні засоби можуть використовувати для отримання енергії. Біомаса значно енергоефективніша, ніж сира біологічна матерія."
+      "description": "Найчастіше використовується як паливо. Пальники біомаси та транспортні засоби можуть використовувати для отримання енергії. Біомаса значно енергоефективніша, ніж сира біологічна матерія.",
+      "schemas": [
+        {
+          "name": "Біомаса (грибниця)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "Біомаса (деревина)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Біомаса (листя)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Біомаса (чужоземний білок)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Пресоване вугілля",
-      "description": "Значно ефективніше вугілля. Використовується як паливо для транспортних засобів і вугільних електростанцій."
+      "description": "Значно ефективніше вугілля. Використовується як паливо для транспортних засобів і вугільних електростанцій.",
+      "schemas": [
+        {
+          "name": "Іонізоване паливо",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Пресоване вугілля (дод. кресленик)",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "0::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "Ракетне паливо",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Ракетне азотне паливо (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Темноіонне паливо (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "Бочка нафти",
-      "description": "Сира нафта, упакована для альтернативного транспортування. Може використовуватися як паливо для транспортних засобів."
+      "description": "Сира нафта, упакована для альтернативного транспортування. Може використовуватися як паливо для транспортних засобів.",
+      "schemas": [
+        {
+          "name": "Бочка нафти",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "Бочка мазуту",
-      "description": "Мазут, упакований для альтернативного транспортування. Може використовуватися як паливо для транспортних засобів."
+      "description": "Мазут, упакований для альтернативного транспортування. Може використовуватися як паливо для транспортних засобів.",
+      "schemas": [
+        {
+          "name": "Бочка мазуту",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "Тверде біопаливо",
-      "description": "Найбільш енергоощадна форма твердої біомаси. Може використовуватися як паливо для бензопили."
+      "description": "Найбільш енергоощадна форма твердої біомаси. Може використовуватися як паливо для бензопили.",
+      "schemas": [
+        {
+          "name": "Тверде біопаливо",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "Каністра з паливом",
-      "description": "Паливо, упаковане для альтернативного транспорту. Може використовуватися як паливо для транспортних засобів і реактивного ранця."
+      "description": "Паливо, упаковане для альтернативного транспорту. Може використовуватися як паливо для транспортних засобів і реактивного ранця.",
+      "schemas": [
+        {
+          "name": "Каністра з паливом",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "Каністра з розведеним паливом (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "Каністра з рідким біопаливом",
-      "description": "Рідке біопаливо, упаковане для альтернативного транспорту. Може використовуватися як паливо для транспортних засобів і реактивного ранця."
+      "description": "Рідке біопаливо, упаковане для альтернативного транспорту. Може використовуватися як паливо для транспортних засобів і реактивного ранця.",
+      "schemas": [
+        {
+          "name": "Каністра з рідким біопаливом",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "Каністра з турбопаливом",
-      "description": "Турбопаливо, упаковане для альтернативного транспорту. Може використовуватися як паливо для транспортних засобів і реактивного ранця."
+      "description": "Турбопаливо, упаковане для альтернативного транспорту. Може використовуватися як паливо для транспортних засобів і реактивного ранця.",
+      "schemas": [
+        {
+          "name": "Каністра з турбопаливом",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
       "name": "Каністра ракетного палива",
-      "description": "Ракетне паливо, упаковане в каністри. Використовується як паливо для транспортних засобів та реактивного ранця."
+      "description": "Ракетне паливо, упаковане в каністри. Використовується як паливо для транспортних засобів та реактивного ранця.",
+      "schemas": [
+        {
+          "name": "Каністра ракетного палива",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
       "name": "Каністра з іонізованим паливом",
-      "description": "Іонізоване паливо, упаковане в каністри. Використовується як паливо для транспортних засобів."
+      "description": "Іонізоване паливо, упаковане в каністри. Використовується як паливо для транспортних засобів.",
+      "schemas": [
+        {
+          "name": "Каністра з іонізованим паливом",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Урановий стрижень",
-      "description": "Використовується як паливо для ядерної електростанції. Увага: після вичерпання стає радіоактивним урановим відходом. Увага: посередньо радіоактивний."
+      "description": "Використовується як паливо на атомних електростанціях. Увага: після вичерпання стає радіоактивним урановим відходом. Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Урановий стрижень",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Урановий паливний елемент (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Плутонієвий стрижень",
-      "description": "Використовується як паливо для ядерної електростанції. Увага: після вичерпання стає радіоактивним плутонієвим відходом. Увага: дуже радіоактивні."
+      "description": "Використовується як паливо на атомних електростанціях. Увага: після вичерпання стає радіоактивним плутонієвим відходом. Увага: дуже радіоактивні.",
+      "schemas": [
+        {
+          "name": "Плутонієвий стрижень",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Плутонієвий паливний елемент (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "Порох",
-      "description": "Вибухонебезпечний порошок, зазвичай використовується для виробництва вибухівки."
+      "description": "Вибухонебезпечний порошок, зазвичай використовується для виробництва вибухівки.",
+      "schemas": [
+        {
+          "name": "Порох",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "Якісний порох (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "Бездимний порох",
-      "description": "Вибухонебезпечний порошок, зазвичай використовується для виробництва сучасної вогнепальної зброї."
+      "description": "Вибухонебезпечний порошок, зазвичай використовується для виробництва сучасної вогнепальної зброї.",
+      "schemas": [
+        {
+          "name": "Бездимний порох",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "Газовий фільтр",
-      "description": "У протигазі фільтруватимуть токсини й інші шкідливі речовини з повітря."
+      "description": "У протигазі фільтруватимуть токсини й інші шкідливі речовини з повітря.",
+      "schemas": [
+        {
+          "name": "Газовий фільтр",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Кольоровий патрон",
@@ -487,91 +2541,324 @@
     },
     "Desc_HazmatFilter_C": {
       "name": "Йодований фільтр",
-      "description": "Використовується в захисних костюмах для фільтрації радіоактивних частинок у повітрі."
+      "description": "Використовується в захисних костюмах для фільтрації радіоактивних частинок у повітрі.",
+      "schemas": [
+        {
+          "name": "Йодований фільтр",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "Залізний болт",
-      "description": "Простий залізний болт, яким можна стріляти з арматурного пістолета для самозахисту."
+      "description": "Простий залізний болт, яким можна стріляти з арматурного пістолета для самозахисту.",
+      "schemas": [
+        {
+          "name": "Залізний болт",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "Приголомшливий болт",
-      "description": "Уражає ціль електричним струмом під час удару, паралізуючи її на короткий час. Тривалість приголомшення: 5 секунд"
+      "description": "Уражає ціль електричним струмом під час удару, паралізуючи її на короткий час. Тривалість приголомшення: 5 секунд",
+      "schemas": [
+        {
+          "name": "Приголомшливий болт",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
       "name": "Осколковий болт",
-      "description": "Цей болт ламається під час пострілу, викидаючи смертоносні уламки з великим конусом дії, але з обмеженою дальністю."
+      "description": "Цей болт ламається під час пострілу, викидаючи смертоносні уламки з великим конусом дії, але з обмеженою дальністю.",
+      "schemas": [
+        {
+          "name": "Осколковий болт",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "Розривний болт",
-      "description": "Вибухає після удару, завдаючи значної шкоди."
+      "description": "Вибухає після удару, завдаючи значної шкоди.",
+      "schemas": [
+        {
+          "name": "Розривний болт",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "Набої для гвинтівки",
-      "description": "Стандартні набої для гвинтівки, корисні для панування на чужій планеті."
+      "description": "Стандартні набої для гвинтівки, корисні для панування на чужій планеті.",
+      "schemas": [
+        {
+          "name": "Набої для гвинтівки",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Набої для гвинтівки із самонаведенням",
-      "description": "Система наведення, вбудована в ці боєприпаси, дозволяє точно вразити будь-яку ціль у межах прицілу. Особливо корисно, коли перед вами спритна ціль або для першопрохідників, яким надокучає точно прицілюватись."
+      "description": "Система наведення, вбудована в ці боєприпаси, дозволяє точно вразити будь-яку ціль у межах прицілу. Особливо корисно, коли перед вами спритна ціль або для першопрохідників, яким надокучає точно прицілюватись.",
+      "schemas": [
+        {
+          "name": "Набої для гвинтівки із самонаведенням",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "Турбонабої для гвинтівки",
-      "description": "Легкі, компактні, смертоносні. Ці набої забезпечують надзвичайну потужність і швидкострільність коштом зниження влучності."
+      "description": "Легкі, компактні, смертоносні. Ці набої забезпечують надзвичайну потужність і швидкострільність коштом зниження влучності.",
+      "schemas": [
+        {
+          "name": "Турбонабої для гвинтівки",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "Турбонабої для гвинтівки",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "Нобеліск",
-      "description": "Звичайна вибухівка. Корисна для прибирання валунів, рослинності та інших перешкод."
+      "description": "Звичайна вибухівка. Корисна для прибирання валунів, рослинності та інших перешкод.",
+      "schemas": [
+        {
+          "name": "Нобеліск",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "Газовий нобеліск",
-      "description": "Замість звичайного вибуху цей нобеліск створює смертоносну газову хмару."
+      "description": "Замість звичайного вибуху цей нобеліск створює смертоносну газову хмару.",
+      "schemas": [
+        {
+          "name": "Газовий нобеліск",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "Імпульсний нобеліск",
-      "description": "Замість звичайного вибуху цей нобеліск створює потужну вибухову хвилю."
+      "description": "Замість звичайного вибуху цей нобеліск створює потужну вибухову хвилю.",
+      "schemas": [
+        {
+          "name": "Імпульсний нобеліск",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "Касетний нобеліск",
-      "description": "Нобеліск, який детонує на кілька менших вибухів. Корисний під час очищення великих площ від рослинності та інших неприємностей."
+      "description": "Нобеліск, який детонує на кілька менших вибухів. Корисний під час очищення великих площ від рослинності та інших неприємностей.",
+      "schemas": [
+        {
+          "name": "Касетний нобеліск",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "Ядерний нобеліск",
-      "description": "Використовує реакцію ядерного поділу для створення потужного вибуху. ПОПЕРЕДЖЕННЯ: перед детонацією переконайтеся, що майно FICSIT не розташоване в області вибуху."
+      "description": "Цей нобеліск використовує реакцію ядерного поділу для створення потужного вибуху. Увага: перед детонацією переконайтеся, що майно FICSIT не розташоване в області вибуху.",
+      "schemas": [
+        {
+          "name": "Ядерний нобеліск",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Електромагнітний регулювальний стрижень",
-      "description": "Контролює витрату електроенергії за допомогою електромагнетизму."
+      "description": "Контролює витрату електроенергії за допомогою електромагнетизму.",
+      "schemas": [
+        {
+          "name": "Електромагнітний регулювальний стрижень",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "Електромагнітний з’єднувальний стрижень (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
       "name": "Упакований урановий елемент",
-      "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. Увага: помірно радіоактивний."
+      "description": "Виготовляється з уранової руди. Використовується для створення уранових стрижнів і виробництва ядерної енергії. Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Упакований урановий елемент",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Заряджений урановий елемент (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
       "name": "Збіднений уран",
-      "description": "Цей ізотоп U-238 не розкладається, тобто його неможливо використовувати в ядерних реакціях. Проте його можна розщепити в плутоній у пришвидшувачі часток. Увага: помірно радіоактивний."
+      "description": "Цей ізотоп U-238 не розкладається, тобто його неможливо використовувати в ядерних реакціях. Проте його можна розщепити в плутоній у пришвидшувачі часток. Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Збіднений уран",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Родючий уран (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Плутонієва гранула",
-      "description": "Виготовляється в пришвидшувачі часток зі збідненого урану. Використовується для виготовлення плутонієвих паливних елементів і стрижнів. Споживання: 250-750 МВт (500 МВт у середньому). Увага: посередньо радіоактивний."
+      "description": "Виготовляється в пришвидшувачі часток зі збідненого урану. Використовується для виготовлення плутонієвих паливних елементів і стрижнів. Використання енергії: 250–750 МВт (у середньому 500 МВт). Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Плутонієва гранула",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "Упакований плутонієвий елемент",
-      "description": "Плутонієві гранули в забетонованому кожусі. Використовується для виготовлення плутонієвих стрижнів. Споживання: 250-750 МВт (500 МВт у середньому). Увага: помірно радіоактивний."
+      "description": "Плутонієві гранули в забетонованому кожусі. Використовується для виготовлення плутонієвих стрижнів. Використання енергії: 250–750 МВт (у середньому 500 МВт). Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Упакований плутонієвий елемент",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Швидкий плутонієвий елемент (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "Фіксоній",
-      "description": "Використання й виробництво цього матеріалу суворо заборонено. Ну, на Землі. У космосі правил немає, тільки дієвість. Споживання: 500-1500 МВт (1000 МВт у середньому). Увага: посередньо радіоактивний."
+      "description": "Використання й виробництво цього матеріалу суворо заборонено. Ну, на Землі. У космосі правил немає, тільки дієвість. Енергоспоживання: 500–1 500 МВт (у середньому 1 000 МВт). Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Фіксоній",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Фіксонієвий паливний стрижень",
-      "description": "Використовується як паливо для ядерної електростанції. Джерело енергії, що вивело FICSIT на світову мапу. Буквально. Кратер усе ще там. Увага: посередньо радіоактивний."
+      "description": "Використовується як паливо на атомних електростанціях. Джерело енергії, що вивело FICSIT на світову мапу. Буквально. Кратер усе ще там. Увага: помірно радіоактивний.",
+      "schemas": [
+        {
+          "name": "Фіксонієвий паливний стрижень",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "Уранові відходи",
-      "description": "Побічний продукт використання уранових стрижнів. Можна видобути нерозщеплюваний уран. Поводьтеся з обережністю. Увага: дуже радіоактивні."
+      "description": "Побічний продукт використання уранових стрижнів. Можна видобути нерозщеплюваний уран. Поводьтеся з обережністю. Увага: дуже радіоактивні.",
+      "schemas": [
+        {
+          "name": "Уранові відходи",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "Плутонієві відходи",
-      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Потрібно зберігати в безпечному місці. Поводьтеся з обережністю. Увага: НАДЗВИЧАЙНО радіоактивний."
+      "description": "Побічний продукт використання плутонієвих стрижнів у ядерній електростанції. Потрібно зберігати в безпечному місці. Поводьтеся з обережністю. Увага: НАДЗВИЧАЙНО радіоактивний.",
+      "schemas": [
+        {
+          "name": "Плутонієві відходи",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "Синій електрослимак",
@@ -587,59 +2874,218 @@
     },
     "Desc_CrystalShard_C": {
       "name": "Енергетичний уламок",
-      "description": "Слиз із енергослимаків стискається у твердий кристалоподібний уламок. Він випромінює дивну силу."
+      "description": "Слиз із енергослимаків стискається у твердий кристалоподібний уламок. Він випромінює дивну силу.",
+      "schemas": [
+        {
+          "name": "Енергетичний уламок (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Енергетичний уламок (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Енергетичний уламок (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Синтетичний енергетичний уламок",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "Купон FICSIT",
       "description": "Спеціальний купон на бонусну програму FICSIT, отриманий через AWESOME Sink. Можна обміняти в AWESOME Shop на бонуси та нагороди."
     },
     "Desc_SpaceElevatorPart_1_C": {
-      "name": "Розумне покриття",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly."
+      "name": "Інтелектуальне обшиття",
+      "description": "Деталь № 1. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем.",
+      "schemas": [
+        {
+          "name": "Інтелектуальне обшиття",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Пластикове інтелектуальне обшиття (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Універсальна рама",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Деталь № 2. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем.",
+      "schemas": [
+        {
+          "name": "Універсальна рама",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Гнучка рама (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "Автоматизована проводка",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Деталь № 3. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем.",
+      "schemas": [
+        {
+          "name": "Автоматизована проводка",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Автоматична швидкісна проводка (дод. кресленик)",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Модульний двигун",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Деталь № 4. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем.",
+      "schemas": [
+        {
+          "name": "Модульний двигун",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Адаптивний блок управління",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Деталь № 5. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем.",
+      "schemas": [
+        {
+          "name": "Адаптивний блок управління",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Система управління збіркою",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. Ця надзвичайно швидка система обчислення спроєктована для управління збором усіх складників проєкту «Збірка."
+      "description": "Деталь № 6. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем. Ця надзвичайно швидка система обчислення спроєктована для управління збором усіх складників проєкту «Збірка.",
+      "schemas": [
+        {
+          "name": "Система управління збіркою",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Генератор магнітного поля",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. Ці модульні генератори використовують надпровідні магніти й великі об’єми електроенергії, щоби створювати легко збільшуване магнітне поле."
+      "description": "Деталь № 7. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем. Ці модульні генератори використовують надпровідні магніти й великі об'єми електроенергії, щоби створювати легко збільшуване магнітне поле.",
+      "schemas": [
+        {
+          "name": "Генератор магнітного поля",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Термічна поштовхова ракета",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Використовує надзвичайно високі температури, щоби виготовляти стиснену плазму для зрушення проєкту «Збірка» з місця."
+      "description": "Деталь № 8. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем. Використовує надзвичайно високі температури, щоби виготовляти стиснену плазму для зрушення проєкту «Збірка» з місця.",
+      "schemas": [
+        {
+          "name": "Термічна поштовхова ракета",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Ядерна суміш",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Споживання: 500-1500 МВт (1000 МВт у середньому). Щільна ядерна суміш створюється внаслідок стиснення протонів та електронів у нейтрони. Теоретично може створюватися природним шляхом у корі нейтронних зір."
+      "description": "Деталь № 9. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем. Енергоспоживання: 500–1 500 МВт (у середньому 1 000 МВт). Щільна ядерна суміш створюється внаслідок стиснення протонів та електронів у нейтрони. Теоретично може створюватися природним шляхом у корі нейтронних зір.",
+      "schemas": [
+        {
+          "name": "Ядерна суміш",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Біохімічний скульптор",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. На роки випереджаючи конкурентів, цей високоякісний 3D-принтер використовується для виробництва синтетичних біологічних ресурсів."
+      "description": "Деталь № 10. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем. На роки випереджаючи конкурентів, цей високоякісний 3D-принтер використовується для виробництва синтетичних біологічних ресурсів.",
+      "schemas": [
+        {
+          "name": "Біохімічний скульптор",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Баллістичний стрибковий двигун",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. Для вмикання стрибкових рушіїв потрібна велика сила, тому прикріплення їх до ракет було логічним наступним кроком. Крім того, результати значно поліпшилися, коли від стрибкових двигунів після ввімкнення ще й прибирали спостерігачів."
+      "description": "Деталь № 11. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем. Для вмикання стрибкових рушіїв потрібна велика сила, тому прикріплення їх до ракет було логічним наступним кроком. Крім того, результати значно поліпшилися, коли від стрибкових двигунів після ввімкнення ще й прибирали спостерігачів.",
+      "schemas": [
+        {
+          "name": "Баллістичний стрибковий двигун",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "Сервер розширення ШІ",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Споживання: 0-2000 МВт (1000 МВт у середньому). Ріст — це показник, яким ми вимірюємо успіх."
+      "description": "Деталь № 12. Для завершення проєкту «Збірка» надсилайте деталі космічним підіймачем. Енергоспоживання: 0–2 000 МВт (у середньому 1 000 МВт). Ріст — це показник, яким ми вимірюємо успіх.",
+      "schemas": [
+        {
+          "name": "Сервер розширення ШІ",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -671,7 +3117,7 @@
       "name": "Ливарня"
     },
     "Build_ConstructorMk1_C": {
-      "name": "Конструктор"
+      "name": "Будівник"
     },
     "Build_AssemblerMk1_C": {
       "name": "Збирач"
@@ -680,7 +3126,7 @@
       "name": "Виробник"
     },
     "Build_OilRefinery_C": {
-      "name": "Нафтопереробний завод"
+      "name": "Переробний завод"
     },
     "Build_Packager_C": {
       "name": "Пакувальник"
@@ -725,10 +3171,10 @@
       "name": "ММА"
     },
     "Build_PortalPotty_C": {
-      "name": "SPWN"
+      "name": "ВІДРО"
     },
     "Build_SpaceElevator_C": {
-      "name": "Космічний ліфт"
+      "name": "Космічний підіймач"
     },
     "Build_BlueprintDesigner_C": {
       "name": "Проєктувальник 1"
@@ -737,7 +3183,7 @@
       "name": "Проєктувальник 2"
     },
     "Build_ResourceSink_C": {
-      "name": "ДИВО-утилізатор"
+      "name": "ДИВО-передавач"
     },
     "Build_ResourceSinkShop_C": {
       "name": "ДИВО-крамниця"
@@ -776,7 +3222,7 @@
       "name": "Вантажна станція"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "Рідинна вантажна станція"
     },
     "Build_DroneStation_C": {
       "name": "Порт дронів"

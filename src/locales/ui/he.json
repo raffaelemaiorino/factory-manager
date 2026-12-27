@@ -827,6 +827,25 @@
     "backspaceAria": "מחיקת ספרה",
     "clipboardAria": "לוח הגזירים",
     "copy": "העתקה",
-    "paste": "הדבקה"
+    "paste": "הדבקה",
+    "mcTitle": "נקה זיכרון",
+    "mrTitle": "שחזר זיכרון",
+    "mPlusTitle": "הוסף לזיכרון",
+    "mMinusTitle": "החסר מהזיכרון",
+    "msTitle": "שמור בזיכרון"
+  },
+  "splash": {
+    "preparing": "מכין נתונים…"
+  },
+  "boot": {
+    "failedTitle": "הפעלת Factory Manager נכשלה"
+  },
+  "dialogs": {
+    "allFiles": "כל הקבצים",
+    "exportPng": "ייצוא עץ PNG",
+    "exportProduction": "ייצוא תוכנית ייצור",
+    "importProduction": "ייבוא תוכנית ייצור",
+    "exportEnergy": "ייצוא תוכנית אנרגיה",
+    "importEnergy": "ייבוא תוכנית אנרגיה"
   }
 }

@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/th/items",
     "buildings": "https://satisfactory-calculator.com/th/buildings"
   },
-  "importedAt": "2026-07-20T19:19:24.121Z",
+  "importedAt": "2026-12-26T19:54:11.682Z",
   "itemCategories": {
     "minerali": "Ores",
     "lingotti": "แท่ง",
@@ -39,35 +39,163 @@
   "items": {
     "Desc_Stone_C": {
       "name": "หินปูน",
-      "description": "ใช้สำหรับการประดิษฐ์ ทรัพยากรพื้นฐาน ที่ใช้สำหรับการสร้างฐานรากที่มั่นคงเป็นหลัก"
+      "description": "ใช้สำหรับการสร้าง ทรัพยากรพื้นฐาน ที่ใช้สำหรับการสร้างฐานรากที่มั่นคงเป็นหลัก",
+      "schemas": [
+        {
+          "name": "หินปูน (กำมะถัน)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "แร่เหล็ก",
-      "description": "ใช้สำหรับการประดิษฐ์ เป็นทรัพยากรพื้นฐานที่สำคัญที่สุด"
+      "description": "ใช้สำหรับการสร้าง เป็นทรัพยากรพื้นฐานที่สำคัญที่สุด",
+      "schemas": [
+        {
+          "name": "แร่เหล็ก (หินปูน)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "แร่ทองแดง",
-      "description": "ใช้สำหรับการประดิษฐ์ ทรัพยากรพื้นฐาน ที่ใช้สำหรับผลิตชิ้นส่วนไฟฟ้าเป็นหลัก"
+      "description": "ใช้สำหรับการสร้าง ทรัพยากรพื้นฐาน ที่ใช้สำหรับผลิตชิ้นส่วนไฟฟ้าเป็นหลัก",
+      "schemas": [
+        {
+          "name": "แร่ทองแดง (กำมะถัน)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        },
+        {
+          "name": "แร่ทองแดง (ควอตซ์)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "แร่แคทีเรียม",
-      "description": "ถูกหลอมเป็นแท่งแคทีเรียม ซึ่งส่วนใหญ่ใช้ในอุปกรณ์อิเล็กทรอนิกส์ขั้นสูง"
+      "description": "ถูกหลอมเป็นแท่งแคทีเรียม ซึ่งส่วนใหญ่ใช้ในอุปกรณ์อิเล็กทรอนิกส์ขั้นสูง",
+      "schemas": [
+        {
+          "name": "แร่แคทีเรียม (ควอตซ์)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        },
+        {
+          "name": "แร่แคทีเรียม (ทองแดง)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "ถ่านหิน",
-      "description": "ส่วนใหญ่ ใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและโรงไฟฟ้าพลังงานถ่านหิน หรือในการผลิตเหล็กกล้า"
+      "description": "ส่วนใหญ่ ใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและโรงไฟฟ้าพลังงานถ่านหิน หรือในการผลิตเหล็กกล้า",
+      "schemas": [
+        {
+          "name": "ตัวเลือก: ถ่านฟืน",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "ตัวเลือก: ถ่านหินชีวภาพ",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "ถ่านหิน (หินปูน)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "ถ่านหิน (เหล็ก)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "แร่ควอตซ์ดิบ",
-      "description": "สามารถนำไปแปรรูปเป็นผลึกควอตซ์และซิลิกา ซึ่งทั้งสองชนิดนี้มีการใช้งานที่หลากหลาย"
+      "description": "สามารถนำไปแปรรูปเป็นผลึกควอตซ์และซิลิกา ซึ่งทั้งสองชนิดนี้มีการใช้งานที่หลากหลาย",
+      "schemas": [
+        {
+          "name": "แร่ควอตซ์ดิบ (ถ่านหิน)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        },
+        {
+          "name": "แร่ควอตซ์ดิบ (แร่อะลูมิเนียม)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "กำมะถัน",
-      "description": "ส่วนใหญ่ใช้ในการผลิตดินปืน"
+      "description": "ส่วนใหญ่ใช้ในการผลิตดินปืน",
+      "schemas": [
+        {
+          "name": "กำมะถัน (ถ่านหิน)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        },
+        {
+          "name": "กำมะถัน (เหล็ก)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "แร่อะลูมิเนียม",
-      "description": "ใช้ในการผลิตอะลูมินา ซึ่งสามารถนำไปกลั่นต่อให้เป็นเศษอลูมิเนียม เพื่อใช้ในการผลิตแท่งอลูมิเนียมได้"
+      "description": "ใช้ในการผลิตอะลูมินา ซึ่งสามารถนำไปกลั่นต่อให้เป็นเศษอลูมิเนียม เพื่อใช้ในการผลิตแท่งอลูมิเนียมได้",
+      "schemas": [
+        {
+          "name": "แร่อะลูมิเนียม (ทองแดง)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "แร่อะลูมิเนียม (แคทีเรียม)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
       "name": "โลหะต่างดาวแปลกๆ",
@@ -75,59 +203,395 @@
     },
     "Desc_OreUranium_C": {
       "name": "แร่ยูเรเนียม",
-      "description": "ธาตุกัมมันตภาพรังสี ใช้ในการผลิตเซลล์ยูเรเนียมแบบหุ้ม สำหรับผลิต แท่งเชื้อเพลิงยูเรเนียม คำเตือน: มีกัมมันตภาพรังสีปานกลาง"
+      "description": "ธาตุกัมมันตภาพรังสี ใช้ในการผลิตเซลล์ยูเรเนียมแบบหุ้ม สำหรับผลิต แท่งเชื้อเพลิงยูเรเนียม คำเตือน: มีกัมมันตภาพรังสีปานกลาง",
+      "schemas": [
+        {
+          "name": "แร่ยูเรเนียม (แร่อะลูมิเนียม)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "แท่งเหล็ก",
-      "description": "ใช้สำหรับการประดิษฐ์ชิ้นส่วนพื้นฐานที่สุด"
+      "description": "ใช้สำหรับการประดิษฐ์ชิ้นส่วนที่พื้นฐานที่สุด",
+      "schemas": [
+        {
+          "name": "แท่งเหล็ก",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งเหล็กบริสุทธิ์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งเหล็กผสมอัลลอย",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "ทางเลือก: แท่งเหล็กพื้นฐาน",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "ทางเลือก: แท่งเหล็กสกัด",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "แท่งทองแดง",
-      "description": "ใช้สำหรับการประดิษฐ์ชิ้นส่วนพื้นฐานที่สุด"
+      "description": "ใช้สำหรับการประดิษฐ์ชิ้นส่วนที่พื้นฐานที่สุด",
+      "schemas": [
+        {
+          "name": "แท่งทองแดง",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งทองแดงบริสุทธิ์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งทองแดงโลหะผสม",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "ทางเลือก: แท่งทองแดงสกัด",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "ทางเลือก: แท่งทองแดงอบชุบ",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 4,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "แท่งแคทีเรียม",
-      "description": "ได้จากการหลอม แร่แคทีเรียม ใช้ในการผลิตอุปกรณ์อิเล็กทรอนิกส์ขั้นสูงเป็นหลัก"
+      "description": "ได้จากการหลอม แร่แคทีเรียม ใช้ในการผลิตอุปกรณ์อิเล็กทรอนิกส์ขั้นสูงเป็นหลัก",
+      "schemas": [
+        {
+          "name": "แท่งแคทีเรียม",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งแคทีเรียมบริสุทธิ์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        },
+        {
+          "name": "ทางเลือก: แท่งแคทีเรียมสกัด",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "ทางเลือก: แท่งแคทีเรียมอบชุบ",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "แท่งเหล็กกล้า",
-      "description": "ได้มาจากการถลุงของแร่เหล็กและถ่านหิน นำมาทำเป็นส่วนประกอบต่างๆ ที่ใช้ในการก่อสร้างสิ่งปลูกสร้างได้"
+      "description": "ได้มาจากการถลุงของแร่เหล็กและถ่านหิน นำมาทำเป็นส่วนประกอบต่างๆ ที่ใช้ในการก่อสร้างสิ่งปลูกสร้างได้",
+      "schemas": [
+        {
+          "name": "แท่งเหล็กกล้า",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งเหล็กกล้าคุณภาพต่ำ",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งเหล็กกล้าแบบอัดเเข็ง",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งเหล็กกล้าแบบอัดแน่น",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
-      "name": "แท่งอลูมิเนียม",
-      "description": "ถูกหลอมจากเศษอลูมิเนียม ซึ่งผ่านกระบวนการกลั่นจากสารละลายอะลูมินา ใช้ในการผลิตชิ้นส่วนอลูมิเนียมเฉพาะทาง"
+      "name": "แท่งอะลูมิเนียม",
+      "description": "ถูกหลอมจากเศษอลูมิเนียม ซึ่งผ่านกระบวนการกลั่นจากสารละลายอะลูมินา ใช้ในการผลิตชิ้นส่วนอลูมิเนียมเฉพาะทาง",
+      "schemas": [
+        {
+          "name": "แท่งอะลูมิเนียม",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งอะลูมิเนียมบริสุทธิ์",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
       "name": "แท่งฟิคไซต์",
-      "description": "ถููกผลิตโดยการสร้างจากโลหะชนิดอื่นขึ้นมาใหม่ในระดับโมเลกุล โดยใช้สสารแปลกประหลาดของเอเลี่ยน SAM ผลงานการผลิตโดย FICSIT เพื่อให้ได้วัสดุ สำหรับการก่อสร้างที่สมบูรณ์แบบ และใช้ในกระบวนการขั้นสูงสุด"
+      "description": "ถููกผลิตโดยการสร้างจากโลหะชนิดอื่นขึ้นมาใหม่ในระดับโมเลกุล โดยใช้สสารแปลกประหลาดของเอเลี่ยน SAM ผลงานการผลิตโดย FICSIT เพื่อให้ได้วัสดุ สำหรับการก่อสร้างที่สมบูรณ์แบบ และใช้ในกระบวนการขั้นสูงสุด",
+      "schemas": [
+        {
+          "name": "แท่งฟิคไซต์ (อะลูมิเนียม)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "แท่งฟิคไซต์ (เหล็ก)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "แท่งฟิคไซต์ (แคทีเรียม)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "คอนกรีต",
-      "description": "ใช้ในการก่อสร้าง เหมาะกับการสร้างพื้นให้มั่นคง"
+      "description": "ใช้ในการก่อสร้าง เหมาะกับการสร้างพื้นให้มั่นคง",
+      "schemas": [
+        {
+          "name": "คอนกรีต",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "ตัวเลือก: คอนกรีตผสมเสร็จ",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        },
+        {
+          "name": "ตัวเลือก: คอนกรีตอย่างดี",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "ตัวเลือก: คอนกรีตเสริมยาง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "คริสตอลควอตซ์",
-      "description": "แร่ควอตซ์ดิบที่ได้มา สามารถนำไปใช้ในการผลิตเทคโนโลยีเรดาร์ขั้นสูงและหน้าจอแสดงผลคุณภาพสูง"
+      "description": "แร่ควอตซ์ดิบที่ได้มา สามารถนำไปใช้ในการผลิตเทคโนโลยีเรดาร์ขั้นสูงและหน้าจอแสดงผลคุณภาพสูง",
+      "schemas": [
+        {
+          "name": "คริสตอลควอตซ์",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "ตัวเลือก: คริสตัลควอตซ์บริสุทธิ์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "ทางเลือก: การฟอกควอตซ์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "ทางเลือก: คริสตัลควอตซ์หลอมรวม",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "ซิลิกา",
-      "description": "ถูกสกัดมาจากแร่ควอตซ์ดิบ นิยมใช้ในการผลิตเกี่ยวกับแก้ว ด้วยกระบวนการกลั่นขั้นสูง และสำหรับการผลิตอุปกรณ์อิเล็กทรอนิกส์ทางเลือก"
+      "description": "ถูกสกัดมาจากแร่ควอตซ์ดิบ นิยมใช้ในการผลิตเกี่ยวกับแก้ว ด้วยกระบวนการกลั่นขั้นสูง และสำหรับการผลิตอุปกรณ์อิเล็กทรอนิกส์ทางเลือก",
+      "schemas": [
+        {
+          "name": "ซิลิกา",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "สารละลายอะลูมินา",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "ตัวเลือก: ซิลิก้าเกรดต่ำ",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "ทางเลือก: ซิลิกากลั่น",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "ผงทองแดง",
-      "description": "แท่งทองแดงบด ความหนาแน่นตามธรรมชาติที่สูงของทองแดง นำมาบดผงและขึ้นรูปใหม่เพื่อทำให้ชิ้นส่วนนี้ เหมาะอย่างยิ่ง สำหรับการผลิต พาสต้านิวเคลียร์ ในเครื่องเร่งอนุภาค"
+      "description": "แท่งทองแดงบด ความหนาแน่นตามธรรมชาติที่สูงของทองแดง นำมาบดผงและขึ้นรูปใหม่เพื่อทำให้ชิ้นส่วนนี้ เหมาะอย่างยิ่ง สำหรับการผลิต พาสต้านิวเคลียร์ ในเครื่องเร่งอนุภาค",
+      "schemas": [
+        {
+          "name": "ผงทองแดง",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "เรซินพอลิเมอร์",
-      "description": "ผลพลอยได้จากการกลั่นน้ำมันดิบเป็นเชื้อเพลิง นิยมใช้ในการผลิตพลาสติกและยาง"
+      "description": "ผลพลอยได้จากการกลั่นน้ำมันดิบเป็นเชื้อเพลิง นิยมใช้ในการผลิตพลาสติกและยาง",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิง",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "ตัวเลือก: น้ำมันเตา",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "ตัวเลือก: เรซินพอลิเมอร์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "ปิโตรเลียมโค้ก",
-      "description": "ใช้สำหรับการประดิษฐ์ วัสดุที่มีคาร์บอนสูง ซึ่งกลั่นจากกากน้ำมันหนัก ใช้ในการผลิตถ่านหินแต่คุณภาพต่ำลง หรือใช้สำหรับการปรับแต่งคุณภาพอลูมิเนียม"
+      "description": "ใช้สำหรับการสร้าง วัสดุที่มีคาร์บอนสูง ซึ่งกลั่นจากกากน้ำมันหนัก ใช้ในการผลิตถ่านหินแต่คุณภาพต่ำลง หรือใช้สำหรับการปรับแต่งคุณภาพอลูมิเนียม",
+      "schemas": [
+        {
+          "name": "ปิโตรเลียมโค้ก",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
-      "name": "เศษอลูมิเนียม",
-      "description": "ถูกผลิตจากอะลูมินา สามารถหลอมเป็นแท่งอะลูมิเนียม เพื่อใช้ในอุตสาหกรรมได้"
+      "name": "เศษอะลูมิเนียม",
+      "description": "ถูกผลิตจากอะลูมินา สามารถหลอมเป็นแท่งอะลูมิเนียม เพื่อใช้ในอุตสาหกรรมได้",
+      "schemas": [
+        {
+          "name": "เศษอะลูมิเนียม",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "ตัวเลือก: เศษอะลูมิเนียม - แบบนำไฟฟ้า",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "ตัวเลือก: เศษอะลูมิเนียมแบบหล่อ",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "โปรตีนเอเลี่ยน",
@@ -135,63 +599,450 @@
     },
     "Desc_AlienDNACapsule_C": {
       "name": "แคปซูล DNA ต่างดาว",
-      "description": "แปลสารเคมีอินทรีย์เป็นข้อมูลทางพันธุกรรมของมนุษย์ต่างดาวที่อ่านได้ ใช้สำหรับการวิจัยสิ่งมีชีวิตต่างดาว ไปให้ไกลกว่าเดิม! ความรู้คือพลัง และพลังก็คือประสิทธิภาพ ด้วยขั้นตอนที่น้อยลง การฝากแคปซูล DNA ของมนุษย์ต่างดาวใน AWESOME Sink ช่วยให้ FICSIT มีความรู้ และช่วยให้นักสำรวจมีคูปองเพิ่มขึ้น"
+      "description": "แปลสารเคมีอินทรีย์เป็นข้อมูลทางพันธุกรรมของมนุษย์ต่างดาวที่อ่านได้ ใช้สำหรับการวิจัยสิ่งมีชีวิตต่างดาว ไปให้ไกลกว่าเดิม! ความรู้คือพลัง และพลังก็คือประสิทธิภาพ ด้วยขั้นตอนที่น้อยลง การฝากแคปซูล DNA ของมนุษย์ต่างดาวใน AWESOME Sink ช่วยให้ FICSIT มีความรู้ และช่วยให้นักสำรวจมีคูปองเพิ่มขึ้น",
+      "schemas": [
+        {
+          "name": "แคปซูล DNA ต่างดาว",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "น้ำ",
-      "description": "มันคือน้ำ"
+      "description": "มันคือน้ำ",
+      "schemas": [
+        {
+          "name": "ยูเรเนียมที่ไม่แตกตัวได้",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "เศษอะลูมิเนียม",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "แบตเตอรี่",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์น้ำ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "ตัวเลือก: กากยูเรเนียมแบบเฟอร์ไทล์",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        },
+        {
+          "name": "ตัวเลือก: เศษอะลูมิเนียม - แบบนำไฟฟ้า",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 5,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "ตัวเลือก: เศษอะลูมิเนียมแบบหล่อ",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "ทางเลือก: ซิลิกากลั่น",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "น้ำมันดิบ",
-      "description": "นำไปกลั่นเพื่อให้ได้ทรัพยากรที่มาจากน้ำมัน เช่น น้ำมันเชื้อเพลิงและพลาสติกหลากหลายชนิด"
+      "description": "นำไปกลั่นเพื่อให้ได้ทรัพยากรที่มาจากน้ำมัน เช่น น้ำมันเชื้อเพลิงและพลาสติกหลากหลายชนิด",
+      "schemas": [
+        {
+          "name": "แยกบรรจุภัณฑ์น้ำมัน",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "น้ำมันเตา",
-      "description": "ผลพลอยได้จากการผลิต พลาสติก และ ยาง สามารถนำไปกลั่นต่อให้เป็น น้ำมันเชื้อเพลิง และ ปิโตรเลียมโค้ก ได้"
+      "description": "ผลพลอยได้จากการผลิต พลาสติก และ ยาง สามารถนำไปกลั่นต่อให้เป็น น้ำมันเชื้อเพลิง และ ปิโตรเลียมโค้ก ได้",
+      "schemas": [
+        {
+          "name": "พลาสติก",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "ยาง",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "เปิดบรรจุภัณฑ์กากน้ำมันหนัก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "ตัวเลือก: น้ำมันเตา",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "ตัวเลือก: เรซินพอลิเมอร์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
       "name": "เชื้อเพลิง",
-      "description": "สามารถนำไปใช้กับโรงไฟฟ้า หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะหรือเจ็ทแพ็คได้"
+      "description": "สามารถนำไปใช้กับโรงไฟฟ้า หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะหรือเจ็ทแพ็คได้",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิง",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "แยกเชื้อเพลิงออกจากบรรจุภัณฑ์",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "ตัวเลือก: น้ำมันเชื้อเพลิงเจือจาง",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "เชื้อเพลิงคุณภาพต่ำ",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "เชื้อเพลิงชีวภาพชนิดของเหลว",
-      "description": "เชื้อเพลิงชีวภาพเหลว สามารถนำมาใช้ผลิตพลังงานได้ตามสภาพที่เป็นอยู่ หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะได้"
+      "description": "เชื้อเพลิงชีวภาพเหลว สามารถนำมาใช้ผลิตพลังงานได้ตามสภาพที่เป็นอยู่ หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะได้",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิงชีวภาพชนิดของเหลว",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์เชื้อเพลิงชีวมวลของเหลว",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "เชื้อเพลิงเทอร์โบ",
-      "description": "ทางเลือกที่มีประสิทธิภาพมากกว่าเชื้อเพลิงปกติ สามารถใช้ผลิตไฟฟ้าได้ตามเหมือนเดิมหรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะ"
+      "description": "ทางเลือกที่มีประสิทธิภาพมากกว่าเชื้อเพลิงปกติ สามารถใช้ผลิตไฟฟ้าได้ตามเหมือนเดิมหรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะ",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิงเทอร์โบ",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์เชื้อเพลิงเทอร์โบ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "ตัวเลือก: น้ำมันเตาเทอร์โบ",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        },
+        {
+          "name": "ตัวเลือก: เชื้อเพลิงผสมเทอร์โบ",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "สารละลายอะลูมินา",
-      "description": "สารละลายอลูมินา ได้จากการสกัด แร่อะลูมิเนียม สามารถนำไปผ่านกระบวนการกลั่นเอา เศษอะลูมิเนียม ใช้ผลิตเป็น แท่งอลูมิเนียม ได้"
+      "description": "สารละลายอะลูมินา ได้จากการสกัด แร่อะลูมิเนียม สามารถนำไปผ่านกระบวนการกลั่นเอา เศษอะลูมิเนียม ใช้ผลิตเป็น แท่งอะลูมิเนียม ได้",
+      "schemas": [
+        {
+          "name": "สารละลายอะลูมินา",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์สารละลายอะลูมินา",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "ตัวเลือก: อลูะมินาแบบลวกๆ",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "กรดซัลฟูริก",
-      "description": "ผลิตโดยการรวมกำมะถันและน้ำเข้าด้วยกัน ในปฏิกิริยาที่ซับซ้อน ใช้ในกระบวนการกลั่นและการผลิตแบตเตอรี่"
+      "description": "ผลิตโดยการรวมกำมะถันและน้ำเข้าด้วยกัน ในปฏิกิริยาที่ซับซ้อน ใช้ในกระบวนการกลั่นและการผลิตแบตเตอรี่",
+      "schemas": [
+        {
+          "name": "กรดซัลฟูริก",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "แท่นยูเรเนียมขึ้นรูป",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์กรดซัลฟูริก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "กรดไนตริก",
-      "description": "เกิดขึ้นเมื่อก๊าซไนโตรเจนทำปฏิกิริยากับน้ำ คุณสมบัติกัดกร่อนและออกซิไดซ์สูง ทำให้เป็นตัวเลือกที่ยอดเยี่ยม สำหรับกระบวนการกลั่นและการผลิตเชื้อเพลิง"
+      "description": "เกิดขึ้นเมื่อก๊าซไนโตรเจนทำปฏิกิริยากับน้ำ คุณสมบัติกัดกร่อนและออกซิไดซ์สูง ทำให้เป็นตัวเลือกที่ยอดเยี่ยม สำหรับกระบวนการกลั่นและการผลิตเชื้อเพลิง",
+      "schemas": [
+        {
+          "name": "กรดไนตริก",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์กรดไนตริก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
       "name": "ซิลิกาที่ละลายน้ำ",
-      "description": "ซิลิก้าที่ละลายในน้ำ ใช้การผลิตขึ้นเป็นส่วนหนึ่งของกระบวนการกลั่นควอตซ์ดิบทางเลือก สามารถสกัดซิลิก้าออกจากน้ำ เพื่อทำให้กระบวนการกลั่นเสร็จสมบูรณ์"
+      "description": "ซิลิก้าที่ละลายในน้ำ ใช้การผลิตขึ้นเป็นส่วนหนึ่งของกระบวนการกลั่นควอตซ์ดิบทางเลือก สามารถสกัดซิลิก้าออกจากน้ำ เพื่อทำให้กระบวนการกลั่นเสร็จสมบูรณ์",
+      "schemas": [
+        {
+          "name": "ทางเลือก: การฟอกควอตซ์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "ก๊าซไนโตรเจน",
-      "description": "มีประโยชน์หลากหลาย เช่น ใช้เป็นโลหะวิทยา หล่อเย็น และผลิตกรดไนตริก สามารถสกัดได้จากบ่อก๊าซใต้ดินบนดาว MASSAGE-2 (AB)b"
+      "description": "มีประโยชน์หลากหลาย เช่น ใช้เป็นโลหะวิทยา หล่อเย็น และผลิตกรดไนตริก สามารถสกัดได้จากบ่อก๊าซใต้ดินบนดาว MASSAGE-2 (AB)b",
+      "schemas": [
+        {
+          "name": "ก๊าซไนโตรเจน",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์ก๊าซไนโตรเจน",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "ก๊าซไนโตรเจน (อะลูมิเนียม)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "ก๊าซไนโตรเจน (แคทีเรียม)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "เชื้อเพลิงจรวด",
-      "description": "เชื้อเพลิงก๊าซแรงอัดสูง สามารถใช้กับ โรงไฟฟ้าที่ใช้เชื้อเพลิงได้ตามปกติ หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะหรือเจ็ตแพ็ค"
+      "description": "เชื้อเพลิงก๊าซแรงอัดสูง สามารถใช้กับ โรงไฟฟ้าที่ใช้เชื้อเพลิงได้ตามปกติ หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะหรือเจ็ตแพ็ค",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิงจรวด",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "เปิดถังเชื้อเพลิงจรวด",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "ทางเลือก: เชื้อเพลิงจรวดไนโตร",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
       "name": "เชื้อเพลิงไอออนไนซ์",
-      "description": "เชื้อเพลิงที่ผ่านการทำให้เป็นไอออน ทำให้สามารถผลิตพลังงานได้อย่างมีประสิทธิภาพอย่างเหลือเชื่อ สามารถใช้กับ โรงไฟฟ้าที่ใช้เชื้อเพลิงได้ตามปกติ หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะหรือเจ็ตแพ็ค"
+      "description": "เชื้อเพลิงที่ผ่านการทำให้เป็นไอออน ทำให้สามารถผลิตพลังงานได้อย่างมีประสิทธิภาพอย่างเหลือเชื่อ สามารถใช้กับ โรงไฟฟ้าที่ใช้เชื้อเพลิงได้ตามปกติ หรือบรรจุภัณฑ์ เพื่อใช้เป็นเชื้อเพลิงสำหรับยานพาหนะหรือเจ็ตแพ็ค",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิงไอออนไนซ์",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "เปิดถังเชื้อเพลิงไอออนไนซ์",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "ทางเลือก: เชื้อเพลิงประจุมืด",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
       "name": "กากสสารมืด",
-      "description": "ผลพลอยได้จากการผลิตของกระบวนการเข้ารหัสควอนตัม และผลิตขึ้นใน เครื่องแปลงมวลสาร อีกทางหนึ่ง สาขาวิทยาศาสตร์ต่างๆ ยังคงถกเถียงกันถึงธรรมชาติและคุณสมบัติของสสารมืด ในขณะเดียวกัน FICSIT ได้พบการใช้งานหลายอย่าง สำหรับการจัดการเวลาและสถานที่"
+      "description": "ผลพลอยได้จากการผลิตของกระบวนการเข้ารหัสควอนตัม และผลิตขึ้นใน เครื่องแปลงมวลสาร อีกทางหนึ่ง สาขาวิทยาศาสตร์ต่างๆ ยังคงถกเถียงกันถึงธรรมชาติและคุณสมบัติของสสารมืด ในขณะเดียวกัน FICSIT ได้พบการใช้งานหลายอย่าง สำหรับการจัดการเวลาและสถานที่",
+      "schemas": [
+        {
+          "name": "กากสสารมืด",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "ตัวเก็บประจุแบบซับซ้อน",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "พลังงานเอเลี่ยนเมทริกซ์",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 2,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "หน่วยประมวลผลสมองกลควอนตัม",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "เซิร์ฟเวอร์ส่วนขยายของ AI",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "แกนพลังงานสังเคราะห์",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "แท่งเชื้อเพลิงฟิคโซเนียม",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
       "name": "สสารฟอโตนิกส์ที่ตื่นตัว",
@@ -199,207 +1050,1198 @@
     },
     "Desc_IronRod_C": {
       "name": "เหล็กเส้น",
-      "description": "ใช้สำหรับการประดิษฐ์ เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน"
+      "description": "ใช้สำหรับการสร้าง เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน",
+      "schemas": [
+        {
+          "name": "เหล็กเส้น",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "ตัวเลือก: เส้นเหล็กกล้า",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        },
+        {
+          "name": "ทางเลือก: เส้นอลูมิเนียม",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
       "name": "สกรู",
-      "description": "ใช้สำหรับการประดิษฐ์ เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน"
+      "description": "ใช้สำหรับการสร้าง เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน",
+      "schemas": [
+        {
+          "name": "สกรู",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "ตัวเลือก: สกรูหล่อ",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        },
+        {
+          "name": "ตัวเลือก: สกรูเหล็กกล้า",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "เหล็กแผ่น",
-      "description": "ใช้สำหรับการประดิษฐ์ เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน"
+      "description": "ใช้สำหรับการสร้าง เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน",
+      "schemas": [
+        {
+          "name": "เหล็กแผ่น",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "ตัวเลือก: แผ่นเหล็กเคลือบพลาสติก",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "ทางเลือก: แผ่นเหล็กหล่อ",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "แผ่นเหล็กเสริมแรง",
-      "description": "ใช้สำหรับการประดิษฐ์ แผ่นเหล็กที่แข็งแรงและทนทานยิ่งขึ้น"
+      "description": "ใช้สำหรับการสร้าง แผ่นเหล็กที่แข็งแรงและทนทานยิ่งขึ้น",
+      "schemas": [
+        {
+          "name": "แผ่นเหล็กเสริมแรง",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แผ่นเหล็กยึดน๊อคเสริมแรง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "ตัวเลือก: แผ่นเหล็กยึดยางเสริมแรง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แผ่นเหล็กแบบเย็บ",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "แผ่นทองแดง",
-      "description": "ใช้สำหรับการประดิษฐ์ ส่วนใหญ่ใช้สำหรับงานท่อเนื่องจากมีความต้านทานการกัดกร่อนสูง"
+      "description": "ใช้สำหรับการสร้าง ส่วนใหญ่ใช้สำหรับงานท่อเนื่องจากมีความต้านทานการกัดกร่อนสูง",
+      "schemas": [
+        {
+          "name": "แผ่นทองแดง",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แผ่นทองแดงอบ",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
-      "name": "แผ่นอลูมิเนียมอัลแคลด",
-      "description": "ใช้ในการผลิตผลิตภัณฑ์ ที่ต้องการการนำความร้อนสูง หรือความแข็งแรงจำเพาะสูง บาง เบา และทนทานสูง"
+      "name": "แผ่นอะลูมิเนียมอัลแคลด",
+      "description": "ใช้ในการผลิตผลิตภัณฑ์ ที่ต้องการการนำความร้อนสูง หรือความแข็งแรงจำเพาะสูง บาง เบา และทนทานสูง",
+      "schemas": [
+        {
+          "name": "แผ่นอะลูมิเนียมอัลแคลด",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
-      "name": "ปลอกอลูมิเนียม",
-      "description": "ภาชนะอเนกประสงค์ที่หล่อจากแท่งอลูมิเนียม"
+      "name": "ปลอกอะลูมิเนียม",
+      "description": "ภาชนะอเนกประสงค์ที่หล่อจากแท่งอะลูมิเนียม",
+      "schemas": [
+        {
+          "name": "ปลอกอะลูมิเนียม",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "ตัวเลือก: ปลอกอะลูมิเนียมเคลือบ",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "ท่อเหล็กกล้า",
-      "description": "ส่วนใหญ่ใชในการก่อสร้างอาคารเพิ่มต้องการความซับซ้อนมากขึ้น"
+      "description": "นิยมใช้ในการก่อสร้างอาคาคร ที่ต้องการความซับซ้อนเล็กน้อย",
+      "schemas": [
+        {
+          "name": "ท่อเหล็กกล้า",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "ทางเลือก: ท่อเหล็ก",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "ทางเลือก: ท่อเหล็กขึ้นรูป",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "คานเหล็กกล้า",
-      "description": "ส่วนใหญ่ใชในการก่อสร้างอาคารเพิ่มต้องการความซับซ้อนมากขึ้น"
+      "description": "นิยมใช้ในการก่อสร้างอาคาคร ที่ต้องการความซับซ้อนเล็กน้อย",
+      "schemas": [
+        {
+          "name": "คานเหล็กกล้า",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "ทางเลือก: คานหล่อ",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        },
+        {
+          "name": "ทางเลือก: คานอะลูมิเนียม",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "คานเหล็กหล่อคอนกรีต",
-      "description": "ใช้กำลังอัดของคอนกรีตและกำลังดึงของเหล็กได้ในเวลาเดียวกัน ส่วนใหญ่ใช้เป็นฐานรากที่มั่นคง ในการก่อสร้างอาคาร"
+      "description": "ใช้กำลังอัดของคอนกรีตและกำลังดึงของเหล็กได้ในเวลาเดียวกัน ส่วนใหญ่ใช้เป็นฐานรากที่มั่นคง ในการก่อสร้างอาคาร",
+      "schemas": [
+        {
+          "name": "คานเหล็กหล่อคอนกรีต",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "ตัวเลือก: ท่อเหล็กเสริมคอนกรีต",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
       "name": "โครงประกอบ",
-      "description": "ใช้สำหรับการประดิษฐ์ เป็นบล็อคตัวต่อเอนกประสงค์"
+      "description": "ใช้สำหรับการสร้าง เป็นบล็อคตัวต่อเอนกประสงค์",
+      "schemas": [
+        {
+          "name": "โครงประกอบ",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "ตัวเลือก: โครงประกอบเหล็กกล้า",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        },
+        {
+          "name": "ตัวเลือก: โครงยึดน๊อต",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "โครงประกอบขนาดใหญ่",
-      "description": "กรอบอเนกประสงค์ที่แข็งแกร่งยิ่งขึ้น"
+      "description": "กรอบอเนกประสงค์ที่แข็งแกร่งยิ่งขึ้น",
+      "schemas": [
+        {
+          "name": "โครงประกอบขนาดใหญ่",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "ตัวเลือก: โครงประกอบขนาดใหญ่เสริมแกร่ง",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        },
+        {
+          "name": "ตัวเลือก: โครงประกอบยืดหยุ่นขนาดใหญ่",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "โครงประกอบผสม",
-      "description": "กรอบโมดูลาร์ที่ทนต่อการกัดกร่อน แข็งแรงด้วยไนไตรด์ มีความทนทานสูงแต่มีน้ำหนักเบา"
+      "description": "กรอบโมดูลาร์ที่ทนต่อการกัดกร่อน แข็งแรงด้วยไนไตรด์ มีความทนทานสูงแต่มีน้ำหนักเบา",
+      "schemas": [
+        {
+          "name": "โครงประกอบผสม",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "ตัวเลือก: โครงประกอบผสมร้อนขึ้นรูป",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "ทรงสามเหลี่ยมฟิคไซต์",
-      "description": "ทรงสามเหลี่ยมฟิคไซต์ ผลิตจาก แท่งฟิคไซต์ ที่มีรูปร่างสมบูรณ์แบบ สำหรับงานก่อสร้างทุกประเภท ประสิทธิภาพที่โดดเด่น แก้ไขปัญหาทางวิศวกรรมโครงสร้างได้อย่างแท้จริง"
+      "description": "ทรงสามเหลี่ยมฟิคไซต์ ผลิตจาก แท่งฟิคไซต์ ที่มีรูปร่างสมบูรณ์แบบ สำหรับงานก่อสร้างทุกประเภท ประสิทธิภาพที่โดดเด่น แก้ไขปัญหาทางวิศวกรรมโครงสร้างได้อย่างแท้จริง",
+      "schemas": [
+        {
+          "name": "ทรงสามเหลี่ยมฟิคไซต์",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "ผ้าใยสังเคราะห์",
-      "description": "ใช้สำหรับทำประดิษฐ์อุปกรณ์ เนื้อผ้ามีความยืดหยุ่นแต่ทนทาน"
+      "description": "ใช้สำหรับทำประดิษฐ์อุปกรณ์ เนื้อผ้ามีความยืดหยุ่นแต่ทนทาน",
+      "schemas": [
+        {
+          "name": "ผ้าใยสังเคราะห์",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "ตัวเลือก ผ้าโพลีเอสเตอร์",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "พลาสติก",
-      "description": "วัสดุนี้ มีความอเนกประสงค์และผลิตง่าย อีกทั้งยังมีการใช้งานที่หลากหลายอีกด้วย"
+      "description": "วัสดุนี้ มีความอเนกประสงค์และผลิตง่าย อีกทั้งยังมีการใช้งานที่หลากหลายอีกด้วย",
+      "schemas": [
+        {
+          "name": "พลาสติก",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "ตัวเลือก: พลาสติกรีไซเคิล",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        },
+        {
+          "name": "พลาสติกตกค้าง",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "ยาง",
-      "description": "วัสดุที่มีความยืดหยุ่นและทนความเสียดทานสูง"
+      "description": "วัสดุที่มีความยืดหยุ่นและทนความเสียดทานสูง",
+      "schemas": [
+        {
+          "name": "ยาง",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "ตัวเลือก: ยางรีไซเคิล",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "ยางคุณภาพต่ำ",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "โรเตอร์",
-      "description": "ใช้สำหรับการประดิษฐ์ เป็นชิ้นส่วนที่เคลื่อนที่ได้ของมอเตอร์"
+      "description": "ใช้สำหรับการสร้าง เป็นชิ้นส่วนที่เคลื่อนที่ได้ของมอเตอร์",
+      "schemas": [
+        {
+          "name": "โรเตอร์",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "ตัวเลือก: โรเตอร์ทองแดง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "ตัวเลือก: โรเตอร์เหล็กกล้า",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "สเตเตอร์",
-      "description": "ใช้สำหรับการประดิษฐ์ เป็นชิ้นส่วนที่คงที่ของมอเตอร์"
+      "description": "ใช้สำหรับการสร้าง เป็นชิ้นส่วนที่คงที่ของมอเตอร์",
+      "schemas": [
+        {
+          "name": "สเตเตอร์",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "ตัวเลือก: สเตเตอร์ชนิดขดลวดคุณภาพสูง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "แบตเตอรี่",
-      "description": "ส่วนใหญ่ใช้เพื่อให้พลังงาน โดรนและยานพาหนะ"
+      "description": "ส่วนใหญ่ใช้เพื่อให้พลังงาน โดรนและยานพาหนะ",
+      "schemas": [
+        {
+          "name": "แบตเตอรี่",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "ตัวเลือก: แบตเตอรี่อย่างง่าย",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "มอเตอร์",
-      "description": "สร้างแรงทางกล ที่ใช้ในการเคลื่อนย้ายสิ่งของ จากเครื่องจักรไปยังยานพาหนะ"
+      "description": "สร้างแรงทางกล ที่ใช้ในการเคลื่อนย้ายสิ่งของ จากเครื่องจักรไปยังยานพาหนะ",
+      "schemas": [
+        {
+          "name": "มอเตอร์",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "ตัวเลือก: มอเตอร์ไฟฟ้า",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        },
+        {
+          "name": "ทางเลือก: มอเตอร์ทนทาน",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "ชุดระบายความร้อน",
-      "description": "ใช้ในการระบายความร้อนได้ดี"
+      "description": "ใช้ในการระบายความร้อนได้ดี",
+      "schemas": [
+        {
+          "name": "ชุดระบายความร้อน",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "ตัวเลือก: คีบระบายความร้อน",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "อุปกรณ์หล่อเย็น",
-      "description": "ป้องกันไม่ให้ชิ้นส่วนและอุปกรณ์ขั้นสูง มีระดับอุณหภูมิที่สูงเกินไป"
+      "description": "ป้องกันไม่ให้ชิ้นส่วนและอุปกรณ์ขั้นสูง มีระดับอุณหภูมิที่สูงเกินไป",
+      "schemas": [
+        {
+          "name": "อุปกรณ์หล่อเย็น",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "ตัวเลือก: อุปกรณ์ทำความเย็น",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "มอเตอร์เทอร์โบ",
-      "description": "เวอร์ชันที่ซับซ้อนและทรงพลังยิ่งขึ้นจาก มอเตอร์ปกติ"
+      "description": "เวอร์ชันที่ซับซ้อนและทรงพลังยิ่งขึ้นจาก มอเตอร์ปกติ",
+      "schemas": [
+        {
+          "name": "มอเตอร์เทอร์โบ",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "ตัวเลือก: มอเตอร์เทอร์โบไฟฟ้า",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        },
+        {
+          "name": "ตัวเลือก: มอเตอร์แรงดันเทอร์โบ",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "ขดลวด",
-      "description": "ใช้สำหรับการประดิษฐ์ เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน"
+      "description": "ใช้สำหรับการสร้าง เพื่อนำไปผลิตเป็นวัสดุพื้นฐาน",
+      "schemas": [
+        {
+          "name": "ขดลวด",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "ตัวเลือก: ขดลวดเหล็ก",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        },
+        {
+          "name": "ตัวเลือก: ขดลวดแคทีเรียม",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "ตัวเลือก: ฟิวส์ขดลวด",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "สายเคเบิล",
-      "description": "ใช้สำหรับการประดิษฐ์ ใช้สำหรับการเชื่อมต่อสายไฟฟ้า"
+      "description": "ใช้สำหรับการสร้าง ใช้สำหรับการเชื่อมต่อสายไฟฟ้า",
+      "schemas": [
+        {
+          "name": "สายเคเบิล",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "ตัวเลือก: สายไฟชุบน้ำมัน",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "ตัวเลือก: สายไฟฟ้าคุณภาพสูง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "ตัวเลือก: สายไฟหุ้มฉนวน",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
-      "name": "เส้นลวดคุณภาพสูง",
-      "description": "เนื่องจาก แร่แคทีเรียม มีการนำไฟฟ้าที่ดี และทนทานต่อการกัดกร่อนได้สูง จึงเหมาะอย่างมาก สำหรับการนำไปทำอุปกรณ์อิเล็กทรอนิกส์ขั้นสูงขนาดเล็ก"
+      "name": "ขดลวดคุณภาพสูง",
+      "description": "เนื่องจาก แร่แคทีเรียม มีการนำไฟฟ้าที่ดี และทนทานต่อการกัดกร่อนได้สูง จึงเหมาะอย่างมาก สำหรับการนำไปทำอุปกรณ์อิเล็กทรอนิกส์ขั้นสูงขนาดเล็ก",
+      "schemas": [
+        {
+          "name": "ขดลวดคุณภาพสูง",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "ตัวเลือก: ฟิวส์เส้นคุณภาพสูง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "แผงวงจร",
-      "description": "อุปกรณ์อิเล็กทรอนิกส์ขั้นสูง ที่มีการใช้งานที่แตกต่างกันมากมาย"
+      "description": "อุปกรณ์อิเล็กทรอนิกส์ขั้นสูง ที่มีการใช้งานที่แตกต่างกันมากมาย",
+      "schemas": [
+        {
+          "name": "แผงวงจร",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แผงวงจรซิลิกอน",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        },
+        {
+          "name": "ตัวเลือก: แผงวงจรเคลือบสารกึ่งตัวนำ",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แผ่นวงจร Caterium",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "แกน AI",
-      "description": "ควบคุม AI และป้องกันไม่ให้มันพัฒนาไปในทางที่ผิด อุปกรณ์อิเล็กทรอนิกส์ขั้นสูง"
+      "description": "ควบคุม AI และป้องกันไม่ให้มันพัฒนาไปในทางที่ผิด อุปกรณ์อิเล็กทรอนิกส์ขั้นสูง",
+      "schemas": [
+        {
+          "name": "แกน AI",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "ทางเลือก: แกน AI พลาสติก",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "แผงวงจรความเร็วสูง",
-      "description": "อุปกรณ์สำหรับเชื่อมต่อสายเคเบิลและสายไฟได้หลายเส้นได้อย่างมีประสิทธิภาพ เป็นรูปแบบมาตรฐานที่สามารถใช้งานได้หลากหลาย"
+      "description": "อุปกรณ์สำหรับเชื่อมต่อสายเคเบิลและสายไฟได้หลายเส้นได้อย่างมีประสิทธิภาพ เป็นรูปแบบมาตรฐานที่สามารถใช้งานได้หลากหลาย",
+      "schemas": [
+        {
+          "name": "แผงวงจรความเร็วสูง",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "ตัวเลือก: ขั้วต่อซิลิกอนความเร็วสูง",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "กล่องเก็บปฏิสสาร",
-      "description": "กล่องที่มีการบรรจุ สสารต่างดาวประหลาด ไว้ข้างใน จำเป็นต้องใช้พลังงานแม่เหล็กไฟฟ้าที่เหมาะสมในการจัดเก็บ เนื่องจาก ดูเหมือนว่า สสารดังกล่าว จะสามารถจัดการพันธะอะตอมของสสารใดๆ ที่สัมผัสได้"
+      "description": "กล่องที่มีการบรรจุ สสารต่างดาวประหลาด ไว้ข้างใน จำเป็นต้องใช้พลังงานแม่เหล็กไฟฟ้าที่เหมาะสมในการจัดเก็บ เนื่องจาก ดูเหมือนว่า สสารดังกล่าว จะสามารถจัดการพันธะอะตอมของสสารใดๆ ที่สัมผัสได้",
+      "schemas": [
+        {
+          "name": "กล่องเก็บปฏิสสาร",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "อุปกรณ์ปรับผันปฏิสสาร",
-      "description": "อุปกรณ์ปรับผันปฏิสสาร สามารถควบคุมและกำหนดทิศทางพฤติกรรมของ กล่องเก็บปฏิสสารได้ โดยใช้ประจุไฟฟ้าที่มีความถี่แตกต่างกัน การควบคุมนี้ ช่วยอำนวยความสะดวกให้กับเทคโนโลยีต่างๆ เช่น การแปลงสสารเป็นพลังงานและการจัดการสสารในเชิงปริภูมิเวลา"
+      "description": "อุปกรณ์ปรับผันปฏิสสาร สามารถควบคุมและกำหนดทิศทางพฤติกรรมของ กล่องเก็บปฏิสสารได้ โดยใช้ประจุไฟฟ้าที่มีความถี่แตกต่างกัน การควบคุมนี้ ช่วยอำนวยความสะดวกให้กับเทคโนโลยีต่างๆ เช่น การแปลงสสารเป็นพลังงานและการจัดการสสารในเชิงปริภูมิเวลา",
+      "schemas": [
+        {
+          "name": "อุปกรณ์ปรับผันปฏิสสาร",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "คอมพิวเตอร์",
-      "description": "เครื่องจักรที่มีลอจิกซับซ้อน ซึ่งใช้ในการควบคุมพฤติกรรมขั้นสูงในเครื่องจักรอื่น"
+      "description": "เครื่องจักรที่มีลอจิกซับซ้อน ซึ่งใช้ในการควบคุมพฤติกรรมขั้นสูงในเครื่องจักรอื่น",
+      "schemas": [
+        {
+          "name": "คอมพิวเตอร์",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "ตัวเลือก: คอมพิวเตอร์คริสตอล",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        },
+        {
+          "name": "ตัวเลือก: คอมพิวเตอร์แคทีเรียม",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
       "name": "ซูเปอร์คอมพิวเตอร์",
-      "description": "เทคโนโลยีขั้นถัดไปของคอมพิวเตอร์"
+      "description": "เทคโนโลยีขั้นถัดไปของคอมพิวเตอร์",
+      "schemas": [
+        {
+          "name": "ซูเปอร์คอมพิวเตอร์",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "ตัวเลือก: คอมพิวเตอร์ซุปเปอร์สเตท",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        },
+        {
+          "name": "ตัวเลือก: ซูเปอร์คอมพิวเตอร์แบบปรับแต่ง",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
       "name": "อุปกรณ์ควบคุมวิทยุ",
-      "description": "ช่วยเพิ่มและควบคุมสัญญาณวิทยุ"
+      "description": "ช่วยเพิ่มและควบคุมสัญญาณวิทยุ",
+      "schemas": [
+        {
+          "name": "อุปกรณ์ควบคุมวิทยุ",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "ตัวเลือก: อุปกรณ์ควบคุมวิทยุ",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        },
+        {
+          "name": "ตัวเลือก: อุปกรณ์ควบคุมสัญญาณวิทยุ",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "ตัวเก็บประจุแบบคริสตัล",
-      "description": "วงจรออสซิลเลเตอร์อิเล็กทรอนิกส์ ที่ใช้การสั่นสะเทือนทางกลไกของผลึก เพื่อสร้างสัญญาณไฟฟ้าที่มีความถี่ที่แม่นยำ"
+      "description": "วงจรออสซิลเลเตอร์อิเล็กทรอนิกส์ ที่ใช้การสั่นสะเทือนทางกลไกของผลึก เพื่อสร้างสัญญาณไฟฟ้าที่มีความถี่ที่แม่นยำ",
+      "schemas": [
+        {
+          "name": "ตัวเก็บประจุแบบคริสตัล",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "ตัวเลือก: คริสตัสเก็บประจุแบบหุ้มฉนวน",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "ตัวเก็บประจุแบบซับซ้อน",
-      "description": "วงจรออสซิลเลเตอร์ ที่ใช้การสั่นสะเทือนทางกลไกของคริสตัล เพื่อสร้างการสั่นความถี่ที่แม่นยำ นิยมใช้ในเทคโนโลยีการเทเลพอร์ตและการจัดการต่างมิติ"
+      "description": "วงจรออสซิลเลเตอร์ ที่ใช้การสั่นสะเทือนทางกลไกของคริสตัล เพื่อสร้างการสั่นความถี่ที่แม่นยำ นิยมใช้ในเทคโนโลยีการเทเลพอร์ตและการจัดการต่างมิติ",
+      "schemas": [
+        {
+          "name": "ตัวเก็บประจุแบบซับซ้อน",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
       "name": "เพชร",
-      "description": "เพชรสังเคราะห์ ที่ผลิตโดยการนำถ่านหินไปเผาให้ร้อนและกดทับจนสุดขีด ใช้ในการผลิต คริสตัลกาลเวลา และ คริสตัลสสารมืด การใช้พลังงาน: 250-750 เมกะวัตต์ (เฉลี่ย 500 เมกะวัตต์)"
+      "description": "เพชรสังเคราะห์ ที่ผลิตโดยการนำถ่านหินไปเผาให้ร้อนและกดทับจนสุดขีด ใช้ในการผลิต คริสตัลกาลเวลา และ คริสตัลสสารมืด การใช้พลังงาน: 250-750 เมกะวัตต์ (เฉลี่ย 500 เมกะวัตต์)",
+      "schemas": [
+        {
+          "name": "เพชร",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "ทางเลือก: เพชรจากน้ำมัน",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        },
+        {
+          "name": "ทางเลือก: เพชรที่มีตำหนิ",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "ทางเลือก: เพชรปิโตรเลียม",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "ทางเลือก: เพชรสีชมพู",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "ทางเลือก: เพชรเทอร์โบ",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
       "name": "คริสตัลกาลเวลา",
-      "description": "คริสตัลกาลเวลา คือเพชรที่ถูกปรับโครงสร้างใหม่ในระดับอะตอม จาก เครื่องแปลงมวลสาร แต่ยังรักษาโครงสร้างที่มีการจัดระเบียบตนเองแบบเป็นช่วงเวลา ซึ่งทำให้สามารถใช้คริสตัลเหล่านี้ ในการพัฒนาเทคโนโลยีการประมวลผล และการจัดเก็บข้อมูลแบบควอนตัมได้"
+      "description": "คริสตัลกาลเวลา คือเพชรที่ถูกปรับโครงสร้างใหม่ในระดับอะตอม จาก เครื่องแปลงมวลสาร แต่ยังรักษาโครงสร้างที่มีการจัดระเบียบตนเองแบบเป็นช่วงเวลา ซึ่งทำให้สามารถใช้คริสตัลเหล่านี้ ในการพัฒนาเทคโนโลยีการประมวลผล และการจัดเก็บข้อมูลแบบควอนตัมได้",
+      "schemas": [
+        {
+          "name": "คริสตัลกาลเวลา",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
       "name": "คริสตัลสสารมืด",
-      "description": "กากของสสารมืด ที่มีความเข้มข้นซึ่งแยกออกมาผลึก รูปแบบการกักเก็บนี้ช่วยให้สามารถใช้สสารมืดได้อย่างน่าเหลือเชื่อ ในกระบวนการผลิตอื่นๆ Power Usage: 500-1500 MW (1000 MW average)."
+      "description": "กากของสสารมืด ที่มีความเข้มข้นซึ่งแยกออกมาผลึก รูปแบบการกักเก็บนี้ช่วยให้สามารถใช้สสารมืดได้อย่างน่าเหลือเชื่อ ในกระบวนการผลิตอื่นๆ การใช้พลังงาน: 500-1500 เมกะวัตต์ (ค่าเฉลี่ย 1000 เมกะวัตต์)",
+      "schemas": [
+        {
+          "name": "คริสตัลสสารมืด",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "ทางเลือก: กับดักสสารมืด",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        },
+        {
+          "name": "ทางเลือก: การตกผลึกของสสารมืด",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
       "name": "เซลล์เอกฐาน",
-      "description": "ใช้ในการบิดเบือนอวกาศและเวลา เป็นสิ่งจำเป็นสำหรับการให้พลังงานแก่ ประตูมิติ"
+      "description": "ใช้ในการบิดเบือนอวกาศและเวลา เป็นสิ่งจำเป็นสำหรับการให้พลังงานแก่ ประตูมิติ",
+      "schemas": [
+        {
+          "name": "เซลล์เอกฐาน",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
       "name": "หน่วยประมวลผลสมองกลควอนตัม",
-      "description": "หน่วยประมวลผลสมองกลควอนตัม ใช้การผสมผสานระหว่างสถาปัตยกรรมเครือข่ายสมองกลและเทคนิคการคำนวณแบบควอนตัม เพื่อให้ได้ประสิทธิภาพที่ไม่เคยมีมาก่อน เทคโนโลยีนี้ทำให้ FICSIT สามารถพัฒนาปัญญาประดิษฐ์และวิศวกรรมเชิงสัมพัทธภาพครั้งใหญ่ที่สุดได้"
+      "description": "หน่วยประมวลผลสมองกลควอนตัม ใช้การผสมผสานระหว่างสถาปัตยกรรมเครือข่ายสมองกลและเทคนิคการคำนวณแบบควอนตัม เพื่อให้ได้ประสิทธิภาพที่ไม่เคยมีมาก่อน เทคโนโลยีนี้ทำให้ FICSIT สามารถพัฒนาปัญญาประดิษฐ์และวิศวกรรมเชิงสัมพัทธภาพครั้งใหญ่ที่สุดได้",
+      "schemas": [
+        {
+          "name": "หน่วยประมวลผลสมองกลควอนตัม",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
       "name": "พลังงานเอเลี่ยนเมทริกซ์",
-      "description": "เมทริกซ์สสารควบแน่นที่ซับซ้อนนี้ ใช้เพื่อเพิ่มกำลังผลิตพลังงานที่ เครื่องเพิ่มพลังงานเอเลี่ยน ในตอนแรก พลังงานเอเลี่ยนเมทริกซ์ ถูกพัฒนาขึ้น เพื่อพยายามเลียนแบบ ซอมเมอร์สลูป โดยสร้างขึ้นเอง แต่ไม่สามารถรักษาความเสถียรในการเชื่อมต่อพลังงานมิติได้ อย่างไรก็ตาม มันก็สามารถผลิตกระแสพลังงาน ที่ให้พลังงานใกล้เคียงกับ ซอมเมอร์สลูป ได้อยู่"
+      "description": "เมทริกซ์สสารควบแน่นที่ซับซ้อนนี้ ใช้เพื่อเพิ่มกำลังผลิตพลังงานที่ เครื่องเพิ่มพลังงานเอเลี่ยน ในตอนแรก พลังงานเอเลี่ยนเมทริกซ์ ถูกพัฒนาขึ้น เพื่อพยายามเลียนแบบ ซอมเมอร์สลูป โดยสร้างขึ้นเอง แต่ไม่สามารถรักษาความเสถียรในการเชื่อมต่อพลังงานมิติได้ อย่างไรก็ตาม มันก็สามารถผลิตกระแสพลังงาน ที่ให้พลังงานใกล้เคียงกับ ซอมเมอร์สลูป ได้อยู่",
+      "schemas": [
+        {
+          "name": "พลังงานเอเลี่ยนเมทริกซ์",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "แกลลอนเปล่า",
-      "description": "ใช้บรรจุของเหลวสำหรับการขนส่ง"
+      "description": "ใช้บรรจุของเหลวสำหรับการขนส่ง",
+      "schemas": [
+        {
+          "name": "เปิดบรรจุภัณฑ์กากน้ำมันหนัก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "แกลลอนเปล่า",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์กรดซัลฟูริก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์น้ำ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์น้ำมัน",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์สารละลายอะลูมินา",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์เชื้อเพลิงชีวมวลของเหลว",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์เชื้อเพลิงเทอร์โบ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "แยกเชื้อเพลิงออกจากบรรจุภัณฑ์",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "ตัวเลือก: แกลลอนเหล็ก",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 9,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        },
+        {
+          "name": "ตัวเลือก: แกลลอนเหล็ก",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 10,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "ถังก๊าซเปล่า",
-      "description": "ใช้บรรจุก๊าซและสารระเหยสำหรับการขนส่ง"
+      "description": "ใช้บรรจุก๊าซและสารระเหยสำหรับการขนส่ง",
+      "schemas": [
+        {
+          "name": "ถังก๊าซเปล่า",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        },
+        {
+          "name": "เปิดถังเชื้อเพลิงจรวด",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "เปิดถังเชื้อเพลิงไอออนไนซ์",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์กรดไนตริก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "แยกบรรจุภัณฑ์ก๊าซไนโตรเจน",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "โครงประกอบปรับแรงดัน",
-      "description": "แปลงแรงกระทำภายนอกเป็นแรงดันภายใน จำเป็นต้องมีสสารที่ไม่เสถียรและมีพลังงานสูง"
+      "description": "แปลงแรงกระทำภายนอกเป็นแรงดันภายใน จำเป็นต้องมีสสารที่ไม่เสถียรและมีพลังงานสูง",
+      "schemas": [
+        {
+          "name": "โครงประกอบปรับแรงดัน",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "แกลลอนน้ำ",
-      "description": "น้ำ บรรจุในถังสำหรับทางเลือกในการขนส่ง"
+      "description": "น้ำ บรรจุในถังสำหรับทางเลือกในการขนส่ง",
+      "schemas": [
+        {
+          "name": "แกลลอนน้ำ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
-      "name": "แกลลอนบรรจุโซลูชันอลูมินา",
-      "description": "สารละลายอลูมินา บรรจุในถังสำหรับทางเลือกในการขนส่ง"
+      "name": "แกลลอนบรรจุโซลูชันอะลูมินา",
+      "description": "สารละลายอะลูมินา บรรจุในถังสำหรับทางเลือกในการขนส่ง",
+      "schemas": [
+        {
+          "name": "แกลลอนบรรจุโซลูชันอะลูมินา",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "แกลลอนบรรจุกรดซัลฟูริก",
-      "description": "กรดซัลฟูริก บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง"
+      "description": "กรดซัลฟูริก บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง",
+      "schemas": [
+        {
+          "name": "แกลลอนบรรจุกรดซัลฟูริก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "แกลลอนบรรจุกรดไนตริก",
-      "description": "กรดไนตริก บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง"
+      "description": "กรดไนตริก บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง",
+      "schemas": [
+        {
+          "name": "แกลลอนบรรจุกรดไนตริก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "ถังบรรจุก๊าซไนโตรเจน",
-      "description": "ก๊าซไนโตรเจน บรรจุในถังสำหรับทางเลือกในการขนส่ง"
+      "description": "ก๊าซไนโตรเจน บรรจุในถังสำหรับทางเลือกในการขนส่ง",
+      "schemas": [
+        {
+          "name": "ถังบรรจุก๊าซไนโตรเจน",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "ใบไม้",
@@ -407,11 +2249,11 @@
     },
     "Desc_Mycelia_C": {
       "name": "เห็ดไมซีเลีย",
-      "description": "ใช้สำหรับการประดิษฐ์ สามารถใช้ ไมซีเลีย เป็นพลังงานให้กับ เครื่องเผาชีวมวล และ ยานพาหนะ ได้อีกด้วย"
+      "description": "ใช้สำหรับการสร้าง สามารถใช้ ไมซีเลีย เป็นพลังงานให้กับ เครื่องเผาชีวมวล และ ยานพาหนะ ได้อีกด้วย"
     },
     "Desc_FlowerPetals_C": {
       "name": "กลีบดอกไม้",
-      "description": "ใช้สำหรับการประดิษฐ์ กลีบดอกไม้สีสันสวยงาม"
+      "description": "ใช้สำหรับการสร้าง กลีบดอกไม้สีสันสวยงาม"
     },
     "Desc_Wood_C": {
       "name": "ไม้",
@@ -419,63 +2261,275 @@
     },
     "Desc_GenericBiomass_C": {
       "name": "มวลชีวภาพ",
-      "description": "ส่วนใหญ่ใช้เป็นเชื้อเพลิง เตาเผาชีวมวลและยานพาหนะสามารถใช้เป็นพลังงานได้ ชีวมวล มีประสิทธิภาพด้านพลังงานมากกว่าสสารชีวภาพดิบมาก"
+      "description": "ส่วนใหญ่ใช้เป็นเชื้อเพลิง เตาเผาชีวมวลและยานพาหนะสามารถใช้เป็นพลังงานได้ ชีวมวล มีประสิทธิภาพด้านพลังงานมากกว่าสสารชีวภาพดิบมาก",
+      "schemas": [
+        {
+          "name": "ชีวมวล (ใบไม้)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "มวลชีวภาพ (เห็ดไมซีเลีย)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "มวลชีวภาพ (โปรตีนเอเลี่ยน)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "มวลชีวภาพ (ไม้)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "ถ่านหินอัดแน่น",
-      "description": "ทางเลือกอื่น ที่มีประสิทธิภาพมากกว่าถ่านหิน ใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและโรงไฟฟ้าพลังงานถ่านหิน"
+      "description": "ทางเลือกอื่น ที่มีประสิทธิภาพมากกว่าถ่านหิน ใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและโรงไฟฟ้าพลังงานถ่านหิน",
+      "schemas": [
+        {
+          "name": "ตัวเลือก: ถ่านหินอัดแน่น",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "เชื้อเพลิงจรวด",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "เชื้อเพลิงไอออนไนซ์",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "ทางเลือก: เชื้อเพลิงจรวดไนโตร",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        },
+        {
+          "name": "ทางเลือก: เชื้อเพลิงประจุมืด",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "แกลลอนน้ำมัน",
-      "description": "น้ำมันดิบ บรรจุในถังสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะ"
+      "description": "น้ำมันดิบ บรรจุในถังสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะ",
+      "schemas": [
+        {
+          "name": "แกลลอนน้ำมัน",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "ถังบรรจุกากน้ำมันหนัก",
-      "description": "น้ำมันเตา บรรจุในถังสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะ"
+      "description": "น้ำมันเตา บรรจุในถังสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะ",
+      "schemas": [
+        {
+          "name": "ถังบรรจุกากน้ำมันหนัก",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "เชื้อเพลิงชีวภาพชนิดแข็ง",
-      "description": "ใช้ชีวมวลที่เป็นของแข็งเพื่อประหยัดพลังงานที่สุด สามารถใช้เป็นเชื้อเพลิงให้กับ เลื่อยไฟฟ้า"
+      "description": "ใช้ชีวมวลที่เป็นของแข็งเพื่อประหยัดพลังงานที่สุด สามารถใช้เป็นเชื้อเพลิงให้กับ เลื่อยไฟฟ้า",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิงชีวภาพชนิดแข็ง",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "แกลลอนเชื้อเพลิง",
-      "description": "เชื้อเพลิง บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะและเจ็ทแพ็คได้"
+      "description": "เชื้อเพลิง บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะและเจ็ทแพ็คได้",
+      "schemas": [
+        {
+          "name": "แกลลอนเชื้อเพลิง",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "ตัวเลือก: เชื้อเพลิงบรรจุแบบเจือจาง",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "แกลลอนเชื้อเพลิงชีวมวลของเหลว",
-      "description": "เชื้อเพลิงชีวภาพชนิดของเหลว บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะหรือเจ็ทแพ็คได้"
+      "description": "เชื้อเพลิงชีวภาพชนิดของเหลว บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะหรือเจ็ทแพ็คได้",
+      "schemas": [
+        {
+          "name": "แกลลอนเชื้อเพลิงชีวมวลของเหลว",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "แกลลอนเชื้อเพลิงเทอร์โบ",
-      "description": "เชื้อเพลิงเทอร์โบ บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะและเจ็ทแพ็คได้"
+      "description": "เชื้อเพลิงเทอร์โบ บรรจุในแกลลอนสำหรับทางเลือกในการขนส่ง หรือสามารถนำไปใช้เป็นเชื้อเพลิงให้ยานพาหนะและเจ็ทแพ็คได้",
+      "schemas": [
+        {
+          "name": "แกลลอนเชื้อเพลิงเทอร์โบ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
       "name": "เชื้อเพลิงจรวดบรรจุหีบห่อ",
-      "description": "เชื้อเพลิงจรวด บรรจุภัณฑ์ เพื่อการขนส่ง สามารถใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและเจ็ทแพ็คได้"
+      "description": "เชื้อเพลิงจรวด บรรจุภัณฑ์ เพื่อการขนส่ง สามารถใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและเจ็ทแพ็คได้",
+      "schemas": [
+        {
+          "name": "เชื้อเพลิงจรวดบรรจุหีบห่อ",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
       "name": "ถังเชื้อเพลิงไอออนไนซ์",
-      "description": "เชื้อเพลิงไอออนไนซ์ บรรจุภัณฑ์เพื่อการขนส่ง สามารถใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและเจ็ทแพ็คได้"
+      "description": "เชื้อเพลิงไอออนไนซ์ บรรจุภัณฑ์เพื่อการขนส่ง สามารถใช้เป็นเชื้อเพลิงสำหรับยานพาหนะและเจ็ทแพ็คได้",
+      "schemas": [
+        {
+          "name": "ถังเชื้อเพลิงไอออนไนซ์",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "แท่งพลังงานยูเรเนียม",
-      "description": "ใช้เป็นเชื้อเพลิงสำหรับ โรงไฟฟ้านิวเคลียร์ คำเตือน: เมื่อถูกใช้งานแล้ว จะก่อให้เกิด กากยูเรเนียม ที่มีกัมมันตภาพรังสี คำเตือน: มีกัมมันตภาพรังสีปานกลาง"
+      "description": "ใช้เป็นเชื้อเพลิงในโรงไฟฟ้านิวเคลียร์ คำเตือน: เมื่อถูกใช้งานแล้ว จะก่อให้เกิด กากยูเรเนียม ที่มีกัมมันตภาพรังสี คำเตือน: มีกัมมันตภาพรังสีปานกลาง",
+      "schemas": [
+        {
+          "name": "แท่งพลังงานยูเรเนียม",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "ตัวเลือก: ชุดเชื้อเพลิงยูเรเนียม",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "แท่งพลังงานพลูโตเนียม",
-      "description": "ใช้เป็นเชื้อเพลิงสำหรับ โรงไฟฟ้านิวเคลียร์ คำเตือน: เมื่อถูกใช้งานแล้ว จะก่อให้เกิดกากพูลโตเนียม คำเตือน: มีกัมมันตภาพรังสีสูง"
+      "description": "ใช้เป็นเชื้อเพลิงในโรงไฟฟ้านิวเคลียร์ คำเตือน: เมื่อถูกใช้งานแล้ว จะก่อให้เกิดกากพูลโตเนียม คำเตือน: มีกัมมันตภาพรังสีสูง",
+      "schemas": [
+        {
+          "name": "แท่งพลังงานพลูโตเนียม",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แท่งพลังงานพลูโตเนียมปรับแรงดัน",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "ดินปืน",
-      "description": "ผงดินระเบิดที่มักใช้ทำระเบิดพื้นฐาน"
+      "description": "ผงดินระเบิดที่มักใช้ทำระเบิดพื้นฐาน",
+      "schemas": [
+        {
+          "name": "ดินปืน",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "ตัวเลือก: ดินปืนอย่างดี",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "ผงไร้ควัน",
-      "description": "ผงดินระเบิดที่ใช้กันทั่วไปในการผลิตสำหรับอาวุธปืนสมัยใหม่"
+      "description": "ผงดินระเบิดที่ใช้กันทั่วไปในการผลิตสำหรับอาวุธปืนสมัยใหม่",
+      "schemas": [
+        {
+          "name": "ผงไร้ควัน",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "ตัวกรองแก๊ส",
-      "description": "ใช้สำหรับกรองสารพิษและสารมลพิษจากอากาศ ควรใช้ร่วมกับหน้ากากป้องกันแก๊ส"
+      "description": "ใช้สำหรับกรองสารพิษและสารมลพิษจากอากาศ ควรใช้ร่วมกับหน้ากากป้องกันแก๊ส",
+      "schemas": [
+        {
+          "name": "ตัวกรองแก๊ส",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "ตลับสี",
@@ -487,91 +2541,324 @@
     },
     "Desc_HazmatFilter_C": {
       "name": "แผ่นกรองไอโอดีน",
-      "description": "ป้องกันอนุภาคกัมมันตภาพรังสี ใช้ร่วมกับ ชุดป้องกันรังสี"
+      "description": "ป้องกันอนุภาคกัมมันตภาพรังสี ใช้ร่วมกับ ชุดป้องกันรังสี",
+      "schemas": [
+        {
+          "name": "แผ่นกรองไอโอดีน",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "กระสุนเหล็ก",
-      "description": "สามารถใช้กับปืนเรบาร์ เพื่อยิงป้องกันตัวได้"
+      "description": "สามารถใช้กับปืนเรบาร์ เพื่อยิงป้องกันตัวได้",
+      "schemas": [
+        {
+          "name": "กระสุนเหล็ก",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "กระสุนเหล็กเส้นสตัน",
-      "description": "ช็อตเป้าหมายด้วยไฟฟ้า ทำให้เป้าหมายมึนงงชั่วครู่ ระยะเวลามึนงง: 5 วินาที"
+      "description": "ช็อตเป้าหมายด้วยไฟฟ้า ทำให้เป้าหมายมึนงงชั่วครู่ ระยะเวลามึนงง: 5 วินาที",
+      "schemas": [
+        {
+          "name": "กระสุนเหล็กเส้นสตัน",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
       "name": "กระสุนเหล็กกระจาย",
-      "description": "ยิงกระสุนเหล็กแบบกระจาย สร้างความเสียหายเป็นวงกว้างในระยะสั้น"
+      "description": "ยิงกระสุนเหล็กแบบกระจาย สร้างความเสียหายเป็นวงกว้างในระยะสั้น",
+      "schemas": [
+        {
+          "name": "กระสุนเหล็กกระจาย",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "กระสุนระเบิดเรบาร์",
-      "description": "ระเบิดเมื่อกระแทก สร้างความเสียหายอย่างหนัก"
+      "description": "ระเบิดเมื่อกระแทก สร้างความเสียหายอย่างหนัก",
+      "schemas": [
+        {
+          "name": "กระสุนระเบิดเรบาร์",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "กระสุนปืนไรเฟิล",
-      "description": "กระสุนปืนมาตรฐาน มีประโยชน์สำหรับป้องกันและจู่โจม"
+      "description": "กระสุนปืนมาตรฐาน มีประโยชน์สำหรับป้องกันและจู่โจม",
+      "schemas": [
+        {
+          "name": "กระสุนปืนไรเฟิล",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "กระสุนไรเฟิลนำวิถี",
-      "description": "ระบบนำวิถีที่ติดตั้งอยู่ในกระสุนนี้ ทำให้สามารถยิงโดนเป้าหมายใดๆ ในพื้นที่ด้านหน้าได้อย่างแม่นยำ มีประโยชน์อย่างมากเมื่อต้องรับมือกับภัยคุกคามที่มีความคล่องตัวสูง หรือไม่อยากกังวลเกี่ยวกับการเล็งอีกต่อไป"
+      "description": "ระบบนำวิถีที่ติดตั้งอยู่ในกระสุนนี้ ทำให้สามารถยิงโดนเป้าหมายใดๆ ในพื้นที่ด้านหน้าได้อย่างแม่นยำ มีประโยชน์อย่างมากเมื่อต้องรับมือกับภัยคุกคามที่มีความคล่องตัวสูง หรือไม่อยากกังวลเกี่ยวกับการเล็งอีกต่อไป",
+      "schemas": [
+        {
+          "name": "กระสุนไรเฟิลนำวิถี",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "กระสุนเทอร์โบไรเฟิล",
-      "description": "น้ำหนักเบา กะทัดรัด และใช้งานง่าย กระสุนเหล่านี้มีจำนวนและอัตราการยิงที่สูงมาก แต่ความแม่นยำต่ำเช่นกัน"
+      "description": "น้ำหนักเบา กะทัดรัด และใช้งานง่าย กระสุนเหล่านี้มีจำนวนและอัตราการยิงที่สูงมาก แต่ความแม่นยำต่ำเช่นกัน",
+      "schemas": [
+        {
+          "name": "กระสุนเทอร์โบไรเฟิล",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "กระสุนเทอร์โบไรเฟิล",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "ระเบิดแสวงเครื่อง",
-      "description": "ระเบิดธรรมดาๆ ที่มีประโยชน์ในการเคลียร์ก้อนหิน พืชพรรณ และสิ่งกีดขวางอื่นๆ"
+      "description": "ระเบิดธรรมดาๆ ที่มีประโยชน์ในการเคลียร์ก้อนหิน พืชพรรณ และสิ่งกีดขวางอื่นๆ",
+      "schemas": [
+        {
+          "name": "ระเบิดแสวงเครื่อง",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "ระเบิดก๊าซแสวงเครื่อง",
-      "description": "สร้างกลุ่มก๊าซพิษร้ายแรง แทนการระเบิดแบบปกติ"
+      "description": "สร้างกลุ่มก๊าซพิษร้ายแรง แทนการระเบิดแบบปกติ",
+      "schemas": [
+        {
+          "name": "ระเบิดก๊าซแสวงเครื่อง",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "ระเบิดคลื่นกระแทกแสวงเครื่อง",
-      "description": "สร้างคลื่นกระแทกอันทรงพลัง แทนการระเบิดแบบปกติ"
+      "description": "สร้างคลื่นกระแทกอันทรงพลัง แทนการระเบิดแบบปกติ",
+      "schemas": [
+        {
+          "name": "ระเบิดคลื่นกระแทกแสวงเครื่อง",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "ระเบิดกระจายแสวงเครื่อง",
-      "description": "ระเบิดออกเป็นระเบิดขนาดเล็กหลายๆ ลูก เหมาะสำหรับการเคลียร์พื้นขนาดใหญ่"
+      "description": "ระเบิดออกเป็นระเบิดขนาดเล็กหลายๆ ลูก เหมาะสำหรับการเคลียร์พื้นขนาดใหญ่",
+      "schemas": [
+        {
+          "name": "ระเบิดกระจายแสวงเครื่อง",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "ระเบิดนิวเคลียร์แสวงเครื่อง",
-      "description": "ใช้ปฏิกิริยานิวเคลียร์ฟิชชัน เพื่อสร้างการระเบิดครั้งใหญ่ คำเตือน: ตรวจสอบให้แน่ใจว่า ไม่มีทรัพย์สินทั้งหมดของ FICSIT อยู่ในบริเวณพื้นที่ระเบิด"
+      "description": "ใช้ปฏิกิริยานิวเคลียร์ฟิชชัน เพื่อสร้างการระเบิดครั้งใหญ่ คำเตือน: ตรวจสอบให้แน่ใจว่า ไม่มีทรัพย์สินทั้งหมดของ FICSIT อยู่ในบริเวณพื้นที่ระเบิด",
+      "schemas": [
+        {
+          "name": "ระเบิดนิวเคลียร์แสวงเครื่อง",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "แกนควบคุมสนามแม่เหล็กไฟฟ้า",
-      "description": "ควบคุมการจ่ายพลังงานผ่านแม่เหล็กไฟฟ้า"
+      "description": "ควบคุมการจ่ายพลังงานผ่านแม่เหล็กไฟฟ้า",
+      "schemas": [
+        {
+          "name": "แกนควบคุมสนามแม่เหล็กไฟฟ้า",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "ตัวเลือก: แกนเชื่อมต่อสนามแม่เหล็กไฟฟ้า",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
       "name": "แท่นยูเรเนียมขึ้นรูป",
-      "description": "ใช้ในการผลิต แท่งพลังงานยูเรเนียม ใช้กับ โรงไฟฟ้าพลังงานนิวเคลียร์ ผลิตมาจากแร่ยูเรเนียม คำเตือน: มีกัมมันตภาพรังสีอ่อนๆ"
+      "description": "ใช้ในการผลิต แท่งพลังงานยูเรเนียม ใช้กับ โรงไฟฟ้าพลังงานนิวเคลียร์ ผลิตมาจากแร่ยูเรเนียม คำเตือน: มีกัมมันตภาพรังสีอ่อนๆ",
+      "schemas": [
+        {
+          "name": "แท่นยูเรเนียมขึ้นรูป",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "ตัวเลือก: แท่นยูเรเนียมขึ้นรูป",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
       "name": "ยูเรเนียมที่ไม่แตกตัวได้",
-      "description": "ไอโซโทปยูเรเนียม-238 ไม่แตกตัว หมายความว่า ไม่สามารถใช้ทำปฏิกิริยานิวเคลียร์ฟิชชันได้ อย่างไรก็ตาม สามารถแปลงเป็น พลูโตเนียมที่แตกตัว ได้ในเครื่องเร่งอนุภาค คำเตือน: มีกัมมันตภาพรังสีอ่อนๆ"
+      "description": "ไอโซโทปยูเรเนียม-238 ไม่แตกตัว หมายความว่า ไม่สามารถใช้ทำปฏิกิริยานิวเคลียร์ฟิชชันได้ อย่างไรก็ตาม สามารถแปลงเป็น พลูโตเนียมที่แตกตัว ได้ในเครื่องเร่งอนุภาค คำเตือน: มีกัมมันตภาพรังสีอ่อนๆ",
+      "schemas": [
+        {
+          "name": "ยูเรเนียมที่ไม่แตกตัวได้",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "ตัวเลือก: กากยูเรเนียมแบบเฟอร์ไทล์",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "พลูโตเนียมอัดเม็ด",
-      "description": "ถูกผลิตจาก เครื่องเร่งอนุภาค โดยการผสม ยูเรเนียมที่ไม่แตกตัว ใช้ในการผลิต แกนพลูโตเนียมขึ้นรูป สำหรับ แท่งพลังงานพลูโตเนียม การใช้พลังงาน: 250-750 เมกะวัตต์ (เฉลี่ย 500 เมกะวัตต์) คำเตือน: มีกัมมันตภาพรังสีปานกลาง"
+      "description": "ถูกผลิตจาก เครื่องเร่งอนุภาค โดยการผสม ยูเรเนียมที่ไม่แตกตัว ใช้ในการผลิต แกนพลูโตเนียมขึ้นรูป สำหรับ แท่งพลังงานพลูโตเนียม การใช้พลังงาน: 250-750 เมกะวัตต์ (เฉลี่ย 500 เมกะวัตต์) คำเตือน: มีกัมมันตภาพรังสีปานกลาง",
+      "schemas": [
+        {
+          "name": "พลูโตเนียมอัดเม็ด",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "แกนพลูโตเนียมขึ้นรูป",
-      "description": "เม็ดพลูโตเนียมที่ถูกบรรจุลงไปในคอนกรีต ใช้ในการผลิต แท่งเชื้อเพลิงพลูโตเนียม สำหรับการผลิตพลังงานนิวเคลียร์ การใช้พลังงาน: 250-750 เมกะวัตต์ (เฉลี่ย 500 เมกะวัตต์) Caution: Moderately Radioactive."
+      "description": "พลูโตเนียมอัดเม็ดถูกบรรจุไว้ในคอนกรีต ใช้ในการผลิตแท่งพลังงานพลูโตเนียมสำหรับการผลิตไฟฟ้าพลังงานนิวเคลียร์ การใช้พลังงาน: 250-750 เมกะวัตต์ (เฉลี่ย 500 เมกะวัตต์) คำเตือน: มีกัมมันตภาพรังสีปานกลาง",
+      "schemas": [
+        {
+          "name": "แกนพลูโตเนียมขึ้นรูป",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แกนพลูโตเนียมเร่งอนุภาคขึ้นรูป",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "ฟิคโซเนียม",
-      "description": "ถูกห้ามใช้และผลิตวัสดุนี้บนโลกโดยเด็ดขาด แต่ไม่มีกฎเกณฑ์ใดๆ ในอวกาศ ประโยชน์เพียงเพื่อประสิทธิภาพเท่านั้น Power Usage: 500-1500 MW (1000 MW average). คำเตือน: มีกัมมันตภาพรังสีปานกลาง"
+      "description": "ถูกห้ามใช้และผลิตวัสดุนี้บนโลกโดยเด็ดขาด แต่ไม่มีกฎเกณฑ์ใดๆ ในอวกาศ ประโยชน์เพียงเพื่อประสิทธิภาพเท่านั้น การใช้พลังงาน: 500-1500 เมกะวัตต์ (ค่าเฉลี่ย 1000 เมกะวัตต์) คำเตือน: มีกัมมันตภาพรังสีปานกลาง",
+      "schemas": [
+        {
+          "name": "ฟิคโซเนียม",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "แท่งเชื้อเพลิงฟิคโซเนียม",
-      "description": "ใช้เป็นเชื้อเพลิงสำหรับ โรงไฟฟ้านิวเคลียร์ แหล่งพลังงานที่ทำให้ FICSIT กลายเป็นที่รู้จัก... จริงๆ แล้ว หลุมอุกกาบาตนั้นยังคงอยู่ คำเตือน: มีกัมมันตภาพรังสีปานกลาง"
+      "description": "ใช้เป็นเชื้อเพลิงในโรงไฟฟ้านิวเคลียร์ แหล่งพลังงานที่ทำให้ FICSIT กลายเป็นที่รู้จัก... จริงๆ แล้ว หลุมอุกกาบาตนั้นยังคงอยู่ คำเตือน: มีกัมมันตภาพรังสีปานกลาง",
+      "schemas": [
+        {
+          "name": "แท่งเชื้อเพลิงฟิคโซเนียม",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "กากยูเรเนียม",
-      "description": "ผลพลอยได้จากการผลิต แท่งเชื้อเพลิงยูเรเนียม สำหรับ โรงไฟฟ้านิวเคลียร์ สามารถสกัดยูเรเนียมที่ไม่หลอมละลายได้ จัดการด้วยความระมัดระวัง คำเตือน: มีกัมมันตภาพรังสีสูง"
+      "description": "ผลพลอยได้จากการผลิต แท่งเชื้อเพลิงยูเรเนียม สำหรับ โรงไฟฟ้านิวเคลียร์ สามารถสกัดยูเรเนียมที่ไม่หลอมละลายได้ จัดการด้วยความระมัดระวัง คำเตือน: มีกัมมันตภาพรังสีสูง",
+      "schemas": [
+        {
+          "name": "กากยูเรเนียม",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "กากพลูโตเนียม",
-      "description": "ผลพลอยได้จากการใช้งาน แท่งเชื้อเพลิงพลูโตเนียม ในโรงไฟฟ้านิวเคลียร์ ต้องจัดเก็บในสถานที่ปลอดภัย และจัดการด้วยความระมัดระวัง คำเตือน: มีกัมมันตภาพรังสีสูง"
+      "description": "ผลพลอยได้จากการใช้งาน แท่งเชื้อเพลิงพลูโตเนียม ในโรงไฟฟ้านิวเคลียร์ ต้องจัดเก็บในสถานที่ปลอดภัย และจัดการด้วยความระมัดระวัง คำเตือน: มีกัมมันตภาพรังสีสูง",
+      "schemas": [
+        {
+          "name": "กากพลูโตเนียม",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "ทากทรงพลังสีน้ำเงิน",
@@ -587,7 +2874,37 @@
     },
     "Desc_CrystalShard_C": {
       "name": "แกนพลังงาน",
-      "description": "เมือกของหอยทากทรงพลัง อัดแน่นเป็นของแข็งคล้ายผลึก มันแผ่พลังประหลาดออกมาด้วย"
+      "description": "เมือกของหอยทากทรงพลัง อัดแน่นเป็นของแข็งคล้ายผลึก มันแผ่พลังประหลาดออกมาด้วย",
+      "schemas": [
+        {
+          "name": "แกนพลังงาน (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "แกนพลังงาน (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "แกนพลังงาน (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "แกนพลังงานสังเคราะห์",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "คูปอง FICSIT",
@@ -595,51 +2912,180 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "แผ่นโลหะชุบขึ้นรูป",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "โครงการส่วนที่ 1 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ",
+      "schemas": [
+        {
+          "name": "แผ่นโลหะชุบขึ้นรูป",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "ตัวเลือก: แผ่นเหล็กชุบพลาสติกอย่างดี",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "โครงประกอบอเนกประสงค์",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "โครงการส่วนที่ 2 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ",
+      "schemas": [
+        {
+          "name": "โครงประกอบอเนกประสงค์",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "ตัวเลือก: โครงประกอบแบบยืดหยุ่น",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "ตัวเดินสายอัจฉริยะ",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "โครงการส่วนที่ 3 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ",
+      "schemas": [
+        {
+          "name": "ตัวเดินสายอัจฉริยะ",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "ตัวเลือก: ขดสายไฟอัจฉริยะ",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "เครื่องยนต์แยกส่วน",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "โครงการส่วนที่ 4 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ",
+      "schemas": [
+        {
+          "name": "เครื่องยนต์แยกส่วน",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "ชุดควบคุมแบบปรับได้",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "โครงการส่วนที่ 5 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ",
+      "schemas": [
+        {
+          "name": "ชุดควบคุมแบบปรับได้",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "ระบบโครงประกอบหลัก",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. ระบบคอมพิวเตอร์ที่รวดเร็วและแม่นยำนี้ ได้รับการออกแบบมาโดยเฉพาะ เพื่อควบคุมขั้นตอนโครงการการประกอบ: ขั้นตอนการประกอบ"
+      "description": "โครงการส่วนที่ 6 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ ระบบคอมพิวเตอร์ที่รวดเร็วและแม่นยำนี้ ได้รับการออกแบบมาโดยเฉพาะ เพื่อควบคุมขั้นตอนโครงการการประกอบ: ขั้นตอนการประกอบ",
+      "schemas": [
+        {
+          "name": "ระบบโครงประกอบหลัก",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "เครื่องกำเนิดสนามแม่เหล็ก",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. เครื่องกำเนิดไฟฟ้าแบบโมดูลาร์เหล่านี้ ใช้แม่เหล็กตัวนำยิ่งยวดและไฟฟ้าจำนวนมหาศาล เพื่อผลิตสนามแม่เหล็กที่ทรงพลังและขยายได้ง่าย"
+      "description": "โครงการส่วนที่ 7 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ เครื่องกำเนิดไฟฟ้าแบบโมดูลาร์เหล่านี้ ใช้แม่เหล็กตัวนำยิ่งยวดและไฟฟ้าจำนวนมหาศาล เพื่อผลิตสนามแม่เหล็กที่ทรงพลังและขยายได้ง่าย",
+      "schemas": [
+        {
+          "name": "เครื่องกำเนิดสนามแม่เหล็ก",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "จรวดขับเคลื่อนความร้อน",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. ใช้ความร้อนสูง เพื่อผลิตพลาสมาแรงดันสูง ที่จำเป็นในการทำให้โครงการดำเนินการประกอบต่อไปได้"
+      "description": "โครงการส่วนที่ 8 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ ใช้ความร้อนสูง เพื่อผลิตพลาสมาแรงดันสูง ที่จำเป็นในการทำให้โครงการดำเนินการประกอบต่อไปได้",
+      "schemas": [
+        {
+          "name": "จรวดขับเคลื่อนความร้อน",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "พาสต้านิวเคลียร์",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 500-1500 MW (1000 MW average). นิวเคลียร์พาสต้า เป็นสสารเสื่อมที่มีความหนาแน่นสูงมาก ก่อตัวขึ้นเมื่อแรงกดดันสูงบังคับให้โปรตอนและอิเล็กตรอนรวมตัวกันเป็นนิวตรอน มีทฤษฎีว่าสสารนี้ มีอยู่ในเปลือกของดาวนิวตรอนตามธรรมชาติ"
+      "description": "โครงการส่วนที่ 9 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ การใช้พลังงาน: 500-1500 เมกะวัตต์ (ค่าเฉลี่ย 1000 เมกะวัตต์) นิวเคลียร์พาสต้า เป็นสสารเสื่อมที่มีความหนาแน่นสูงมาก ก่อตัวขึ้นเมื่อแรงกดดันสูงบังคับให้โปรตอนและอิเล็กตรอนรวมตัวกันเป็นนิวตรอน มีทฤษฎีว่าสสารนี้ มีอยู่ในเปลือกของดาวนิวตรอนตามธรรมชาติ",
+      "schemas": [
+        {
+          "name": "พาสต้านิวเคลียร์",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "ผลงานด้านชีวเคมี",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. เครื่องพิมพ์ 3 มิติระดับสูงสุดนี้ ล้ำหน้าคู่แข่งหลายปี โดยใช้สำหรับการผลิตทรัพยากรชีวภาพสังเคราะห์"
+      "description": "โครงการส่วนที่ 10 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ เครื่องพิมพ์ 3 มิติระดับสูงสุดนี้ ล้ำหน้าคู่แข่งหลายปี โดยใช้สำหรับการผลิตทรัพยากรชีวภาพสังเคราะห์",
+      "schemas": [
+        {
+          "name": "ผลงานด้านชีวเคมี",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "เทคโนโลยีวาร์ปไดรฟ์",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. ต้องใช้พลังงานจำนวนมากเพื่อให้วาร์ปไดรฟ์เปิดใช้งาน ดังนั้นการติดมันเข้ากับจรวดจึงเป็นขั้นตอนถัดไปที่สมเหตุสมผล นอกจากนี้ เพื่อความปลอดภัยผู้สังเกตการณ์ ควรอยู่ให้ห่างจากการเปิดใช้วาร์ปไดรฟ์อย่างมายิ่งดี"
+      "description": "โครงการส่วนที่ 11 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ ต้องใช้พลังงานจำนวนมากเพื่อให้วาร์ปไดรฟ์เปิดใช้งาน ดังนั้นการติดมันเข้ากับจรวดจึงเป็นขั้นตอนถัดไปที่สมเหตุสมผล นอกจากนี้ เพื่อความปลอดภัยผู้สังเกตการณ์ ควรอยู่ให้ห่างจากการเปิดใช้วาร์ปไดรฟ์อย่างมายิ่งดี",
+      "schemas": [
+        {
+          "name": "เทคโนโลยีวาร์ปไดรฟ์",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "เซิร์ฟเวอร์ส่วนขยายของ AI",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). การเติบโตเป็นตัวชี้วัดความสำเร็จของเรา"
+      "description": "โครงการส่วนที่ 12 จัดส่งสู่ลิฟต์อวกาศ เพื่อเสร็จสิ้นขั้นตอนโครงการการประกอบ การใช้พลังงาน: 0-2,000 เมกะวัตต์ (ค่าเฉลี่ย 1,000 เมกะวัตต์) การเติบโตเป็นตัวชี้วัดความสำเร็จของเรา",
+      "schemas": [
+        {
+          "name": "เซิร์ฟเวอร์ส่วนขยายของ AI",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -719,13 +3165,13 @@
       "name": "เครื่องเสริมพลังงาน"
     },
     "Build_TradingPost_C": {
-      "name": "การพัฒนา The Hub"
+      "name": "The HUB"
     },
     "Build_Mam_C": {
       "name": "เครื่องวิเคราะห์โมเลกุล"
     },
     "Build_PortalPotty_C": {
-      "name": "SPWN"
+      "name": "ตู้เกิดเคลื่อนที่"
     },
     "Build_SpaceElevator_C": {
       "name": "ลิฟต์อวกาศ"
@@ -770,13 +3216,13 @@
       "name": "เครื่องขนย้ายต่างมิติ"
     },
     "Build_StackableShelf_C": {
-      "name": "Basic Shelf Unit"
+      "name": "ชั้นวางของพื้นฐาน"
     },
     "Build_TruckStation_C": {
       "name": "สถานีรถบรรทุก"
     },
     "Build_FluidTruckStation_C": {
-      "name": "Fluid Truck Station"
+      "name": "สถานีรถบรรทุกของเหลว"
     },
     "Build_DroneStation_C": {
       "name": "สนามบินโดรน"

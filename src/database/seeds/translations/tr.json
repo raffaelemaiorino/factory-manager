@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/tr/items",
     "buildings": "https://satisfactory-calculator.com/tr/buildings"
   },
-  "importedAt": "2026-07-20T19:20:18.834Z",
+  "importedAt": "2026-12-26T19:55:09.587Z",
   "itemCategories": {
     "minerali": "Cevherler",
     "lingotti": "Külçeler",
@@ -32,42 +32,170 @@
     "generatori": "Jeneratörler",
     "speciali": "Özel",
     "postazioni-di-lavoro": "Çalışma Yerleri",
-    "deposito": "Depo",
+    "deposito": "Depolama",
     "stazioni-di-attracco": "Yerleştirme İstasyonları",
     "torri": "Kuleler"
   },
   "items": {
     "Desc_Stone_C": {
       "name": "Kireçtaşı",
-      "description": "Üretim için kullanılır. Öncelikle sabit Temeller için kullanılan temel bir kaynak."
+      "description": "Üretimde kullanılır. Öncelikle sabit Temeller için kullanılan temel bir kaynak.",
+      "schemas": [
+        {
+          "name": "Kireçtaşı (Sülfür)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "Demir Cevheri",
-      "description": "Üretim için kullanılır. En önemli temel kaynaktır."
+      "description": "Üretimde kullanılır. En önemli temel kaynaktır.",
+      "schemas": [
+        {
+          "name": "Demir Cevheri (Kireçtaşı)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "Bakır Cevheri",
-      "description": "Üretim için kullanılır. Öncelikle elektrik için kullanılan temel bir kaynak."
+      "description": "Üretimde kullanılır. Öncelikle elektrik için kullanılan temel bir kaynak.",
+      "schemas": [
+        {
+          "name": "Bakır Cevheri (Kuvars)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        },
+        {
+          "name": "Bakır Cevheri (Sülfür)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "Kateryum Cevheri",
-      "description": "Öncelikle gelişmiş elektronik için kullanılan Kateryum Külçelerine eritilir."
+      "description": "Öncelikle gelişmiş elektronik için kullanılan Kateryum Külçelerine eritilir.",
+      "schemas": [
+        {
+          "name": "Kateryum Cevheri (Bakır)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        },
+        {
+          "name": "Kateryum Cevheri (Kuvars)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "Kömür",
-      "description": "Esas olarak araçlar ve Kömürle Çalışan Jeneratörler için yakıt olarak veya Çelik üretiminde kullanılır."
+      "description": "Esas olarak araçlar ve Kömürle Çalışan Jeneratörler için yakıt olarak veya Çelik üretiminde kullanılır.",
+      "schemas": [
+        {
+          "name": "Alternatif: Biyokömür",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Alternatif: Odun Kömürü",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "Kömür (Demir)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        },
+        {
+          "name": "Kömür (Kireçtaşı)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Ham Kuvars",
-      "description": "Her ikisi de çeşitli uygulamalar sunan Kuvars Kristalleri ve Silika olarak işlenebilir."
+      "description": "Her ikisi de çeşitli uygulamalar sunan Kuvars Kristalleri ve Silika olarak işlenebilir.",
+      "schemas": [
+        {
+          "name": "Ham Kuvars (Boksit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "Ham Kuvars (Kömür)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "Sülfür",
-      "description": "Öncelikli olarak Siyah Barut üretmek için kullanılır."
+      "description": "Öncelikli olarak Siyah Barut üretmek için kullanılır.",
+      "schemas": [
+        {
+          "name": "Sülfür (Demir)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        },
+        {
+          "name": "Sülfür (Kömür)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "Boksit",
-      "description": "Alüminyum Külçeler üretmek için gerekli olan Alüminyum Hurdaya daha fazla rafine edilebilen Alümina üretmek için kullanılır."
+      "description": "Alüminyum Külçeler üretmek için gerekli olan Alüminyum Hurdaya daha fazla rafine edilebilen Alümina üretmek için kullanılır.",
+      "schemas": [
+        {
+          "name": "Boksit (Bakır)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "Boksit (Kateryum)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
       "name": "TUM",
@@ -75,59 +203,395 @@
     },
     "Desc_OreUranium_C": {
       "name": "Uranyum",
-      "description": "Radyoaktif bir element. Uranyum Yakıt Çubukları için Kaplı Uranyum Hücreleri üretmek için kullanılır. Uyarı: Ortalama derecede radyoaktiftir."
+      "description": "Radyoaktif bir element. Uranyum Yakıt Çubukları için Kaplı Uranyum Hücreleri üretmek için kullanılır. Dikkat: Orta Derecede Radyoaktif.",
+      "schemas": [
+        {
+          "name": "Uranyum Cevheri (Boksit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "Demir Külçesi",
-      "description": "En temel parçaları işlemek için kullanılır."
+      "description": "En temel parçaları işlemek için kullanılır.",
+      "schemas": [
+        {
+          "name": "Demir Külçesi",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "Alternatif: Demir Alaşımlı Külçe",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "Alternatif: Saf Demir Külçesi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        },
+        {
+          "name": "Alternatif: Süzülmüş Demir külçe",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        },
+        {
+          "name": "Alternatif: Temel Demir Külçesi",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 4,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "Bakır Külçesi",
-      "description": "En temel parçaları işlemek için kullanılır."
+      "description": "En temel parçaları işlemek için kullanılır.",
+      "schemas": [
+        {
+          "name": "Bakır Külçesi",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Alternatif: Bakır Alaşımlı Külçe",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Alternatif: Saf Bakır Külçesi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        },
+        {
+          "name": "Alternatif: Sertleştirilmiş Bakır Külçe",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "Alternatif: Süzülmüş Bakır Külçesi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "Kateryum Külçesi",
-      "description": "Kateryum Cevherinden eritilir. Öncelikle gelişmiş elektronik için kullanılır."
+      "description": "Kateryum Cevherinden eritilir. Öncelikle gelişmiş elektronik için kullanılır.",
+      "schemas": [
+        {
+          "name": "Kateryum Külçesi",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Alternatif: Saf Kateryum Külçesi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        },
+        {
+          "name": "Alternatif: Süzülmüş Kateryum Külçesi",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "Alternatif: Temperlenmiş Kateryum Külçesi",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "Çelik Külçesi",
-      "description": "Demir Cevheri ve Kömür kombinasyonundan eritilir. Bina yapımında kullanılan çeşitli parçalara dönüştürülebilir."
+      "description": "Demir Cevheri ve Kömür kombinasyonundan eritilir. Bina yapımında kullanılan çeşitli parçalara dönüştürülebilir.",
+      "schemas": [
+        {
+          "name": "Çelik Külçesi",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Alternatif: Katı Çelik Külçesi",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        },
+        {
+          "name": "Alternatif: Petrol Koku Çelik Külçesi",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        },
+        {
+          "name": "Alternatif: Sıkıştırılmış Çelik Külçe",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "Alüminyum Külçesi",
-      "description": "Alümina Çözeltisinden rafine edilen Alüminyum Hurdadan eritilir. Özel alüminyum bazlı parçalar üretmek için kullanılır."
+      "description": "Alümina Çözeltisinden rafine edilen Alüminyum Hurdadan eritilir. Özel alüminyum bazlı parçalar üretmek için kullanılır.",
+      "schemas": [
+        {
+          "name": "Alüminyum Külçesi",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "Alternatif: Saf Alüminyum Külçesi",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
-      "name": "Ficsite Külçesi",
-      "description": "Garip Uzaylı Madde kullanılarak diğer metallerin moleküler düzeyde yeniden yapılandırılmasıyla üretilmiştir. FICSIT tarafından mükemmel yapı malzemesi olarak sentezlenmiş ve en üst düzey işlemlerde kullanılmıştır."
+      "name": "Ficsite Külçe",
+      "description": "Garip Uzaylı Madde kullanılarak diğer metallerin moleküler düzeyde yeniden yapılandırılmasıyla üretilmiştir. FICSIT tarafından mükemmel yapı malzemesi olarak sentezlenmiş ve en üst düzey işlemlerde kullanılmıştır.",
+      "schemas": [
+        {
+          "name": "Ficsite Külçe (Alüminyum)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Külçe (Demir)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Külçesi (Kateryum)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "Beton",
-      "description": "İnşaat için kullanılır. Sabit temeller için uygundur."
+      "description": "İnşaat için kullanılır. Sabit temeller için uygundur.",
+      "schemas": [
+        {
+          "name": "Beton",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "Alternatif: Islak Beton",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        },
+        {
+          "name": "Alternatif: Kauçuk Beton",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        },
+        {
+          "name": "Alternatif: İnce Beton",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "Kuvars Kristali",
-      "description": "Ham Kuvars'tan üretilir. Gelişmiş radar teknolojisi ve yüksek kaliteli ekran üretiminde kullanılır."
+      "description": "Ham Kuvars'tan üretilir. Gelişmiş radar teknolojisi ve yüksek kaliteli ekran üretiminde kullanılır.",
+      "schemas": [
+        {
+          "name": "Kuvars Kristali",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Alternatif: Erişim Kuvars Kristali",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "Alternatif: Kuvars Arıtma",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "Alternatif: Saf Kuvars Kristali",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "Silika",
-      "description": "Ham Kuvars'tan elde edilir. Genellikle cam yapılar oluşturmak için, gelişmiş arıtma işlemlerinde ve alternatif elektronik üretiminde kullanılır."
+      "description": "Ham Kuvars'tan elde edilir. Genellikle cam yapılar oluşturmak için, gelişmiş arıtma işlemlerinde ve alternatif elektronik üretiminde kullanılır.",
+      "schemas": [
+        {
+          "name": "Alumina Çözeltisi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Silika",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "Alternatif: Damıtılmış Silika",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternatif: Ucuz Silika",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "Bakır Tozu",
-      "description": "Öğütülmüş Bakır Külçeleri. Bakırın yüksek doğal yoğunluğu, tozun tanecikliliği ile birleştiğinde bu parçayı Parçacık Hızlandırıcıda Nükleer Makarna üretmek için mükemmel hale getirir."
+      "description": "Öğütülmüş Bakır Külçeleri. Bakırın yüksek doğal yoğunluğu, tozun tanecikliliği ile birleştiğinde bu parçayı Parçacık Hızlandırıcıda Nükleer Makarna üretmek için mükemmel hale getirir.",
+      "schemas": [
+        {
+          "name": "Bakır Tozu",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "Polimer Reçine",
-      "description": "Ham Petrolün Yakıt olarak rafine edilmesinin bir yan ürünüdür. Genellikle Plastik ve Kauçuk üretiminde kullanılır."
+      "description": "Ham Petrolün Yakıt olarak rafine edilmesinin bir yan ürünüdür. Genellikle Plastik ve Kauçuk üretiminde kullanılır.",
+      "schemas": [
+        {
+          "name": "Yakıt",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Alternatif: Ağır Petrol Kalıntısı",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Alternatif: Polimer Reçine",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Petrol Koku",
-      "description": "Üretim için kullanılır. Ağır Petrol Kalıntısından damıtılan karbon açısından zengin bir malzeme. Daha verimsiz bir kömür alternatifi olarak veya alüminyum rafine ederken kullanılır."
+      "description": "Üretimde kullanılır. Ağır Petrol Kalıntısından damıtılan karbon açısından zengin bir malzeme. Daha verimsiz bir kömür alternatifi olarak veya alüminyum rafine ederken kullanılır.",
+      "schemas": [
+        {
+          "name": "Petrol Koku",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
       "name": "Alüminyum Hurda",
-      "description": "Alümina'dan rafine edilmiştir. Endüstriyel kullanım için Alüminyum Külçeler halinde eritilebilir."
+      "description": "Alümina'dan rafine edilmiştir. Endüstriyel kullanım için Alüminyum Külçeler halinde eritilebilir.",
+      "schemas": [
+        {
+          "name": "Alüminyum Hurda",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Alternatif: Elektrot - Alüminyum Hurda",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternatif: Hızlı Hurda",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "Uzaylı Proteini",
@@ -135,63 +599,450 @@
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Uzaylı DNA Kapsülü",
-      "description": "Organik kimyasalları okunabilir uzaylı genetik bilgisine çevirir. Yabancı organizmaları araştırmak için kullanılır. Fazladan kilometre yapın! Bilgi güçtür ve güç sadece daha az adımla verimliliktir. Uzaylı DNA Kapsüllerinin AVESOME Parçalayıcı yerleştirilmesi FICSIT'e bilgi, öncülere de Kupon sağlar."
+      "description": "Organik kimyasalları okunabilir uzaylı genetik bilgisine çevirir. Yabancı organizmaları araştırmak için kullanılır. Fazladan kilometre yapın! Bilgi güçtür ve güç sadece daha az adımla verimliliktir. Uzaylı DNA Kapsüllerinin AVESOME Parçalayıcı yerleştirilmesi FICSIT'e bilgi, öncülere de Kupon sağlar.",
+      "schemas": [
+        {
+          "name": "Uzaylı DNA Kapsülü",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "Su",
-      "description": "Su"
+      "description": "Bildiğin su işte.",
+      "schemas": [
+        {
+          "name": "Alüminyum Hurda",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Batarya",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Fisil Olmayan Uranyum",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Suyu Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatif: Damıtılmış Silika",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        },
+        {
+          "name": "Alternatif: Elektrot - Alüminyum Hurda",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 5,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "Alternatif: Hızlı Hurda",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "Alternatif: Verimli Uranyum",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "Ham Petrol",
-      "description": "Yakıt ve Plastik gibi her türlü Petrol bazlı kaynağa rafine edilir"
+      "description": "Yakıt ve Plastik gibi her türlü Petrol bazlı kaynağa rafine edilir",
+      "schemas": [
+        {
+          "name": "Petrolü Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "Ağır Petrol Kalıntısı",
-      "description": "Plastik ve Kauçuk üretiminin bir yan ürünü. Yakıt ve Petrol Koku üretimi için rafine edilebilir."
+      "description": "Plastik ve Kauçuk üretiminin bir yan ürünü. Yakıt ve Petrol Koku üretimi için rafine edilebilir.",
+      "schemas": [
+        {
+          "name": "Ağır Petrol Kalıntısını Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Kauçuk",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Plastik",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Alternatif: Ağır Petrol Kalıntısı",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "Alternatif: Polimer Reçine",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
       "name": "Yakıt",
-      "description": "Güç üretmek için olduğu gibi kullanılabilir veya araçlar ya da Jetpack için yakıt olarak kullanılmak üzere paketlenebilir."
+      "description": "Güç üretmek için olduğu gibi kullanılabilir veya araçlar ya da Jetpack için yakıt olarak kullanılmak üzere paketlenebilir.",
+      "schemas": [
+        {
+          "name": "Yakıt",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Yakıtı Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatif: Seyreltilmiş Yakıt",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "Kalıntı Yakıt",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "Sıvı Biyoyakıt",
-      "description": "Sıvı Biyoyakıt, enerji üretmek için olduğu gibi kullanılabilir veya araçlarda yakıt olarak kullanılmak üzere paketlenebilir."
+      "description": "Sıvı Biyoyakıt, enerji üretmek için olduğu gibi kullanılabilir veya araçlarda yakıt olarak kullanılmak üzere paketlenebilir.",
+      "schemas": [
+        {
+          "name": "Sıvı Biyoyakıt",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "Sıvı Biyoyakıtı Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "Turbo Yakıt",
-      "description": "Yakıta daha verimli bir alternatif. Güç üretmek için olduğu gibi kullanılabilir veya araçlar için yakıt olarak kullanılmak üzere paketlenebilir."
+      "description": "Yakıta daha verimli bir alternatif. Güç üretmek için olduğu gibi kullanılabilir veya araçlar için yakıt olarak kullanılmak üzere paketlenebilir.",
+      "schemas": [
+        {
+          "name": "Turbo Yakıt",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Turbo Yakıtı Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatif: Turbo Ağır Yakıt",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        },
+        {
+          "name": "Alternatif: Turbo Harmanlanmış Yakıt",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Alumina Çözeltisi",
-      "description": "Boksitten çıkarılan çözünmüş Alumina. Alüminyum Külçe üretiminde kullanılacak Alüminyum Hurda üretmek için işlenebilir."
+      "description": "Boksitten çıkarılan çözünmüş Alumina. Alüminyum Külçe üretiminde kullanılacak Alüminyum Hurda üretmek için işlenebilir.",
+      "schemas": [
+        {
+          "name": "Alumina Çözeltisi",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Alumina Çözeltisini Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatif: Baştan Savma Alumina",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "Sülfürik Asit",
-      "description": "Kükürt ve Suyun karmaşık bir reaksiyonda birleştirilmesiyle üretilir. Öncelikli olarak rafinasyon işlemlerinde ve Pil üretiminde kullanılır."
+      "description": "Kükürt ve Suyun karmaşık bir reaksiyonda birleştirilmesiyle üretilir. Öncelikli olarak rafinasyon işlemlerinde ve Pil üretiminde kullanılır.",
+      "schemas": [
+        {
+          "name": "Kaplanmış Uranyum Hücresi",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Sülfürik Asit",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "Sülfürik Asiti Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "Nitrik Asit",
-      "description": "Azot Gazı Su ile reaksiyona girdiğinde üretilir. Yüksek aşındırıcılığı ve oksitleyici özellikleri onu rafinasyon ve yakıt üretim prosesleri için mükemmel bir seçim haline getirir."
+      "description": "Azot Gazı Su ile reaksiyona girdiğinde üretilir. Yüksek aşındırıcılığı ve oksitleyici özellikleri onu rafinasyon ve yakıt üretim prosesleri için mükemmel bir seçim haline getirir.",
+      "schemas": [
+        {
+          "name": "Nitrik Asidi Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Nitrik Asit",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
       "name": "Çözünmüş Silika",
-      "description": "Ham Kuvarsın alternatif arıtımının bir parçası olarak üretilen Suda çözünmüş Silika. Arıtma işlemini tamamlamak için Silika Sudan çıkarılabilir."
+      "description": "Ham Kuvarsın alternatif arıtımının bir parçası olarak üretilen Suda çözünmüş Silika. Arıtma işlemini tamamlamak için Silika Sudan çıkarılabilir.",
+      "schemas": [
+        {
+          "name": "Alternatif: Kuvars Arıtma",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "Nitrojen Gazı",
-      "description": "Metalurji, soğutma ve Nitrik Asit üretimi dahil olmak üzere çeşitli kullanım alanları vardır. MASSAGE-2 (AB)b'de yeraltı gaz kuyularından çıkarılabilir."
+      "description": "Metalurji, soğutma ve Nitrik Asit üretimi dahil olmak üzere çeşitli kullanım alanları vardır. MASSAGE-2 (AB)b'de yeraltı gaz kuyularından çıkarılabilir.",
+      "schemas": [
+        {
+          "name": "Nitrojen Gazı",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "Nitrojen Gazını Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Azot Gazı (Boksit)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "Azot Gazı (Kateryum)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "Roket Yakıtı",
-      "description": "Yüksek impulslu sıkıştırılmış gaz yakıtı. Yakıtla Çalışan Jeneratörlere güç sağlamak için olduğu gibi kullanılabilir veya araçlar ya da Sırt Roketi için yakıt olarak kullanılmak üzere paketlenebilir."
+      "description": "Yüksek impulslu sıkıştırılmış gaz yakıtı. Yakıtla Çalışan Jeneratörlere güç sağlamak için olduğu gibi kullanılabilir veya araçlar ya da Sırt Roketi için yakıt olarak kullanılmak üzere paketlenebilir.",
+      "schemas": [
+        {
+          "name": "Roket Yakıtı",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Roket Yakıtını Paketinden Çıkarın",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "Alternatif: Nitro Roket Yakıtı",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
       "name": "İyonize Yakıt",
-      "description": "İyonize edilmiş yakıt, inanılmaz bir güç üretmesini sağlar. Yakıtla Çalışan Jeneratörlere güç sağlamak için olduğu gibi kullanılabilir veya araçlar ya da Sırt Roketi için yakıt olarak kullanılmak üzere paketlenebilir."
+      "description": "İyonize edilmiş yakıt, inanılmaz bir güç üretmesini sağlar. Yakıtla Çalışan Jeneratörlere güç sağlamak için olduğu gibi kullanılabilir veya araçlar ya da Sırt Roketi için yakıt olarak kullanılmak üzere paketlenebilir.",
+      "schemas": [
+        {
+          "name": "İyonize Yakıt",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "İyonize Yakıt Paketini Açın",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Alternatif: Karanlık İyon Yakıtı",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
       "name": "Karanlık Madde Kalıntısı",
-      "description": "Kuantum Kodlama süreçlerinin bir yan ürünü olarak üretilir ve alternatif olarak Dönüştürücüde üretilir. Çeşitli bilim dalları halen Karanlık Maddenin doğasını ve özelliklerini tartışmaktadır. Bu arada, FICSIT uzay-zaman manipülasyonunda bunun için çeşitli uygulamalar bulmuştur."
+      "description": "Kuantum Kodlama süreçlerinin bir yan ürünü olarak üretilir ve alternatif olarak Dönüştürücüde üretilir. Çeşitli bilim dalları halen Karanlık Maddenin doğasını ve özelliklerini tartışmaktadır. Bu arada, FICSIT uzay-zaman manipülasyonunda bunun için çeşitli uygulamalar bulmuştur.",
+      "schemas": [
+        {
+          "name": "Ficsonium Yakıt Çubuğu",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "Karanlık Madde Kalıntısı",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "Nöral-Kuantum İşlemci",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 2,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Sentetik Güç Parçası",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        },
+        {
+          "name": "Süperkonum Salıngacı",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Uzaylı Güç Matrisi",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "YZ Genişleme Sunucusu",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
       "name": "Uyarılmış Fotonik Madde",
@@ -199,283 +1050,1486 @@
     },
     "Desc_IronRod_C": {
       "name": "Demir Çubuk",
-      "description": "Üretim için kullanılır. En temel parçalardan biridir."
+      "description": "Üretimde kullanılır. En temel parçalardan biridir.",
+      "schemas": [
+        {
+          "name": "Demir Çubuk",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Alternatif: Alüminyum Çubuk",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "Alternatif: Çelik Çubuk",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
       "name": "Vida",
-      "description": "Üretim için kullanılır. En temel parçalardan biridir."
+      "description": "Üretimde kullanılır. En temel parçalardan biridir.",
+      "schemas": [
+        {
+          "name": "Vida",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Alternatif: Döküm Vida",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        },
+        {
+          "name": "Alternatif: Çelik Vida",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "Demir Plaka",
-      "description": "Üretim için kullanılır. En temel parçalardan biridir."
+      "description": "Üretimde kullanılır. En temel parçalardan biridir.",
+      "schemas": [
+        {
+          "name": "Demir Plaka",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Alternatif: Kaplamalı Demir Levha",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "Alternatif: Çelik Döküm Plaka",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
       "name": "Güçlendirilmiş Demir Levha",
-      "description": "Üretim için kullanılır. Daha sağlam ve dayanıklı bir Demir Levha."
+      "description": "Üretimde kullanılır. Daha sağlam ve dayanıklı bir Demir Levhadır.",
+      "schemas": [
+        {
+          "name": "Güçlendirilmiş Demir Levha",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternatif: Dikilmiş Demir Plaka",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Alternatif: Vidalanmış Demir Levha",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Alternatif: Yapıştırılmış Demir Plaka",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "Bakır Levha",
-      "description": "Üretim için kullanılır. Korozyona dayanıklılığı nedeniyle genellikle boru hatlarında kullanılır."
+      "description": "Üretimde kullanılır. Korozyona dayanıklılığı nedeniyle genellikle boru hatlarında kullanılır.",
+      "schemas": [
+        {
+          "name": "Bakır Levha",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Alternatif: Buharlanmış Bakır Levha",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Alclad Alüminyum Levha",
-      "description": "Yüksek ısı iletimi veya yüksek özgül mukavemet gerektiren ürünlerin yapımında kullanılır. İnce, hafif ve son derece dayanıklıdır."
+      "description": "Yüksek ısı iletimi veya yüksek özgül mukavemet gerektiren ürünlerin yapımında kullanılır. İnce, hafif ve son derece dayanıklıdır.",
+      "schemas": [
+        {
+          "name": "Alclad Alüminyum Levha",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
-      "name": "Alüminyum Kaplama",
-      "description": "Alüminyum külçelerden dökülmüş çok amaçlı bir konteyner."
+      "name": "Alüminyum Kasa",
+      "description": "Alüminyum külçelerden dökülmüş çok amaçlı bir konteyner.",
+      "schemas": [
+        {
+          "name": "Alüminyum Kasa",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Alternatif: Alclad Kasa",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "Çelik Boru",
-      "description": "Öncelikle biraz daha gelişmiş binalar inşa ederken kullanılır."
+      "description": "Öncelikle biraz daha gelişmiş binalar inşa ederken kullanılır.",
+      "schemas": [
+        {
+          "name": "Çelik Boru",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "Alternatif: Demir Boru",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        },
+        {
+          "name": "Alternatif: Kalıplanmış Çelik Boru",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "Çelik Kiriş",
-      "description": "Öncelikle biraz daha gelişmiş binalar inşa ederken kullanılır."
+      "description": "Öncelikle biraz daha gelişmiş binalar inşa ederken kullanılır.",
+      "schemas": [
+        {
+          "name": "Çelik Kiriş",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Alternatif: Alüminyum Kiriş",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Alternatif: Kalıplanmış Kiriş",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "Kaplanmış Endüstriyel Kiriş",
-      "description": "Betonun basınç dayanımını ve çeliğin çekme dayanımını aynı anda kullanır. Çoğunlukla binaların inşası için sağlam bir temel olarak kullanılır."
+      "description": "Betonun basınç dayanımını ve çeliğin çekme dayanımını aynı anda kullanır. Çoğunlukla binaların inşası için sağlam bir temel olarak kullanılır.",
+      "schemas": [
+        {
+          "name": "Kaplanmış Endüstriyel Kiriş",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternatif: Kaplanmış Endüstriyel Kiriş",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
       "name": "Modüler Çerçeve",
-      "description": "Üretim için kullanılır. Çok amaçlı bir yapı taşı."
+      "description": "Üretimde kullanılır. Çok amaçlı bir yapı taşı.",
+      "schemas": [
+        {
+          "name": "Modüler Çerçeve",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "Alternatif: Vidalanmış Çerçeve",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        },
+        {
+          "name": "Alternatif: Çelik Çerçeve",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
       "name": "Ağır Modüler Çerçeve",
-      "description": "Daha sağlam ve çok amaçlı bir çerçeve."
+      "description": "Daha sağlam ve çok amaçlı bir çerçeve.",
+      "schemas": [
+        {
+          "name": "Ağır Modüler Çerçeve",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternatif: Ağır Esnek Çerçeve",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternatif: Ağır Kaplanmış Çerçeve",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
       "name": "Lehimlenmiş Modüler Çerçeve",
-      "description": "Korozyona dayanıklı, nitrürle sertleştirilmiş, son derece sağlam ancak hafif bir modüler çerçeve."
+      "description": "Korozyona dayanıklı, nitrürle sertleştirilmiş, son derece sağlam ancak hafif bir modüler çerçeve.",
+      "schemas": [
+        {
+          "name": "Lehimlenmiş Modüler Çerçeve",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Alternatif: Isıyla Kaynaştırılmış Çerçeve",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
-      "name": "Ficsite Külçesi",
-      "description": "Ficsite Külçelerinden yapılan Ficsite Trigon, tüm inşaat zorlukları için mükemmel bir şekle sahiptir. Performansı o kadar olağanüstüdür ki, temelde yapı mühendisliğini çözmüştür."
+      "name": "Ficsite Trigon",
+      "description": "Ficsite Külçelerinden yapılan Ficsite Trigon, tüm inşaat zorlukları için mükemmel bir şekle sahiptir. Performansı o kadar olağanüstüdür ki, temelde yapı mühendisliğini çözmüştür.",
+      "schemas": [
+        {
+          "name": "Ficsite Trigon",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "Kumaş",
-      "description": "Ekipman yapımında kullanılır. Esnek ama dayanıklı kumaş."
+      "description": "Ekipman yapımında kullanılır. Esnek ama dayanıklı kumaş.",
+      "schemas": [
+        {
+          "name": "Kumaş",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternate: Polyester Fabric",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "Plastik",
-      "description": "Çok yönlü ve üretimi kolay olan bu malzeme geniş bir kullanım alanına sahiptir."
+      "description": "Çok yönlü ve üretimi kolay olan bu malzeme geniş bir kullanım alanına sahiptir.",
+      "schemas": [
+        {
+          "name": "Plastik",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Alternatif: Geri Dönüştürülmüş Plastik",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        },
+        {
+          "name": "Kalıntı Plastik",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "Kauçuk",
-      "description": "Çok fazla sürtünmeye sahip çok esnek bir malzeme."
+      "description": "Çok fazla sürtünmeye sahip çok esnek bir malzeme.",
+      "schemas": [
+        {
+          "name": "Kauçuk",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "Alternatif: Geri Dönüştürülmüş Kauçuk",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "Kalıntı Kauçuk",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
-      "name": "Mil",
-      "description": "Üretim için kullanılır. Bir motorun hareketli parçaları."
+      "name": "Rotor",
+      "description": "Üretimde kullanılır. Bir motorun hareketli parçaları.",
+      "schemas": [
+        {
+          "name": "Rotor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Alternatif: Bakır Rotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "Alternatif: Çelik Rotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "Statör",
-      "description": "Üretim için kullanılır. Bir motorun sabit parçaları."
+      "description": "Üretimde kullanılır. Bir motorun sabit parçaları.",
+      "schemas": [
+        {
+          "name": "Statör",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "Alternatif: Hızlıtel Statör",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "Batarya",
-      "description": "Öncelikle dronlar ve araçlar için yakıt olarak kullanılır."
+      "description": "Öncelikle dronlar ve araçlar için yakıt olarak kullanılır.",
+      "schemas": [
+        {
+          "name": "Batarya",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Alternatif: Klasik Batarya",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "Motor",
-      "description": "Makinelerden araçlara kadar her şeyi hareket ettirmek için kullanılan mekanik bir güç oluşturur."
+      "description": "Makinelerden araçlara kadar her şeyi hareket ettirmek için kullanılan mekanik bir güç oluşturur.",
+      "schemas": [
+        {
+          "name": "Motor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Alternatif: Elektrik Motoru",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        },
+        {
+          "name": "Alternative: Salınımlı Motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
-      "name": "Soğutucu Blok",
-      "description": "Isıyı daha hızlı dağıtmak için kullanılır."
+      "name": "Isı Emici",
+      "description": "Isıyı daha hızlı dağıtmak için kullanılır.",
+      "schemas": [
+        {
+          "name": "Isı Emici",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternatif: Isı Eşanjörü",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "Soğutma Sistemi",
-      "description": "Gelişmiş parçaların ve binaların verimli sıcaklık seviyelerini aşmasını önler."
+      "description": "Gelişmiş parçaların ve binaların verimli sıcaklık seviyelerini aşmasını önler.",
+      "schemas": [
+        {
+          "name": "Soğutma Sistemi",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Alternatif: Soğutma Aygıtı",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "Turbo Motor",
-      "description": "Normal Motor'un daha karmaşık ve güçlü bir versiyonu."
+      "description": "Normal Motor'un daha karmaşık ve güçlü bir versiyonu.",
+      "schemas": [
+        {
+          "name": "Turbo Motor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Alternatif: Turbo Basınç Motoru",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        },
+        {
+          "name": "Alternatif: Turbo Elektrik Motoru",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "Tel",
-      "description": "Üretim için kullanılır. En temel parçalardan biridir."
+      "description": "Üretimde kullanılır. En temel parçalardan biridir.",
+      "schemas": [
+        {
+          "name": "Tel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Alternatif: Alaşımlı Tel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "Alternatif: Demir Tel",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        },
+        {
+          "name": "Alternatif: Kateryum Tel",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "Kablo",
-      "description": "Üretim için kullanılır. Genellikle güç hattı inşa etmek için kullanılır."
+      "description": "Üretimde kullanılır. Genellikle güç hattı inşa etmek için kullanılır.",
+      "schemas": [
+        {
+          "name": "Kablo",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Alternatif: Hızlıtel Kablo",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "Alternatif: Kaplamalı Kablo",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "Alternatif: İzole Kablo",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
       "name": "Hızlıtel",
-      "description": "Kateryumun yüksek iletkenliği ve korozyona karşı direnci, onu küçük, gelişmiş elektronikler için ideal kılmaktadır."
+      "description": "Kateryumun yüksek iletkenliği ve korozyona karşı direnci, onu küçük, gelişmiş elektronikler için ideal kılmaktadır.",
+      "schemas": [
+        {
+          "name": "Hızlıtel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Alternatif: Alaşımlı Hızlıtel",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "Devre Kartı",
-      "description": "Çok sayıda farklı kullanıma sahip gelişmiş elektronikler."
+      "description": "Çok sayıda farklı kullanıma sahip gelişmiş elektronikler.",
+      "schemas": [
+        {
+          "name": "Devre Kartı",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternatif: Elektrot Devre Kartı",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternatif: Kateryum Devre Kartı",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Alternatif: Silikon Devre Kartı",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "YZ Sınırlayıcı",
-      "description": "Yapay zekaları kontrol eder ve kötü niyetli yollarla gelişmelerini engeller. Süper gelişmiş elektronikler."
+      "description": "Yapay zekaları kontrol eder ve kötü niyetli yollarla gelişmelerini engeller. Süper gelişmiş elektronikler.",
+      "schemas": [
+        {
+          "name": "YZ Sınırlayıcı",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "Alternatif: Plastik YZ Sınırlayıcı",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
       "name": "Yüksek Hızlı Bağlayıcı",
-      "description": "Birden fazla kabloyu ve teli çok verimli bir şekilde bağlar. Standart bir model kullanır, bu nedenle çok çeşitli uygulamaları vardır."
+      "description": "Birden fazla kabloyu ve teli çok verimli bir şekilde bağlar. Standart bir model kullanır, bu nedenle çok çeşitli uygulamaları vardır.",
+      "schemas": [
+        {
+          "name": "Yüksek Hızlı Bağlayıcı",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Alternatif: Silikon Yüksek Hızlı Bağlayıcı",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "Yeniden Canlandırılmış SAM",
-      "description": "Garip Uzaylı Maddenin aktif ve kontrol altında tutulan formu. Temas ettiği herhangi bir maddenin atomik bağlarını manipüle edebiliyor gibi göründüğü için uygun elektromanyetik muhafaza gereklidir."
+      "description": "Garip Uzaylı Maddenin aktif ve kontrol altında tutulan formu. Temas ettiği herhangi bir maddenin atomik bağlarını manipüle edebiliyor gibi göründüğü için uygun elektromanyetik muhafaza gereklidir.",
+      "schemas": [
+        {
+          "name": "Yeniden Canlandırılmış SAM",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "TUM Dalgalandırıcı",
-      "description": "SAM Dalgalandırıcı, değişen frekanslarda elektrik yükleri uygulayarak Yeniden Canlandırılmış SAM'ın davranışını düzenleyebilir ve yönlendirebilir. Bu kontrol, maddeden enerjiye dönüşüm ve uzaysal-zamansal madde manipülasyonu gibi teknolojileri kolaylaştırır."
+      "description": "SAM Dalgalandırıcı, değişen frekanslarda elektrik yükleri uygulayarak Yeniden Canlandırılmış SAM'ın davranışını düzenleyebilir ve yönlendirebilir. Bu kontrol, maddeden enerjiye dönüşüm ve uzaysal-zamansal madde manipülasyonu gibi teknolojileri kolaylaştırır.",
+      "schemas": [
+        {
+          "name": "TUM Dalgalandırıcı",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "Bilgisayar",
-      "description": "Diğer makinelerdeki gelişmiş davranışları kontrol etmek için kullanılan karmaşık bir mantık makinesi."
+      "description": "Diğer makinelerdeki gelişmiş davranışları kontrol etmek için kullanılan karmaşık bir mantık makinesi.",
+      "schemas": [
+        {
+          "name": "Bilgisayar",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Alternatif: Kateryum Bilgisayar",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Alternatif: Kristal Bilgisayar",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
-      "name": "Süper Bilgisayar",
-      "description": "Bilgisayarın yeni nesil versiyonu."
+      "name": "Süperbilgisayar",
+      "description": "Bilgisayarın yeni nesil versiyonu.",
+      "schemas": [
+        {
+          "name": "Süperbilgisayar",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternatif: OC Süperbilgisayar",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternatif: Süperkonum Bilgisayar",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
       "name": "Telsiz Kontrol Birimi",
-      "description": "Radyo sinyallerini güçlendirir ve yönlendirir."
+      "description": "Radyo sinyallerini güçlendirir ve yönlendirir.",
+      "schemas": [
+        {
+          "name": "Telsiz Kontrol Birimi",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Alternatif: Telsiz Bağlantı Birimi",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        },
+        {
+          "name": "Alternatif: Telsiz Kontrol Sistemi",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "Kristal Salıngaç",
-      "description": "Hassas bir frekansta elektrik sinyali oluşturmak için titreşen bir kristalin mekanik rezonansını kullanan bir elektronik osilatör devresi."
+      "description": "Hassas bir frekansta elektrik sinyali oluşturmak için titreşen bir kristalin mekanik rezonansını kullanan bir elektronik osilatör devresi.",
+      "schemas": [
+        {
+          "name": "Kristal Salıngaç",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Alternatif: İzole Kristal Salıngaç",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Süperkonum Salıngacı",
-      "description": "Titreşen bir kristalin mekanik rezonansını kullanarak hassas bir frekansa sahip bir tel titreşimi yaratan bir osilatör devresi. Genellikle ışınlanma teknolojisinde ve boyutsal manipülasyonda kullanılır."
+      "description": "Titreşen bir kristalin mekanik rezonansını kullanarak hassas bir frekansa sahip bir tel titreşimi yaratan bir osilatör devresi. Genellikle ışınlanma teknolojisinde ve boyutsal manipülasyonda kullanılır.",
+      "schemas": [
+        {
+          "name": "Süperkonum Salıngacı",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
       "name": "Elmaslar",
-      "description": "Kömürün aşırı ısı ve basınca maruz bırakılmasıyla üretilen sentetik elmaslar. Zaman Kristalleri ve Karanlık Madde Kristallerinin üretiminde kullanılır. Güç Tüketimi: 250-750 MW (ortalama 500 MW)."
+      "description": "Kömürün aşırı ısı ve basınca maruz bırakılmasıyla üretilen sentetik elmaslar. Zaman Kristalleri ve Karanlık Madde Kristallerinin üretiminde kullanılır. Power Usage: 250-750 MW (500 MW average).",
+      "schemas": [
+        {
+          "name": "Elmaslar",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "Alternatif: Bulutlu Elmaslar",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "Alternatif: Pembe Elmaslar",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "Alternatif: Petrol Elmasları",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "Alternatif: Turbo Elmaslar",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 4,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        },
+        {
+          "name": "Alternatif: Yağ Bazlı Elmaslar",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
       "name": "Zaman Kristali",
-      "description": "Zaman Kristalleri, Dönüştürücü'de zaman-periyodik kendi kendini organize eden bir yapıyı korumak için atom altı düzeyde yeniden yapılandırılmış Elmaslardır. Bu sayede kuantum işleme ve depolama teknolojilerinin geliştirilmesinde kullanılabilirler."
+      "description": "Zaman Kristalleri, Dönüştürücü'de zaman-periyodik kendi kendini organize eden bir yapıyı korumak için atom altı düzeyde yeniden yapılandırılmış Elmaslardır. Bu sayede kuantum işleme ve depolama teknolojilerinin geliştirilmesinde kullanılabilirler.",
+      "schemas": [
+        {
+          "name": "Zaman Kristali",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
       "name": "Karanlık Madde Kristali",
-      "description": "Kristal bir kap içinde izole edilmiş Konsantre Karanlık Madde Kalıntısı. Bu muhafaza şekli Karanlık Maddenin diğer üretim süreçlerinde güvenilir bir şekilde kullanılmasını sağlar. Güç Tüketimi: 500-1500 MW (ortalama 1000 MW)."
+      "description": "Kristal bir kap içinde izole edilmiş Konsantre Karanlık Madde Kalıntısı. Bu muhafaza şekli Karanlık Maddenin diğer üretim süreçlerinde güvenilir bir şekilde kullanılmasını sağlar. Güç Kullanımı: 500-1500 MW (ortalama 1000 MW).",
+      "schemas": [
+        {
+          "name": "Karanlık Madde Kristali",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternatif: Karanlık Madde Kristalizasyonu",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        },
+        {
+          "name": "Alternatif: Karanlık Madde Tuzağı",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
       "name": "Tekillik Hücresi",
-      "description": "Uzay ve zamanı parçalamak için kullanılır. Portallara güç sağlamak için gereklidir."
+      "description": "Uzay ve zamanı parçalamak için kullanılır. Portallara güç sağlamak için gereklidir.",
+      "schemas": [
+        {
+          "name": "Tekillik Hücresi",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
       "name": "Nöral-Kuantum İşlemci",
-      "description": "Nöral-Kuantum İşlemci, benzeri görülmemiş bir performans elde etmek için nöral ağ mimarisi ve kuantum hesaplama tekniklerinin bir kombinasyonunu kullanır. Bu teknoloji FICSIT'in yapay zeka ve göreceli mühendislik alanındaki en büyük ilerlemelerinden bazılarını mümkün kılmıştır."
+      "description": "Nöral-Kuantum İşlemci, benzeri görülmemiş bir performans elde etmek için nöral ağ mimarisi ve kuantum hesaplama tekniklerinin bir kombinasyonunu kullanır. Bu teknoloji FICSIT'in yapay zeka ve göreceli mühendislik alanındaki en büyük ilerlemelerinden bazılarını mümkün kılmıştır.",
+      "schemas": [
+        {
+          "name": "Nöral-Kuantum İşlemci",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
       "name": "Uzaylı Güç Matrisi",
-      "description": "Bu karmaşık yoğunlaştırılmış madde matrisi Uzaylı Güç Arttırıcısının çıkışını arttırmak için kullanılır. Başlangıçta insan yapımı bir Somersloop yaratma çabalarıyla geliştirilen Uzaylı Güç Matrisi tek başına ekstra boyutlu enerji bağlantısını sürdüremez. Ancak, Somersloop'un enerji akışını etkili bir şekilde dengeleyebilir."
+      "description": "Bu karmaşık yoğunlaştırılmış madde matrisi Uzaylı Güç Arttırıcısının çıkışını arttırmak için kullanılır. Başlangıçta insan yapımı bir Somersloop yaratma çabalarıyla geliştirilen Uzaylı Güç Matrisi tek başına ekstra boyutlu enerji bağlantısını sürdüremez. Ancak, Somersloop'un enerji akışını etkili bir şekilde dengeleyebilir.",
+      "schemas": [
+        {
+          "name": "Uzaylı Güç Matrisi",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "Boş Kutu",
-      "description": "Sıvıları taşıyabilmek için paketlemede kullanılır."
+      "description": "Sıvıları taşıyabilmek için paketlemede kullanılır.",
+      "schemas": [
+        {
+          "name": "Alumina Çözeltisini Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Ağır Petrol Kalıntısını Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Boş Kutu",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Petrolü Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Suyu Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Sülfürik Asiti Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Sıvı Biyoyakıtı Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Turbo Yakıtı Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Yakıtı Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternatif: Kaplamalı Demir Kutu",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 9,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Alternatif: Çelik Kutu",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 10,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
       "name": "Boş Sıvı Tankı",
-      "description": "Gazları ve uçucu sıvıları taşımak için paketlemede kullanılır."
+      "description": "Gazları ve uçucu sıvıları taşımak için paketlemede kullanılır.",
+      "schemas": [
+        {
+          "name": "Boş Sıvı Tankı",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        },
+        {
+          "name": "Nitrik Asidi Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Nitrojen Gazını Paketinden Çıkar",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Roket Yakıtını Paketinden Çıkarın",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "İyonize Yakıt Paketini Açın",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "Basınç Dönüştürme Kübü",
-      "description": "Dışa giden kuvveti iç basınca dönüştürür. Kararsız, yüksek enerjili maddelerin depolanmasında kullanılır."
+      "description": "Dışa giden kuvveti iç basınca dönüştürür. Kararsız, yüksek enerjili maddelerin depolanmasında kullanılır.",
+      "schemas": [
+        {
+          "name": "Basınç Dönüştürme Kübü",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "Paketlenmiş Su",
-      "description": "Alternatif nakliyat için paketlenmiş su."
+      "description": "Alternatif nakliyat için paketlenmiş su.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Su",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "Paketlenmiş Alumina Çözeltisi",
-      "description": "Alternatif nakliyat için paketlenmiş Alumina Çözeltisi."
+      "description": "Alternatif nakliyat için paketlenmiş Alumina Çözeltisi.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Alumina Çözeltisi",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "Paketlenmiş Sülfürik Asit",
-      "description": "Alternatif nakliyat için paketlenmiş Sülfürik Asit."
+      "description": "Alternatif nakliyat için paketlenmiş Sülfürik Asit.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Sülfürik Asit",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
-      "name": "PaketlenmiÅŸ Nitrik Asit",
-      "description": "Alternatif nakliyat için paketlenmiş Nitrik Asit."
+      "name": "Paketlenmiş Nitrik Asit",
+      "description": "Alternatif nakliyat için paketlenmiş Nitrik Asit.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Nitrik Asit",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "Paketlenmiş Nitrojen Gazı",
-      "description": "Ambalajlanmış Nitrojen Gazı alternatif taşıma yollarıyla taşınabilir."
+      "description": "Alternatif nakliyat için paketlenmiş Nitrojen Gazı.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Nitrojen Gazı",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "Yaprak",
-      "description": "Genellikle yakıt olarak kullanılır. Biyokütle Brülörleri ve araçlar güç için Yaprakları kullanabilir."
+      "description": "Öncelikle yakıt olarak kullanılır. Biyokütle Brülörleri ve araçlar güç için Yaprakları kullanabilir."
     },
     "Desc_Mycelia_C": {
       "name": "Miselyumlar",
-      "description": "Üretim için kullanılır. Biyokütle Yakıcılar ve araçlar da güç için Misel kullanabilir."
+      "description": "Üretimde kullanılır. Biyokütle Yakıcılar ve araçlar da güç için Misel kullanabilir."
     },
     "Desc_FlowerPetals_C": {
       "name": "Çiçek Taç Yaprakları",
-      "description": "Üretim için kullanılır. Renkli yerel çiçek taç yaprakları."
+      "description": "Üretimde kullanılır. Renkli yerel çiçek taç yaprakları."
     },
     "Desc_Wood_C": {
       "name": "Odun",
-      "description": "Genellikle yakıt olarak kullanılır. Biyokütle Brülörleri ve araçlar güç için Odun kullanabilir."
+      "description": "Öncelikle yakıt olarak kullanılır. Biyokütle Brülörleri ve araçlar güç için Odun kullanabilir."
     },
     "Desc_GenericBiomass_C": {
       "name": "Biyokütle",
-      "description": "Genellikle yakıt olarak kullanılır. Biyokütle yakıcılar ve araçlar güç için kullanabilir. Biyokütle, ham biyolojik maddeden çok daha fazla enerji verimliliğine sahiptir."
+      "description": "Öncelikle yakıt olarak kullanılır. Biyokütle yakıcılar ve araçlar güç için kullanabilir. Biyokütle, ham biyolojik maddeden çok daha fazla enerji verimliliğine sahiptir.",
+      "schemas": [
+        {
+          "name": "Biyokütle (Miselyum)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "Biyokütle (Odun)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biyokütle (Uzaylı Proteini)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biyokütle (Yaprak)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Sıkıştırılmış Kömür",
-      "description": "Kömüre göre çok daha verimli bir alternatif. Araçlar ve Kömürle Çalışan Jeneratörler için yakıt olarak kullanılır."
+      "description": "Kömüre göre çok daha verimli bir alternatif. Araçlar ve Kömürle Çalışan Jeneratörler için yakıt olarak kullanılır.",
+      "schemas": [
+        {
+          "name": "Alternatif: Sıkıştırılmış Kömür",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "1::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "Roket Yakıtı",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "İyonize Yakıt",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Alternatif: Karanlık İyon Yakıtı",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Alternatif: Nitro Roket Yakıtı",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "Paketlenmiş Petrol",
-      "description": "Alternatif nakliyat için paketlenmiş Ham Petrol. Araç yakıtı olarak kullanılabilir."
+      "description": "Alternatif nakliyat için paketlenmiş Ham Petrol. Araç yakıtı olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Petrol",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "Paketlenmiş Ağır Petrol Kalıntısı",
-      "description": "Alternatif nakliyat için paketlenmiş Ağır Petrol Kalıntısı. Araç yakıtı olarak kullanılabilir."
+      "description": "Alternatif nakliyat için paketlenmiş Ağır Petrol Kalıntısı. Araç yakıtı olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Ağır Petrol Kalıntısı",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "Katı Biyoyakıt",
-      "description": "Katı biyoyakıtın en verimli hali. Testere için yakıt olarak kullanılabilir."
+      "description": "Katı biyoyakıtın en verimli hali. Testere için yakıt olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Katı Biyoyakıt",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "Paketlenmiş Yakıt",
-      "description": "Alternatif taşımacılık için paketlenmiş yakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir."
+      "description": "Alternatif taşımacılık için paketlenmiş yakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Yakıt",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "Alternatif: Seyreltilmiş Paketlenmiş Yakıt",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "Paketlenmiş Sıvı Biyoyakıt",
-      "description": "Alternatif taşımacılık için paketlenmiş Sıvı Biyoyakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir."
+      "description": "Alternatif taşımacılık için paketlenmiş Sıvı Biyoyakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Sıvı Biyoyakıt",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "Paketlenmiş Turboyakıt",
-      "description": "Alternatif taşımacılık için paketlenmiş Turbo Yakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir."
+      "description": "Alternatif taşımacılık için paketlenmiş Turbo Yakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Turboyakıt",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
       "name": "Paketlenmiş Roket Yakıtı",
-      "description": "Alternatif taşıma için paketlenmiş Roket Yakıtı. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir."
+      "description": "Alternatif taşıma için paketlenmiş Roket Yakıtı. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş Roket Yakıtı",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
       "name": "Paketlenmiş İyonize Yakıt",
-      "description": "Alternatif taşıma için paketlenmiş İyonize Yakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir."
+      "description": "Alternatif taşıma için paketlenmiş İyonize Yakıt. Araçlar ve Sırt Roketi için yakıt olarak kullanılabilir.",
+      "schemas": [
+        {
+          "name": "Paketlenmiş İyonize Yakıt",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Uranyum Yakıt Çubuğu",
-      "description": "Nükleer Enerji Santralleri için yakıt olarak kullanılır. Dikkat: Tüketildiğinde radyoaktif Uranyum Atığı üretir. Uyarı: Ortalama derecede radyoaktiftir."
+      "description": "Nükleer Enerji Santralleri için yakıt olarak kullanılır. Dikkat: Tüketildiğinde radyoaktif Uranyum Atığı üretir. Dikkat: Orta Derecede Radyoaktif.",
+      "schemas": [
+        {
+          "name": "Uranyum Yakıt Çubuğu",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternatif: Uranyum Yakıt Birimi",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Plütonyum Yakıt Çubuğu",
-      "description": "Nükleer Enerji Santralleri için yakıt olarak kullanılır. Dikkat: Tüketildiğinde radyoaktif Plütonyum Atığı üretir. Dikkat: YÜKSEK DERECEDE Radyoaktiftir."
+      "description": "Nükleer Enerji Santralleri için yakıt olarak kullanılır. Dikkat: Tüketildiğinde radyoaktif Plütonyum Atığı üretir. Dikkat: YÜKSEK DERECEDE Radyoaktiftir.",
+      "schemas": [
+        {
+          "name": "Plütonyum Yakıt Çubuğu",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternatif: Plütonyum Yakıt Hücresi",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "Barut",
-      "description": "Basit patlayıcıların üretiminde sıklıkla kullanılan patlayıcı barut."
+      "description": "Basit patlayıcıların üretiminde sıklıkla kullanılan patlayıcı barut.",
+      "schemas": [
+        {
+          "name": "Barut",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "Alternatif: İnce Barut",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "Dumansız Barut",
-      "description": "Modern silahların üretiminde sıklıkla kullanılan patlayıcı barut."
+      "description": "Modern silahların üretiminde sıklıkla kullanılan patlayıcı barut.",
+      "schemas": [
+        {
+          "name": "Dumansız Barut",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "Gaz Filtresi",
-      "description": "Gaz Maskesi ile kullanıldığında havadaki toksinleri ve kirleticileri filtreler."
+      "description": "Gaz Maskesi ile kullanıldığında havadaki toksinleri ve kirleticileri filtreler.",
+      "schemas": [
+        {
+          "name": "Gaz Filtresi",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Renk Fişeği",
@@ -487,107 +2541,370 @@
     },
     "Desc_HazmatFilter_C": {
       "name": "İyot Yüklü Filtre",
-      "description": "Hazmat Suit ile kullanıldığında radyoaktif partikülleri emer."
+      "description": "Hazmat Suit ile kullanıldığında radyoaktif partikülleri emer.",
+      "schemas": [
+        {
+          "name": "İyot Yüklü Filtre",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
-      "name": "Demir Mermi",
-      "description": "Kendini savunma amacıyla İnşaat Demiri Tabancası kullanılarak vurulabilir."
+      "name": "Demir Silahı Mermisi",
+      "description": "Kendini savunma amacıyla İnşaat Demiri Tabancası kullanılarak vurulabilir.",
+      "schemas": [
+        {
+          "name": "Demir Silahı Mermisi",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
-      "name": "Sersemleten Demir Mermi",
-      "description": "Çarpma anında hedefe elektrik vererek kısa süreliğine sersemletir. Sersemletme Süresi: 5 saniye"
+      "name": "Sersemleten Çubuk",
+      "description": "Çarpma anında hedefe elektrik vererek kısa süreliğine sersemletir. Sersemletme Süresi: 5 saniye",
+      "schemas": [
+        {
+          "name": "Sersemleten Çubuk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
-      "name": "Dağılan Demir Mermi",
-      "description": "Vurulduğunda kırıklar, geniş yayılmış ancak sınırlı menzile sahip ölümcül döküntüler fırlatır."
+      "name": "Dağılan Çubuk",
+      "description": "Vurulduğunda kırıklar, geniş yayılmış ancak sınırlı menzile sahip ölümcül döküntüler fırlatır.",
+      "schemas": [
+        {
+          "name": "Dağılan Çubuk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
-      "name": "Patlayıcı Demir Mermi",
-      "description": "Vurduğu hedefte patlayarak ağır hasar verir."
+      "name": "Patlayıcı Çubuk",
+      "description": "Vurduğu hedefte patlayarak ağır hasar verir.",
+      "schemas": [
+        {
+          "name": "Patlayıcı Çubuk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "Tüfek Cephanesi",
-      "description": "Egemenlik kurmakta kullanıma uygun standart Tüfek cephanesi."
+      "description": "Egemenlik kurmakta kullanıma uygun standart Tüfek cephanesi.",
+      "schemas": [
+        {
+          "name": "Tüfek Cephanesi",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Güdümlü Tüfek Cephanesi",
-      "description": "Bu mühimmatta bulunan mermi yönlendirme sistemi, nişangah alanı içindeki herhangi bir hedefi doğru bir şekilde vurmasını sağlar. Özellikle çevik tehditlerle uğraşırken veya düzgün nişan alma zahmetine katlanamayan Öncüler için kullanışlıdır."
+      "description": "Bu mühimmatta bulunan mermi yönlendirme sistemi, nişangah alanı içindeki herhangi bir hedefi doğru bir şekilde vurmasını sağlar. Özellikle çevik tehditlerle uğraşırken veya düzgün nişan alma zahmetine katlanamayan Öncüler için kullanışlıdır.",
+      "schemas": [
+        {
+          "name": "Güdümlü Tüfek Cephanesi",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "Turbo Tüfek Cephanesi",
-      "description": "Hafif, kompakt ve uçucu. Bu mermiler, isabetlilik pahasına aşırı kapasite ve atış hızı sağlar."
+      "description": "Hafif, kompakt ve uçucu. Bu mermiler, isabetlilik pahasına aşırı kapasite ve atış hızı sağlar.",
+      "schemas": [
+        {
+          "name": "Turbo Tüfek Cephanesi",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "Turbo Tüfek Cephanesi",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "Nobelisk",
-      "description": "Kayaları, bitki örtüsünü ve diğer engelleri temizlemek için basit bir patlayıcı."
+      "description": "Kayaları, bitki örtüsünü ve diğer engelleri temizlemek için basit bir patlayıcı.",
+      "schemas": [
+        {
+          "name": "Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "Gaz Nobeliski",
-      "description": "Normal bir patlama yerine ölümcül bir gaz bulutu oluşturur."
+      "description": "Normal bir patlama yerine ölümcül bir gaz bulutu oluşturur.",
+      "schemas": [
+        {
+          "name": "Gaz Nobeliski",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "Darbe Nobeliski",
-      "description": "Normal bir patlama yerine güçlü bir şok dalgası oluşturur."
+      "description": "Normal bir patlama yerine güçlü bir şok dalgası oluşturur.",
+      "schemas": [
+        {
+          "name": "Darbe Nobeliski",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "Dağılan Nobelisk",
-      "description": "Birden fazla küçük patlamaya dönüşür. Geniş alanları bitki örtüsünden ve diğer rahatsızlıklardan temizlemek için pratiktir."
+      "description": "Birden fazla küçük patlamaya dönüşür. Geniş alanları bitki örtüsünden ve diğer rahatsızlıklardan temizlemek için pratiktir.",
+      "schemas": [
+        {
+          "name": "Dağılan Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "Nükleer Nobelisk",
-      "description": "Büyük bir patlama oluşturmak için nükleer fisyon reaksiyonu kullanır. UYARI: Patlatmadan önce tüm FICSIT mallarının patlama alanının dışında olduğuna emin olun."
+      "description": "Büyük bir patlama oluşturmak için nükleer fisyon reaksiyonu kullanır. UYARI: Patlamadan önce tüm FICSIT mülklerinin patlama bölgesinden uzak olduğundan emin olun.",
+      "schemas": [
+        {
+          "name": "Nükleer Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Elektromanyetik Kontrol Çubuğu",
-      "description": "Elektromanyetizma yoluyla güç çıkışını düzenler."
+      "description": "Elektromanyetizma yoluyla güç çıkışını düzenler.",
+      "schemas": [
+        {
+          "name": "Elektromanyetik Kontrol Çubuğu",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "Alternatif: Elektromanyetik Bağlantı Çubuğu",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
       "name": "Kaplanmış Uranyum Hücresi",
-      "description": "Nükleer Enerji üretimi için Uranyum Yakıt Çubukları üretmek için kullanılır. Uranyum Cevherinden yapılmıştır. Dikkat: Hafif Radyoaktiftir."
+      "description": "Nükleer Enerji üretimi için Uranyum Yakıt Çubukları üretmek için kullanılır. Uranyum Cevherinden yapılmıştır. Dikkat: Hafif Radyoaktiftir.",
+      "schemas": [
+        {
+          "name": "Kaplanmış Uranyum Hücresi",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Alternatif: Doldurulmuş Uranyum Hücresi",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
       "name": "Fisil Olmayan Uranyum",
-      "description": "Uranyum-238 izotopu fisil değildir, yani nükleer fisyon için kullanılamaz. Ancak Parçacık Hızlandırıcıda bölünebilir Plütonyuma dönüştürülebilir. Dikkat: Hafif Radyoaktiftir."
+      "description": "Uranyum-238 izotopu fisil değildir, yani nükleer fisyon için kullanılamaz. Ancak Parçacık Hızlandırıcıda bölünebilir Plütonyuma dönüştürülebilir. Dikkat: Hafif Radyoaktiftir.",
+      "schemas": [
+        {
+          "name": "Fisil Olmayan Uranyum",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Alternatif: Verimli Uranyum",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Plütonyum Paketi",
-      "description": "Parçacık Hızlandırıcıda kırılgan olmayan Uranyumun dönüştürülmesi yoluyla üretilir. Plütonyum Yakıt Çubukları için Kaplı Plütonyum Hücreleri üretmek için kullanılır. Güç Tüketimi: 250-750 MW (ortalama 500 MW). Uyarı: Ortalama derecede radyoaktiftir."
+      "description": "Parçacık Hızlandırıcıda kırılgan olmayan Uranyumun dönüştürülmesi yoluyla üretilir. Plütonyum Yakıt Çubukları için Kaplı Plütonyum Hücreleri üretmek için kullanılır. Power Usage: 250-750 MW (500 MW average). Dikkat: Orta Derecede Radyoaktif.",
+      "schemas": [
+        {
+          "name": "Plütonyum Paketi",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "Kaplanmış Plütonyum Hücresi",
-      "description": "Betonla kaplanmış Plütonyum Peletleri. Nükleer Enerji üretimi için Plütonyum Yakıt Çubukları üretmek için kullanılır. Güç Tüketimi: 250-750 MW (ortalama 500 MW). Caution: Moderately Radioactive."
+      "description": "Plutonium Pellets encased in concrete. Used to produce Plutonium Fuel Rods for Nuclear Power production. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Kaplanmış Plütonyum Hücresi",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Alternatif: Hızlı Plütonyum Hücresi",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonyum",
-      "description": "Bu materyalin kullanımı ve üretimi kesinlikle yasaktır. Dünya'da yani. Uzayda kural yoktur, sadece verimlilik vardır. Güç Tüketimi: 500-1500 MW (ortalama 1000 MW). Uyarı: Ortalama derecede radyoaktiftir."
+      "description": "Bu materyalin kullanımı ve üretimi kesinlikle yasaktır. Dünya'da yani. Uzayda kural yoktur, sadece verimlilik vardır. Güç Kullanımı: 500-1500 MW (ortalama 1000 MW). Dikkat: Orta Derecede Radyoaktif.",
+      "schemas": [
+        {
+          "name": "Ficsonyum",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Ficsonium Yakıt Çubuğu",
-      "description": "Nükleer Enerji Santralleri için yakıt olarak kullanılır. FICSIT'i haritaya koyan güç kaynağı. Tam anlamıyla. Krater hala orada. Uyarı: Ortalama derecede radyoaktiftir."
+      "description": "Nükleer Enerji Santralleri için yakıt olarak kullanılır. FICSIT'i haritaya koyan güç kaynağı. Tam anlamıyla. Krater hala orada. Dikkat: Orta Derecede Radyoaktif.",
+      "schemas": [
+        {
+          "name": "Ficsonium Yakıt Çubuğu",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "Uranyum Atığı",
-      "description": "Bir Nükleer Enerji Santralinde Uranyum Yakıt Çubuklarının tüketilmesinin yan ürünü. Bölünmez Uranyum çıkarılabilir. Dikkatli kullanın. Dikkat: YÜKSEK DERECEDE Radyoaktiftir."
+      "description": "Bir Nükleer Enerji Santralinde Uranyum Yakıt Çubuklarının tüketilmesinin yan ürünü. Bölünmez Uranyum çıkarılabilir. Dikkatli kullanın. Dikkat: YÜKSEK DERECEDE Radyoaktiftir.",
+      "schemas": [
+        {
+          "name": "Uranyum Atığı",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "Plütonyum Atığı",
-      "description": "Bir Nükleer Enerji Santralinde Plütonyum Yakıt Çubuklarının tüketilmesinin yan ürünü. Güvenli bir yerde saklanmalıdır. Dikkatli kullanın. Dikkat: SON DERECE Radyoaktiftir."
+      "description": "Bir Nükleer Enerji Santralinde Plütonyum Yakıt Çubuklarının tüketilmesinin yan ürünü. Güvenli bir yerde saklanmalıdır. Dikkatli kullanın. Dikkat: SON DERECE Radyoaktiftir.",
+      "schemas": [
+        {
+          "name": "Plütonyum Atığı",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
-      "name": "Mavi Güç Sümüklüböceği",
+      "name": "Mavi Güç Salyangozu",
       "description": "Bilinmeyen zayıf bir güç yayan garip bir sümüklü böcek."
     },
     "Desc_Crystal_mk2_C": {
-      "name": "Sarı Güç Sümüklüböceği",
+      "name": "Sarı Güç Salyangozu",
       "description": "Bilinmeyen bir güç yayan garip bir sümüklü böcek."
     },
     "Desc_Crystal_mk3_C": {
-      "name": "Mor Güç Sümüklüböceği",
+      "name": "Mor Güç Salyangozu",
       "description": "Bilinmeyen bir güç yayan garip bir salyangoz."
     },
     "Desc_CrystalShard_C": {
       "name": "Güç Parçası",
-      "description": "Güç salyangozu mukusu katı kristal benzeri bir parçaya sıkıştırılmış. Garip bir güç yayar."
+      "description": "Güç salyangozu mukusu katı kristal benzeri bir parçaya sıkıştırılmış. Garip bir güç yayar.",
+      "schemas": [
+        {
+          "name": "Güç Parçası (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Güç Parçası (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Güç Parçası (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Sentetik Güç Parçası",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT Kupon",
@@ -595,51 +2912,180 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "Akıllı Kaplama",
-      "description": "Proje Parçası #1. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin."
+      "description": "Proje Bölümü #1. Proje Montajının aşamalarını tamamlamak için Uzay Asansörü ile gemiyi yolla.",
+      "schemas": [
+        {
+          "name": "Akıllı Kaplama",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Alternatif: Plastik Akıllı Kaplama",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
       "name": "Çok Amaçlı Çerçeve",
-      "description": "Proje Parçası #2. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin."
+      "description": "Proje Bölümü #2. Proje Montajının aşamalarını tamamlamak için Uzay Asansörü ile gemiyi yolla.",
+      "schemas": [
+        {
+          "name": "Çok Amaçlı Çerçeve",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Alternatif: Esnek Çerçeve",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
       "name": "Otomatik Kablolama",
-      "description": "Proje Parçası #3. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin."
+      "description": "Proje Bölümü #3. Proje Montajının aşamalarını tamamlamak için Uzay Asansörü ile gemiyi yolla.",
+      "schemas": [
+        {
+          "name": "Otomatik Kablolama",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Alternatif: Otomatik Seri Kablolama",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Modüler Motor",
-      "description": "Proje Parçası #4. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin."
+      "description": "Proje Bölümü #4. Proje Montajının aşamalarını tamamlamak için Uzay Asansörü ile gemiyi yolla.",
+      "schemas": [
+        {
+          "name": "Modüler Motor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Uyarlanabilir Kontrol Birimi",
-      "description": "Proje Parçası #5. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin."
+      "description": "Proje Bölümü #5. Proje Montajının aşamalarını tamamlamak için Uzay Asansörü ile gemiyi yolla.",
+      "schemas": [
+        {
+          "name": "Uyarlanabilir Kontrol Birimi",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Montaj Yönetim Sistemi",
-      "description": "Proje Parçası #6. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin. Bu son derece hızlı ve hassas bilgi işlem sistemi, Montaj Projesini yönlendirmek için özel olarak tasarlanmıştır: Montaj Aşaması."
+      "description": "Proje Bölüm #6. Montaj Projesi aşamalarını tamamlamak için Uzay Asansörü aracılığıyla gemi. Bu son derece hızlı ve hassas bilgi işlem sistemi, Montaj Projesini yönlendirmek için özel olarak tasarlanmıştır: Montaj Aşaması.",
+      "schemas": [
+        {
+          "name": "Montaj Yönetim Sistemi",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Manyetik Alan Jeneratörü",
-      "description": "Proje Parçası #7. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin. Bu modüler jeneratörler, güçlü ve kolayca genişletilebilir bir manyetik alan üretmek için süper iletken mıknatıslar ve büyük miktarda elektrik kullanır."
+      "description": "Proje Bölüm #7. Montaj Projesinin aşamalarını tamamlamak için Uzay Asansörü aracılığıyla gemiyi yolla. Bu modüler jeneratörler, güçlü ve kolayca genişletilebilir bir manyetik alan üretmek için süper iletken mıknatıslar ve büyük miktarda elektrik kullanır.",
+      "schemas": [
+        {
+          "name": "Manyetik Alan Jeneratörü",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Termal İtici Roket",
-      "description": "Proje Parçası #8. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin. Montaj Projesi'ni harekete geçirmek için gereken yüksek basınçlı plazmayı üretmek için aşırı ısı kullanır."
+      "description": "Proje Bölümü #8. Montaj Projesi'nin aşamalarını tamamlamak için Uzay Asansörü ile gönderilir. Montaj Projesi'ni harekete geçirmek için gereken yüksek basınçlı plazmayı üretmek için aşırı ısı kullanır.",
+      "schemas": [
+        {
+          "name": "Termal İtici Roket",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Nükleer Makarna",
-      "description": "Proje Parçası #9. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin. Güç Tüketimi: 500-1500 MW (ortalama 1000 MW). Nükleer Makarna, aşırı basınç proton ve elektronları nötronlara dönüştürdüğünde oluşan son derece yoğun dejenere maddedir. Nötron yıldızlarının kabuğunda doğal olarak var olduğu teorize edilmektedir."
+      "description": "Proje Bölüm #9. Montaj Projesi'nin aşamalarını tamamlamak için Uzay Asansörü ile gemi. Güç Kullanımı: 500-1500 MW (ortalama 1000 MW). Nükleer Makarna, aşırı basınç proton ve elektronları nötronlara dönüştürdüğünde oluşan son derece yoğun dejenere maddedir. Nötron yıldızlarının kabuğunda doğal olarak var olduğu teorize edilmektedir.",
+      "schemas": [
+        {
+          "name": "Nükleer Makarna",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Biyokimyasal Heykeltıraş",
-      "description": "Proje Parçası #10. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin. Rakiplerinin yıllar ötesinde olan bu en üst düzey 3D yazıcı, sentetik biyolojik kaynakların üretimi için kullanılıyor."
+      "description": "Proje Bölümü #10. Montaj Projesi'nin aşamalarını tamamlamak için Uzay Asansörü ile gönderin. Rakiplerinin yıllar ötesinde olan bu en üst düzey 3D yazıcı, sentetik biyolojik kaynakların üretimi için kullanılıyor.",
+      "schemas": [
+        {
+          "name": "Biyokimyasal Heykeltıraş",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Balistik Warp Sürücüsü",
-      "description": "Proje Parçası #11. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin. Warp Sürücülerinin harekete geçmesi için büyük miktarda güç gerekiyor, bu nedenle onları roketlere bağlamak mantıklı bir sonraki adımdı. Ayrıca, gözlemciler etkinleştirme sırasında Warp Sürücülerinden daha da uzaklaştırıldığında sonuçlar büyük ölçüde iyileşti."
+      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation.",
+      "schemas": [
+        {
+          "name": "Balistik Warp Sürücüsü",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "YZ Genişleme Sunucusu",
-      "description": "Proje Parçası #12. Proje Montajının aşamalarını tamamlamak için uzay asansörü ile birlikte gönderin. Güç Kullanımı: 0-2000 MW (1000MW ortalama). Büyüme, başarıyı ölçtüğümüz metriktir."
+      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success.",
+      "schemas": [
+        {
+          "name": "YZ Genişleme Sunucusu",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -719,7 +3165,7 @@
       "name": "Uzaylı Güç Arttırıcı"
     },
     "Build_TradingPost_C": {
-      "name": "Merkez"
+      "name": "HUB"
     },
     "Build_Mam_C": {
       "name": "MAM"
@@ -740,7 +3186,7 @@
       "name": "AVESOME Parçalayıcı"
     },
     "Build_ResourceSinkShop_C": {
-      "name": "AWESOME Mağaza"
+      "name": "AVESOME Mağaza"
     },
     "Build_WorkBench_C": {
       "name": "Çalışma Tezgahı"
@@ -767,10 +3213,10 @@
       "name": "Endüstriyel Sıvı Tankı"
     },
     "Build_CentralStorage_C": {
-      "name": "Boyutlararası Depo Yükleyici"
+      "name": "Boyutlu Depo Yükleyici"
     },
     "Build_StackableShelf_C": {
-      "name": "Sade Raf Ünitesi"
+      "name": "Basic Shelf Unit"
     },
     "Build_TruckStation_C": {
       "name": "Kamyon İstasyonu"
@@ -779,7 +3225,7 @@
       "name": "Fluid Truck Station"
     },
     "Build_DroneStation_C": {
-      "name": "Drone Limanı"
+      "name": "İHA İskelesi"
     },
     "Build_TrainDockingStation_C": {
       "name": "Yük Platformu"

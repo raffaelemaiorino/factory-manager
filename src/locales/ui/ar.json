@@ -827,6 +827,25 @@
     "backspaceAria": "حذف رقم",
     "clipboardAria": "الحافظة",
     "copy": "نسخ",
-    "paste": "لصق"
+    "paste": "لصق",
+    "mcTitle": "مسح الذاكرة",
+    "mrTitle": "استرجاع الذاكرة",
+    "mPlusTitle": "إضافة إلى الذاكرة",
+    "mMinusTitle": "طرح من الذاكرة",
+    "msTitle": "حفظ في الذاكرة"
+  },
+  "splash": {
+    "preparing": "جارٍ تجهيز البيانات…"
+  },
+  "boot": {
+    "failedTitle": "تعذر تشغيل Factory Manager"
+  },
+  "dialogs": {
+    "allFiles": "كل الملفات",
+    "exportPng": "تصدير شجرة PNG",
+    "exportProduction": "تصدير مخطط الإنتاج",
+    "importProduction": "استيراد مخطط الإنتاج",
+    "exportEnergy": "تصدير مخطط الطاقة",
+    "importEnergy": "استيراد مخطط الطاقة"
   }
 }

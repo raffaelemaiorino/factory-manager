@@ -13,7 +13,7 @@ const { SCIM_LOCALES } = require('./seeds/scim-locales');
 const DEFAULT_LOCALE = 'it'; // baseline catalog language (seed source names)
 const UI_DEFAULT_LOCALE = 'en';
 const FALLBACK_LOCALES = ['en', 'it'];
-const I18N_SEED_VERSION = 4;
+const I18N_SEED_VERSION = 5;
 const META_LOCALE = 'locale';
 const META_I18N_SEED = 'i18n_seed_version';
 
@@ -387,6 +387,13 @@ function seedBuildingCategoriesFromSeed(db, categories, locale = DEFAULT_LOCALE)
   }
 }
 
+function lookupSchemaIdByFingerprint(byFingerprint, fingerprint) {
+  if (byFingerprint.has(fingerprint)) return byFingerprint.get(fingerprint);
+  if (fingerprint.startsWith('0::')) return byFingerprint.get(`1::${fingerprint.slice(3)}`) || null;
+  if (fingerprint.startsWith('1::')) return byFingerprint.get(`0::${fingerprint.slice(3)}`) || null;
+  return null;
+}
+
 function schemaFingerprintFromParts({ is_alternative, building_slug, inputs, outputs }) {
   const fmt = (list) =>
     (list || [])
@@ -483,9 +490,9 @@ function applyLocalePack(db, pack) {
     const { byFingerprint, bySortOrder } = buildDbSchemaFingerprintMap(db, item.id);
     for (const schemaDef of entry.schemas) {
       if (!schemaDef?.name) continue;
-      const schemaId =
-        (schemaDef.fingerprint && byFingerprint.get(schemaDef.fingerprint)) ||
-        bySortOrder.get(Number(schemaDef.sort_order));
+      const schemaId = schemaDef.fingerprint
+        ? lookupSchemaIdByFingerprint(byFingerprint, schemaDef.fingerprint)
+        : bySortOrder.get(Number(schemaDef.sort_order));
       if (!schemaId) continue;
       upsertSchemaTranslation(db, schemaId, locale, { name: schemaDef.name });
       schemas++;

@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/fa/items",
     "buildings": "https://satisfactory-calculator.com/fa/buildings"
   },
-  "importedAt": "2026-07-20T19:06:44.710Z",
+  "importedAt": "2026-12-26T20:02:26.425Z",
   "itemCategories": {
     "minerali": "سنگ معدن",
     "lingotti": "شمش ها",
@@ -39,375 +39,2217 @@
   "items": {
     "Desc_Stone_C": {
       "name": "سنگ آهک",
-      "description": "برای ساخت و ساز استفاده میشود. A basic resource primarily used for stable Foundations."
+      "description": "برای ساخت و ساز استفاده میشود. یک المان پایه برای ساخت فوندانسیون های مستحکم.",
+      "schemas": [
+        {
+          "name": "سنگ آهن (سولفور)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:2:0::stone:12:0"
+        }
+      ]
     },
     "Desc_OreIron_C": {
       "name": "سنگ آهن",
-      "description": "برای ساخت و ساز استفاده میشود. مهمترین منابع اولیه."
+      "description": "برای ساخت و ساز استفاده میشود. ضروریترین منبع اولیه برای ساخت و ساز.",
+      "schemas": [
+        {
+          "name": "سنگ آهن ( سنگ آهک)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|stone:24:0::ore-iron:12:0"
+        }
+      ]
     },
     "Desc_OreCopper_C": {
       "name": "سنگ مس",
-      "description": "برای ساخت و ساز استفاده میشود. A basic resource primarily used for electricity."
+      "description": "برای ساخت و ساز استفاده میشود. یک المان پایه برای ساخت تجهیزات الکترونیکی.",
+      "schemas": [
+        {
+          "name": "سنگ مس (سولفور)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|sulfur:12:0::ore-copper:12:0"
+        },
+        {
+          "name": "سنگ مس (کوارتز)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:10:0::ore-copper:12:0"
+        }
+      ]
     },
     "Desc_OreGold_C": {
       "name": "سنگ کاتریم",
-      "description": "Smelted into Caterium Ingots, which are primarily used for advanced electronics."
+      "description": "میتوان آن را برای ساخت شمش های کاتریم ذوب کرد. از کاتریم عموما برای ساخت تجهیزات الکترونیک پیشرفته استفاده میشود.",
+      "schemas": [
+        {
+          "name": "سنگ کاتریم (مس)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:15:0::ore-gold:12:0"
+        },
+        {
+          "name": "سنگ کاتریم (کوارتز)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|raw-quartz:12:0::ore-gold:12:0"
+        }
+      ]
     },
     "Desc_Coal_C": {
       "name": "ذغال سنگ",
-      "description": "Mainly used as fuel for vehicles & Coal-Powered Generators, or in Steel production."
+      "description": "عموما بعنوان سوخت برای وسایل نقلیه و ژنراتور های ذغال سنگ، یا برای تولیدات فولاد استفاده میشود.",
+      "schemas": [
+        {
+          "name": "ذغال سنگ (آهن)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        },
+        {
+          "name": "ذغال سنگ (سنگ آهک)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        },
+        {
+          "name": "روش دیگر: ذغال چوب",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "روش دیگر: زیست ذغال",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
-      "name": "سنگ کوارتز",
-      "description": "Can be processed into Quartz Crystals and Silica, which both offer a variety of applications."
+      "name": "کوارتز خام",
+      "description": "میتوان آن را به کریستال کوارتز و سیلیکا تبدیل کرد، هر دوی این مواد کاربرد های خاص خود را دارند.",
+      "schemas": [
+        {
+          "name": "کوارتز خام (بایوکسیت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::raw-quartz:12:0"
+        },
+        {
+          "name": "کوارتز خام (ذغال سنگ)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:24:0::raw-quartz:12:0"
+        }
+      ]
     },
     "Desc_Sulfur_C": {
       "name": "سولفور",
-      "description": "Primarily used to produce Black Powder."
+      "description": "عموما برای ساخت باروت از آن استفاده میشود.",
+      "schemas": [
+        {
+          "name": "سولفور (آهن)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:30:0::sulfur:12:0"
+        },
+        {
+          "name": "سولفور (ذغال سنگ)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|coal:20:0::sulfur:12:0"
+        }
+      ]
     },
     "Desc_OreBauxite_C": {
       "name": "بایوکسیت",
-      "description": "Used to produce Alumina, which can be further refined into the Aluminum Scrap required to produce Aluminum Ingots."
+      "description": "برای ساخت آلومینیا استفاده میشود. میتوان از آلومینیا برای ساخت قطعات آلومینیومی مورد استفاده در ساخت شمش های آلومینیوم استفاده کرد.",
+      "schemas": [
+        {
+          "name": "بایوکسیت (مس)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-copper:18:0::ore-bauxite:12:0"
+        },
+        {
+          "name": "بایوکسیت (کاتریم)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:15:0::ore-bauxite:12:0"
+        }
+      ]
     },
     "Desc_SAM_C": {
       "name": "SAM",
-      "description": "Strange Alien Matter, commonly referred to as SAM, doesn't seem to follow the known laws of physics. It whispers of new possibilities."
+      "description": "ماده عجیب بیگانه ، که عموما تحت نام تجاری SAM شناخته میشود، از آنجایی که از قوانین شناخته شده فیزیک پیروی نمیکند میتوان نوای نوآوری های جدید را از سمت آن شنید."
     },
     "Desc_OreUranium_C": {
       "name": "اورانیوم",
-      "description": "A radioactive element. برای ساخت اورانیوم پوشش دار جهت ساخت میله های سوخت اورانیومی استفاده میشود. اخطار: سطح تششع متوسط."
+      "description": "یک المان رادیواکتویته. جهت ساخت سلول های اورانیومی محفوظ در راستای تولید میل سوخت های اورانیوم استفاده میشود. هشدار: میزان رادیواکتویتیه بالا.",
+      "schemas": [
+        {
+          "name": "سنگ اورانیوم ( بایوکسیت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:48:0::ore-uranium:12:0"
+        }
+      ]
     },
     "Desc_IronIngot_C": {
       "name": "شمش آهن",
-      "description": "Used for crafting the most basic parts."
+      "description": "برای ساخت قطعات خیلی ابتدایی استفاده میشود.",
+      "schemas": [
+        {
+          "name": "شمش آهن",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
+          "name": "روش دیگر: شمش آلیاژ آهن",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
+        },
+        {
+          "name": "روش دیگر: شمش آهن ابتدایی",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
+        },
+        {
+          "name": "روش دیگر: شمش آهن خالص",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
+        },
+        {
+          "name": "روش دیگر: شمش آهن شسته شده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
+        }
+      ]
     },
     "Desc_CopperIngot_C": {
       "name": "شمش مس",
-      "description": "Used for crafting the most basic parts."
+      "description": "برای ساخت قطعات خیلی ابتدایی استفاده میشود.",
+      "schemas": [
+        {
+          "name": "شمش مس",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "روش دیگر: شمش آلیاژ مس",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "روش دیگر: شمش مس تمپر شده",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        },
+        {
+          "name": "روش دیگر: شمش مس خالص",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        },
+        {
+          "name": "روش دیگر: شمش مس شسته شده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
       "name": "شمش کاتریم",
-      "description": "Smelted from Caterium Ore. Primarily used for advanced electronics."
+      "description": "از ذوب شدن سنگ کاتریم ساخته میشود. عموما برای ساخت تجهیزات الکترونیک پیشرفته استفاده میشود.",
+      "schemas": [
+        {
+          "name": "شمش کاتریم",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "روش دیگر: شمش کاتریم تمپر شده",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        },
+        {
+          "name": "روش دیگر: شمش کاتریم خالص",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        },
+        {
+          "name": "روش دیگر: شمش کاتریم شسته شده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "شمش فولاد",
-      "description": "Smelted from a combination of Iron Ore and Coal. Can be made into several parts used in building construction."
+      "description": "با استفاده از ترکیب ذوب شده سنگ آهن و کربن ساخته میشود. میتوان برای ساخت چندین قطعه متنوع در جهت ساخت سازه ها از آن استفاده کرد.",
+      "schemas": [
+        {
+          "name": "شمش فولاد",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
+          "name": "روش دیگر: شمش فولاد جامد",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
+        },
+        {
+          "name": "روش دیگر: شمش فولاد فشرده شده",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
+        },
+        {
+          "name": "روش دیگر: شمش کوک فولاد",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
+        }
+      ]
     },
     "Desc_AluminumIngot_C": {
       "name": "شمش آلومینیوم",
-      "description": "Smelted from Aluminum Scrap, which is refined from Alumina Solution. بیشتر برای تولید قطعات تخصصی مبتنی بر آلومینیوم استفاده می شود."
+      "description": "از ضایعات آلومینیوم ذوب شده حاصل شده از محلول آلومینا تصفیه شده بدست میاید. برای تولید قطعات تخصصی مبتنی بر آلومینیوم استفاده می‌شود.",
+      "schemas": [
+        {
+          "name": "شمش آلومینیوم",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
+        {
+          "name": "روش دیگر: شمش خالص آلومینیوم",
+          "is_alternative": 1,
+          "building_slug": "smelter",
+          "sort_order": 1,
+          "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
+        }
+      ]
     },
     "Desc_FicsiteIngot_C": {
-      "name": "Ficsite Ingot",
-      "description": "Produced by reconstructing other metals on a molecular level using Strange Alien Matter. Synthesized by FICSIT to be the perfect construction material, and used in the most high-end processes."
+      "name": "شمش Ficsite",
+      "description": "با بازسازی مولکولی سایر فلزات با استفاده از ماده عجیب بیگانه ساخته میشود. FICSIT آنرا بعنوان بهترین ماده برای ساخت و ساز سنتز کرده است و در بیشترین تکنولوژی های رده بالا استفاده میشود.",
+      "schemas": [
+        {
+          "name": "شمش Ficsite (آلومینیوم)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "شمش Ficsite (آهن)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "شمش Ficsite (کاتریم)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "بتن",
-      "description": "برای ساخت و ساز استفاده میشود. برای ساخت یک فوندانسیون پایدار مناسب است."
+      "description": "برای ساخت و ساز استفاه میشود. برای ساخت یک فوندانسیون پایدار مناسب است.",
+      "schemas": [
+        {
+          "name": "بتن",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
+        {
+          "name": "روش دیگر: بتن خیس",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
+        },
+        {
+          "name": "روش دیگر: بتن ریز",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
+        },
+        {
+          "name": "روش دیگر: بتن لاستیکی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
+        }
+      ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "کریستال کوارتز",
-      "description": "از سنگ کوارتز خام مشتق شده است. برای ساخت فناوری های پیشرفته راداری و صفحات پرکیفیت نمایشگر استفاده میشود."
+      "description": "از کوارتز خالص مشتق میشود. برای ساخت تکنولوژی های پیشرفته رادار و صفحه نمایش های با کیفیت استفاده میشود.",
+      "schemas": [
+        {
+          "name": "کریستال کوارتز",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "روش دیگر: خالص سازی کوارتز",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        },
+        {
+          "name": "روش دیگر: کریستال خالص کوارتز",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "روش دیگر: کریستال کوارتز ذوب شده",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        }
+      ]
     },
     "Desc_Silica_C": {
       "name": "سیلیکا",
-      "description": "Derived from Raw Quartz. Commonly used to create glass structures, in advanced refinement processes, and for alternative production of electronics."
+      "description": "از کوارتز خام مشتق شده است. عموما برای ساخت سازه های شیشه ایی،فرایند های پالایشی پیشرفته و تولیدات ثانویه الکترونیکی استفاده میشود.",
+      "schemas": [
+        {
+          "name": "سیلیکا",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "محلول آلومینیا",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "روش دیگر: سیلیکا ارزان",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "روش دیگر: سیلیکا تقطیر شده",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
-      "name": "پودر مس",
-      "description": "Ground-up Copper Ingots. The high natural density of Copper, combined with the granularity of the powder, makes this part perfect for producing Nuclear Pasta in the Particle Accelerator."
+      "name": "پورد مس",
+      "description": "شمش مس پودر شده. ترکیب چگالی بالای مس و ساخت آن به صورت پورد باعث شده است این ترکیب برای ساخت پاستای اتمی در دستگاه شتاب دهنده ذرات ایده آل باشد.",
+      "schemas": [
+        {
+          "name": "پورد مس",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "رزین پلیمر",
-      "description": "A by-product of Crude Oil refinement into Fuel. Commonly used to manufacture Plastic and Rubber."
+      "description": "یک محصول جانبی ناشی از پالایش و تبدیل نفت خام به سوخت. عموما برای ساخت لاستیک و پلاستیک ها استفاده میشود.",
+      "schemas": [
+        {
+          "name": "سوخت",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "روش دیگر: باقی مانده نفت سنگین",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "روش دیگر: رزین پلیمر",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_PetroleumCoke_C": {
-      "name": "کُک نفت",
-      "description": "برای ساخت و ساز استفاده میشود. یک ماده غنی کربنی که از پسماند های نفت سنگین بدست میاد. بعنوان جایگزین ضعیف تر ذغال سنگ از آن استفاده کرد."
+      "name": "کوک پترولیوم",
+      "description": "برای ساخت و ساز استفاده میشود. ماده معدنی غنی از کربن که از باقی مانده نفت خام مشتق شده است. بعنوان جایگزین ضعیف تر ذغال سنگ از آن استفاده کرد.",
+      "schemas": [
+        {
+          "name": "کوک پترولیوم",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
-      "name": "ضایعات آلومینیوم",
-      "description": "Refined from Alumina. Can be smelted into Aluminum Ingots for industrial usage."
+      "name": "خرده آلومینیوم",
+      "description": "از پالایش آلومینیا حاصل میشود. جهت مصارف صنعتی میتوان آن را به شمش های آلومینیوم تبدیل کرد.",
+      "schemas": [
+        {
+          "name": "خرده آلومینیوم",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "روش دیگر: خرده الکترود آلومینیوم",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "روش دیگر: خرده های فوری",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        }
+      ]
     },
     "Desc_AlienProtein_C": {
       "name": "پروتئین بیگانه",
-      "description": "Ground-up Alien Remains in a neat little package. جهت مصارف پزشکی و تحقیقاتی بر روی بیگانه ها استفاده میشود."
+      "description": "پروتئین چرخ شده بیگانه که در یک بسته بندی شیک عرضه شده است. برای تحقیق رو ارگانیسم های بیگانه و اهداف پزشکی استفاده میشود."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "کپسول DNA بیگانه",
-      "description": "Translates organic chemicals into readable alien genetic information. برای تحقیقات پیرامون ارگانیسم های بیگانه استفاده میشود. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons."
+      "description": "مواد شیمیایی ارگانیک را به اطلاعات ژنتیکی قابل درک ترجمه میکند. برای تحقیق بر روی ارگانیسم های بیگانه مورد استفاده قرار میگیرد. بیشتر پیشرفت کنید! علم قدرت است و همانا قدرت همان بهره وری است در بعدی بهتر. در صورت ارائه دادن کپسول DNA بیگانه به سینک باحال، شما به FICSIT دانش ارزانی میکنید و به خودتان کوپن های خرید.",
+      "schemas": [
+        {
+          "name": "کپسول DNA بیگانه",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
       "name": "آب",
-      "description": "این آبه."
+      "description": "آبه دیگه.",
+      "schemas": [
+        {
+          "name": "آب بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "اورانیوم غیر قابل شکافت",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "باتری",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "خرده آلومینیوم",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "روش دیگر: اورانیوم غنی شده",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 4,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        },
+        {
+          "name": "روش دیگر: خرده الکترود آلومینیوم",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 5,
+          "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
+        },
+        {
+          "name": "روش دیگر: خرده های فوری",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+        },
+        {
+          "name": "روش دیگر: سیلیکا تقطیر شده",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 7,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_LiquidOil_C": {
       "name": "نفت خام",
-      "description": "Refined into all kinds of Oil-based resources, like Fuel and Plastic."
+      "description": "میتوان آنرا به سایر مشتقات نفتی نظیر سوخت و پلاستیک پالایش کرد.",
+      "schemas": [
+        {
+          "name": "نفت بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "باقی مانده نفت سنگین",
-      "description": "محصول ثانویه تولیدات پلاستیک و چسب. میشه برای تولید سوخت و کوک نفتی ازش استفاده کرد."
+      "description": "یک تولید ثانویه ناشی از تولید لاستیک و پلاستیک. میتوان با پالایش بیشتر از آن سوخت و کوک پترولیوم ساخت.",
+      "schemas": [
+        {
+          "name": "باقی مانده نفت سنگین بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "لاستیک",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "پلاستیک",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "روش دیگر: باقی مانده نفت سنگین",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
+        },
+        {
+          "name": "روش دیگر: رزین پلیمر",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 4,
+          "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
+        }
+      ]
     },
     "Desc_LiquidFuel_C": {
       "name": "سوخت",
-      "description": "Can be used as-is to generate power, or packaged to be used as fuel for vehicles or the Jetpack."
+      "description": "میتوان به همین شکلی که هست بعنوان سوخت از آن استفاده کرد و یا از نسخه بسته بندی شده آن بعنوان سوخت وسایل نقلیه و یا جت پک استفاده نمود.",
+      "schemas": [
+        {
+          "name": "سوخت",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "سوخت بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "روش دیگر: سوخت رقیق شده",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
+        },
+        {
+          "name": "سوخت باقی مانده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidBiofuel_C": {
-      "name": "زیست‌سوخت مایع",
-      "description": "Liquid Biofuel can be used as-is to generate power, or packaged to be used as fuel for vehicles."
+      "name": "زیست سوخت مایع",
+      "description": "از زیست سوخت مایع میتوان به همین شکلی که هست برای تولید برق استفاده کرد و یا برای استفاده بعنوان سوخت وسایل نقلیه آنرا بسته بندی کرد.",
+      "schemas": [
+        {
+          "name": "زیست سوخت مایع",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        },
+        {
+          "name": "زیست سوخت مایع بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "سوخت توربو",
-      "description": "A more efficient alternative to Fuel. Can be used as-is to generate power, or packaged to be used as fuel for vehicles."
+      "description": "یک سوخت بهینه تر ، میتوان به همین شکلی که هست برای تولید برق از آن استفاده کرد و یا برای استفاده بعنوان سوخت وسایل نقلیه آنرا بسته بندی کرد.",
+      "schemas": [
+        {
+          "name": "سوخت توربو",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "سوخت توربو بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "روش دیگر: سوخت سنگین توربو",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        },
+        {
+          "name": "روش دیگر: سوخت مخلوط توربو",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "محلول آلومینیا",
-      "description": "آلومینیوم حل شده، از بایوکسیت استخراج شده است. میتوان آن را برای ساخت شمش های آلومینیوم به ضایعات آلومینیوم تبدیل کرد."
+      "description": "آلومینیا حل شده که ، از بایوکسیت استخراج شده است. میتوان با پالایش بیشتر آنرا به قطعات آلومینیومی تبدیل کرد که مورد استفاده در تولیدات شمش آلومینیوم میباشد.",
+      "schemas": [
+        {
+          "name": "محلول آلومینیا",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "محلول آلومینیای باز شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "روش دیگر: آلومینیای لغزنده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
+        }
+      ]
     },
     "Desc_SulfuricAcid_C": {
-      "name": "اسید سولفوریک",
-      "description": "Produced by combining Sulfur and Water in a complex reaction. Primarily used in refinement processes and Battery production."
+      "name": "سولفوریک اسید",
+      "description": "با ترکیب سولفور و آب در طی یک واکنش پیچیده میتوان به آن دست یافت. عموما برای اهداف پالایشگاهی و ساخت باتری استفاده میشود.",
+      "schemas": [
+        {
+          "name": "سلول اورانیوم پوشش دار",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "سولفوریک اسید",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        },
+        {
+          "name": "سولفوریک اسید بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "اسید نیتریک",
-      "description": "Produced when Nitrogen Gas reacts with Water. Its high corrosiveness and oxidizing properties make it an excellent choice for refinement and fuel production processes."
+      "description": "این محصول از واکنش گاز نیتروژن با آب تشکیل میشود. خاصیت خورندگی و اکسید کنندگی بالای آن، این ماده را برای فرایند های پالایش و تولیدات نفتی ایده آل میکند.",
+      "schemas": [
+        {
+          "name": "اسید نیتریک",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        },
+        {
+          "name": "نیتریک اسید بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
-      "name": "Dissolved Silica",
-      "description": "Silica dissolved in Water, produced as part of the alternative refinement of Raw Quartz. The Silica can be extracted from the Water to complete the refinement process."
+      "name": "سیلیکای حل شده",
+      "description": "سیلیکای حل شده در آب که از آن بعنوان روش دیگر پالایش کوارتز استفاده میشود. این سیلیکا را میتوان جهت تکمیل فرایند پالایش از آب جدا کرد.",
+      "schemas": [
+        {
+          "name": "روش دیگر: خالص سازی کوارتز",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_NitrogenGas_C": {
       "name": "گاز نیتروژن",
-      "description": "Has a variety of uses, including metallurgy, cooling, and Nitric Acid production. On MASSAGE-2 (AB)b, it can be extracted from underground gas wells."
+      "description": "استفاده های فراوانی دارد که شامل کاربرد های متالوژیکی ، خنک کاری و تولیدات مرتبط با نیتریک اسید است. در سیاره MASSAGE-2 (AB)b میتوان آن را از منابع چاه گازها استخراج کرد.",
+      "schemas": [
+        {
+          "name": "گاز نیتروژن",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "گاز نیتروژن بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "گاز نیتروژن (بایوکسیت)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
+        },
+        {
+          "name": "گاز نیتروژن (کاتریم)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
+        }
+      ]
     },
     "Desc_RocketFuel_C": {
       "name": "سوخت موشک",
-      "description": "A high-impulse compressed gas fuel. Can be used as-is to power Fuel-Powered Generators, or packaged to be used as fuel for vehicles or the Jetpack."
+      "description": "یک نسخه سوخت گاز فشرده تکانه ایی. به همین شکلی که هست میتوان از آن برای تولید برق در ژنراتور های برق استفاده کرد، و یا با بسته بندی کردن میتوان از آن بعنوان سوخت وسایل نقلیه و جت پک استفاده کرد.",
+      "schemas": [
+        {
+          "name": "سوخت موشک",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "سوخت موشک بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "روش دیگر: سوخت موشک نیترو",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        }
+      ]
     },
     "Desc_IonizedFuel_C": {
-      "name": "Ionized Fuel",
-      "description": "Fuel that has been ionized, allowing it to deliver incredible output. Can be used as-is to power Fuel-Powered Generators, or packaged to be used as fuel for vehicles or the Jetpack."
+      "name": "سوخت یونیزه",
+      "description": "سوختی که یونیزه شده، این کار به سوخت اجازه میدهد که خروجی فوق العاده ایی داشته باشد. به همین شکلی که هست میتوان از آن برای تولید برق در ژنراتور های برق استفاده کرد، و یا با بسته بندی کردن میتوان از آن بعنوان سوخت وسایل نقلیه و جت پک استفاده کرد.",
+      "schemas": [
+        {
+          "name": "سوخت یونیزه",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "سوخت یونیزه بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "روش دیگر: سوخت یون-سیاه",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_DarkEnergy_C": {
-      "name": "Dark Matter Residue",
-      "description": "Produced as a by-product of Quantum Encoding processes and alternatively generated in the Converter. Various fields of science are still debating the nature and properties of Dark Matter. Meanwhile, FICSIT has found several applications for it in space-time manipulation."
+      "name": "باقی مانده ماده سیاه",
+      "description": "بعنوان محصول ثانویه فرایند کد گذاری کوانتومی به وجود میاید همینطور در دستگاه مبدل نیز میتوان آنرا ساخت. جنبه های متفاوتی از علم و دانش کماکان در جستجوی معنی و خواص ماده سیاه هستند. تا کنون FICSIT توانسته است چندین کاربرد برای تغییر در بافت زمان و مکان ایجاد کند.",
+      "schemas": [
+        {
+          "name": "باقی مانده ماده سیاه",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "سرور توسعه AI",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "ماتریکس توان بیگانه",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 2,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "میله سوخت Ficsonium",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "نوسانگر سوپر پوزیشن",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "پردازشگر کوانتوم-عصبی",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "کاتالیزر های نیروی سینتیکی",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Excited Photonic Matter",
-      "description": "Excited Photonic Matter is essential for all production processes in the Quantum Encoder. Formed in the Converter by inducing intense photon interactions through exposure to SAM in a high-energy environment."
+      "name": "ماده فوتونیک برافروخته",
+      "description": "ماده فوتونیک برافروخته برای تمامی تولیدات انکودر کوانتومی الزامی است. این ماده با برخورد های متمرکز و شدید ایجاد شده در دستگاه مبدل در جوار محیط پرانرژی ناشی از حضور SAM به وجود میاید."
     },
     "Desc_IronRod_C": {
-      "name": "میله آهنی",
-      "description": "برای ساخت و ساز استفاده میشود. یکی از پایه ترین قطعات."
+      "name": "میلگرد",
+      "description": "برای ساخت و ساز استفاده میشود. یکی از قطعات خیلی ابتدایی.",
+      "schemas": [
+        {
+          "name": "میلگرد",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "روش دیگر: میلگرد آلومینیومی",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "روش دیگر: میلگرد فولادی",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
+        }
+      ]
     },
     "Desc_IronScrew_C": {
-      "name": "Screws",
-      "description": "برای ساخت و ساز استفاده میشود. یکی از پایه ترین قطعات."
+      "name": "پیچ ها",
+      "description": "برای ساخت و ساز استفاده میشود. یکی از قطعات خیلی ابتدایی.",
+      "schemas": [
+        {
+          "name": "پیچ ها",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "روش دیگر: پیچ های ریخته گری شده",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        },
+        {
+          "name": "روش دیگر: پیچ های فولادی",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
       "name": "ورق آهن",
-      "description": "برای ساخت و ساز استفاده میشود. یکی از پایه ترین قطعات."
+      "description": "برای ساخت و ساز استفاده میشود. یکی از قطعات خیلی ابتدایی.",
+      "schemas": [
+        {
+          "name": "ورق آهن",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "روش دیگر: ورق آهن پوشش دار",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "روش دیگر: ورق ریخته گری فولادی",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
-      "name": "ورق آهنی تقویت شده",
-      "description": "برای ساخت و ساز استفاده میشود. نمونه ی قوی تر و منعطف تر صفحه آهنی."
+      "name": "ورق آهن تقویت شده",
+      "description": "برای ساخت و ساز استفاده میشود. نسخه صلب و پایدارتر ورق آهن.",
+      "schemas": [
+        {
+          "name": "ورق آهن تقویت شده",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "روش دیگر: صفحه فولادی تقویت شده",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "روش دیگر: ورق آهن فشرده",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "روش دیگر: ورق آهن پرچ شده",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
       "name": "ورق مسی",
-      "description": "برای ساخت و ساز استفاده میشود. به خاطر خاصیت ضد خورندگی خیلی خوبی که داره عموما برای ساخت لوله استفاده میشه."
+      "description": "برای ساخت و ساز استفاده میشود. به خاطر خاصیت ضد خورندگی خیلی خوبی که داره عموما برای ساخت لوله استفاده میشه.",
+      "schemas": [
+        {
+          "name": "ورق مسی",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "روش دیگر: ورق مسی بخار دیده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
-      "name": "صفحات آلومینیوم مقاوم",
-      "description": "Used to make products that require high heat conduction or a high specific strength. Thin, lightweight, and highly durable."
+      "name": "ورق آلومینیوم آکلاد",
+      "description": "برای ساخت موادی استفاده میشود که به ضریب انتقال حرارت بالا و یا مقاومت مکانیکی خاصی نیاز داشته باشند. نازک و سبک و بشدت مستحکم.",
+      "schemas": [
+        {
+          "name": "ورق آلومینیوم آکلاد",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "پوشش کاری آلومینیومی",
-      "description": "یک انباره قالب گیری شده همه کاره که از شمش آلومینیوم ساخته شده."
+      "description": "یک ظرف همه کاره ریخته گری شده از شمش آلومینیوم.",
+      "schemas": [
+        {
+          "name": "پوشش کاری آلومینیومی",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "روش دیگر: پوشش Alclad",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "لوله فولادی",
-      "description": "Primarily used when constructing slightly more advanced buildings."
+      "description": "عموما برای ساخت سازه هایی کمی پیشرفته تر استفاده میشود.",
+      "schemas": [
+        {
+          "name": "لوله فولادی",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
+          "name": "روش دیگر: لوله فولادی ریخته گری شده",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
+        },
+        {
+          "name": "روش دیگر: میله آهنی",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
+        }
+      ]
     },
     "Desc_SteelPlate_C": {
       "name": "تیر فولادی",
-      "description": "Primarily used when constructing slightly more advanced buildings."
+      "description": "عموما برای ساخت سازه هایی کمی پیشرفته تر استفاده میشود.",
+      "schemas": [
+        {
+          "name": "تیر فولادی",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "روش دیگر: تیر آلومینیومی",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "روش دیگر: تیر قالبی",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "تیر آهن با روکش صنعتی",
-      "description": "Simultaneously utilizes the compressive strength of concrete and the tensile strength of steel. Mostly used as a stable base for constructing buildings."
+      "description": "همزمان از مقاومت فشاری بتن و مقاومت کششی فولاد بهره میبرد. بیشتر به عنوان یک پایه پایدار برای ساخت ساختمان‌ها استفاده می‌شود.",
+      "schemas": [
+        {
+          "name": "تیر آهن با روکش صنعتی",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
+          "name": "روش دیگر: لوله با روکش صنعتی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_ModularFrame_C": {
-      "name": "فریم ماژولار",
-      "description": "برای ساخت و ساز استفاده میشود. A multipurpose building block."
+      "name": "قاب ماژولار",
+      "description": "برای ساخت و ساز استفاده میشود. یک بلوک چند منظوره برای ساخت.",
+      "schemas": [
+        {
+          "name": "قاب ماژولار",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
+        {
+          "name": "روش دیگر: فریم فولادی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
+        },
+        {
+          "name": "روش دیگر: فریم پرچ شده",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
+        }
+      ]
     },
     "Desc_ModularFrameHeavy_C": {
-      "name": "فریم ماژولار سنگین",
-      "description": "A more robust multipurpose frame."
+      "name": "قاب ماژولار سنگین",
+      "description": "یک قاب چند منظوره محکم تر.",
+      "schemas": [
+        {
+          "name": "قاب ماژولار سنگین",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "روش دیگر: فریم سنگین منعطف",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "روش دیگر: فریم سنگین پوشش دار",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
-      "name": "فریم ماژولار فیوزدرا",
-      "description": "A corrosion-resistant, nitride-hardened, highly-robust-yet-lightweight modular frame."
+      "name": "قاب ماژولار ریخته گری شده",
+      "description": "یک فریم ماژولار مقاوم به خوردگی، سخت شده با نیتریت، بسیار محکم ولی در عین حال سبک.",
+      "schemas": [
+        {
+          "name": "قاب ماژولار ریخته گری شده",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "روش دیگر: فریم ریخته گری گرما دیده",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
-      "name": "Ficsite Trigon",
-      "description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. Its performance is so exceptional, it basically solved structural engineering."
+      "name": "سه وجهی Ficsite",
+      "description": "سه وجهی Ficsite، از شمش Ficsite ساخته شده است. برای حل بسیاری از چالش های ساخت و ساز ایده آل است. کارایی آن اینقدر خوب است که اصولا مشکل مهندسی سازه را حل کرده است.",
+      "schemas": [
+        {
+          "name": "سه وجهی Ficsite",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "پارچه",
-      "description": "Used to craft equipment. پارچه محکم و در عین حال انعطاف پذیر."
+      "description": "برای ساخت و ساز استفاده میشود. پارچه منعطف و مستحکم.",
+      "schemas": [
+        {
+          "name": "پارچه",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternate: Polyester Fabric",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
+        }
+      ]
     },
     "Desc_Plastic_C": {
       "name": "پلاستیک",
-      "description": "Versatile and easy to manufacture, this material has a wide range of uses."
+      "description": "ماشین کاری و تولید آن راحت است، این ماده کاربرد های متنوعی دارد.",
+      "schemas": [
+        {
+          "name": "پلاستیک",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "باقی مانده پلاستیک",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
+        },
+        {
+          "name": "روش دیگر: پلاستیک بازیافتی",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
+        }
+      ]
     },
     "Desc_Rubber_C": {
       "name": "لاستیک",
-      "description": "A very flexible material that has a lot of friction."
+      "description": "یک نوع ماده با قابلیت انعطاف بالا که اصطکاک بالایی ایجاد میکند.",
+      "schemas": [
+        {
+          "name": "لاستیک",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
+          "name": "روش دیگر: لاستیک بازیافتی",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
+        },
+        {
+          "name": "لاستیک باقی مانده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
+        }
+      ]
     },
     "Desc_Rotor_C": {
       "name": "روتور",
-      "description": "برای ساخت و ساز استفاده میشود. قطعات متحرک موتور."
+      "description": "برای ساخت و ساز استفاده میشود. قسمت متحرک موتور.",
+      "schemas": [
+        {
+          "name": "روتور",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "روش دیگر: روتور فولادی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        },
+        {
+          "name": "روش دیگر: روتور مسی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "استاتور",
-      "description": "برای ساخت و ساز استفاده میشود. قطعات ثابت موتور."
+      "description": "برای ساخت و ساز استفاده میشود. قسمت ثابت موتور.",
+      "schemas": [
+        {
+          "name": "استاتور",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
+        {
+          "name": "روش دیگر: استاتور سرعت بالا",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
+        }
+      ]
     },
     "Desc_Battery_C": {
       "name": "باتری",
-      "description": "عموما بعنوان سوخت پهپاد ها و وسایل نقلیه استفاده میشود."
+      "description": "عموما بعنوان سوخت پهپاد ها و وسایل نقلیه استفاده میشود.",
+      "schemas": [
+        {
+          "name": "باتری",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "روش دیگر: باتری کلاسیک",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
+        }
+      ]
     },
     "Desc_Motor_C": {
       "name": "موتور",
-      "description": "Creates a mechanical force that is used to move things from machines to vehicles."
+      "description": "یک نیروی مکانیکی ایجاد میکند که هم در ماشین ها و هم در وسایل نقلیه از آن برای جابه جایی ها استفاده میشود.",
+      "schemas": [
+        {
+          "name": "موتور",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "روش دیگر: موتور الکتریکی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        },
+        {
+          "name": "روش دیگر: موتور دقیق",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
       "name": "هیت سینک",
-      "description": "برای دفع سریعتر حرارت استفاده میشود."
+      "description": "برای پخش سریع حرارت استفاده میشود.",
+      "schemas": [
+        {
+          "name": "هیت سینک",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "روش دیگر: مبدل حرارت",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
-      "name": "سیستم خنک کاری",
-      "description": "Keeps advanced parts and buildings from exceeding efficient temperature levels."
+      "name": "سیستم خنک کننده",
+      "description": "از زیادی داغ شدن سازه ها و قطعات جلوگیری میکند.",
+      "schemas": [
+        {
+          "name": "سیستم خنک کننده",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "روش دیگر: تجهیزات خنک کننده",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
+        }
+      ]
     },
     "Desc_MotorLightweight_C": {
       "name": "توربو موتور",
-      "description": "A more complex and powerful version of the regular Motor."
+      "description": "یک نسخه پیچیده تر و دقیق تر از موتور معمولی.",
+      "schemas": [
+        {
+          "name": "توربو موتور",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "روش دیگر: موتور الکتریکی توربو",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        },
+        {
+          "name": "روش دیگر: موتور توربو فشار محور",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
       "name": "سیم",
-      "description": "برای ساخت و ساز استفاده میشود. یکی از پایه ترین قطعات."
+      "description": "برای ساخت و ساز استفاده میشود. یکی از قطعات خیلی ابتدایی.",
+      "schemas": [
+        {
+          "name": "سیم",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "روش دیگر: سیم آهنی",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        },
+        {
+          "name": "روش دیگر: سیم ریخته گری شده",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "روش دیگر: سیم کاتریمی",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
       "name": "کابل",
-      "description": "برای ساخت و ساز استفاده میشود. عموما برای ساخت خطوط برق استفاده میشود."
+      "description": "برای ساخت و ساز استفاده میشود. عموما برای ساخت خطوط برق استفاده میشود.",
+      "schemas": [
+        {
+          "name": "کابل",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "روش دیگر: کابل روکش دار",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "روش دیگر: کابل سرعت بالا",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        },
+        {
+          "name": "روش دیگر: کابل عایق دار",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
       "name": "سیم سرعت بالا",
-      "description": "Caterium's high conductivity and resistance to corrosion make it ideal for small, advanced electronics."
+      "description": "خاصیت رسانایی بالا و مقاومت به خوردگی این فلز آنرا برای کاربرد های الکترونیکی پیشرفته و کم حجم ایده آل میکند.",
+      "schemas": [
+        {
+          "name": "سیم سرعت بالا",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "روش دیگر: سیم پرسرعت ریخته گری شده",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
       "name": "برد مدار چاپی",
-      "description": "Advanced electronics that have a plethora of different uses."
+      "description": "تجهیزات الکترونیک پیشرفته که کاربرد های فراوانی دارند.",
+      "schemas": [
+        {
+          "name": "برد مدار چاپی",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "روش دیگر: برد مدار چاپی الکترودی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "روش دیگر: برد مدار چاپی سیلیکونی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        },
+        {
+          "name": "روش دیگر: برد مدار چاپی کاتریمی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "محدود کننده AI",
-      "description": "Controls AIs and keeps them from evolving in malicious ways. Super advanced electronics."
+      "description": "میزان رشد AI را کنترل میکند و از انحراف آن به مسیر های مخرب جلوگیری میکند. تجهیزات الکترونیک پیشرفته.",
+      "schemas": [
+        {
+          "name": "محدود کننده AI",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
+        {
+          "name": "روش دیگر: محدود کننده AI پلاستیک",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
+        }
+      ]
     },
     "Desc_HighSpeedConnector_C": {
-      "name": "کانکتور با سرعت بالا",
-      "description": "Connects multiple cables and wires in a very efficient way. Uses a standard pattern, so it has many varied applications."
+      "name": "کانکتور پرسرعت",
+      "description": "میتواند کابل و سیم های متعددی را با سرعت بالا متصل نماید. به علت آنکه از یک الگوی استاندارد استفاده میکند کارایی های زیادی دارد.",
+      "schemas": [
+        {
+          "name": "کانکتور پرسرعت",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "روش دیگر: کانکتور سیلیکون پرسرعت",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
-      "name": "Reanimated SAM",
-      "description": "The active and contained form of the Strange Alien Matter. Proper electromagnetic containment is required, as it appears to be able to manipulate the atomic bonds of any matter it comes into contact with."
+      "name": "سنگ SAM احیاء شده",
+      "description": "حالت فعال و احیاء شده ماده عجیب و غریب بیگانه. مهار الکترومغناطیسی مناسب مورد نیاز است، زیرا به نظر می‌رسد که می‌تواند پیوندهای اتمی هر ماده‌ای را که با آن در تماس باشد، دستکاری کند.",
+      "schemas": [
+        {
+          "name": "سنگ SAM احیاء شده",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
-      "name": "نوسانگر SAM",
-      "description": "The SAM Fluctuator is able to regulate and direct the behavior of Reanimated SAM through the application of electric charges with varying frequencies. This control facilitates technologies such as matter-to-energy conversion and spatiotemporal matter manipulation."
+      "name": "نوسان ساز SAM",
+      "description": "نوسان‌ساز SAM قادر است رفتار SAM احیا شده را از طریق اعمال بارهای الکتریکی با فرکانس‌های متغیر تنظیم و هدایت کند. این کنترل، فناوری‌هایی مانند تبدیل ماده به انرژی و دستکاری ماده در مقیاس مکانی-زمانی را تسهیل می‌کند.",
+      "schemas": [
+        {
+          "name": "نوسان ساز SAM",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "کامپیوتر",
-      "description": "A complex logic machine that is used to control advanced behavior in other machines."
+      "description": "یک ماشین کنترل منطقی پیچیده که جهت کنترل رفتار سایر ماشین ها استفاده میشود.",
+      "schemas": [
+        {
+          "name": "کامپیوتر",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "روش دیگر: کامپیوتر کاتریمی",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "روش دیگر: کامپیوتر کریستالی",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
-      "name": "سوپر کامپیوتر",
-      "description": "The next-gen version of a Computer."
+      "name": "ابر کامپیوتر",
+      "description": "نسخه بهتر کامپیوتر.",
+      "schemas": [
+        {
+          "name": "ابر کامپیوتر",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "روش دیگر: OC سوپر کامپیوتر",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        },
+        {
+          "name": "روش دیگر: کامپیتور پردازش حالت سریع",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
-      "name": "واحد کنترل گر رادیویی",
-      "description": "سیگنال رادیویی مستقیم و تقویت شده."
+      "name": "واحد کنترلر رادیویی",
+      "description": "سیگنال های رادیویی را تقویت کرده و به آنها جهت میدهد.",
+      "schemas": [
+        {
+          "name": "واحد کنترلر رادیویی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "روش دیگر: سیستم کنترل رادیویی",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        },
+        {
+          "name": "روش دیگر: واحد اتصال رادیویی",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
-      "name": "اسیلاتور کریستالی",
-      "description": "An electronic oscillator circuit that uses the mechanical resonance of a vibrating crystal to create an electrical signal with a precise frequency."
+      "name": "نوسانگر کریستالی",
+      "description": "یک مدار نوسانگر الکترونیکی که از رزونانس مکانیکی یک کریستال مرتعش برای ایجاد یک سیگنال الکتریکی در یک فرکانس دقیق استفاده میکند.",
+      "schemas": [
+        {
+          "name": "نوسانگر کریستالی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "روش دیگر: نوسانگر کریستال عایق",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
-      "name": "اسیلاتور سوپر پوزیشن",
-      "description": "An oscillator circuit that uses the mechanical resonance of a vibrating crystal to create a string vibration with a precise frequency. Often used in teleportation technology and dimensional manipulation."
+      "name": "نوسانگر سوپر پوزیشن",
+      "description": "مدار نوسان‌سازی که از ارتعاش مکانیکی یک کریستال مرتعش برای ایجاد ارتعاش سیمی با فرکانس دقیق استفاده می‌کند. اغلب در فناوری دورنوردی و دستکاری ابعادی استفاده می‌شود.",
+      "schemas": [
+        {
+          "name": "نوسانگر سوپر پوزیشن",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
-      "name": "Diamonds",
-      "description": "Synthetic Diamonds produced by exposing Coal to extreme heat and pressure. Used in the production of Time Crystals and Dark Matter Crystals. میزان مصرف برق: 250-750 MW (500 MW به صورت میانگین)."
+      "name": "الماس ها",
+      "description": "الماس سینتیک شده که با تحت فشار قرار دادن ذغال سنگ ساخته شده است. برای ساخت کریستال های زمان و ماده سیاه مورد استفاده قرار میگیرد. برق مصرفی: 250-750MW ( به صورت میانگین 500MW).",
+      "schemas": [
+        {
+          "name": "الماس ها",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
+        {
+          "name": "روش دیگر: الماس های ابری",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
+        },
+        {
+          "name": "روش دیگر: الماس های توربو",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
+        },
+        {
+          "name": "روش دیگر: الماس های شیمیایی",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 3,
+          "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
+        },
+        {
+          "name": "روش دیگر: الماس های صورتی",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
+        },
+        {
+          "name": "روش دیگر: الماس های پایه نفتی",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 5,
+          "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
+        }
+      ]
     },
     "Desc_TimeCrystal_C": {
-      "name": "Time Crystal",
-      "description": "Time Crystals are Diamonds that have been reconfigured on a sub-atomic level in the Converter to retain a time-periodic self-organizing structure. This allows them to be used in the development of quantum processing and storage technologies."
+      "name": "کریستال زمان",
+      "description": "کریستال‌های زمان، الماس‌هایی هستند که در سطح زیر اتمی در دستگاه مبدل آرایش اتمی مجدد پیدا کرده اند تا ساختار خودسازمانده تناوبی زمانی خود را حفظ کنند. این امر به آنها اجازه می‌دهد تا در توسعه فناوری‌های پردازش و ذخیره‌سازی کوانتومی مورد استفاده قرار گیرند.",
+      "schemas": [
+        {
+          "name": "کریستال زمان",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
-      "name": "Dark Matter Crystal",
-      "description": "Concentrated Dark Matter Residue that is isolated within a crystalline vessel. This form of containment allows for utilising Dark Matter reliably in other production processes. میزان مصرف برق: 500-1500 MW (1000 MW به طور میانیگین)."
+      "name": "کریستال ماده سیاه",
+      "description": "باقی مانده ماده سیاه که در یک بدنه کریستالی متمرکز شده است. این نوع ذخیره سازی ماده سیاه این اجازه را میدهد که بتوان از این ماده به صورت ایمن در فرایند های تولیدی استفاده کرد. میزان برق مصرفی: 500-1500MW ( به صورت میانگین 1000MW)",
+      "schemas": [
+        {
+          "name": "کریستال ماده سیاه",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
+        {
+          "name": "روش دیگر: به دام اندازی ماده سیاه",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
+        },
+        {
+          "name": "روش دیگر: کریستاله کردن ماده سیاه",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 2,
+          "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
+        }
+      ]
     },
     "Desc_SingularityCell_C": {
-      "name": "Singularity Cell",
-      "description": "Used to break down space and time. Required to power Portals."
+      "name": "سلول های تکینگی",
+      "description": "برای شکستن پیوند بین زمان و مکان استفاده میشود، در پرتال های توان مورد نیاز است.",
+      "schemas": [
+        {
+          "name": "سلول های تکینگی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
-      "name": "Neural-Quantum Processor",
-      "description": "The Neural-Quantum Processor utilizes a combination of neural network architecture and quantum computing techniques to achieve unprecedented performance. This technology has enabled some of FICSIT's biggest advancements in artificial intelligence and relativistic engineering."
+      "name": "پردازشگر کوانتوم-عصبی",
+      "description": "پردازنده عصبی-کوانتومی از ترکیبی از معماری شبکه عصبی و تکنیک‌های محاسبات کوانتومی برای دستیابی به عملکرد بی‌سابقه استفاده می‌کند. این فناوری برخی از بزرگترین پیشرفت‌های FICSIT را در هوش مصنوعی و مهندسی نسبیتی امکان‌پذیر کرده است.",
+      "schemas": [
+        {
+          "name": "پردازشگر کوانتوم-عصبی",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
-      "name": "Alien Power Matrix",
-      "description": "This intricate condensed-matter matrix is used to enhance the output of the Alien Power Augmenter. Initially developed in efforts to create a human-made Somersloop, the Alien Power Matrix cannot sustain the extra-dimensional energy connection on its own. However, it can effectively stabilize the energy stream of the Somersloop."
+      "name": "ماتریکس توان بیگانه",
+      "description": "این ماتریس ماده با چگالی بالا و پیچیده برای افزایش خروجی تقویت‌کننده قدرت بیگانه استفاده می‌شود. ماتریس قدرت بیگانه که در ابتدا در تلاش برای ایجاد یک Somersloop ساخته دست بشر توسعه داده شد، به خودی خود نمی‌تواند اتصال انرژی فرابعدی را حفظ کند. با این حال، می‌تواند جریان انرژی Somersloop را به طور مؤثر تثبیت کند.",
+      "schemas": [
+        {
+          "name": "ماتریکس توان بیگانه",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
-      "name": "مخزن خالی",
-      "description": "برای بسته بندی سیالات جهت حمل و نقل استفاده میشود."
+      "name": "خالی کردن مخزن",
+      "description": "برای بسته بندی کردن سیالات به منظور حمل و نقل استفاده میشود.",
+      "schemas": [
+        {
+          "name": "آب بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "باقی مانده نفت سنگین بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "خالی کردن مخزن",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "زیست سوخت مایع بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "سوخت بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "سوخت توربو بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "سولفوریک اسید بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "محلول آلومینیای باز شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "نفت بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "روش دیگر: مخزن آهنی پوشش دار",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 9,
+          "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
+        },
+        {
+          "name": "روش دیگر: مخزن استیل",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 10,
+          "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
+        }
+      ]
     },
     "Desc_GasTank_C": {
-      "name": "مخزن خالی سیال",
-      "description": "برای بسته بندی گاز ها و سایر مایعات فرار جهت حمل و نقل استفاده میشود."
+      "name": "مخزن سوخت خالی",
+      "description": "برای بسته بندی سوخت و سیالات بخار شده جهت حمل و نقل استفاده میشود.",
+      "schemas": [
+        {
+          "name": "سوخت موشک بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
+          "name": "سوخت یونیزه بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "مخزن سوخت خالی",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        },
+        {
+          "name": "نیتریک اسید بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "گاز نیتروژن بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "مکعب مبدل فشار",
-      "description": "نیروی خارجی را به فشار داخلی تبدیل میکند. باید حاوی ناپایداری باشد. میزان مصرف انرژی بالا."
+      "description": "نیروی خروجی را به فشار درونی تبدیل میکند. لازم است حاوی ماده ناپایدار و پرانرژی باشد.",
+      "schemas": [
+        {
+          "name": "مکعب مبدل فشار",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
-      "name": "آب بسته بندی شده",
-      "description": "آب ، بسته بندی شده برای حمل و نقل جایگزین."
+      "name": "آب بسته بندی",
+      "description": "آب، به منظور حمل و نقل ثانویه بسته بندی شده است.",
+      "schemas": [
+        {
+          "name": "آب بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
-      "name": "محلول آلومینیوم بسته بندی شده",
-      "description": "محلول آلومینیوم،برای حمل و نقل ثانویه بسته بندی شده است."
+      "name": "محلول آلومینیای بسته بندی شده",
+      "description": "محلول آلومینیا، به منظور حمل و نقل ثانویه بسته بندی شده است.",
+      "schemas": [
+        {
+          "name": "محلول آلومینیای بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
-      "name": "اسید سولفوریک بسته بندی شده",
-      "description": "اسید سولفوریک، بسته بندی شده برای حمل و نقل جایگزین."
+      "name": "سولفوریک اسید بسته بندی شده",
+      "description": "سولفوریک اسید، به منظور حمل و نقل ثانویه بسته بندی شده است.",
+      "schemas": [
+        {
+          "name": "سولفوریک اسید بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "نیتریک اسید بسته بندی شده",
-      "description": "اسید نیتریک ، بسته بندی شده برای حمل و نقل جایگزین."
+      "description": "نیتریک اسید، به منظور حمل و نقل ثانویه بسته بندی شده است.",
+      "schemas": [
+        {
+          "name": "نیتریک اسید بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "گاز نیتروژن بسته بندی شده",
-      "description": "گاز نیتروژن ، بسته بندی شده برای حمل و نقل جایگزین."
+      "description": "گاز نیتروژن، به منظور حمل و نقل ثانویه بسته بندی شده است.",
+      "schemas": [
+        {
+          "name": "گاز نیتروژن بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "برگ ها",
-      "description": "اصولا بعنوان سوخت استفاده میشود. Biomass Burners and vehicles can use Leaves for power."
+      "description": "عموما بعنوان سوخت استفاده میشود. ژنراتور های زیست سوخت و وسایل نقلیه میتوانند از آن بعنوان سوخت استفاده کنند."
     },
     "Desc_Mycelia_C": {
-      "name": "میسلیا",
-      "description": "برای ساخت و ساز استفاده میشود. Biomass Burners and vehicles can also use Mycelia for power."
+      "name": "Mycelia",
+      "description": "برای ساخت و ساز استفاده میشود. ژنراتور های زیست توده و وسایل نقلیه میتوانند از Mycelia بعنوان سوخت استفاده کنند."
     },
     "Desc_FlowerPetals_C": {
       "name": "گلبرگ گل",
@@ -415,67 +2257,279 @@
     },
     "Desc_Wood_C": {
       "name": "چوب",
-      "description": "اصولا بعنوان سوخت استفاده میشود. Biomass Burners and vehicles can use Wood for power."
+      "description": "عموما بعنوان سوخت استفاده میشود. ژنراتور های زیست سوخت و وسایل نقلیه میتوانند از آن بعنوان سوخت استفاده کنند."
     },
     "Desc_GenericBiomass_C": {
       "name": "زیست توده",
-      "description": "اصولا بعنوان سوخت استفاده میشود. ژنراتور های زیست توده ایی و وسایل نقلیه میتوانند از آن بعنوان سوخت استفاده نمایند. زیست توده نسبت به مواد ارگانیک گیاهی از میزان بهره وری انرژی خیلی بیشتری برخوردار است."
+      "description": "عموما بعنوان سوخت استفاده میشود. ژنراتور های زیست توده ایی و وسایل نقلیه میتوانند از آن بعنوان سوخت استفاده نمایند. زیست توده از مواد زیستی خام بسیار بهینه تر است.",
+      "schemas": [
+        {
+          "name": "زیست توده ( پروتئین بیگانه)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "زیست توده (برگ ها)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "زیست توده(Mycelia)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "زیست توده(چوب)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "ذغال سنگ فشرده",
-      "description": "A much more efficient alternative to Coal. Used as fuel for vehicles and Coal-Powered Generators."
+      "description": "یک نسخه خیلی بهینه تر نسبت به ذغال سنگ. بعنوان سوخت برای وسایل نقلیه و ژنراتور های ذغال سنگ استفاده میشود.",
+      "schemas": [
+        {
+          "name": "روش دیگر: ذغال سنگ فشرده",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "1::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "سوخت موشک",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "سوخت یونیزه",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "روش دیگر: سوخت موشک نیترو",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
+        },
+        {
+          "name": "روش دیگر: سوخت یون-سیاه",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 4,
+          "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
+        }
+      ]
     },
     "Desc_PackagedOil_C": {
       "name": "نفت بسته بندی شده",
-      "description": "نفت خام، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه استفاده کرد."
+      "description": "نفت خام، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه استفاده کرد.",
+      "schemas": [
+        {
+          "name": "نفت بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "باقی مانده نفت سنگین بسته بندی شده",
-      "description": "پسماند نفت سنگین، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه استفاده کرد."
+      "description": "پسماند نفت سنگین، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه استفاده کرد.",
+      "schemas": [
+        {
+          "name": "باقی مانده نفت سنگین بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
-      "name": "زیست‌سوخت جامد",
-      "description": "بهینه ترین فرم ذخیره سازی انرژی برای زیست توده های جامد. میشه ازش بعنوان سوخت اره برقی استفاده کرد."
+      "name": "زیست سوخت جامد",
+      "description": "بهینه ترین فرم ذخیره سازی انرژی برای زیست توده های جامد. میشه ازش بعنوان سوخت اره برقی استفاده کرد.",
+      "schemas": [
+        {
+          "name": "زیست سوخت جامد",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
-      "name": "سوخت بسته بندی شده",
-      "description": "سوخت ، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه و یا جت پک استفاده کرد."
+      "name": "نفت بسته بندی شده",
+      "description": "سوخت ، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه و یا جت پک استفاده کرد.",
+      "schemas": [
+        {
+          "name": "نفت بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
+          "name": "روش دیگر: سوخت رقیق بسته بندی شده",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedBiofuel_C": {
       "name": "زیست سوخت مایع بسته بندی شده",
-      "description": "زیست سوخت مایع ، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه و یا جت پک استفاده کرد."
+      "description": "زیست سوخت مایع ، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه و یا جت پک استفاده کرد.",
+      "schemas": [
+        {
+          "name": "زیست سوخت مایع بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
-      "name": "سوخته توربو بسته بندی",
-      "description": "سوخت توربو ، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه و یا جت پک استفاده کرد."
+      "name": "سوخت توربو بسته بندی شده",
+      "description": "سوخت توربو ، برای حمل و نقلیه ثانویه بسته بندی شده است. میشه ازش بعنوان سوخت برای وسایل نقلیه و یا جت پک استفاده کرد.",
+      "schemas": [
+        {
+          "name": "سوخت توربو بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
-      "name": "سوخت راکت بسته بندی شده",
-      "description": "Rocket Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack."
+      "name": "سوخت موشک بدون بسته بندی",
+      "description": "سوخت موشک ، برای حمل و نقل ثانویه بسته بندی شده است. میتوان از آن بعنوان سوخت وسایل نقلیه و جت پک ها استفاده کرد.",
+      "schemas": [
+        {
+          "name": "سوخت موشک بدون بسته بندی",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
-      "name": "Packaged Ionized Fuel",
-      "description": "Ionized Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack."
+      "name": "سوخت یونیزه بسته بندی شده",
+      "description": "سوخت یونیزه شده، برای حمل و نقل ثانویه بسته بندی شده است. میتوان از آن بعنوان سوخت وسایل نقلیه و جت پک ها استفاده کرد.",
+      "schemas": [
+        {
+          "name": "سوخت یونیزه بسته بندی شده",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "میله سوخت اورانیومی",
-      "description": "Used as fuel for Nuclear Power Plants. اخطار: وقتی که به مصرف برسد ضایعات اورانیومی رادیواکتیویته ایجاد میکند. اخطار: سطح تششع متوسط."
+      "description": "بعنوان سوخت نیروگاه های هسته ایی استفاده میشود. هشدار: بعد از مصرف از خود ضایعات اورانیومی به جا میگذارد. هشدار: میزان رادیواکتویتیه بالا.",
+      "schemas": [
+        {
+          "name": "میله سوخت اورانیومی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "روش دیگر: واحد سوخت اورانیوم",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "میله سوخت پلوتونیومی",
-      "description": "Used as fuel for Nuclear Power Plants. اخطار: وقتی به مصرف برسد ضایعات پلوتونیومی رادیواکتیویته تولید میکند. اخطار: به شدت رادیواکتیو."
+      "description": "بعنوان سوخت نیروگاه های هسته ایی استفاده میشود. هشدار: بعد از مصرف از خود ضایعات پلوتونیومی به جا میگذارد. هشدار: بشدت رادیواکتیو.",
+      "schemas": [
+        {
+          "name": "میله سوخت پلوتونیومی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "روش دیگر: واحد سوخت پلوتونیوم",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "باروت",
-      "description": "یک پودر قابل انفجار که عموما برای ساخت مواد محترقه ساده استفاده میشود."
+      "description": "یک پودر انفجاری که برای ساخت محصولات انفجاری ساده استفاده میشود.",
+      "schemas": [
+        {
+          "name": "باروت",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
+        {
+          "name": "روش دیگر: باروت خالص",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
+        }
+      ]
     },
     "Desc_GunpowderMK2_C": {
-      "name": "پودر بی دود",
-      "description": "یک نوع پودر با قابلیت انفجار که به طور عمده در ساخت سلاح های مدرن استفاده میشود."
+      "name": "باروت بی دود",
+      "description": "یک پودر انفجاری که برای ساخت سلاح های انفجاری مدرن استفاده میشود.",
+      "schemas": [
+        {
+          "name": "باروت بی دود",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
-      "name": "فیلتر گاز",
-      "description": "Filters out toxins and pollutants from the air when used with a Gas Mask."
+      "name": "فیلتر ماسک ضد شیمیایی",
+      "description": "هنگام استفاده در ماسک ضد شیمیایی هوای آلوده و سمی را حذف میکند.",
+      "schemas": [
+        {
+          "name": "فیلتر ماسک ضد شیمیایی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "کارتریج رنگ",
@@ -486,108 +2540,371 @@
       "description": "جهت حذف شدن لیست شده است این مورد (احتمالا) در طی اپدیت های آینده حذف خواهد شد. در حال حاضر فقط جهت یک رسید ساخت ثانویه موجود است."
     },
     "Desc_HazmatFilter_C": {
-      "name": "Iodine-Infused Filter",
-      "description": "Absorbs radioactive particles when used with the Hazmat Suit."
+      "name": "فیلتر های یونیذه شده",
+      "description": "در هنگام استفاده توسط روپوش ضد پرتو ذرات رادیواکتیویته را حذف میکند.",
+      "schemas": [
+        {
+          "name": "فیلتر های یونیذه شده",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "میلگرد آهنی",
-      "description": "Can be shot using the Rebar Gun for self-defense purposes."
+      "description": "میتوان جهت اهداف دفاعی بعنوان مهمات سلاح بازویی از آن استفاده کرد.",
+      "schemas": [
+        {
+          "name": "میلگرد آهنی",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
-      "name": "میله گیج کننده",
-      "description": "در محل برخورد به قربانی شوک الکتریکی میدهد و آن را برای مدت محدودی گیج میکند. زمان گیج کنندگی: 5 ثانیه"
+      "name": "میلگرد گیج کن",
+      "description": "هنگام برخورد به هدف شوک الکتریکی میدهد که باعث گیج شدن آن به مدت کوتاه میشود. زمان گیج کنندگی: 5 ثانیه",
+      "schemas": [
+        {
+          "name": "میلگرد گیج کن",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
-      "name": "میله خردشونده",
-      "description": "Fractures when shot, launching deadly debris with wide spread but limited range."
+      "name": "میلگرد خردشونده",
+      "description": "هنگام شلیک خرد میشود. ساچمه و ترکش های زیادی را در یک بازه وسیع ولی با برد محدود پخش میکند.",
+      "schemas": [
+        {
+          "name": "میلگرد خردشونده",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "میلگرد انفجاری",
-      "description": "در هنگام برخورد منفجر میشود، خسارت سنگینی اعمال میکند."
+      "description": "در هنگام برخورد منفجر میشود. خسارت زیادی ایجاد میکند.",
+      "schemas": [
+        {
+          "name": "میلگرد انفجاری",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
-      "name": "مهمات سلاح",
-      "description": "مهمات استاندارد سلاح اتوماتیک، برای گسترش زور و قدرت مناسب است."
+      "name": "مهمات سلاح خودکار",
+      "description": "مهمات استاندارد سلاح خودکار، برای حکمرانی کردن مناسب است.",
+      "schemas": [
+        {
+          "name": "مهمات سلاح خودکار",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
-      "name": "مهمات سلاح هومینگ",
-      "description": "مکانیزم خودکار نهادینه شده در این گلوله این امکان را فراهم میکند که اهداف قرار گرفته در محوطه نشانه گیری شده را با دقت کامل مورد هدف قرار دهد. در برابر اهداف ترز و فرز بسیار مناسب است ، یا حتی برای پیشگامانی که دقت شلیکشان در حد جلبک است."
+      "name": "مهمات ره یاب خودکار",
+      "description": "سیستم هدایت خودکار تعبیه شده در این مهمات به آن اجازه میدهد که به صورت خودکار به هر هدفی که در حریم نشانه قرار داشته باشد برخورد کند. در برابر اهداف ترز و فرز بسیار مناسب است ، یا حتی برای پیشگامانی که دقت شلیکشان در حد جلبک است.",
+      "schemas": [
+        {
+          "name": "مهمات ره یاب خودکار",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "مهمات سلاح توربو",
-      "description": "Lightweight, compact, and volatile. These rounds provide extreme capacity and rate of fire at the cost of accuracy."
+      "description": "سبک، جمع و جور ولی مخرب. این مهمات ظرفیت فوق العاده بالا و نرخ آتش بالا را در ازای کم کردن دقت فراهم میکنند.",
+      "schemas": [
+        {
+          "name": "مهمات سلاح توربو",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "مهمات سلاح توربو",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
-      "name": "نوبلسیک",
-      "description": "یک ماده محترقه ساده ، برای از بین بردن تخته سنگ ها ، گیاهان و سایر موانع کاربرد دارد."
+      "name": "بمب",
+      "description": "یک بمب انفجاری ساده، برای نابودی موانع ، پوشش گیاهی و سایر موانع استفاده میشود.",
+      "schemas": [
+        {
+          "name": "بمب",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "بمب شیمیایی",
-      "description": "Creates a deadly gas cloud instead of a regular explosion."
+      "description": "به جای انفجار یک ابر گاز سمی ایجاد میکند.",
+      "schemas": [
+        {
+          "name": "بمب شیمیایی",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
-      "name": "بمب شوکی",
-      "description": "Generates a powerful shockwave instead of a regular explosion."
+      "name": "بمب پالسی",
+      "description": "به جای انفجار یک موج شوک ایجاد میکند.",
+      "schemas": [
+        {
+          "name": "بمب پالسی",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "بمب خوشه ایی",
-      "description": "Detonates into multiple smaller explosions. Practical for clearing out large areas of vegetation and other inconveniences."
+      "description": "به ترکش های انفجاری کوچکتری تبدیل میشود. برای حذف نواحی بزرگ گیاهی یا عوامل مزاحم ایده آل است.",
+      "schemas": [
+        {
+          "name": "بمب خوشه ایی",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
-      "name": "بمب هسته ایی",
-      "description": "Uses a nuclear fission reaction to generate a massive explosion. هشدار: قبل از آنکه منفجر شود مطمئن شوید هیچگونه از دارایی های FICSIT در شعاع انفجار نباشد."
+      "name": "بمب اتمی",
+      "description": "از فرایند شکافت هسته ایی برای ایجاد یک انفجار بزرگ استفاده میکند. هشدار: قبل از انفجار مطمئن باشید که تمامی اموال FICSIT از شعاع انفجار دور باشند",
+      "schemas": [
+        {
+          "name": "بمب اتمی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "میله کنترل الکترومغناطیس",
-      "description": "Regulates power output via electromagnetism."
+      "description": "با استفاده از الکترومغناطیسم میزان توان خروجی را کنترل میکند.",
+      "schemas": [
+        {
+          "name": "میله کنترل الکترومغناطیس",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
+          "name": "روش دیگر: میله اتصال الکترومغناطیس",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
+        }
+      ]
     },
     "Desc_UraniumCell_C": {
-      "name": "سلول اورانیومی پوشیده",
-      "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. اخطار: سطح رادیواکتیوی متوسط."
+      "name": "سلول اورانیوم پوشش دار",
+      "description": "برای تولید میله های سوخت اورانیومی برای مصرف نیروگاه هسته ایی استفاده میشود. از سنگ اورانیوم ساخته میشود. هشدار: میزان رادیواکتیویته متوسط.",
+      "schemas": [
+        {
+          "name": "سلول اورانیوم پوشش دار",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "روش دیگر: سلول اورانیومی القایی",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
+        }
+      ]
     },
     "Desc_NonFissibleUranium_C": {
-      "name": "Non-Fissile Uranium",
-      "description": "The Uranium-238 isotope is non-fissile, meaning it cannot be used for nuclear fission. It can, however, be converted into fissile Plutonium in the Particle Accelerator. اخطار: سطح رادیواکتیوی متوسط."
+      "name": "اورانیوم غیر قابل شکافت",
+      "description": "ایزوتوپ 238 اورانیوم قابل شکافت نیست، یا بعبارت دیگر نمیتوان از آن برای فرایند جوش هسته ایی استفاده کرد. ولی با اینحال میتوان آنرا با استفاده در دستگاه شتاب دهنده ذرات به پلوتونیوم شکاف پذیر تقسیم کرد. هشدار: میزان رادیواکتیویته متوسط.",
+      "schemas": [
+        {
+          "name": "اورانیوم غیر قابل شکافت",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "روش دیگر: اورانیوم غنی شده",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+        }
+      ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "قرص پلوتونیومی",
-      "description": "در شتاب دهنده ذرات با تبدیل کردن اورانیوم شکاف ناپذیر بدست میاید. برای ساخت سلول های پلوتونیومی پوشش دار جهت ساخت میله های سوخت پلوتونیومی استفاده میشود. میزان مصرف برق: 250-750 MW (500 MW به صورت میانگین). اخطار: سطح تششع متوسط."
+      "description": "در شتاب‌دهنده ذرات از طریق تبدیل اورانیوم غیر قابل شکافت تولید می‌شود. برای تولید سلول‌های پلوتونیومی محصور شده برای میله‌های سوخت پلوتونیوم استفاده می‌شود. برق مصرفی: 250-750MW ( به صورت میانگین 500MW). هشدار: میزان رادیواکتویتیه بالا.",
+      "schemas": [
+        {
+          "name": "قرص پلوتونیومی",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
-      "name": "سلول پلوتونیومی پوشیده",
-      "description": "Plutonium Pellets encased in concrete. برای ساخت میله های سوخت پلوتونیومی جهت تولید برق اتمی استفاده میشود. میزان مصرف برق: 250-750 MW (500 MW به صورت میانگین). Caution: Moderately Radioactive."
+      "name": "سلول پلوتونیوم پوشش دار",
+      "description": "قرص های پلوتونیومی با پوشش بتنی. برای تولید میله های پلوتونیومی جهت تولیدات نیروگاه هسته ایی استفاده میشود. برق مصرفی: 250-750MW ( به صورت میانگین 500MW). هشدار: میزان رادیواکتیویته بالا.",
+      "schemas": [
+        {
+          "name": "سلول پلوتونیوم پوشش دار",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "روش دیگر: سلول پلوتونیوم سریع",
+          "is_alternative": 1,
+          "building_slug": "particle-accelerator",
+          "sort_order": 1,
+          "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
+        }
+      ]
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonium",
-      "description": "Usage and production of this material is strictly prohibited. On Earth, that is. There are no rules in space, only efficiency. میزان مصرف برق: 500-1500 MW (1000 MW به طور میانیگین). اخطار: سطح تششع متوسط."
+      "description": "تولید و استفاده از این ماده به شدت ممنوع شده است ، البته رو زمین، در فضا ما قانونی نداریم. تنها قانون میزان بهره وری است. میزان برق مصرفی: 500-1500MW ( به صورت میانگین 1000MW) هشدار: میزان رادیواکتویتیه بالا.",
+      "schemas": [
+        {
+          "name": "Ficsonium",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
-      "name": "Ficsonium Fuel Rod",
-      "description": "Used as fuel for Nuclear Power Plants. The power source that put FICSIT on the map. Literally. The crater is still there. اخطار: سطح تششع متوسط."
+      "name": "میله سوخت Ficsonium",
+      "description": "بعنوان سوخت نیروگاه های هسته ایی استفاده میشود. منبع برقی که باعث درخشش FICSIT است، جدی میگم، چراغ ها هنوز روشن مونده. هشدار: میزان رادیواکتویتیه بالا.",
+      "schemas": [
+        {
+          "name": "میله سوخت Ficsonium",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
       "name": "ضایعات اورانیومی",
-      "description": "The by-product of consuming Uranium Fuel Rods in a Nuclear Power Plant. میتوان از آن اورانیوم شکاف نا پذیر بدست آورد. با احتیاط حمل شود. اخطار: به شدت رادیواکتیو."
+      "description": "از تولیدات جانبی ناشی از مصرف میله های سوخت اورانیوم در یک نیروگاه هسته ایی. میتوان از آن اورانیوم شکاف نا پذیر بدست آورد. با احتیاط حمل شود. هشدار: بشدت رادیواکتیو.",
+      "schemas": [
+        {
+          "name": "ضایعات اورانیومی",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
       "name": "ضایعات پلوتونیوم",
-      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. اخطار: شدیدا رادیواکتیو."
+      "description": "از تولیدات جانبی ناشی از مصرف میله های سوخت پلوتونیوم در نیروگاه هسته ایی. باید در جای امن نگه داشته شود. با احتیاط حمل شود. هشدار: بشدت رادیواکتیو.",
+      "schemas": [
+        {
+          "name": "ضایعات پلوتونیوم",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "حلزون توان آبی رنگ",
-      "description": "A strange slug radiating an unknown weak power."
+      "description": "یک حلزون بیگانه که قدرت ضعیفی را از خود منتشر میکند."
     },
     "Desc_Crystal_mk2_C": {
-      "name": "حلزون زرد رنگ توان",
-      "description": "A strange slug radiating an unknown power."
+      "name": "حلزون توان زرد رنگ",
+      "description": "یک حلزون بیگانه که قدرت ناشناخته ایی را از خود منتشر میکند."
     },
     "Desc_Crystal_mk3_C": {
       "name": "حلزون توان بنفش رنگ",
-      "description": "A strange slug radiating a powerful unknown power."
+      "description": "یک حلزون بیگانه که قدرت قوی را از خود منتشر میکند."
     },
     "Desc_CrystalShard_C": {
       "name": "کاتالیزر نیرو",
-      "description": "Power Slug mucus compressed into a solid crystal-like shard. یک جور نیروی عجیبی رو از خودش ساطع میکنه."
+      "description": "مولکول های حلزون های توان که درون یک قطعه کریستالی جامد فشرده شده اند. توان عجیبی از خود منتشر میکند.",
+      "schemas": [
+        {
+          "name": "کاتالیزر نیرو (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "کاتالیزر نیرو (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "کاتالیزر نیرو (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "کاتالیزر های نیروی سینتیکی",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "کوپن FICSIT",
@@ -595,51 +2912,180 @@
     },
     "Desc_SpaceElevatorPart_1_C": {
       "name": "آبکاری هوشمند",
-      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "قطعه پروژه #1: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید.",
+      "schemas": [
+        {
+          "name": "آبکاری هوشمند",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "روش دیگر: آبکاری هوشمند پلاستیک",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
-      "name": "فریم کاری همه کاره",
-      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly."
+      "name": "چارچوب همه کاره",
+      "description": "قطعه پروژه #2: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید.",
+      "schemas": [
+        {
+          "name": "چارچوب همه کاره",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "روش دیگر: چارچوب انعطاف پذیر",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
-      "name": "سیم کشی اتوماتیک شده",
-      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly."
+      "name": "سیم کشی خودکار",
+      "description": "قطعه پروژه #3: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید.",
+      "schemas": [
+        {
+          "name": "سیم کشی خودکار",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "روش دیگر: سیم کشی سرعتی خودکار",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "موتور ماژولار",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "قطعه پروژه #4: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید.",
+      "schemas": [
+        {
+          "name": "موتور ماژولار",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "واحد کنترل انطباقی",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "قطعه پروژه #5: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید.",
+      "schemas": [
+        {
+          "name": "واحد کنترل انطباقی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "سیستم هدایتگر اسمبلی",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. یک قطعه پردازشی فوق العاده سریع که منحصرا برای کامل کردن پروژه اسمبلی ساخته و طراحی شده است مورد کاربرد: فاز اسمبلی."
+      "description": "قطعه پروژه #6: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید. این سیستم محاسباتی بسیار سریع و دقیق به طور خاص برای هدایت فاز مونتاژ پروژه اسمبلی طراحی شده است.",
+      "schemas": [
+        {
+          "name": "سیستم هدایتگر اسمبلی",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "ژنراتور میدان مغناطیسی",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. These modular generators use superconducting magnets and vast amounts of electricity to produce a powerful and easily expandable magnetic field."
+      "description": "قطعه پروژه #7: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید. این ژنراتورهای ماژولار از آهنرباهای ابررسانا و مقادیر زیادی برق برای تولید یک میدان مغناطیسی قدرتمند و با قابلیت گسترش بالا استفاده می‌کنند.",
+      "schemas": [
+        {
+          "name": "ژنراتور میدان مغناطیسی",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
-      "name": "موشک انتقالی حرارتی",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. این قطعه برای ایجاد پلاسمای فشار بالا حرارت فوق العاده زیادی تولید میکنه که ادامه دادن فرایند پروژه اسمبلی رو ممکن میسازه."
+      "name": "موشک با پیشرانه حرارتی",
+      "description": "قطعه پروژه #8: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید. از گرمای شدید برای تولید پلاسمای پرفشار مورد نیاز برای آغاز به کار پروژه اسبملی استفاده می‌کند.",
+      "schemas": [
+        {
+          "name": "موشک با پیشرانه حرارتی",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "پاستای اتمی",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. میزان مصرف برق: 500-1500 MW (1000 MW به طور میانیگین). پاستای اتمی یک ماده ی شدیدا با چگالی بالا و انحطاط پذیر هست. این ماده وقتی که پروتون ها و الکترون ها تحت فشار بسیار زیاد به نوترون تبدیل میشوند به وجود میاید. از لحاط تئوری این ماده در ستاره های نوترونی به طور طبیعی یافت میشود."
+      "description": "قطعه پروژه #9: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید. میزان برق مصرفی: 500-1500MW ( به صورت میانگین 1000MW) پاستای هسته‌ای ماده‌ای بسیار چگال و ناپایدار است که زمانی تشکیل می‌شود که فشار شدید، پروتون‌ها و الکترون‌ها را به هم پیوند می‌دهد و آنها را به نوترون تبدیل می‌کند. طبق نظریه‌ها، پاستای هسته‌ای به طور طبیعی در پوسته ستاره‌های نوترونی وجود دارد.",
+      "schemas": [
+        {
+          "name": "پاستای اتمی",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
-      "name": "Biochemical Sculptor",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Years ahead of the competition, this top-of-the-line 3D printer is used for the production of synthetic biological resources."
+      "name": "ساختار ساز بیوشیمی",
+      "description": "قطعه پروژه #10: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید. سال‌ها سال جلوتر از رقیبان ، این چاپگر سه‌بعدی پیشرفته برای تولید منابع بیولوژیکی مصنوعی استفاده می‌شود.",
+      "schemas": [
+        {
+          "name": "ساختار ساز بیوشیمی",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
-      "name": "Ballistic Warp Drive",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation."
+      "name": "Warp Drives بالستیک",
+      "description": "قطعه پروژه #11: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید. برای فعال شدن Warp Drives به مقدار زیادی نیرو نیاز است، بنابراین اتصال آنها به موشک‌ها گام منطقی بعدی بود. علاوه بر این، وقتی هنگام فعال شدن Warp Drives ناظران را از منطقه دور کردند ، نتایج به طرز چشمگیری بهبود یافت.",
+      "schemas": [
+        {
+          "name": "Warp Drives بالستیک",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
-      "name": "AI Expansion Server",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success."
+      "name": "سرور توسعه AI",
+      "description": "قطعه پروژه #12: برای تکمیل فاز های پروژه اسمبلی این قطعه را با استفاده از آسانسور فضایی ارسال کنید. میزان برق مصرفی: 0-2000MW ( به صورت میانگین 1000MW) ما با سنجش میزان موفقیت به میزان رشد یک پدیده پی میبریم.",
+      "schemas": [
+        {
+          "name": "سرور توسعه AI",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
@@ -653,37 +3099,37 @@
       "name": "معدن روب مدل 3"
     },
     "Build_OilPump_C": {
-      "name": "استخراج گر نفت"
+      "name": "استخراج کننده نفت"
     },
     "Build_WaterPump_C": {
-      "name": "استخراج کننده آب"
+      "name": "استخراجگر آب"
     },
     "Build_FrackingSmasher_C": {
-      "name": "فشار دهنده چاه منابع"
+      "name": "فشارزای چاه منبع"
     },
     "Build_FrackingExtractor_C": {
-      "name": "استخراج گر چاه منابع"
+      "name": "استخراجگر منابع چاهی"
     },
     "Build_SmelterMk1_C": {
       "name": "کوره"
     },
     "Build_FoundryMk1_C": {
-      "name": "ریخته گری"
+      "name": "کوره ریخته گری"
     },
     "Build_ConstructorMk1_C": {
       "name": "دستگاه سازنده"
     },
     "Build_AssemblerMk1_C": {
-      "name": "اسمبل کننده"
+      "name": "دستگاه اسمبلر"
     },
     "Build_ManufacturerMk1_C": {
-      "name": "تولید کننده"
+      "name": "دستگاه ساخت و ساز"
     },
     "Build_OilRefinery_C": {
       "name": "پالایشگاه"
     },
     "Build_Packager_C": {
-      "name": "بسته بندی کننده"
+      "name": "دستگاه بسته بندی"
     },
     "Build_Blender_C": {
       "name": "مخلوط کن"
@@ -698,13 +3144,13 @@
       "name": "مبدل"
     },
     "Build_GeneratorBiomass_Automated_C": {
-      "name": "ژنراتور توده زیستی"
+      "name": "ژنراتور زیست توده"
     },
     "Build_GeneratorCoal_C": {
-      "name": "Coal-Powered Generator"
+      "name": "ژنراتور ذغال سنگ"
     },
     "Build_GeneratorFuel_C": {
-      "name": "Fuel-Powered Generator"
+      "name": "ژنراتور سوختی"
     },
     "Build_GeneratorGeoThermal_C": {
       "name": "ژنراتور زمین حرارتی"
@@ -713,10 +3159,10 @@
       "name": "نیروگاه اتمی"
     },
     "Build_PowerStorageMk1_C": {
-      "name": "ذخیره ساز برق"
+      "name": "باتری برقی"
     },
     "Build_AlienPowerBuilding_C": {
-      "name": "Alien Power Augmenter"
+      "name": "تقویت کننده توان بیگانه"
     },
     "Build_TradingPost_C": {
       "name": "HUB"
@@ -731,10 +3177,10 @@
       "name": "آسانسور فضایی"
     },
     "Build_BlueprintDesigner_C": {
-      "name": "Blueprint Designer Mk.1"
+      "name": "طرحواره ساز مدل 1"
     },
     "Build_BlueprintDesigner_MK2_C": {
-      "name": "Blueprint Designer Mk.2"
+      "name": "طرحواره ساز مدل 2"
     },
     "Build_ResourceSink_C": {
       "name": "سینک باحال"
@@ -743,34 +3189,34 @@
       "name": "مغازه باحال"
     },
     "Build_WorkBench_C": {
-      "name": "Crafting Bench"
+      "name": "میز ساخت و ساز"
     },
     "Build_Workshop_C": {
-      "name": "میز تجهیزات"
+      "name": "کارگاه تجهیزات"
     },
     "Build_StoragePlayer_C": {
-      "name": "صندوق شخصی"
+      "name": "جعبه انباره شخصی"
     },
     "Build_StorageMedkit_C": {
-      "name": "جعبه کمک های اولیه"
+      "name": "جعبه انباره شخصی با طرح دارویی"
     },
     "Build_StorageHazard_C": {
-      "name": "جعبه انباره خطرناک"
+      "name": "جعبه انباره شخصی با طرح خطر"
     },
     "Build_StorageContainerMk1_C": {
-      "name": "کانتینر انبار"
+      "name": "انباره شخصی"
     },
     "Build_PipeStorageTank_C": {
-      "name": "بافر سیالات"
+      "name": "بافر سیال"
     },
     "Build_IndustrialTank_C": {
-      "name": "بافر صنعتی سیالات"
+      "name": "بافر سیال صنعتی"
     },
     "Build_CentralStorage_C": {
-      "name": "Dimensional Depot Uploader"
+      "name": "آپلود کننده انبار میان بعدی"
     },
     "Build_StackableShelf_C": {
-      "name": "Basic Shelf Unit"
+      "name": "یک واحد ساده شلف"
     },
     "Build_TruckStation_C": {
       "name": "ایستگاه کامیون"
@@ -782,13 +3228,13 @@
       "name": "پورت پهپاد"
     },
     "Build_TrainDockingStation_C": {
-      "name": "سکو واگن باری"
+      "name": "پلتفرم باری"
     },
     "Build_TrainDockingStationLiquid_C": {
-      "name": "سکو واگن باری سیالات"
+      "name": "پلتفرم مایعات"
     },
     "Build_LookoutTower_C": {
-      "name": "برج مراقبت"
+      "name": "برج مراقبتی"
     },
     "Build_RadarTower_C": {
       "name": "برج رادار"

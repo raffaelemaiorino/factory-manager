@@ -827,6 +827,25 @@
     "backspaceAria": "Видалити цифру",
     "clipboardAria": "Буфер обміну",
     "copy": "Копіювати",
-    "paste": "Вставити"
+    "paste": "Вставити",
+    "mcTitle": "Очистити пам’ять",
+    "mrTitle": "Викликати пам’ять",
+    "mPlusTitle": "Додати до пам’яті",
+    "mMinusTitle": "Відняти від пам’яті",
+    "msTitle": "Зберегти в пам’ять"
+  },
+  "splash": {
+    "preparing": "Підготовка даних…"
+  },
+  "boot": {
+    "failedTitle": "Не вдалося запустити Factory Manager"
+  },
+  "dialogs": {
+    "allFiles": "Усі файли",
+    "exportPng": "Експорт дерева в PNG",
+    "exportProduction": "Експорт плану виробництва",
+    "importProduction": "Імпорт плану виробництва",
+    "exportEnergy": "Експорт плану енергії",
+    "importEnergy": "Імпорт плану енергії"
   }
 }

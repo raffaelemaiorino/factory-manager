@@ -115,7 +115,7 @@ Non serve essere sviluppatori. In sintesi: installi Node.js, scarichi il codice,
 ### 1. Installa Node.js
 
 1. Apri [https://nodejs.org](https://nodejs.org)
-2. Scarica la versione **LTS** per il tuo sistema
+2. Scarica **Node.js 26 LTS** per il tuo sistema
 3. Installa con le opzioni predefinite
 4. Apri un terminale (PowerShell su Windows, Terminale su macOS/Linux) e verifica:
 
@@ -146,10 +146,10 @@ cd factory-manager
 Dalla cartella del progetto:
 
 ```bash
-npm install
+npm ci
 ```
 
-Scarica Electron e il resto. Può volerci qualche minuto.
+Installa le versioni registrate in `package-lock.json`. Al primo avvio può essere necessario scaricare Electron. Con `npm test` puoi verificare la logica dell’app e le risorse incluse.
 
 ### 4. Avvia l’app (senza installer)
 
@@ -168,7 +168,7 @@ Stesso approccio su Windows, macOS e Linux — è una normale app Electron.
 ### 5. Build installer / portable
 
 ```bash
-npm install
+npm ci
 npm run build:win     # Windows: installer NSIS + portable exe
 npm run build:mac     # macOS: .dmg
 npm run build:linux   # Linux: AppImage

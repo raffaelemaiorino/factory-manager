@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/pt/items",
     "buildings": "https://satisfactory-calculator.com/pt/buildings"
   },
-  "importedAt": "2026-07-20T19:15:46.282Z",
+  "importedAt": "2026-12-26T19:50:22.553Z",
   "itemCategories": {
     "minerali": "Minérios",
     "lingotti": "Lingotes",
@@ -178,7 +178,7 @@
       ]
     },
     "Desc_OreBauxite_C": {
-      "name": "Bauxita",
+      "name": "Bauxite",
       "description": "Used to produce Alumina, which can be further refined into the Aluminum Scrap required to produce Aluminum Ingots.",
       "schemas": [
         {
@@ -203,7 +203,7 @@
     },
     "Desc_OreUranium_C": {
       "name": "Urânio",
-      "description": "A radioactive element. Utilizado para produzir Células de Urânio Encapsuladas para Varas de Combustível de Urânio. Cuidado: Moderadamente Radioativa.",
+      "description": "A radioactive element. Used to produce Encased Uranium Cells for Uranium Fuel Rods. Caution: Moderately Radioactive.",
       "schemas": [
         {
           "name": "Uranium Ore (Bauxite)",
@@ -366,7 +366,7 @@
     },
     "Desc_AluminumIngot_C": {
       "name": "Lingote de Alumínio",
-      "description": "Smelted from Aluminum Scrap, which is refined from Alumina Solution. Utilizadas para produzir peças especializadas à base de alumínio.",
+      "description": "Smelted from Aluminum Scrap, which is refined from Alumina Solution. Used to produce specialized aluminum-based parts.",
       "schemas": [
         {
           "name": "Lingote de Alumínio",
@@ -413,7 +413,7 @@
     },
     "Desc_Cement_C": {
       "name": "Betão",
-      "description": "Usado para construir. Bom para fundações estáveis.",
+      "description": "Used for building. Bom para fundações estáveis.",
       "schemas": [
         {
           "name": "Betão",
@@ -528,7 +528,7 @@
     },
     "Desc_PolymerResin_C": {
       "name": "Resina de Polímero",
-      "description": "Um subproduto da refinação do Petróleo Bruto em Combustível. Usado comummente na manufatura de Plástico e Borracha.",
+      "description": "A by-product of Crude Oil refinement into Fuel. Commonly used to manufacture Plastic and Rubber.",
       "schemas": [
         {
           "name": "Combustivel",
@@ -555,7 +555,7 @@
     },
     "Desc_PetroleumCoke_C": {
       "name": "Coque de Petróleo",
-      "description": "Utilizado para fabrico. Um material rico em carbono, destilado de Resíduos de Petróleo Pesado. Utilizado como substituto de carvão menos eficiente.",
+      "description": "Utilizado para fabrico. A carbon-rich material distilled from Heavy Oil Residue. Utilizado como substituto de carvão menos eficiente.",
       "schemas": [
         {
           "name": "Coque de Petróleo",
@@ -594,11 +594,12 @@
       ]
     },
     "Desc_AlienProtein_C": {
-      "name": "Proteína Alienígena"
+      "name": "Proteína Alienígena",
+      "description": "Ground-up Alien Remains in a neat little package. Used for medical purposes and to research alien organisms."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Cápsula de ADN Alienígena",
-      "description": "Translates organic chemicals into readable alien genetic information. Usada para pesquisar organismos alienígenas. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons.",
+      "description": "Translates organic chemicals into readable alien genetic information. Used for researching alien organisms. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons.",
       "schemas": [
         {
           "name": "Cápsula de ADN Alienígena",
@@ -1044,14 +1045,15 @@
       ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Excited Photonic Matter"
+      "name": "Excited Photonic Matter",
+      "description": "Excited Photonic Matter is essential for all production processes in the Quantum Encoder. Formed in the Converter by inducing intense photon interactions through exposure to SAM in a high-energy environment."
     },
     "Desc_IronRod_C": {
-      "name": "Vara de Ferro",
+      "name": "Barra de Ferro",
       "description": "Utilizado para fabrico. Uma das peças mais básicas.",
       "schemas": [
         {
-          "name": "Vara de Ferro",
+          "name": "Barra de Ferro",
           "is_alternative": 0,
           "building_slug": "constructor",
           "sort_order": 0,
@@ -1074,11 +1076,11 @@
       ]
     },
     "Desc_IronScrew_C": {
-      "name": "Parafuso",
+      "name": "Parafusos",
       "description": "Utilizado para fabrico. Uma das peças mais básicas.",
       "schemas": [
         {
-          "name": "Parafuso",
+          "name": "Parafusos",
           "is_alternative": 0,
           "building_slug": "constructor",
           "sort_order": 0,
@@ -1377,7 +1379,7 @@
     },
     "Desc_Fabric_C": {
       "name": "Tecido",
-      "description": "Used to craft equipment. Tecido flexível, mas duradouro.",
+      "description": "Used to craft equipment. Flexible but durable fabric.",
       "schemas": [
         {
           "name": "Tecido",
@@ -1387,7 +1389,7 @@
           "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
         },
         {
-          "name": "Alternativa: Tecido de Poliéster",
+          "name": "Alternate: Polyester Fabric",
           "is_alternative": 1,
           "building_slug": "refinery",
           "sort_order": 1,
@@ -1773,11 +1775,11 @@
       ]
     },
     "Desc_SAMIngot_C": {
-      "name": "EMA Reanimado",
+      "name": "MAE Reanimado",
       "description": "The active and contained form of the Strange Alien Matter. Proper electromagnetic containment is required, as it appears to be able to manipulate the atomic bonds of any matter it comes into contact with.",
       "schemas": [
         {
-          "name": "EMA Reanimado",
+          "name": "MAE Reanimado",
           "is_alternative": 0,
           "building_slug": "constructor",
           "sort_order": 0,
@@ -1786,11 +1788,11 @@
       ]
     },
     "Desc_SAMFluctuator_C": {
-      "name": "Flutuador EMA",
+      "name": "Flutuador MAE",
       "description": "The SAM Fluctuator is able to regulate and direct the behavior of Reanimated SAM through the application of electric charges with varying frequencies. This control facilitates technologies such as matter-to-energy conversion and spatiotemporal matter manipulation.",
       "schemas": [
         {
-          "name": "Flutuador EMA",
+          "name": "Flutuador MAE",
           "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
@@ -1914,7 +1916,7 @@
     },
     "Desc_Diamond_C": {
       "name": "Diamonds",
-      "description": "Synthetic Diamonds produced by exposing Coal to extreme heat and pressure. Used in the production of Time Crystals and Dark Matter Crystals. Consumo de Energia: 250-750 MW (Média de 500 MW).",
+      "description": "Synthetic Diamonds produced by exposing Coal to extreme heat and pressure. Used in the production of Time Crystals and Dark Matter Crystals. Power Usage: 250-750 MW (500 MW average).",
       "schemas": [
         {
           "name": "Diamonds",
@@ -1975,7 +1977,7 @@
     },
     "Desc_DarkMatter_C": {
       "name": "Dark Matter Crystal",
-      "description": "Concentrated Dark Matter Residue that is isolated within a crystalline vessel. This form of containment allows for utilising Dark Matter reliably in other production processes. Consumo de Energia: 500-1500 MW (Média de 1000 MW).",
+      "description": "Concentrated Dark Matter Residue that is isolated within a crystalline vessel. This form of containment allows for utilising Dark Matter reliably in other production processes. Power Usage: 500-1500 MW (1000 MW average).",
       "schemas": [
         {
           "name": "Dark Matter Crystal",
@@ -2243,7 +2245,7 @@
     },
     "Desc_Leaves_C": {
       "name": "Folhas",
-      "description": "Principalmente utilizado como combustível. Biomass Burners and vehicles can use Leaves for power."
+      "description": "Primarily used as fuel. Biomass Burners and vehicles can use Leaves for power."
     },
     "Desc_Mycelia_C": {
       "name": "Micélio",
@@ -2255,10 +2257,41 @@
     },
     "Desc_Wood_C": {
       "name": "Madeira",
-      "description": "Principalmente utilizado como combustível. Biomass Burners and vehicles can use Wood for power."
+      "description": "Primarily used as fuel. Biomass Burners and vehicles can use Wood for power."
     },
     "Desc_GenericBiomass_C": {
-      "name": "Biomassa"
+      "name": "Biomassa",
+      "description": "Primarily used as fuel. Queimadores de biomassa e veículos podem utilizá-lo como combustível. Biomass is much more energy-efficient than raw biological matter.",
+      "schemas": [
+        {
+          "name": "Biomassa (Madeira)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biomassa (Micélio)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        },
+        {
+          "name": "Biomassa (Proteína Alienígena)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biomassa (folhas)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Carvão Compactado",
@@ -2414,7 +2447,7 @@
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Vara de Combustível de Urânio",
-      "description": "Used as fuel for Nuclear Power Plants. Cuidado: Produz Resíduos de Urânio radioativos quando consumida. Cuidado: Moderadamente Radioativa.",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Uranium Waste when consumed. Caution: Moderately Radioactive.",
       "schemas": [
         {
           "name": "Vara de Combustível de Urânio",
@@ -2434,7 +2467,7 @@
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Vara de Combustível de Plutónio",
-      "description": "Used as fuel for Nuclear Power Plants. Cuidado: Produz Resíduos de Plutónio radioativos quando consumida. Cuidado: ALTAMENTE Radioativo.",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Plutonium Waste when consumed. Caution: HIGHLY Radioactive.",
       "schemas": [
         {
           "name": "Vara de Combustível de Plutónio",
@@ -2534,7 +2567,7 @@
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "Vergalhão Atordoante",
-      "description": "Eletrocuta o alvo no impacto, atordoando-o por um curto período. Duração do atordoamento: 5 segundos",
+      "description": "Electrocutes the target on impact, stunning it for a short time. Duração do atordoamento: 5 segundos",
       "schemas": [
         {
           "name": "Vergalhão Atordoante",
@@ -2586,7 +2619,7 @@
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Munição de Carabina Teleguiada",
-      "description": "O sistema de orientação de bala incorporado nesta munição permite atingir com precisão qualquer alvo na área do retículo. Especialmente útil ao lidar com ameaças ágeis ou para Pioneiros que não se dão ao trabalho de mirar corretamente.",
+      "description": "The bullet guidance system built into this ammunition allows it to accurately hit any target within the reticle area. Especialmente útil ao lidar com ameaças ágeis ou para Pioneiros que não se dão ao trabalho de mirar corretamente.",
       "schemas": [
         {
           "name": "Munição de Carabina Teleguiada",
@@ -2671,7 +2704,7 @@
     },
     "Desc_NobeliskNuke_C": {
       "name": "Nobelisco Nuclear",
-      "description": "Uses a nuclear fission reaction to generate a massive explosion. ATENÇÃO: Certifica-te que toda a propriedade FICSIT está fora da zona de explosão antes da detonação.",
+      "description": "Uses a nuclear fission reaction to generate a massive explosion. WARNING: Ensure all FICSIT property is clear of the blast zone before detonation.",
       "schemas": [
         {
           "name": "Nobelisco Nuclear",
@@ -2704,7 +2737,7 @@
     },
     "Desc_UraniumCell_C": {
       "name": "Célula de Urânio Encapsulada",
-      "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. Cuidado: Suavemente Radioativo.",
+      "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. Caution: Mildly Radioactive.",
       "schemas": [
         {
           "name": "Célula de Urânio Encapsulada",
@@ -2724,7 +2757,7 @@
     },
     "Desc_NonFissibleUranium_C": {
       "name": "Non-Fissile Uranium",
-      "description": "The Uranium-238 isotope is non-fissile, meaning it cannot be used for nuclear fission. It can, however, be converted into fissile Plutonium in the Particle Accelerator. Cuidado: Suavemente Radioativo.",
+      "description": "The Uranium-238 isotope is non-fissile, meaning it cannot be used for nuclear fission. It can, however, be converted into fissile Plutonium in the Particle Accelerator. Caution: Mildly Radioactive.",
       "schemas": [
         {
           "name": "Non-Fissile Uranium",
@@ -2744,7 +2777,7 @@
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Pastilhas de Plutónio",
-      "description": "Produzidas no Acelerador de partículas através da conversão de Urânio não-físsil. Usadas para produzir Células de Plutónio Encapsuladas para Varass de Combustível de Plutónio. Consumo de Energia: 250-750 MW (Média de 500 MW). Cuidado: Moderadamente Radioativa.",
+      "description": "Produced in the Particle Accelerator through conversion of Non-fissile Uranium. Used to produce Encased Plutonium Cells for Plutonium Fuel Rods. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
       "schemas": [
         {
           "name": "Pastilhas de Plutónio",
@@ -2757,7 +2790,7 @@
     },
     "Desc_PlutoniumCell_C": {
       "name": "Célula de Plutónio Encapsulada",
-      "description": "Plutonium Pellets encased in concrete. Usadas para produzir Varas de Combustível de Plutónio para produção de Energia Nuclear. Consumo de Energia: 250-750 MW (Média de 500 MW). Caution: Moderately Radioactive.",
+      "description": "Plutonium Pellets encased in concrete. Used to produce Plutonium Fuel Rods for Nuclear Power production. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
       "schemas": [
         {
           "name": "Célula de Plutónio Encapsulada",
@@ -2777,7 +2810,7 @@
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonium",
-      "description": "Usage and production of this material is strictly prohibited. On Earth, that is. There are no rules in space, only efficiency. Consumo de Energia: 500-1500 MW (Média de 1000 MW). Cuidado: Moderadamente Radioativa.",
+      "description": "Usage and production of this material is strictly prohibited. On Earth, that is. There are no rules in space, only efficiency. Power Usage: 500-1500 MW (1000 MW average). Caution: Moderately Radioactive.",
       "schemas": [
         {
           "name": "Ficsonium",
@@ -2790,7 +2823,7 @@
     },
     "Desc_FicsoniumFuelRod_C": {
       "name": "Ficsonium Fuel Rod",
-      "description": "Used as fuel for Nuclear Power Plants. The power source that put FICSIT on the map. Literally. The crater is still there. Cuidado: Moderadamente Radioativa.",
+      "description": "Used as fuel for Nuclear Power Plants. The power source that put FICSIT on the map. Literally. The crater is still there. Caution: Moderately Radioactive.",
       "schemas": [
         {
           "name": "Ficsonium Fuel Rod",
@@ -2803,7 +2836,7 @@
     },
     "Desc_NuclearWaste_C": {
       "name": "Resíduos de Urânio",
-      "description": "The by-product of consuming Uranium Fuel Rods in a Nuclear Power Plant. Urânio não físsil pode ser extraído. Manuseie com cuidado. Cuidado: ALTAMENTE Radioativo.",
+      "description": "The by-product of consuming Uranium Fuel Rods in a Nuclear Power Plant. Urânio não físsil pode ser extraído. Manuseie com cuidado. Caution: HIGHLY Radioactive.",
       "schemas": [
         {
           "name": "Resíduos de Urânio",
@@ -2816,7 +2849,7 @@
     },
     "Desc_PlutoniumWaste_C": {
       "name": "Resíduos de Plutónio",
-      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. Cuidado: EXTREMAMENTE Radioativo.",
+      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. Caution: EXTREMELY Radioactive.",
       "schemas": [
         {
           "name": "Resíduos de Plutónio",
@@ -2841,7 +2874,7 @@
     },
     "Desc_CrystalShard_C": {
       "name": "Cristal de Energia",
-      "description": "Power Slug mucus compressed into a solid crystal-like shard. Irradia uma energia estranha.",
+      "description": "Power Slug mucus compressed into a solid crystal-like shard. It radiates a strange power.",
       "schemas": [
         {
           "name": "Célula de Energia (1)",
@@ -2965,7 +2998,7 @@
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Sistema Diretor de Montagem",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. Este sistema computacional extremamente rápido e preciso é especificamente projetado para direcionar o Projeto Assembly: Fase de montagem.",
+      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. This extremely fast and precise computing system is specifically designed to direct the Project Assembly: Assembly Phase.",
       "schemas": [
         {
           "name": "Sistema Diretor de Montagem",
@@ -2991,7 +3024,7 @@
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Foguete de Propulsão Térmica",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Usa calor extremo para produzir o plasma de alta pressão necessário para colocar o Projeto Assembly em movimento.",
+      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Uses extreme heat to produce the high-pressure plasma required to get Project Assembly into motion.",
       "schemas": [
         {
           "name": "Foguete de Propulsão Térmica",
@@ -3004,7 +3037,7 @@
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Massa Nuclear",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Consumo de Energia: 500-1500 MW (Média de 1000 MW). Massa Nuclear é matéria degenerada extremamente densa, formada quando pressão extrema força protões e eletrões juntos em neutrões. É teorizada existir naturalmente no interior da crosta de estrelas de neutrões.",
+      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 500-1500 MW (1000 MW average). Nuclear Pasta is extremely dense degenerate matter, formed when extreme pressure forces protons and electrons together into neutrons. It is theorized to exist naturally within the crust of neutron stars.",
       "schemas": [
         {
           "name": "Massa Nuclear",
@@ -3156,7 +3189,7 @@
       "name": "Loja AWESOME"
     },
     "Build_WorkBench_C": {
-      "name": "Bancada de Fabrico"
+      "name": "Crafting Bench"
     },
     "Build_Workshop_C": {
       "name": "Oficina de Equipamento"

@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/nl/items",
     "buildings": "https://satisfactory-calculator.com/nl/buildings"
   },
-  "importedAt": "2026-07-20T19:13:03.848Z",
+  "importedAt": "2026-12-26T19:47:37.635Z",
   "itemCategories": {
     "minerali": "Erts",
     "lingotti": "Staven",
@@ -39,7 +39,7 @@
   "items": {
     "Desc_Stone_C": {
       "name": "Kalksteen",
-      "description": "Wordt gebruikt voor vervaardiging. Een standaard grondstof die voornamelijk gebruikt wordt voor stabiele funderingen.",
+      "description": "Wordt gebruikt voor vervaardiging. A basic resource primarily used for stable Foundations.",
       "schemas": [
         {
           "name": "Limestone (Sulfur)",
@@ -65,7 +65,7 @@
     },
     "Desc_OreCopper_C": {
       "name": "Kopererts",
-      "description": "Wordt gebruikt voor vervaardiging. Een standaard grondstof die voornamelijk gebruikt wordt voor elektriciteit.",
+      "description": "Wordt gebruikt voor vervaardiging. A basic resource primarily used for electricity.",
       "schemas": [
         {
           "name": "Copper Ore (Quartz)",
@@ -85,7 +85,7 @@
     },
     "Desc_OreGold_C": {
       "name": "Caterium Erts",
-      "description": "Wordt gesmolten tot Caterium baren, die voornamelijk gebruikt worden voor geavanceerde elektronica.",
+      "description": "Smelted into Caterium Ingots, which are primarily used for advanced electronics.",
       "schemas": [
         {
           "name": "Caterium Ore (Copper)",
@@ -105,7 +105,7 @@
     },
     "Desc_Coal_C": {
       "name": "Steenkool",
-      "description": "Wordt voornamelijk gebruikt als brandstof voor voertuigen en kolencentrales, of voor in staalproductie.",
+      "description": "Mainly used as fuel for vehicles & Coal-Powered Generators, or in Steel production.",
       "schemas": [
         {
           "name": "Alternatief: Biokool",
@@ -139,7 +139,7 @@
     },
     "Desc_RawQuartz_C": {
       "name": "Onbewerkt Kwarts",
-      "description": "Kan verwerkt worden tot Kwarts Kristallen en Silica, welke beide verschillende applicaties hebben.",
+      "description": "Can be processed into Quartz Crystals and Silica, which both offer a variety of applications.",
       "schemas": [
         {
           "name": "Raw Quartz (Bauxite)",
@@ -159,7 +159,7 @@
     },
     "Desc_Sulfur_C": {
       "name": "Zwavel",
-      "description": "Wordt voornamelijk gebruikt om Zwart Poeder te produceren.",
+      "description": "Primarily used to produce Black Powder.",
       "schemas": [
         {
           "name": "Sulfur (Coal)",
@@ -202,8 +202,8 @@
       "description": "Strange Alien Matter, commonly referred to as SAM, doesn't seem to follow the known laws of physics. It whispers of new possibilities."
     },
     "Desc_OreUranium_C": {
-      "name": "uranium",
-      "description": "Een radioactief element. Gebruikt om Ingekapselde Uranium Cellen voor Uranium Brandstof Stangen te produceren. Waarschuwing: Gemiddeld Radioactief.",
+      "name": "Uranium",
+      "description": "A radioactive element. Used to produce Encased Uranium Cells for Uranium Fuel Rods. Caution: Moderately Radioactive.",
       "schemas": [
         {
           "name": "Uranium Erts (Bauxiet)",
@@ -219,31 +219,38 @@
       "description": "Used for crafting the most basic parts.",
       "schemas": [
         {
+          "name": "IJzerstaaf",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-iron:1:0::iron-ingot:1:0"
+        },
+        {
           "name": "Alternate: Basic Iron Ingot",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::foundry::ore-iron:5:0|stone:8:0::iron-ingot:10:0"
         },
         {
           "name": "Alternate: Leached Iron Ingot",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::refinery::ore-iron:5:0|sulfuric-acid:1:1::iron-ingot:10:0"
         },
         {
           "name": "Alternatief: ijzerlegeringstaaf",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::foundry::ore-iron:8:0|ore-copper:2:0::iron-ingot:15:0"
         },
         {
           "name": "Alternatief: zuivere ijzerstaaf",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 3,
+          "sort_order": 4,
           "fingerprint": "1::refinery::ore-iron:7:0|water:4:1::iron-ingot:13:0"
         }
       ]
@@ -253,31 +260,38 @@
       "description": "Used for crafting the most basic parts.",
       "schemas": [
         {
+          "name": "Koperstaaf",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
           "name": "Alternate: Leached Copper Ingot",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
         },
         {
           "name": "Alternate: Tempered Copper Ingot",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
         },
         {
           "name": "Alternatief: koperlegeringstaaf",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
         },
         {
           "name": "Alternatief: zuivere koperstaaf",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 3,
+          "sort_order": 4,
           "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
         }
       ]
@@ -287,24 +301,31 @@
       "description": "Smelted from Caterium Ore. Primarily used for advanced electronics.",
       "schemas": [
         {
+          "name": "Cateriumstaaf",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
           "name": "Alternate: Leached Caterium Ingot",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
         },
         {
           "name": "Alternate: Tempered Caterium Ingot",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
         },
         {
           "name": "Alternatief: zuivere cateriumstaaf",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
         }
       ]
@@ -314,229 +335,393 @@
       "description": "Smelted from a combination of Iron Ore and Coal. Can be made into several parts used in building construction.",
       "schemas": [
         {
+          "name": "Staalstaaf",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::ore-iron:3:0|coal:3:0::steel-ingot:3:0"
+        },
+        {
           "name": "Alternatief: cokestaalstaaf",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::foundry::ore-iron:15:0|petroleum-coke:15:0::steel-ingot:20:0"
         },
         {
           "name": "Alternatief: compacte staalstaaf",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
         },
         {
           "name": "Alternatief: massieve staalstaaf",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::foundry::iron-ingot:2:0|coal:2:0::steel-ingot:3:0"
         }
       ]
     },
     "Desc_AluminumIngot_C": {
       "name": "Aluminiumstaaf",
-      "description": "Smelted from Aluminum Scrap, which is refined from Alumina Solution. Wordt gebruikt om gespecialiseerde aluminium onderdelen te produceren.",
+      "description": "Smelted from Aluminum Scrap, which is refined from Alumina Solution. Used to produce specialized aluminum-based parts.",
       "schemas": [
+        {
+          "name": "Aluminiumstaaf",
+          "is_alternative": 0,
+          "building_slug": "foundry",
+          "sort_order": 0,
+          "fingerprint": "0::foundry::aluminum-scrap:6:0|silica:5:0::aluminum-ingot:4:0"
+        },
         {
           "name": "Alternatief: zuivere aluminiumstaaf",
           "is_alternative": 1,
           "building_slug": "smelter",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::smelter::aluminum-scrap:2:0::aluminum-ingot:1:0"
         }
       ]
     },
     "Desc_FicsiteIngot_C": {
       "name": "Ficsite Ingot",
-      "description": "Produced by reconstructing other metals on a molecular level using Strange Alien Matter. Synthesized by FICSIT to be the perfect construction material, and used in the most high-end processes."
+      "description": "Produced by reconstructing other metals on a molecular level using Strange Alien Matter. Synthesized by FICSIT to be the perfect construction material, and used in the most high-end processes.",
+      "schemas": [
+        {
+          "name": "Ficsite Ingot (Aluminum)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::samingot:2:0|aluminum-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Ingot (Caterium)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 1,
+          "fingerprint": "0::converter::samingot:3:0|gold-ingot:4:0::ficsite-ingot:1:0"
+        },
+        {
+          "name": "Ficsite Ingot (Iron)",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:4:0|iron-ingot:24:0::ficsite-ingot:1:0"
+        }
+      ]
     },
     "Desc_Cement_C": {
       "name": "Beton",
-      "description": "Wordt gebruikt voor bouwen. Handig voor stabiele funderingen.",
+      "description": "Used for building. Handig voor stabiele funderingen.",
       "schemas": [
+        {
+          "name": "Beton",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::stone:3:0::cement:1:0"
+        },
         {
           "name": "Alternatief: fijn beton",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::silica:3:0|stone:12:0::cement:10:0"
         },
         {
           "name": "Alternatief: nat beton",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::refinery::stone:6:0|water:5:1::cement:4:0"
         },
         {
           "name": "Alternatief: rubberen beton",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::assembler::stone:10:0|rubber:2:0::cement:9:0"
         }
       ]
     },
     "Desc_QuartzCrystal_C": {
       "name": "Kwartskristal",
-      "description": "Afkomstig van Ruwe Kwarts. Wordt gebruikt in de productie van geavanceerde radartechnologieën en kwalitatief hoogwaardige beeldschermen.",
+      "description": "Derived from Raw Quartz. Used in the production of advanced radar technology and high-quality display screens.",
       "schemas": [
+        {
+          "name": "Kwartskristal",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
         {
           "name": "Alternate: Fused Quartz Crystal",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
         },
         {
           "name": "Alternate: Quartz Purification",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
         },
         {
           "name": "Alternatief: puur kwartskristal",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
         }
       ]
     },
     "Desc_Silica_C": {
-      "name": "Siliciumdioxide",
+      "name": "Silica",
       "description": "Derived from Raw Quartz. Commonly used to create glass structures, in advanced refinement processes, and for alternative production of electronics.",
       "schemas": [
+        {
+          "name": "Aluminiumoplossing",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Silica",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
         {
           "name": "Alternate: Distilled Silica",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 0,
+          "sort_order": 2,
           "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
         },
         {
           "name": "Alternatief: goedkope silica",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 3,
           "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
         }
       ]
     },
     "Desc_CopperDust_C": {
       "name": "Koper Poeder",
-      "description": "Ground-up Copper Ingots. The high natural density of Copper, combined with the granularity of the powder, makes this part perfect for producing Nuclear Pasta in the Particle Accelerator."
+      "description": "Ground-up Copper Ingots. The high natural density of Copper, combined with the granularity of the powder, makes this part perfect for producing Nuclear Pasta in the Particle Accelerator.",
+      "schemas": [
+        {
+          "name": "Koper Poeder",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:30:0::copper-dust:5:0"
+        }
+      ]
     },
     "Desc_PolymerResin_C": {
       "name": "Polymeerhars",
       "description": "A by-product of Crude Oil refinement into Fuel. Commonly used to manufacture Plastic and Rubber.",
       "schemas": [
         {
+          "name": "Brandstof",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
           "name": "Alternatief: Zwareolieresten",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
         },
         {
           "name": "Alternatief: polymeerhars",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
         }
       ]
     },
     "Desc_PetroleumCoke_C": {
       "name": "Petroleumcokes",
-      "description": "Wordt gebruikt voor vervaardiging. Een koolstofrijk materiaal gedestilleerd uit zwareolieresten. Wordt gebruikt als een minder efficiënte vervanger van Steenkool."
+      "description": "Wordt gebruikt voor vervaardiging. A carbon-rich material distilled from Heavy Oil Residue. Wordt gebruikt als een minder efficiënte vervanger van Steenkool.",
+      "schemas": [
+        {
+          "name": "Petroleumcokes",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::heavy-oil-residue:4:1::petroleum-coke:12:0"
+        }
+      ]
     },
     "Desc_AluminumScrap_C": {
       "name": "Aluminium Schroot",
       "description": "Refined from Alumina. Can be smelted into Aluminum Ingots for industrial usage.",
       "schemas": [
         {
-          "name": "Alternatief: Aluminiumschroot Elektrode",
-          "is_alternative": 1,
+          "name": "Aluminium Schroot",
+          "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Alternate: Electrode Aluminum Scrap",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
           "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
         },
         {
-          "name": "Alternatief: Directe Schroot",
+          "name": "Alternate: Instant Scrap",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
         }
       ]
     },
     "Desc_AlienProtein_C": {
       "name": "Buitenaards Eiwit",
-      "description": "Ground-up Alien Remains in a neat little package. Gebruikt voor medische doeleinden en om buitenaardse organismen te onderzoeken."
+      "description": "Ground-up Alien Remains in a neat little package. Used for medical purposes and to research alien organisms."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Buitenaardse DNA capsule",
-      "description": "Translates organic chemicals into readable alien genetic information. Wordt gebruikt om buitenaardse organismen te onderzoeken. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons."
+      "description": "Translates organic chemicals into readable alien genetic information. Used for researching alien organisms. Go the extra kilometer! Knowledge is power, and power is just efficiency with fewer steps. Depositing Alien DNA Capsules in the AWESOME Sink provides FICSIT with knowledge, and pioneers with Coupons.",
+      "schemas": [
+        {
+          "name": "Buitenaardse DNA capsule",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::alien-dnacapsule:1:0"
+        }
+      ]
     },
     "Desc_Water_C": {
-      "name": "water",
+      "name": "Water",
       "description": "Het is water.",
       "schemas": [
+        {
+          "name": "Aluminium Schroot",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::alumina-solution:4:1|coal:2:0::aluminum-scrap:6:0|water:2:1"
+        },
+        {
+          "name": "Batterij",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
+          "name": "Non-Fissile Uranium",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Onverpakt water",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
         {
           "name": "Alternate: Distilled Silica",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 0,
+          "sort_order": 4,
           "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
         },
         {
-          "name": "Alternatief: Aluminiumschroot Elektrode",
+          "name": "Alternate: Electrode Aluminum Scrap",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 5,
           "fingerprint": "1::refinery::alumina-solution:12:1|petroleum-coke:4:0::aluminum-scrap:20:0|water:7:1"
         },
         {
-          "name": "Alternatief: Directe Schroot",
+          "name": "Alternate: Fertile Uranium",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 2,
-          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
+          "sort_order": 6,
+          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
         },
         {
-          "name": "Alternatief: Vruchtbaar Uranium",
+          "name": "Alternate: Instant Scrap",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 3,
-          "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
+          "sort_order": 7,
+          "fingerprint": "1::blender::ore-bauxite:15:0|coal:10:0|sulfuric-acid:5:1|water:6:1::aluminum-scrap:30:0|water:5:1"
         }
       ]
     },
     "Desc_LiquidOil_C": {
       "name": "Ruwe olie",
-      "description": "Refined into all kinds of Oil-based resources, like Fuel and Plastic."
+      "description": "Refined into all kinds of Oil-based resources, like Fuel and Plastic.",
+      "schemas": [
+        {
+          "name": "Onverpakte olie",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        }
+      ]
     },
     "Desc_HeavyOilResidue_C": {
       "name": "Zwareolieresten",
       "description": "Een bijproduct van plastic- en rubberproductie. Kan verder worden verfijnd tot brandstof en petroleumcokes.",
       "schemas": [
         {
+          "name": "Onverpakte Zwareolieresten",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Plastic",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
+        {
+          "name": "Rubber",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
           "name": "Alternatief: Zwareolieresten",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 3,
           "fingerprint": "1::refinery::liquid-oil:3:1::heavy-oil-residue:4:1|polymer-resin:2:0"
         },
         {
           "name": "Alternatief: polymeerhars",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 4,
           "fingerprint": "1::refinery::liquid-oil:6:1::polymer-resin:13:0|heavy-oil-residue:2:1"
         }
       ]
@@ -546,69 +731,166 @@
       "description": "Can be used as-is to generate power, or packaged to be used as fuel for vehicles or the Jetpack.",
       "schemas": [
         {
+          "name": "Brandstof",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:6:1::liquid-fuel:4:1|polymer-resin:3:0"
+        },
+        {
+          "name": "Onverpakte brandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
           "name": "Alternatief: verdunde brandstof",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 0,
+          "sort_order": 2,
           "fingerprint": "1::blender::heavy-oil-residue:5:1|water:10:1::liquid-fuel:10:1"
         },
         {
           "name": "Brandstofresten",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 3,
           "fingerprint": "1::refinery::heavy-oil-residue:6:1::liquid-fuel:4:1"
         }
       ]
     },
     "Desc_LiquidBiofuel_C": {
       "name": "Vloeibare Biobrandstof",
-      "description": "Liquid Biofuel can be used as-is to generate power, or packaged to be used as fuel for vehicles."
+      "description": "Liquid Biofuel can be used as-is to generate power, or packaged to be used as fuel for vehicles.",
+      "schemas": [
+        {
+          "name": "Onverpakte vloeibare biobrandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Vloeibare Biobrandstof",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::biofuel:6:0|water:3:1::liquid-biofuel:4:1"
+        }
+      ]
     },
     "Desc_LiquidTurboFuel_C": {
       "name": "Turbobrandstof",
       "description": "A more efficient alternative to Fuel. Can be used as-is to generate power, or packaged to be used as fuel for vehicles.",
       "schemas": [
         {
-          "name": "Alternatief: Turbobrandstof Gemengd",
+          "name": "Turbobrandstof",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Uitpakken Turbobrandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternate: Turbo Blend Fuel",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 0,
+          "sort_order": 2,
           "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
         },
         {
           "name": "Alternatief: turbo zware brandstof",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 3,
           "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
         }
       ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Aluminiumoplossing",
-      "description": "Opgeloste Aluminiumoxide, gewonnen uit Bauxiet. Kan verder geraffineerd tot Aluminiumschroot voor de productie van Aluminiumstaven.",
+      "description": "Dissolved Alumina, extracted from Bauxite. Can be further refined into Aluminum Scrap for Aluminum Ingot production.",
       "schemas": [
         {
-          "name": "Alternatief: Onzuivere Aluminiumoxide",
-          "is_alternative": 1,
+          "name": "Aluminiumoplossing",
+          "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Unpackage Alumina Solution",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternate: Sloppy Alumina",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
           "fingerprint": "1::refinery::ore-bauxite:10:0|water:10:1::alumina-solution:12:1"
         }
       ]
     },
     "Desc_SulfuricAcid_C": {
       "name": "Zwavelzuur",
-      "description": "Produced by combining Sulfur and Water in a complex reaction. Primarily used in refinement processes and Battery production."
+      "description": "Produced by combining Sulfur and Water in a complex reaction. Primarily used in refinement processes and Battery production.",
+      "schemas": [
+        {
+          "name": "Omhulde Uraniumcel",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
+        {
+          "name": "Unpackage Sulfuric Acid",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
+        {
+          "name": "Zwavelzuur",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "0::refinery::sulfur:5:0|water:5:1::sulfuric-acid:5:1"
+        }
+      ]
     },
     "Desc_NitricAcid_C": {
       "name": "Salpeterzuur",
-      "description": "Produced when Nitrogen Gas reacts with Water. Its high corrosiveness and oxidizing properties make it an excellent choice for refinement and fuel production processes."
+      "description": "Produced when Nitrogen Gas reacts with Water. Its high corrosiveness and oxidizing properties make it an excellent choice for refinement and fuel production processes.",
+      "schemas": [
+        {
+          "name": "Salpeterzuur",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::nitrogen-gas:12:1|water:3:1|iron-plate:1:0::nitric-acid:3:1"
+        },
+        {
+          "name": "Unpackage Nitric Acid",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_DissolvedSilica_C": {
-      "name": "Opgeloste Silica",
-      "description": "Silica opgelost in water, geproduceerd als deel van de alternatieve raffinage van Ruwe Kwarts. The Silica can be extracted from the Water to complete the refinement process.",
+      "name": "Dissolved Silica",
+      "description": "Silica dissolved in Water, produced as part of the alternative refinement of Raw Quartz. The Silica can be extracted from the Water to complete the refinement process.",
       "schemas": [
         {
           "name": "Alternate: Quartz Purification",
@@ -624,17 +906,31 @@
       "description": "Has a variety of uses, including metallurgy, cooling, and Nitric Acid production. On MASSAGE-2 (AB)b, it can be extracted from underground gas wells.",
       "schemas": [
         {
+          "name": "Stikstofgas",
+          "is_alternative": 0,
+          "building_slug": "fracking-extractor",
+          "sort_order": 0,
+          "fingerprint": "0::fracking-extractor::nitrogen-gas:0:1::nitrogen-gas:0:1"
+        },
+        {
+          "name": "Unpackage Nitrogen Gas",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
           "name": "Nitrogen Gas (Bauxite)",
           "is_alternative": 1,
           "building_slug": "converter",
-          "sort_order": 0,
+          "sort_order": 2,
           "fingerprint": "1::converter::samingot:1:0|ore-bauxite:10:0::nitrogen-gas:12:1"
         },
         {
           "name": "Nitrogen Gas (Caterium)",
           "is_alternative": 1,
           "building_slug": "converter",
-          "sort_order": 1,
+          "sort_order": 3,
           "fingerprint": "1::converter::samingot:1:0|ore-gold:12:0::nitrogen-gas:12:1"
         }
       ]
@@ -644,51 +940,137 @@
       "description": "A high-impulse compressed gas fuel. Can be used as-is to power Fuel-Powered Generators, or packaged to be used as fuel for vehicles or the Jetpack.",
       "schemas": [
         {
+          "name": "Raketbrandstof",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
+          "name": "Unpackage Rocket Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        },
+        {
           "name": "Alternate: Nitro Rocket Fuel",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 0,
+          "sort_order": 2,
           "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
         }
       ]
     },
     "Desc_IonizedFuel_C": {
-      "name": "Geïoniseerde Brandstof",
+      "name": "Ionized Fuel",
       "description": "Fuel that has been ionized, allowing it to deliver incredible output. Can be used as-is to power Fuel-Powered Generators, or packaged to be used as fuel for vehicles or the Jetpack.",
       "schemas": [
+        {
+          "name": "Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Unpackage Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
         {
           "name": "Alternate: Dark-Ion Fuel",
           "is_alternative": 1,
           "building_slug": "converter",
-          "sort_order": 0,
+          "sort_order": 2,
           "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
         }
       ]
     },
     "Desc_DarkEnergy_C": {
-      "name": "Overschot Donkere Materie",
-      "description": "Produced as a by-product of Quantum Encoding processes and alternatively generated in the Converter. Various fields of science are still debating the nature and properties of Dark Matter. Meanwhile, FICSIT has found several applications for it in space-time manipulation."
+      "name": "Dark Matter Residue",
+      "description": "Produced as a by-product of Quantum Encoding processes and alternatively generated in the Converter. Various fields of science are still debating the nature and properties of Dark Matter. Meanwhile, FICSIT has found several applications for it in space-time manipulation.",
+      "schemas": [
+        {
+          "name": "AI Expansion Server",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Alien Power Matrix",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 1,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        },
+        {
+          "name": "Dark Matter Residue",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "0::converter::samingot:5:0::dark-energy:10:1"
+        },
+        {
+          "name": "Ficsonium Fuel Rod",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        },
+        {
+          "name": "Neural-Quantum Processor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 4,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Superpositie-oscillator",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 5,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        },
+        {
+          "name": "Synthetic Power Shard",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 6,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_QuantumEnergy_C": {
-      "name": "Geëxciteerde Fotonische Materie",
-      "description": "Geëxciteerde Fotonische Materie is essentieel voor alle productieprocessen in de Kwantum Encoder. Formed in the Converter by inducing intense photon interactions through exposure to SAM in a high-energy environment."
+      "name": "Excited Photonic Matter",
+      "description": "Excited Photonic Matter is essential for all production processes in the Quantum Encoder. Formed in the Converter by inducing intense photon interactions through exposure to SAM in a high-energy environment."
     },
     "Desc_IronRod_C": {
-      "name": "IJzeren Stang",
+      "name": "IJzeren stang",
       "description": "Wordt gebruikt voor vervaardiging. Gebouwd in de meeste basisonderdelen.",
       "schemas": [
+        {
+          "name": "IJzeren stang",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
         {
           "name": "Alternate: Aluminum Rod",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
         },
         {
           "name": "Alternatief: stalen staaf",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
         }
       ]
@@ -698,17 +1080,24 @@
       "description": "Wordt gebruikt voor vervaardiging. Gebouwd in de meeste basisonderdelen.",
       "schemas": [
         {
+          "name": "Schroef",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
           "name": "Alternatief: Gegoten Schroef",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
         },
         {
           "name": "Alternatief: stalen schroef",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
         }
       ]
@@ -718,44 +1107,58 @@
       "description": "Wordt gebruikt voor vervaardiging. Gebouwd in de meeste basisonderdelen.",
       "schemas": [
         {
+          "name": "IJzeren plaat",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
           "name": "Alternate: Steel Cast Plate",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
         },
         {
           "name": "Alternatief: gecoate ijzeren plaat",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
         }
       ]
     },
     "Desc_IronPlateReinforced_C": {
-      "name": "Versterkte ijzeren plaat",
+      "name": "Versterkte IJzeren Plaat",
       "description": "Wordt gebruikt voor vervaardiging. Een sterker en duurzamere IJzerplaat.",
       "schemas": [
+        {
+          "name": "Versterkte IJzeren Plaat",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
         {
           "name": "Alternatief: gehechte ijzeren plaat",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
         },
         {
           "name": "Alternatief: gelijmde ijzerplaat",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
         },
         {
           "name": "Alternatief: geschroefde ijzeren plaat",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
         }
       ]
@@ -765,27 +1168,50 @@
       "description": "Wordt gebruikt voor vervaardiging. Hoofdzakelijk gebruikt voor pijpleidingen vanwege zijn corrosiebestendigheid.",
       "schemas": [
         {
+          "name": "Koperen plaat",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
           "name": "Alternatief: gestoomde koperplaat",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
         }
       ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Alcladaluminiumplaat",
-      "description": "Used to make products that require high heat conduction or a high specific strength. Thin, lightweight, and highly durable."
+      "description": "Used to make products that require high heat conduction or a high specific strength. Thin, lightweight, and highly durable.",
+      "schemas": [
+        {
+          "name": "Alcladaluminiumplaat",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-ingot:3:0|copper-ingot:1:0::aluminum-plate:3:0"
+        }
+      ]
     },
     "Desc_AluminumCasing_C": {
       "name": "Aluminium behuizing",
-      "description": "Een veelzijdige container gegoten uit Aluminiumstaven.",
+      "description": "A versatile container cast from Aluminum Ingots.",
       "schemas": [
+        {
+          "name": "Aluminium behuizing",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
         {
           "name": "Alternatief: alclad behuizing",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
         }
       ]
@@ -795,17 +1221,24 @@
       "description": "Primarily used when constructing slightly more advanced buildings.",
       "schemas": [
         {
+          "name": "Stalen pijp",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:3:0::steel-pipe:2:0"
+        },
+        {
           "name": "Alternate: Iron Pipe",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::constructor::iron-ingot:20:0::steel-pipe:5:0"
         },
         {
           "name": "Alternate: Molded Steel Pipe",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::foundry::steel-ingot:5:0|cement:3:0::steel-pipe:5:0"
         }
       ]
@@ -815,17 +1248,24 @@
       "description": "Primarily used when constructing slightly more advanced buildings.",
       "schemas": [
         {
+          "name": "Stalen balk",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
           "name": "Alternate: Aluminum Beam",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
         },
         {
           "name": "Alternate: Molded Beam",
           "is_alternative": 1,
           "building_slug": "foundry",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
         }
       ]
@@ -835,30 +1275,44 @@
       "description": "Simultaneously utilizes the compressive strength of concrete and the tensile strength of steel. Mostly used as a stable base for constructing buildings.",
       "schemas": [
         {
+          "name": "Gewapend Betonnen Balk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-plate:3:0|cement:6:0::steel-plate-reinforced:1:0"
+        },
+        {
           "name": "Alternatief: omhulde industriële pijp",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::steel-pipe:6:0|cement:5:0::steel-plate-reinforced:1:0"
         }
       ]
     },
     "Desc_ModularFrame_C": {
-      "name": "Modulair frame",
+      "name": "Modulair Frame",
       "description": "Wordt gebruikt voor vervaardiging. A multipurpose building block.",
       "schemas": [
+        {
+          "name": "Modulair Frame",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:3:0|iron-rod:12:0::modular-frame:2:0"
+        },
         {
           "name": "Alternatief: geschroefd frame",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
         },
         {
           "name": "Alternatief: stalen frame",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::iron-plate-reinforced:2:0|steel-pipe:10:0::modular-frame:3:0"
         }
       ]
@@ -868,17 +1322,24 @@
       "description": "A more robust multipurpose frame.",
       "schemas": [
         {
+          "name": "Zwaar modulair frame",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
           "name": "Alternatief: zwaar flexibel frame",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
         },
         {
           "name": "Alternatief: zwaar omhuld frame",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
         }
       ]
@@ -888,47 +1349,77 @@
       "description": "A corrosion-resistant, nitride-hardened, highly-robust-yet-lightweight modular frame.",
       "schemas": [
         {
-          "name": "Alternatief: Hitte Gehard Frame",
-          "is_alternative": 1,
+          "name": "Gefuseerd Modulair Frame",
+          "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Alternate: Heat-Fused Frame",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
           "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
         }
       ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "Ficsite Trigon",
-      "description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. Its performance is so exceptional, it basically solved structural engineering."
+      "description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. Its performance is so exceptional, it basically solved structural engineering.",
+      "schemas": [
+        {
+          "name": "Ficsite Trigon",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::ficsite-ingot:1:0::ficsite-mesh:3:0"
+        }
+      ]
     },
     "Desc_Fabric_C": {
       "name": "Textiel",
-      "description": "Used to craft equipment. Flexibele maar duurzame stof.",
+      "description": "Used to craft equipment. Flexible but durable fabric.",
       "schemas": [
         {
-          "name": "Alternatief: polyester stof",
+          "name": "Textiel",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::mycelia:1:0|generic-biomass:5:0::fabric:1:0"
+        },
+        {
+          "name": "Alternate: Polyester Fabric",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::polymer-resin:1:0|water:1:1::fabric:1:0"
         }
       ]
     },
     "Desc_Plastic_C": {
-      "name": "Kunststof",
+      "name": "Plastic",
       "description": "Versatile and easy to manufacture, this material has a wide range of uses.",
       "schemas": [
+        {
+          "name": "Plastic",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::plastic:2:0|heavy-oil-residue:1:1"
+        },
         {
           "name": "Alternatief: gerecycled plastic",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::rubber:6:0|liquid-fuel:6:1::plastic:12:0"
         },
         {
           "name": "Plasticresten",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::refinery::polymer-resin:6:0|water:2:1::plastic:2:0"
         }
       ]
@@ -938,50 +1429,71 @@
       "description": "A very flexible material that has a lot of friction.",
       "schemas": [
         {
+          "name": "Rubber",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-oil:3:1::rubber:2:0|heavy-oil-residue:2:1"
+        },
+        {
           "name": "Alternatief: gerecycled rubber",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::plastic:6:0|liquid-fuel:6:1::rubber:12:0"
         },
         {
           "name": "Rubberresten",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::refinery::polymer-resin:4:0|water:4:1::rubber:2:0"
         }
       ]
     },
     "Desc_Rotor_C": {
-      "name": "rotor",
+      "name": "Rotor",
       "description": "Wordt gebruikt voor vervaardiging. De bewegende delen van een motor.",
       "schemas": [
+        {
+          "name": "Rotor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
         {
           "name": "Alternatief: koperen rotor",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
         },
         {
           "name": "Alternatief: stalen rotor",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
         }
       ]
     },
     "Desc_Stator_C": {
-      "name": "stator",
-      "description": "Wordt gebruikt voor vervaardiging. Het statische onderdeel van een motor.",
+      "name": "Stator",
+      "description": "Wordt gebruikt voor vervaardiging. The static parts of a motor.",
       "schemas": [
+        {
+          "name": "Stator",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::steel-pipe:3:0|wire:8:0::stator:1:0"
+        },
         {
           "name": "Alternatief: stator van hogesnelheidsdraad",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::steel-pipe:4:0|high-speed-wire:15:0::stator:2:0"
         }
       ]
@@ -991,30 +1503,44 @@
       "description": "Voornamelijk gebruikt as brandstof voor Drones en Voertuigen.",
       "schemas": [
         {
+          "name": "Batterij",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
+        },
+        {
           "name": "Alternatief: klassieke batterij",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
         }
       ]
     },
     "Desc_Motor_C": {
-      "name": "motor",
+      "name": "Motor",
       "description": "Creates a mechanical force that is used to move things from machines to vehicles.",
       "schemas": [
+        {
+          "name": "Motor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
         {
           "name": "Alternate: Rigor Motor",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
         },
         {
           "name": "Alternatief: elektromotor",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
         }
       ]
@@ -1024,10 +1550,17 @@
       "description": "Wordt gebruikt om sneller hitte te verdrijven.",
       "schemas": [
         {
+          "name": "Koellichaam",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
           "name": "Alternatief: warmtewisselaar",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
         }
       ]
@@ -1037,30 +1570,44 @@
       "description": "Keeps advanced parts and buildings from exceeding efficient temperature levels.",
       "schemas": [
         {
-          "name": "Alternatief: Koelapparaat",
-          "is_alternative": 1,
+          "name": "Koelsysteem",
+          "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
+          "fingerprint": "0::blender::aluminum-plate-reinforced:2:0|rubber:2:0|water:5:1|nitrogen-gas:25:1::cooling-system:1:0"
+        },
+        {
+          "name": "Alternate: Cooling Device",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
           "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
         }
       ]
     },
     "Desc_MotorLightweight_C": {
       "name": "Turbomotor",
-      "description": "Een complexere en krachtigere versie van de standaard motor.",
+      "description": "A more complex and powerful version of the regular Motor.",
       "schemas": [
         {
-          "name": "Alternatief: Turbo Drukmotor",
-          "is_alternative": 1,
+          "name": "Turbomotor",
+          "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Alternate: Turbo Pressure Motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
         },
         {
           "name": "Alternatief: Turbo Elektrische Motor",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
         }
       ]
@@ -1070,24 +1617,31 @@
       "description": "Wordt gebruikt voor vervaardiging. Gebouwd in de meeste basisonderdelen.",
       "schemas": [
         {
+          "name": "Draad",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
           "name": "Alternatief: cateriumdraad",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
         },
         {
           "name": "Alternatief: gefuseerd draad",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
         },
         {
           "name": "Alternatief: ijzerdraad",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
         }
       ]
@@ -1097,24 +1651,31 @@
       "description": "Wordt gebruikt voor vervaardiging. Wordt vooral gebruikt voor het bouwen van spanningskabels.",
       "schemas": [
         {
+          "name": "Kabel",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
           "name": "Alternatief: Hogesnelheidskabel",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
         },
         {
           "name": "Alternatief: gecoate kabel",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
         },
         {
           "name": "Alternatief: geïsoleerde kabel",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
         }
       ]
@@ -1124,10 +1685,17 @@
       "description": "Caterium's high conductivity and resistance to corrosion make it ideal for small, advanced electronics.",
       "schemas": [
         {
+          "name": "Hogesnelheidsdraad",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
           "name": "Alternatief: gefuseerd hogesnelheidsdraad",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
         }
       ]
@@ -1137,37 +1705,51 @@
       "description": "Advanced electronics that have a plethora of different uses.",
       "schemas": [
         {
-          "name": "Alternatief: Silicium Printplaat",
-          "is_alternative": 1,
+          "name": "Printplaat",
+          "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternate: Silicon Circuit Board",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
           "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
         },
         {
           "name": "Alternatief: caterium printplaat",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
         },
         {
           "name": "Alternatief: elektrode printplaat",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
         }
       ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
-      "name": "AI-begrenzer",
+      "name": "KI-begrenzer",
       "description": "Controls AIs and keeps them from evolving in malicious ways. Super advanced electronics.",
       "schemas": [
+        {
+          "name": "KI-begrenzer",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:5:0|high-speed-wire:20:0::circuit-board-high-speed:1:0"
+        },
         {
           "name": "Alternate: Plastic AI Limiter",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::high-speed-wire:30:0|plastic:7:0::circuit-board-high-speed:2:0"
         }
       ]
@@ -1177,58 +1759,97 @@
       "description": "Connects multiple cables and wires in a very efficient way. Uses a standard pattern, so it has many varied applications.",
       "schemas": [
         {
+          "name": "Hogesnelheidsverbinding",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
           "name": "Alternatief: Silicium hogesnelheidsaansluiting",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
         }
       ]
     },
     "Desc_SAMIngot_C": {
       "name": "Reanimated SAM",
-      "description": "The active and contained form of the Strange Alien Matter. Proper electromagnetic containment is required, as it appears to be able to manipulate the atomic bonds of any matter it comes into contact with."
+      "description": "The active and contained form of the Strange Alien Matter. Proper electromagnetic containment is required, as it appears to be able to manipulate the atomic bonds of any matter it comes into contact with.",
+      "schemas": [
+        {
+          "name": "Reanimated SAM",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::sam:4:0::samingot:1:0"
+        }
+      ]
     },
     "Desc_SAMFluctuator_C": {
       "name": "SAM Fluctuator",
-      "description": "The SAM Fluctuator is able to regulate and direct the behavior of Reanimated SAM through the application of electric charges with varying frequencies. This control facilitates technologies such as matter-to-energy conversion and spatiotemporal matter manipulation."
+      "description": "The SAM Fluctuator is able to regulate and direct the behavior of Reanimated SAM through the application of electric charges with varying frequencies. This control facilitates technologies such as matter-to-energy conversion and spatiotemporal matter manipulation.",
+      "schemas": [
+        {
+          "name": "SAM Fluctuator",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::samingot:6:0|wire:5:0|steel-pipe:3:0::samfluctuator:1:0"
+        }
+      ]
     },
     "Desc_Computer_C": {
       "name": "Computer",
-      "description": "Een complexe logica machine die wordt gebruikt om geavanceerd gedrag in andere machines te bepalen.",
+      "description": "A complex logic machine that is used to control advanced behavior in other machines.",
       "schemas": [
+        {
+          "name": "Computer",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
         {
           "name": "Alternatief: caterium computer",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
         },
         {
           "name": "Alternatief: kristalcomputer",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
         }
       ]
     },
     "Desc_ComputerSuper_C": {
       "name": "Supercomputer",
-      "description": "De volgende generatie van een Computer.",
+      "description": "The next-gen version of a Computer.",
       "schemas": [
         {
-          "name": "Alternatief: Overklokte Supercomputer",
+          "name": "Supercomputer",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternate: OC Supercomputer",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
         },
         {
-          "name": "Alternatief: Superstaat Computer",
+          "name": "Alternate: Super-State Computer",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
         }
       ]
@@ -1238,166 +1859,393 @@
       "description": "Versterkt en stuurt radiosignalen.",
       "schemas": [
         {
-          "name": "Alternatief: Radio Verbindingscomponent",
-          "is_alternative": 1,
+          "name": "Radiografische controle-eenheid",
+          "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Alternate: Radio Connection Unit",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
         },
         {
           "name": "Alternatief: radiografisch controlesysteem",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
         }
       ]
     },
     "Desc_CrystalOscillator_C": {
       "name": "Kristaloscillator",
-      "description": "Een elektronisch oscillator-circuit dat de mechanische weerklank van een trillend kristal gebruikt om een elektrisch signaal met een precieze frequentie te maken.",
+      "description": "An electronic oscillator circuit that uses the mechanical resonance of a vibrating crystal to create an electrical signal with a precise frequency.",
       "schemas": [
+        {
+          "name": "Kristaloscillator",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
         {
           "name": "Alternatief: geïsoleerde kristaloscillator",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
         }
       ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Superpositie-oscillator",
-      "description": "Een olscillator-circuit dat de mechanische weerklank van een trillend kristal gebruikt om een trillend kristal te maken met een precieze frequentie. Vaak gebruikt in teleportatie technologie en dimensionale manipulatie."
+      "description": "An oscillator circuit that uses the mechanical resonance of a vibrating crystal to create a string vibration with a precise frequency. Often used in teleportation technology and dimensional manipulation.",
+      "schemas": [
+        {
+          "name": "Superpositie-oscillator",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::dark-matter:6:0|crystal-oscillator:1:0|aluminum-plate:9:0|quantum-energy:25:1::quantum-oscillator:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_Diamond_C": {
-      "name": "Diamanten",
-      "description": "Synthetische Diamanten die geproduceerd worden door kolen bloot te stellen aan extreme warmte en druk. Wordt gebruikt in de productie van Tijd Kristallen en Donkere Materie Kristallen. Stroomgebruik: 250-750 MW (500 MW gemiddeld).",
+      "name": "Diamonds",
+      "description": "Synthetic Diamonds produced by exposing Coal to extreme heat and pressure. Used in the production of Time Crystals and Dark Matter Crystals. Power Usage: 250-750 MW (500 MW average).",
       "schemas": [
+        {
+          "name": "Diamonds",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::coal:20:0::diamond:1:0"
+        },
         {
           "name": "Alternate: Cloudy Diamonds",
           "is_alternative": 1,
           "building_slug": "particle-accelerator",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::particle-accelerator::coal:12:0|stone:24:0::diamond:1:0"
         },
         {
           "name": "Alternate: Oil-Based Diamonds",
           "is_alternative": 1,
           "building_slug": "particle-accelerator",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::particle-accelerator::liquid-oil:10:1::diamond:2:0"
         },
         {
           "name": "Alternate: Petroleum Diamonds",
           "is_alternative": 1,
           "building_slug": "particle-accelerator",
-          "sort_order": 2,
+          "sort_order": 3,
           "fingerprint": "1::particle-accelerator::petroleum-coke:24:0::diamond:1:0"
         },
         {
           "name": "Alternate: Pink Diamonds",
           "is_alternative": 1,
           "building_slug": "converter",
-          "sort_order": 3,
+          "sort_order": 4,
           "fingerprint": "1::converter::coal:8:0|quartz-crystal:3:0::diamond:1:0"
         },
         {
           "name": "Alternate: Turbo Diamonds",
           "is_alternative": 1,
           "building_slug": "particle-accelerator",
-          "sort_order": 4,
+          "sort_order": 5,
           "fingerprint": "1::particle-accelerator::coal:30:0|turbo-fuel:2:0::diamond:3:0"
         }
       ]
     },
     "Desc_TimeCrystal_C": {
-      "name": "Tijd Kristal",
-      "description": "Tijd Kristallen zijn diamanten die geherconfigureerd zijn op een sub-atomair niveau in de Omvormer om een tijd periodische, zelf georganiseerde structuur te behouden. Dit laat het toe om hen te gebruiken voor de ontwikkeling van kwantum processen en opslag technologieën."
+      "name": "Time Crystal",
+      "description": "Time Crystals are Diamonds that have been reconfigured on a sub-atomic level in the Converter to retain a time-periodic self-organizing structure. This allows them to be used in the development of quantum processing and storage technologies.",
+      "schemas": [
+        {
+          "name": "Time Crystal",
+          "is_alternative": 0,
+          "building_slug": "converter",
+          "sort_order": 0,
+          "fingerprint": "0::converter::diamond:2:0::time-crystal:1:0"
+        }
+      ]
     },
     "Desc_DarkMatter_C": {
-      "name": "Donkere Materie Kristallen",
-      "description": "Concentrated Dark Matter Residue that is isolated within a crystalline vessel. This form of containment allows for utilising Dark Matter reliably in other production processes. Stroomgebruik: 500-1500 MW (1000 MW gemiddeld).",
+      "name": "Dark Matter Crystal",
+      "description": "Concentrated Dark Matter Residue that is isolated within a crystalline vessel. This form of containment allows for utilising Dark Matter reliably in other production processes. Power Usage: 500-1500 MW (1000 MW average).",
       "schemas": [
+        {
+          "name": "Dark Matter Crystal",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::diamond:1:0|dark-energy:5:1::dark-matter:1:0"
+        },
         {
           "name": "Alternate: Dark Matter Crystallization",
           "is_alternative": 1,
           "building_slug": "particle-accelerator",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::particle-accelerator::dark-energy:10:1::dark-matter:1:0"
         },
         {
           "name": "Alternate: Dark Matter Trap",
           "is_alternative": 1,
           "building_slug": "particle-accelerator",
-          "sort_order": 1,
+          "sort_order": 2,
           "fingerprint": "1::particle-accelerator::time-crystal:1:0|dark-energy:5:1::dark-matter:2:0"
         }
       ]
     },
     "Desc_SingularityCell_C": {
-      "name": "Singulariteit cel",
-      "description": "Wordt gebruikt om ruimte en tijd af te breken. Benodigd om Portalen in gang te houden."
+      "name": "Singularity Cell",
+      "description": "Used to break down space and time. Required to power Portals.",
+      "schemas": [
+        {
+          "name": "Singularity Cell",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-9:1:0|dark-matter:20:0|iron-plate:100:0|cement:200:0::singularity-cell:10:0"
+        }
+      ]
     },
     "Desc_TemporalProcessor_C": {
-      "name": "Neurale Kwantum Processor",
-      "description": "The Neural-Quantum Processor utilizes a combination of neural network architecture and quantum computing techniques to achieve unprecedented performance. This technology has enabled some of FICSIT's biggest advancements in artificial intelligence and relativistic engineering."
+      "name": "Neural-Quantum Processor",
+      "description": "The Neural-Quantum Processor utilizes a combination of neural network architecture and quantum computing techniques to achieve unprecedented performance. This technology has enabled some of FICSIT's biggest advancements in artificial intelligence and relativistic engineering.",
+      "schemas": [
+        {
+          "name": "Neural-Quantum Processor",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::time-crystal:5:0|computer-super:1:0|ficsite-mesh:15:0|quantum-energy:25:1::temporal-processor:1:0|dark-energy:25:1"
+        }
+      ]
     },
     "Desc_AlienPowerFuel_C": {
       "name": "Alien Power Matrix",
-      "description": "This intricate condensed-matter matrix is used to enhance the output of the Alien Power Augmenter. Initially developed in efforts to create a human-made Somersloop, the Alien Power Matrix cannot sustain the extra-dimensional energy connection on its own. However, it can effectively stabilize the energy stream of the Somersloop."
+      "description": "This intricate condensed-matter matrix is used to enhance the output of the Alien Power Augmenter. Initially developed in efforts to create a human-made Somersloop, the Alien Power Matrix cannot sustain the extra-dimensional energy connection on its own. However, it can effectively stabilize the energy stream of the Somersloop.",
+      "schemas": [
+        {
+          "name": "Alien Power Matrix",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
+        }
+      ]
     },
     "Desc_FluidCanister_C": {
       "name": "Lege Tank",
-      "description": "Gebruikt voor het verpakken van vloeistoffen voor transport.",
+      "description": "Used to package fluids for transportation.",
       "schemas": [
+        {
+          "name": "Lege Tank",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::plastic:2:0::fluid-canister:4:0"
+        },
+        {
+          "name": "Onverpakt water",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-water:2:0::water:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Onverpakte Zwareolieresten",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-oil-residue:2:0::heavy-oil-residue:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Onverpakte brandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::fuel:2:0::liquid-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Onverpakte olie",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-oil:2:0::liquid-oil:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Onverpakte vloeibare biobrandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 5,
+          "fingerprint": "0::packager::packaged-biofuel:2:0::liquid-biofuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Uitpakken Turbobrandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 6,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Unpackage Alumina Solution",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 7,
+          "fingerprint": "0::packager::packaged-alumina:2:0::alumina-solution:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Unpackage Sulfuric Acid",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 8,
+          "fingerprint": "0::packager::packaged-sulfuric-acid:1:0::sulfuric-acid:1:1|fluid-canister:1:0"
+        },
         {
           "name": "Alternatief: Bedekte IJzeren Bus",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 9,
           "fingerprint": "1::assembler::iron-plate:2:0|copper-sheet:1:0::fluid-canister:4:0"
         },
         {
-          "name": "Alternatief: Stalen Bus",
+          "name": "Alternatief: Stalen bus",
           "is_alternative": 1,
           "building_slug": "constructor",
-          "sort_order": 1,
+          "sort_order": 10,
           "fingerprint": "1::constructor::steel-ingot:4:0::fluid-canister:4:0"
         }
       ]
     },
     "Desc_GasTank_C": {
       "name": "Lege Vloeistof Tank",
-      "description": "Wordt gebruikt om gassen en vluchtige vloeistoffen voor het vervoer te verpakken."
+      "description": "Used to package gases and volatile liquids for transportation.",
+      "schemas": [
+        {
+          "name": "Lege Vloeistof Tank",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:1:0::gas-tank:1:0"
+        },
+        {
+          "name": "Unpackage Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::packaged-ionized-fuel:2:0::ionized-fuel:4:1|gas-tank:2:0"
+        },
+        {
+          "name": "Unpackage Nitric Acid",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 2,
+          "fingerprint": "0::packager::packaged-nitric-acid:1:0::nitric-acid:1:1|gas-tank:1:0"
+        },
+        {
+          "name": "Unpackage Nitrogen Gas",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 3,
+          "fingerprint": "0::packager::packaged-nitrogen-gas:1:0::nitrogen-gas:4:1|gas-tank:1:0"
+        },
+        {
+          "name": "Unpackage Rocket Fuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 4,
+          "fingerprint": "0::packager::packaged-rocket-fuel:1:0::rocket-fuel:2:1|gas-tank:1:0"
+        }
+      ]
     },
     "Desc_PressureConversionCube_C": {
       "name": "Druk Conversie Kubus",
-      "description": "Zet de uitgaande kracht om in interne druk. Nodig om onstabiele en hoge energie materie in te perken."
+      "description": "Converts outgoing force into internal pressure. Required to contain unstable, high-energy matter.",
+      "schemas": [
+        {
+          "name": "Druk Conversie Kubus",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame-fused:1:0|modular-frame-lightweight:2:0::pressure-conversion-cube:1:0"
+        }
+      ]
     },
     "Desc_PackagedWater_C": {
       "name": "Verpakt Water",
-      "description": "Water, verpakt voor alternatief transport."
+      "description": "Water, verpakt voor alternatief transport.",
+      "schemas": [
+        {
+          "name": "Verpakt Water",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::water:2:1|fluid-canister:2:0::packaged-water:2:0"
+        }
+      ]
     },
     "Desc_PackagedAlumina_C": {
       "name": "Verpakt Aluminiumoxide-oplossing",
-      "description": "Aluminiumoxide Oplossing, verpakt voor alternatief transport."
+      "description": "Alumina Solution, packaged for alternative transport.",
+      "schemas": [
+        {
+          "name": "Verpakt Aluminiumoxide-oplossing",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::alumina-solution:2:1|fluid-canister:2:0::packaged-alumina:2:0"
+        }
+      ]
     },
     "Desc_PackagedSulfuricAcid_C": {
       "name": "Verpakt Zwavelzuur",
-      "description": "Zwavelzuur, verpakt voor alternatief transport."
+      "description": "Sulfuric Acid, packaged for alternative transport.",
+      "schemas": [
+        {
+          "name": "Verpakt Zwavelzuur",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::sulfuric-acid:2:1|fluid-canister:2:0::packaged-sulfuric-acid:2:0"
+        }
+      ]
     },
     "Desc_PackagedNitricAcid_C": {
       "name": "Verpakt Salpeterzuur",
-      "description": "Salpeterzuur, verpakt voor alternatief transport."
+      "description": "Nitric Acid, packaged for alternative transport.",
+      "schemas": [
+        {
+          "name": "Verpakt Salpeterzuur",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitric-acid:1:1|gas-tank:1:0::packaged-nitric-acid:1:0"
+        }
+      ]
     },
     "Desc_PackagedNitrogenGas_C": {
       "name": "Verpakt Stikstofgas",
-      "description": "Stikstofgas, verpakt voor alternatief transport."
+      "description": "Nitrogen Gas, packaged for alternative transport.",
+      "schemas": [
+        {
+          "name": "Verpakt Stikstofgas",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::nitrogen-gas:4:1|gas-tank:1:0::packaged-nitrogen-gas:1:0"
+        }
+      ]
     },
     "Desc_Leaves_C": {
       "name": "Bladeren",
-      "description": "Voornamelijk gebruikt als brandstof. Biomass Burners and vehicles can use Leaves for power."
+      "description": "Primarily used as fuel. Biomass Burners and vehicles can use Leaves for power."
     },
     "Desc_Mycelia_C": {
       "name": "Zwamvlokken",
@@ -1409,119 +2257,279 @@
     },
     "Desc_Wood_C": {
       "name": "Hout",
-      "description": "Voornamelijk gebruikt als brandstof. Biomass Burners and vehicles can use Wood for power."
+      "description": "Primarily used as fuel. Biomass Burners and vehicles can use Wood for power."
     },
     "Desc_GenericBiomass_C": {
       "name": "Biomassa",
-      "description": "Voornamelijk gebruikt als brandstof. Biomassabranders en voertuigen kunnen dit gebruiken als brandstof. Biomassa is veel energiezuiniger dan ruwe biologische materialen."
+      "description": "Primarily used as fuel. Biomassabranders en voertuigen kunnen dit gebruiken als brandstof. Biomass is much more energy-efficient than raw biological matter.",
+      "schemas": [
+        {
+          "name": "Biomass (Alien Protein)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::alien-protein:1:0::generic-biomass:100:0"
+        },
+        {
+          "name": "Biomassa (bladeren)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::leaves:10:0::generic-biomass:5:0"
+        },
+        {
+          "name": "Biomassa (hout)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::wood:4:0::generic-biomass:20:0"
+        },
+        {
+          "name": "Biomassa (mycelia)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "0::constructor::mycelia:1:0::generic-biomass:10:0"
+        }
+      ]
     },
     "Desc_CompactedCoal_C": {
       "name": "Samengeperste steenkool",
       "description": "A much more efficient alternative to Coal. Used as fuel for vehicles and Coal-Powered Generators.",
       "schemas": [
         {
+          "name": "Alternatief: samengeperste kolen",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:5:0|sulfur:5:0::compacted-coal:5:0"
+        },
+        {
+          "name": "Ionized Fuel",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
+        },
+        {
+          "name": "Raketbrandstof",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "0::blender::liquid-turbo-fuel:6:1|nitric-acid:1:1::rocket-fuel:10:1|compacted-coal:1:0"
+        },
+        {
           "name": "Alternate: Dark-Ion Fuel",
           "is_alternative": 1,
           "building_slug": "converter",
-          "sort_order": 0,
+          "sort_order": 3,
           "fingerprint": "1::converter::packaged-rocket-fuel:12:0|dark-matter:4:0::ionized-fuel:10:1|compacted-coal:2:0"
         },
         {
           "name": "Alternate: Nitro Rocket Fuel",
           "is_alternative": 1,
           "building_slug": "blender",
-          "sort_order": 1,
+          "sort_order": 4,
           "fingerprint": "1::blender::liquid-fuel:4:1|nitrogen-gas:3:1|sulfur:4:0|coal:2:0::rocket-fuel:6:1|compacted-coal:1:0"
         }
       ]
     },
     "Desc_PackagedOil_C": {
       "name": "Verpakte Olie",
-      "description": "Onbewerkte Olie, ingepakt voor alternatief transport. Kan gebruikt worden als brandstof voor voertuigen."
+      "description": "Onbewerkte Olie, ingepakt voor alternatief transport. Kan gebruikt worden als brandstof voor voertuigen.",
+      "schemas": [
+        {
+          "name": "Verpakte Olie",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-oil:2:1|fluid-canister:2:0::packaged-oil:2:0"
+        }
+      ]
     },
     "Desc_PackagedOilResidue_C": {
       "name": "Verpakte Zwareolieresten",
-      "description": "Geraffineerde olieresidu, verpakt voor alternatief transport. Kan worden gebruikt als brandstof voor Voertuigen."
+      "description": "Geraffineerde olieresidu, verpakt voor alternatief transport. Kan worden gebruikt als brandstof voor Voertuigen.",
+      "schemas": [
+        {
+          "name": "Verpakte Zwareolieresten",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::heavy-oil-residue:2:1|fluid-canister:2:0::packaged-oil-residue:2:0"
+        }
+      ]
     },
     "Desc_Biofuel_C": {
       "name": "Vaste Biobrandstof",
-      "description": "De meest energie-efficiënte vorm van vaste biomassa. Kan worden gebruikt als brandstof voor de Kettingzaag."
+      "description": "De meest energie-efficiënte vorm van vaste biomassa. Kan worden gebruikt als brandstof voor de Kettingzaag.",
+      "schemas": [
+        {
+          "name": "Vaste Biobrandstof",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::generic-biomass:8:0::biofuel:4:0"
+        }
+      ]
     },
     "Desc_Fuel_C": {
       "name": "Verpakte Brandstof",
       "description": "Brandstof, verpakt voor alternatief transport. Kan worden gebruikt als brandstof voor voertuigen en de Jetpack.",
       "schemas": [
         {
+          "name": "Verpakte Brandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-fuel:2:1|fluid-canister:2:0::fuel:2:0"
+        },
+        {
           "name": "Alternatief: verdunde verpakte brandstof",
           "is_alternative": 1,
           "building_slug": "refinery",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::refinery::heavy-oil-residue:1:1|packaged-water:2:0::fuel:2:0"
         }
       ]
     },
     "Desc_PackagedBiofuel_C": {
-      "name": "Verpakte vloeibare biobrandstof",
-      "description": "Vloeibare biobrandstof, verpakt voor alternatief transport. Kan worden gebruikt als brandstof voor voertuigen en de Jetpack."
+      "name": "Verpakte Vloeibare Biobrandstof",
+      "description": "Vloeibare biobrandstof, verpakt voor alternatief transport. Kan worden gebruikt als brandstof voor voertuigen en de Jetpack.",
+      "schemas": [
+        {
+          "name": "Verpakte Vloeibare Biobrandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-biofuel:2:1|fluid-canister:2:0::packaged-biofuel:2:0"
+        }
+      ]
     },
     "Desc_TurboFuel_C": {
       "name": "Verpakte Turbobrandstof",
-      "description": "Turbo brandstof, verpakt voor alternatief transport. Kan worden gebruikt als brandstof voor voertuigen en de Jetpack."
+      "description": "Turbo brandstof, verpakt voor alternatief transport. Kan worden gebruikt als brandstof voor voertuigen en de Jetpack.",
+      "schemas": [
+        {
+          "name": "Verpakte Turbobrandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::liquid-turbo-fuel:2:1|fluid-canister:2:0::turbo-fuel:2:0"
+        }
+      ]
     },
     "Desc_PackagedRocketFuel_C": {
       "name": "Verpakt Raket Brandstof",
-      "description": "Rocket Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack."
+      "description": "Rocket Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack.",
+      "schemas": [
+        {
+          "name": "Verpakt Raket Brandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::rocket-fuel:2:1|gas-tank:1:0::packaged-rocket-fuel:1:0"
+        }
+      ]
     },
     "Desc_PackagedIonizedFuel_C": {
       "name": "Verpakt Geïoniseerd Brandstof",
-      "description": "Ionized Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack."
+      "description": "Ionized Fuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack.",
+      "schemas": [
+        {
+          "name": "Verpakt Geïoniseerd Brandstof",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 0,
+          "fingerprint": "0::packager::ionized-fuel:4:1|gas-tank:2:0::packaged-ionized-fuel:2:0"
+        }
+      ]
     },
     "Desc_NuclearFuelRod_C": {
       "name": "Uranium Brandstofstaaf",
-      "description": "Gebruikt als brandstof in Kerncentrales. Waarschuwing: Produceert radioactief Uranium Kernafval wanneer verbruikt. Waarschuwing: Gemiddeld Radioactief.",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Uranium Waste when consumed. Caution: Moderately Radioactive.",
       "schemas": [
         {
-          "name": "Alternatief: Uranium Brandstofcomponent",
-          "is_alternative": 1,
+          "name": "Uranium Brandstofstaaf",
+          "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternate: Uranium Fuel Unit",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
         }
       ]
     },
     "Desc_PlutoniumFuelRod_C": {
       "name": "Plutonium Brandstofstaaf",
-      "description": "Gebruikt als brandstof in Kerncentrales. Waarschuwing: Produceert radioactief Plutonium Kernafval wanneer verbruikt. Waarschuwing: ZEER Radioactief.",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Plutonium Waste when consumed. Caution: HIGHLY Radioactive.",
       "schemas": [
         {
-          "name": "Alternatief: Plutonium Brandstofcomponent",
+          "name": "Plutonium Brandstofstaaf",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternate: Plutonium Fuel Unit",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
         }
       ]
     },
     "Desc_Gunpowder_C": {
       "name": "Buskruit",
-      "description": "Een explosief kruit dat vaak wordt gebruikt om eenvoudige explosieven te produceren.",
+      "description": "An explosive powder that is commonly used to produce simple explosives.",
       "schemas": [
+        {
+          "name": "Buskruit",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::coal:1:0|sulfur:1:0::gunpowder:2:0"
+        },
         {
           "name": "Alternatief: fijn buskruit",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
         }
       ]
     },
     "Desc_GunpowderMK2_C": {
       "name": "Rookloos Poeder",
-      "description": "Een explosief kruit dat vaak wordt gebruikt om moderne vuurwapens te produceren."
+      "description": "An explosive powder that is commonly used to produce modern firearms.",
+      "schemas": [
+        {
+          "name": "Rookloos Poeder",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::gunpowder:2:0|heavy-oil-residue:1:1::gunpowder-mk2:2:0"
+        }
+      ]
     },
     "Desc_Filter_C": {
       "name": "Gasfilter",
-      "description": "Filters out toxins and pollutants from the air when used with a Gas Mask."
+      "description": "Filters out toxins and pollutants from the air when used with a Gas Mask.",
+      "schemas": [
+        {
+          "name": "Gasfilter",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Kleurenpatroon",
@@ -1532,131 +2540,328 @@
       "description": "VERWIJDEREN IN BEHANDELING Dit voorwerp zal (waarschijnlijk) worden verwijderd in een toekomstige update. Momenteel enkel gebruikt als ingrediënt in een alternatief recept."
     },
     "Desc_HazmatFilter_C": {
-      "name": "Jodium-Geinfuseerde Filter",
-      "description": "Absorbs radioactive particles when used with the Hazmat Suit."
+      "name": "Iodine-Infused Filter",
+      "description": "Absorbs radioactive particles when used with the Hazmat Suit.",
+      "schemas": [
+        {
+          "name": "Iodine-Infused Filter",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "IJzeren Bewapening",
-      "description": "Can be shot using the Rebar Gun for self-defense purposes."
+      "description": "Can be shot using the Rebar Gun for self-defense purposes.",
+      "schemas": [
+        {
+          "name": "IJzeren Bewapening",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::spiked-rebar:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Stunshot_C": {
       "name": "Schok Bewapening",
-      "description": "Elektrocuteert het doel wanneer geraakt, waardoor deze voor een korte tijd wordt verdoofd. Verdovingsduur: 5 seconden"
+      "description": "Electrocutes the target on impact, stunning it for a short time. Verdovingsduur: 5 seconden",
+      "schemas": [
+        {
+          "name": "Schok Bewapening",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:1:0|high-speed-wire:5:0::rebar-stunshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Spreadshot_C": {
       "name": "Verspreider Rebar",
-      "description": "Fractures when shot, launching deadly debris with wide spread but limited range."
+      "description": "Fractures when shot, launching deadly debris with wide spread but limited range.",
+      "schemas": [
+        {
+          "name": "Verspreider Rebar",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::spiked-rebar:2:0|quartz-crystal:3:0::rebar-spreadshot:1:0"
+        }
+      ]
     },
     "Desc_Rebar_Explosive_C": {
       "name": "Explosieve Rebar",
-      "description": "Ontploft bij impact en richt zware schade aan."
+      "description": "Ontploft bij impact en richt zware schade aan.",
+      "schemas": [
+        {
+          "name": "Explosieve Rebar",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::spiked-rebar:2:0|gunpowder-mk2:2:0|steel-pipe:2:0::rebar-explosive:1:0"
+        }
+      ]
     },
     "Desc_CartridgeStandard_C": {
       "name": "Geweer Munitie",
-      "description": "Standaard geweermunitie, handig om dominantie te tonen."
+      "description": "Standard issue Rifle ammunition, useful for establishing dominance.",
+      "schemas": [
+        {
+          "name": "Geweer Munitie",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:3:0|gunpowder-mk2:2:0::cartridge-standard:15:0"
+        }
+      ]
     },
     "Desc_CartridgeSmartProjectile_C": {
       "name": "Zoekende Geweer Munitie",
-      "description": "Dankzij het kogelgeleidingssysteem dat in deze munitie is ingebouwd, raakt het nauwkeurig elk doel dat zich in het vizier bevindt. Vooral handig als je te maken hebt met beweeglijke dreigingen, of voor Pioniers die geen zin hebben om een goed te mikken."
+      "description": "The bullet guidance system built into this ammunition allows it to accurately hit any target within the reticle area. Vooral handig als je te maken hebt met beweeglijke dreigingen, of voor Pioniers die geen zin hebben om een goed te mikken.",
+      "schemas": [
+        {
+          "name": "Zoekende Geweer Munitie",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
+        }
+      ]
     },
     "Desc_CartridgeChaos_C": {
       "name": "Turbo Geweer Munitie",
-      "description": "Lightweight, compact, and volatile. These rounds provide extreme capacity and rate of fire at the cost of accuracy."
+      "description": "Lightweight, compact, and volatile. These rounds provide extreme capacity and rate of fire at the cost of accuracy.",
+      "schemas": [
+        {
+          "name": "Turbo Geweer Munitie",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::cartridge-standard:25:0|aluminum-casing:3:0|liquid-turbo-fuel:3:1::cartridge-chaos:50:0"
+        },
+        {
+          "name": "Turbo Geweer Munitie",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "0::manufacturer::cartridge-standard:25:0|aluminum-casing:3:0|turbo-fuel:3:0::cartridge-chaos:50:0"
+        }
+      ]
     },
     "Desc_NobeliskExplosive_C": {
       "name": "Nobelisk",
-      "description": "Een simpele explosief, handig voor het verwijderen van rotsen, vegetatie en andere obstakels."
+      "description": "A simple explosive, useful for clearing boulders, vegetation, and other obstacles.",
+      "schemas": [
+        {
+          "name": "Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::gunpowder:2:0|steel-pipe:2:0::nobelisk-explosive:1:0"
+        }
+      ]
     },
     "Desc_NobeliskGas_C": {
       "name": "Gas Nobelisk",
-      "description": "Creates a deadly gas cloud instead of a regular explosion."
+      "description": "Creates a deadly gas cloud instead of a regular explosion.",
+      "schemas": [
+        {
+          "name": "Gas Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:1:0|generic-biomass:10:0::nobelisk-gas:1:0"
+        }
+      ]
     },
     "Desc_NobeliskShockwave_C": {
       "name": "Puls Nobelisk",
-      "description": "Generates a powerful shockwave instead of a regular explosion."
+      "description": "Generates a powerful shockwave instead of a regular explosion.",
+      "schemas": [
+        {
+          "name": "Puls Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:5:0|crystal-oscillator:1:0::nobelisk-shockwave:5:0"
+        }
+      ]
     },
     "Desc_NobeliskCluster_C": {
       "name": "Cluster Nobelisk",
-      "description": "Detonates into multiple smaller explosions. Practical for clearing out large areas of vegetation and other inconveniences."
+      "description": "Detonates into multiple smaller explosions. Practical for clearing out large areas of vegetation and other inconveniences.",
+      "schemas": [
+        {
+          "name": "Cluster Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
       "name": "Kernbom Nobelisk",
-      "description": "Gebruikt kernsplijting om een enorme explosie te genereren. WAARSCHUWING: Zorg ervoor dat alle eigendommen van FICSIT vóór de ontploffing vrij zijn van de ontploffingszone."
+      "description": "Uses a nuclear fission reaction to generate a massive explosion. WARNING: Ensure all FICSIT property is clear of the blast zone before detonation.",
+      "schemas": [
+        {
+          "name": "Kernbom Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Elektromagnetische Regelstaaf",
       "description": "Regulates power output via electromagnetism.",
       "schemas": [
         {
+          "name": "Elektromagnetische Regelstaaf",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:3:0|circuit-board-high-speed:2:0::electromagnetic-control-rod:2:0"
+        },
+        {
           "name": "Alternatief: Elektromagnetische Verbindingsstaaf",
           "is_alternative": 1,
           "building_slug": "assembler",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::assembler::stator:2:0|high-speed-connector:1:0::electromagnetic-control-rod:2:0"
         }
       ]
     },
     "Desc_UraniumCell_C": {
       "name": "Omhulde Uraniumcel",
-      "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. Waarschuwing: Licht Radioactief.",
+      "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. Caution: Mildly Radioactive.",
       "schemas": [
+        {
+          "name": "Omhulde Uraniumcel",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::ore-uranium:10:0|cement:3:0|sulfuric-acid:8:1::uranium-cell:5:0|sulfuric-acid:2:1"
+        },
         {
           "name": "Alternatief: ingeprente uraniumcel",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::ore-uranium:5:0|silica:3:0|sulfur:5:0|high-speed-wire:15:0::uranium-cell:4:0"
         }
       ]
     },
     "Desc_NonFissibleUranium_C": {
-      "name": "Niet Splijtbare Uranium",
-      "description": "De Uranium-238 isotoop is niet splijtbaar, wat betekent dat het niet gebruikt kan worden voor kernsplijting. Het kan wel omgevormd worden tot splijtbare Plutonium in de Deeltjesversneller. Waarschuwing: Licht Radioactief.",
+      "name": "Non-Fissile Uranium",
+      "description": "The Uranium-238 isotope is non-fissile, meaning it cannot be used for nuclear fission. It can, however, be converted into fissile Plutonium in the Particle Accelerator. Caution: Mildly Radioactive.",
       "schemas": [
         {
-          "name": "Alternatief: Vruchtbaar Uranium",
-          "is_alternative": 1,
+          "name": "Non-Fissile Uranium",
+          "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+        },
+        {
+          "name": "Alternate: Fertile Uranium",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
           "fingerprint": "1::blender::ore-uranium:5:0|nuclear-waste:5:0|nitric-acid:3:1|sulfuric-acid:5:1::non-fissible-uranium:20:0|water:8:1"
         }
       ]
     },
     "Desc_PlutoniumPellet_C": {
       "name": "Plutonium Pellets",
-      "description": "Geproduceerd in de Deeltjesversneller door de omzetting van onsplijtbare Uranium. Gebruikt om Ingekapselde Plutonium Cellen voor Plutonium Brandstof Stangen te produceren. Stroomgebruik: 250-750 MW (500 MW gemiddeld). Waarschuwing: Gemiddeld Radioactief."
+      "description": "Produced in the Particle Accelerator through conversion of Non-fissile Uranium. Used to produce Encased Plutonium Cells for Plutonium Fuel Rods. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutonium Pellets",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::non-fissible-uranium:100:0|nuclear-waste:25:0::plutonium-pellet:30:0"
+        }
+      ]
     },
     "Desc_PlutoniumCell_C": {
       "name": "Omhulde Plutoniumcel",
-      "description": "Plutonium pellets omhuld door beton. Wordt gebruikt om Uranium Brandstof Stangen te produceren voor de productie van kernenergie. Stroomgebruik: 250-750 MW (500 MW gemiddeld). Caution: Moderately Radioactive.",
+      "description": "Plutonium Pellets encased in concrete. Used to produce Plutonium Fuel Rods for Nuclear Power production. Power Usage: 250-750 MW (500 MW average). Caution: Moderately Radioactive.",
       "schemas": [
         {
-          "name": "Alternatief Directe Plutoniumcel",
+          "name": "Omhulde Plutoniumcel",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::plutonium-pellet:2:0|cement:4:0::plutonium-cell:1:0"
+        },
+        {
+          "name": "Alternate: Instant Plutonium Cell",
           "is_alternative": 1,
           "building_slug": "particle-accelerator",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::particle-accelerator::non-fissible-uranium:150:0|aluminum-casing:20:0::plutonium-cell:20:0"
         }
       ]
     },
     "Desc_Ficsonium_C": {
       "name": "Ficsonium",
-      "description": "Gebruik en productie van dit materiaal zijn ten strengste verboden. Op aarde is dit toch. Er zijn geen regels in de ruimte, alleen maar efficiëntie. Stroomgebruik: 500-1500 MW (1000 MW gemiddeld). Waarschuwing: Gemiddeld Radioactief."
+      "description": "Usage and production of this material is strictly prohibited. On Earth, that is. There are no rules in space, only efficiency. Power Usage: 500-1500 MW (1000 MW average). Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Ficsonium",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::plutonium-waste:1:0|singularity-cell:1:0|dark-energy:20:1::ficsonium:1:0"
+        }
+      ]
     },
     "Desc_FicsoniumFuelRod_C": {
-      "name": "Ficsonium Splijtstofstaven",
-      "description": "Gebruikt als brandstof in Kerncentrales. De energiebron die FICSIT op de kaart heeft gezet. Letterlijk. De krater is daar nog altijd. Waarschuwing: Gemiddeld Radioactief."
+      "name": "Ficsonium Fuel Rod",
+      "description": "Used as fuel for Nuclear Power Plants. The power source that put FICSIT on the map. Literally. The crater is still there. Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Ficsonium Fuel Rod",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
+        }
+      ]
     },
     "Desc_NuclearWaste_C": {
-      "name": "Kernafval",
-      "description": "The by-product of consuming Uranium Fuel Rods in a Nuclear Power Plant. Onsplijtbare Uranium kan worden gewonnen. Voorzichtig behandelen. Waarschuwing: ZEER Radioactief."
+      "name": "Uranium Afval",
+      "description": "The by-product of consuming Uranium Fuel Rods in a Nuclear Power Plant. Onsplijtbare Uranium kan worden gewonnen. Voorzichtig behandelen. Caution: HIGHLY Radioactive.",
+      "schemas": [
+        {
+          "name": "Uranium Afval",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
-      "name": "Plutonium Afval",
-      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. Waarschuwing: ZEER Radioactief."
+      "name": "Plutonium Waste",
+      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. Caution: EXTREMELY Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutonium Waste",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
-      "name": "Blauwe Energieslak",
+      "name": "Blauwe Energie Slak",
       "description": "A strange slug radiating an unknown weak power."
     },
     "Desc_Crystal_mk2_C": {
@@ -1669,7 +2874,37 @@
     },
     "Desc_CrystalShard_C": {
       "name": "Energiefragment",
-      "description": "Power Slug mucus compressed into a solid crystal-like shard. Het straalt een merkwaardige kracht uit."
+      "description": "Power Slug mucus compressed into a solid crystal-like shard. It radiates a strange power.",
+      "schemas": [
+        {
+          "name": "Energiefragment (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Energiefragment (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Energiefragment (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Synthetic Power Shard",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT-coupon",
@@ -1680,10 +2915,17 @@
       "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly.",
       "schemas": [
         {
+          "name": "Slimme Beplating",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
           "name": "Alternatief: Slimme kunststofbeplating",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
         }
       ]
@@ -1693,10 +2935,17 @@
       "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly.",
       "schemas": [
         {
+          "name": "Veelzijdig raamwerk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
           "name": "Alternatief: flexibel framewerk",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
         }
       ]
@@ -1706,54 +2955,142 @@
       "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly.",
       "schemas": [
         {
-          "name": "Alternatief: Automatische snelbedrading",
+          "name": "Geautomatiseerde bedrading",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Alternate: Automated Speed Wiring",
           "is_alternative": 1,
           "building_slug": "manufacturer",
-          "sort_order": 0,
+          "sort_order": 1,
           "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Modulaire Motor",
-      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Modulaire Motor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::motor:2:0|rubber:15:0|space-elevator-part-1:2:0::space-elevator-part-4:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_5_C": {
       "name": "Aangepaste controle-eenheid",
-      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly."
+      "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Aangepaste controle-eenheid",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-3:5:0|circuit-board:5:0|modular-frame-heavy:1:0|computer:2:0::space-elevator-part-5:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_7_C": {
       "name": "Montagebesturingsysteem",
-      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. Dit extreem snelle en nauwkeurige computersysteem is specifiek ontworpen om de Montagefase van het Montageproject aan te sturen."
+      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. This extremely fast and precise computing system is specifically designed to direct the Project Assembly: Assembly Phase.",
+      "schemas": [
+        {
+          "name": "Montagebesturingsysteem",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Magnetische Veld Generator",
-      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. These modular generators use superconducting magnets and vast amounts of electricity to produce a powerful and easily expandable magnetic field."
+      "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. These modular generators use superconducting magnets and vast amounts of electricity to produce a powerful and easily expandable magnetic field.",
+      "schemas": [
+        {
+          "name": "Magnetische Veld Generator",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_8_C": {
       "name": "Thermische Voortstuwingsraket",
-      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Gebruikt extreme hitte om het hoge druk plasma te produceren dat nodig is om het Montageproject in beweging te brengen."
+      "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Uses extreme heat to produce the high-pressure plasma required to get Project Assembly into motion.",
+      "schemas": [
+        {
+          "name": "Thermische Voortstuwingsraket",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_9_C": {
       "name": "Nucleaire Pasta",
-      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Stroomgebruik: 500-1500 MW (1000 MW gemiddeld). Nucleaire Pasta is een extreem dichte gedegenereerde materie, gevormd wanneer extreme druk protonen en elektronen samen forceert in neutronen. Het is verondersteld dat het natuurlijk in de korst van neutron sterren bestaat."
+      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 500-1500 MW (1000 MW average). Nuclear Pasta is extremely dense degenerate matter, formed when extreme pressure forces protons and electrons together into neutrons. It is theorized to exist naturally within the crust of neutron stars.",
+      "schemas": [
+        {
+          "name": "Nucleaire Pasta",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Biochemical Sculptor",
-      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Years ahead of the competition, this top-of-the-line 3D printer is used for the production of synthetic biological resources."
+      "description": "Project Part #10. Ship via the Space Elevator to complete phases of Project Assembly. Years ahead of the competition, this top-of-the-line 3D printer is used for the production of synthetic biological resources.",
+      "schemas": [
+        {
+          "name": "Biochemical Sculptor",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_11_C": {
       "name": "Ballistic Warp Drive",
-      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation."
+      "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation.",
+      "schemas": [
+        {
+          "name": "Ballistic Warp Drive",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::space-elevator-part-8:1:0|singularity-cell:5:0|quantum-oscillator:2:0|dark-matter:40:0::space-elevator-part-11:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_12_C": {
       "name": "AI Expansion Server",
-      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success."
+      "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success.",
+      "schemas": [
+        {
+          "name": "AI Expansion Server",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 0,
+          "fingerprint": "0::quantum-encoder::space-elevator-part-6:1:0|temporal-processor:1:0|quantum-oscillator:1:0|quantum-energy:25:1::space-elevator-part-12:1:0|dark-energy:25:1"
+        }
+      ]
     }
   },
   "buildings": {
     "Build_MinerMk1_C": {
-      "name": "Delver Mk.1"
+      "name": "Mijnboor Mk.1"
     },
     "Build_MinerMk2_C": {
       "name": "Delver Mk.2"
@@ -1765,10 +3102,10 @@
       "name": "Oliezuiger"
     },
     "Build_WaterPump_C": {
-      "name": "Waterpomp"
+      "name": "Water Pomp"
     },
     "Build_FrackingSmasher_C": {
-      "name": "Grondstof Aardbron Drukregelaar"
+      "name": "Springbrondrukregelaar"
     },
     "Build_FrackingExtractor_C": {
       "name": "Springbronontginner"
@@ -1795,7 +3132,7 @@
       "name": "Verpakkingsmachine"
     },
     "Build_Blender_C": {
-      "name": "mixer"
+      "name": "Blender"
     },
     "Build_HadronCollider_C": {
       "name": "Deeltjesversneller"
@@ -1816,7 +3153,7 @@
       "name": "Fuel-Powered Generator"
     },
     "Build_GeneratorGeoThermal_C": {
-      "name": "Geothermische Generator"
+      "name": "Aardwarmtegenerator"
     },
     "Build_GeneratorNuclear_C": {
       "name": "Kernreactor"
@@ -1846,19 +3183,19 @@
       "name": "Blueprint Designer Mk.2"
     },
     "Build_ResourceSink_C": {
-      "name": "AWESOME Afvoer"
+      "name": "AWESOME-Stort"
     },
     "Build_ResourceSinkShop_C": {
       "name": "AWESOME-Winkel"
     },
     "Build_WorkBench_C": {
-      "name": "Werkbank"
+      "name": "Crafting Bench"
     },
     "Build_Workshop_C": {
       "name": "Uitrustingswerkplaats"
     },
     "Build_StoragePlayer_C": {
-      "name": "Persoonlijke opslag"
+      "name": "Persoonlijke Opbergkist"
     },
     "Build_StorageMedkit_C": {
       "name": "Medische Persoonlijke Opslag"
@@ -1888,7 +3225,7 @@
       "name": "Fluid Truck Station"
     },
     "Build_DroneStation_C": {
-      "name": "Drone Landingsplaats"
+      "name": "Dronehaven"
     },
     "Build_TrainDockingStation_C": {
       "name": "Vrachtperron"

@@ -827,6 +827,25 @@
     "backspaceAria": "Apagar dígito",
     "clipboardAria": "Área de transferência",
     "copy": "Copiar",
-    "paste": "Colar"
+    "paste": "Colar",
+    "mcTitle": "Limpar memória",
+    "mrTitle": "Recuperar memória",
+    "mPlusTitle": "Somar à memória",
+    "mMinusTitle": "Subtrair da memória",
+    "msTitle": "Guardar na memória"
+  },
+  "splash": {
+    "preparing": "A preparar dados…"
+  },
+  "boot": {
+    "failedTitle": "Não foi possível iniciar o Factory Manager"
+  },
+  "dialogs": {
+    "allFiles": "Todos os ficheiros",
+    "exportPng": "Exportar árvore PNG",
+    "exportProduction": "Exportar plano de produção",
+    "importProduction": "Importar plano de produção",
+    "exportEnergy": "Exportar plano de energia",
+    "importEnergy": "Importar plano de energia"
   }
 }

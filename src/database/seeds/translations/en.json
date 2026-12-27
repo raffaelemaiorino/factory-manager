@@ -5,7 +5,7 @@
     "items": "https://satisfactory-calculator.com/en/items",
     "buildings": "https://satisfactory-calculator.com/en/buildings"
   },
-  "importedAt": "2026-07-20T19:04:55.127Z",
+  "importedAt": "2026-12-26T19:39:02.519Z",
   "itemCategories": {
     "minerali": "Ores",
     "lingotti": "Ingots",
@@ -104,7 +104,38 @@
       ]
     },
     "Desc_Coal_C": {
-      "name": "Coal"
+      "name": "Coal",
+      "description": "Mainly used as fuel for vehicles & Coal-Powered Generators, or in Steel production.",
+      "schemas": [
+        {
+          "name": "Alternate: Biocoal",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "1::constructor::generic-biomass:5:0::coal:6:0"
+        },
+        {
+          "name": "Alternate: Charcoal",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::wood:1:0::coal:10:0"
+        },
+        {
+          "name": "Coal (Iron)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 2,
+          "fingerprint": "1::converter::samingot:1:0|ore-iron:18:0::coal:12:0"
+        },
+        {
+          "name": "Coal (Limestone)",
+          "is_alternative": 1,
+          "building_slug": "converter",
+          "sort_order": 3,
+          "fingerprint": "1::converter::samingot:1:0|stone:36:0::coal:12:0"
+        }
+      ]
     },
     "Desc_RawQuartz_C": {
       "name": "Raw Quartz",
@@ -225,10 +256,79 @@
       ]
     },
     "Desc_CopperIngot_C": {
-      "name": "Copper Ingot"
+      "name": "Copper Ingot",
+      "description": "Used for crafting the most basic parts.",
+      "schemas": [
+        {
+          "name": "Copper Ingot",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-copper:1:0::copper-ingot:1:0"
+        },
+        {
+          "name": "Alternate: Copper Alloy Ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::ore-copper:5:0|ore-iron:5:0::copper-ingot:10:0"
+        },
+        {
+          "name": "Alternate: Leached Copper Ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-copper:9:0|sulfuric-acid:5:1::copper-ingot:22:0"
+        },
+        {
+          "name": "Alternate: Pure Copper Ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::ore-copper:6:0|water:4:1::copper-ingot:15:0"
+        },
+        {
+          "name": "Alternate: Tempered Copper Ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 4,
+          "fingerprint": "1::foundry::ore-copper:5:0|petroleum-coke:8:0::copper-ingot:12:0"
+        }
+      ]
     },
     "Desc_GoldIngot_C": {
-      "name": "Caterium Ingot"
+      "name": "Caterium Ingot",
+      "description": "Smelted from Caterium Ore. Primarily used for advanced electronics.",
+      "schemas": [
+        {
+          "name": "Caterium Ingot",
+          "is_alternative": 0,
+          "building_slug": "smelter",
+          "sort_order": 0,
+          "fingerprint": "0::smelter::ore-gold:3:0::gold-ingot:1:0"
+        },
+        {
+          "name": "Alternate: Leached Caterium Ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::ore-gold:9:0|sulfuric-acid:5:1::gold-ingot:6:0"
+        },
+        {
+          "name": "Alternate: Pure Caterium Ingot",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::ore-gold:2:0|water:2:1::gold-ingot:1:0"
+        },
+        {
+          "name": "Alternate: Tempered Caterium Ingot",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 3,
+          "fingerprint": "1::foundry::ore-gold:6:0|petroleum-coke:2:0::gold-ingot:3:0"
+        }
+      ]
     },
     "Desc_SteelIngot_C": {
       "name": "Steel Ingot",
@@ -253,7 +353,7 @@
           "is_alternative": 1,
           "building_slug": "foundry",
           "sort_order": 2,
-          "fingerprint": "1::foundry::ore-iron:2:0::steel-ingot:4:0"
+          "fingerprint": "1::foundry::ore-iron:2:0|compacted-coal:1:0::steel-ingot:4:0"
         },
         {
           "name": "Alternate: Solid Steel Ingot",
@@ -346,10 +446,72 @@
       ]
     },
     "Desc_QuartzCrystal_C": {
-      "name": "Quartz Crystal"
+      "name": "Quartz Crystal",
+      "description": "Derived from Raw Quartz. Used in the production of advanced radar technology and high-quality display screens.",
+      "schemas": [
+        {
+          "name": "Quartz Crystal",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::raw-quartz:5:0::quartz-crystal:3:0"
+        },
+        {
+          "name": "Alternate: Fused Quartz Crystal",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 1,
+          "fingerprint": "1::foundry::raw-quartz:25:0|coal:12:0::quartz-crystal:18:0"
+        },
+        {
+          "name": "Alternate: Pure Quartz Crystal",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 2,
+          "fingerprint": "1::refinery::raw-quartz:9:0|water:5:1::quartz-crystal:7:0"
+        },
+        {
+          "name": "Alternate: Quartz Purification",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::raw-quartz:24:0|nitric-acid:2:1::quartz-crystal:15:0|dissolved-silica:12:1"
+        }
+      ]
     },
     "Desc_Silica_C": {
-      "name": "Silica"
+      "name": "Silica",
+      "description": "Derived from Raw Quartz. Commonly used to create glass structures, in advanced refinement processes, and for alternative production of electronics.",
+      "schemas": [
+        {
+          "name": "Alumina Solution",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::ore-bauxite:12:0|water:18:1::alumina-solution:12:1|silica:5:0"
+        },
+        {
+          "name": "Silica",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::raw-quartz:3:0::silica:5:0"
+        },
+        {
+          "name": "Alternate: Cheap Silica",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::raw-quartz:3:0|stone:5:0::silica:7:0"
+        },
+        {
+          "name": "Alternate: Distilled Silica",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 3,
+          "fingerprint": "1::blender::dissolved-silica:12:1|stone:5:0|water:10:1::silica:27:0|water:8:1"
+        }
+      ]
     },
     "Desc_CopperDust_C": {
       "name": "Copper Powder",
@@ -432,7 +594,8 @@
       ]
     },
     "Desc_AlienProtein_C": {
-      "name": "Alien Protein"
+      "name": "Alien Protein",
+      "description": "Ground-up Alien Remains in a neat little package. Used for medical purposes and to research alien organisms."
     },
     "Desc_AlienDNACapsule_C": {
       "name": "Alien DNA Capsule",
@@ -463,14 +626,14 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 1,
-          "fingerprint": "0::blender::alumina-solution:2:1|aluminum-casing:1:0::battery:1:0"
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
         },
         {
           "name": "Non-Fissile Uranium",
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 2,
-          "fingerprint": "0::blender::silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
         },
         {
           "name": "Unpackage Water",
@@ -618,7 +781,38 @@
       ]
     },
     "Desc_LiquidTurboFuel_C": {
-      "name": "Turbofuel"
+      "name": "Turbofuel",
+      "description": "A more efficient alternative to Fuel. Can be used as-is to generate power, or packaged to be used as fuel for vehicles.",
+      "schemas": [
+        {
+          "name": "Turbofuel",
+          "is_alternative": 0,
+          "building_slug": "refinery",
+          "sort_order": 0,
+          "fingerprint": "0::refinery::liquid-fuel:6:1|compacted-coal:4:0::liquid-turbo-fuel:5:1"
+        },
+        {
+          "name": "Unpackage Turbofuel",
+          "is_alternative": 0,
+          "building_slug": "packager",
+          "sort_order": 1,
+          "fingerprint": "0::packager::turbo-fuel:2:0::liquid-turbo-fuel:2:1|fluid-canister:2:0"
+        },
+        {
+          "name": "Alternate: Turbo Blend Fuel",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 2,
+          "fingerprint": "1::blender::liquid-fuel:2:1|heavy-oil-residue:4:1|sulfur:3:0|petroleum-coke:3:0::liquid-turbo-fuel:6:1"
+        },
+        {
+          "name": "Alternate: Turbo Heavy Fuel",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 3,
+          "fingerprint": "1::refinery::heavy-oil-residue:5:1|compacted-coal:4:0::liquid-turbo-fuel:4:1"
+        }
+      ]
     },
     "Desc_AluminaSolution_C": {
       "name": "Alumina Solution",
@@ -777,7 +971,7 @@
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 0,
-          "fingerprint": "0::refinery::rocket-fuel:16:1::ionized-fuel:16:1|compacted-coal:2:0"
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
         },
         {
           "name": "Unpackage Ionized Fuel",
@@ -811,7 +1005,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 1,
-          "fingerprint": "0::quantum-encoder::quantum-energy:24:1::dark-energy:24:1"
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
         },
         {
           "name": "Dark Matter Residue",
@@ -825,7 +1019,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 3,
-          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::dark-energy:20:1"
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
         },
         {
           "name": "Neural-Quantum Processor",
@@ -852,30 +1046,142 @@
     },
     "Desc_QuantumEnergy_C": {
       "name": "Excited Photonic Matter",
-      "description": "Excited Photonic Matter is essential for all production processes in the Quantum Encoder. Formed in the Converter by inducing intense photon interactions through exposure to S.A.M. in a high-energy environment.",
+      "description": "Excited Photonic Matter is essential for all production processes in the Quantum Encoder. Formed in the Converter by inducing intense photon interactions through exposure to SAM in a high-energy environment."
+    },
+    "Desc_IronRod_C": {
+      "name": "Iron Rod",
+      "description": "Used for crafting. One of the most basic parts.",
       "schemas": [
         {
-          "name": "Excited Photonic Matter",
+          "name": "Iron Rod",
           "is_alternative": 0,
-          "building_slug": "converter",
-          "fingerprint": "0::converter::::quantum-energy:10:1"
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:1:0::iron-rod:1:0"
+        },
+        {
+          "name": "Alternate: Aluminum Rod",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:1:0::iron-rod:7:0"
+        },
+        {
+          "name": "Alternate: Steel Rod",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-ingot:1:0::iron-rod:4:0"
         }
       ]
     },
-    "Desc_IronRod_C": {
-      "name": "Iron Rod"
-    },
     "Desc_IronScrew_C": {
-      "name": "Screws"
+      "name": "Screws",
+      "description": "Used for crafting. One of the most basic parts.",
+      "schemas": [
+        {
+          "name": "Screws",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-rod:1:0::iron-screw:4:0"
+        },
+        {
+          "name": "Alternate: Cast Screws",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::iron-ingot:5:0::iron-screw:20:0"
+        },
+        {
+          "name": "Alternate: Steel Screws",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "1::constructor::steel-plate:1:0::iron-screw:52:0"
+        }
+      ]
     },
     "Desc_IronPlate_C": {
-      "name": "Iron Plate"
+      "name": "Iron Plate",
+      "description": "Used for crafting. One of the most basic parts.",
+      "schemas": [
+        {
+          "name": "Iron Plate",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::iron-ingot:3:0::iron-plate:2:0"
+        },
+        {
+          "name": "Alternate: Coated Iron Plate",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-ingot:5:0|plastic:1:0::iron-plate:10:0"
+        },
+        {
+          "name": "Alternate: Steel Cast Plate",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::iron-ingot:1:0|steel-ingot:1:0::iron-plate:3:0"
+        }
+      ]
     },
     "Desc_IronPlateReinforced_C": {
-      "name": "Reinforced Iron Plate"
+      "name": "Reinforced Iron Plate",
+      "description": "Used for crafting. A sturdier and more durable Iron Plate.",
+      "schemas": [
+        {
+          "name": "Reinforced Iron Plate",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate:6:0|iron-screw:12:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternate: Adhered Iron Plate",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::iron-plate:3:0|rubber:1:0::iron-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternate: Bolted Iron Plate",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::iron-plate:18:0|iron-screw:50:0::iron-plate-reinforced:3:0"
+        },
+        {
+          "name": "Alternate: Stitched Iron Plate",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::iron-plate:10:0|wire:20:0::iron-plate-reinforced:3:0"
+        }
+      ]
     },
     "Desc_CopperSheet_C": {
-      "name": "Copper Sheet"
+      "name": "Copper Sheet",
+      "description": "Used for crafting. Primarily used for pipelines due to its high corrosion resistance.",
+      "schemas": [
+        {
+          "name": "Copper Sheet",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:2:0::copper-sheet:1:0"
+        },
+        {
+          "name": "Alternate: Steamed Copper Sheet",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::copper-ingot:3:0|water:3:1::copper-sheet:3:0"
+        }
+      ]
     },
     "Desc_AluminumPlate_C": {
       "name": "Alclad Aluminum Sheet",
@@ -891,7 +1197,24 @@
       ]
     },
     "Desc_AluminumCasing_C": {
-      "name": "Aluminum Casing"
+      "name": "Aluminum Casing",
+      "description": "A versatile container cast from Aluminum Ingots.",
+      "schemas": [
+        {
+          "name": "Aluminum Casing",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::aluminum-ingot:3:0::aluminum-casing:2:0"
+        },
+        {
+          "name": "Alternate: Alclad Casing",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-ingot:20:0|copper-ingot:10:0::aluminum-casing:15:0"
+        }
+      ]
     },
     "Desc_SteelPipe_C": {
       "name": "Steel Pipe",
@@ -921,7 +1244,31 @@
       ]
     },
     "Desc_SteelPlate_C": {
-      "name": "Steel Beam"
+      "name": "Steel Beam",
+      "description": "Primarily used when constructing slightly more advanced buildings.",
+      "schemas": [
+        {
+          "name": "Steel Beam",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::steel-ingot:4:0::steel-plate:1:0"
+        },
+        {
+          "name": "Alternate: Aluminum Beam",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::aluminum-ingot:3:0::steel-plate:3:0"
+        },
+        {
+          "name": "Alternate: Molded Beam",
+          "is_alternative": 1,
+          "building_slug": "foundry",
+          "sort_order": 2,
+          "fingerprint": "1::foundry::steel-ingot:24:0|cement:16:0::steel-plate:9:0"
+        }
+      ]
     },
     "Desc_SteelPlateReinforced_C": {
       "name": "Encased Industrial Beam",
@@ -959,7 +1306,7 @@
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 1,
-          "fingerprint": "1::assembler::iron-screw:56:0::modular-frame:2:0"
+          "fingerprint": "1::assembler::iron-plate-reinforced:3:0|iron-screw:56:0::modular-frame:2:0"
         },
         {
           "name": "Alternate: Steeled Frame",
@@ -971,10 +1318,51 @@
       ]
     },
     "Desc_ModularFrameHeavy_C": {
-      "name": "Heavy Modular Frame"
+      "name": "Heavy Modular Frame",
+      "description": "A more robust multipurpose frame.",
+      "schemas": [
+        {
+          "name": "Heavy Modular Frame",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::modular-frame:5:0|steel-pipe:20:0|steel-plate-reinforced:5:0|iron-screw:120:0::modular-frame-heavy:1:0"
+        },
+        {
+          "name": "Alternate: Heavy Encased Frame",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:8:0|steel-plate-reinforced:10:0|steel-pipe:36:0|cement:22:0::modular-frame-heavy:3:0"
+        },
+        {
+          "name": "Alternate: Heavy Flexible Frame",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::modular-frame:5:0|steel-plate-reinforced:3:0|rubber:20:0|iron-screw:104:0::modular-frame-heavy:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameFused_C": {
-      "name": "Fused Modular Frame"
+      "name": "Fused Modular Frame",
+      "description": "A corrosion-resistant, nitride-hardened, highly-robust-yet-lightweight modular frame.",
+      "schemas": [
+        {
+          "name": "Fused Modular Frame",
+          "is_alternative": 0,
+          "building_slug": "blender",
+          "sort_order": 0,
+          "fingerprint": "0::blender::modular-frame-heavy:1:0|aluminum-casing:50:0|nitrogen-gas:25:1::modular-frame-fused:1:0"
+        },
+        {
+          "name": "Alternate: Heat-Fused Frame",
+          "is_alternative": 1,
+          "building_slug": "blender",
+          "sort_order": 1,
+          "fingerprint": "1::blender::modular-frame-heavy:1:0|aluminum-ingot:50:0|nitric-acid:8:1|liquid-fuel:10:1::modular-frame-fused:1:0"
+        }
+      ]
     },
     "Desc_FicsiteMesh_C": {
       "name": "Ficsite Trigon",
@@ -1064,7 +1452,31 @@
       ]
     },
     "Desc_Rotor_C": {
-      "name": "Rotor"
+      "name": "Rotor",
+      "description": "Used for crafting. The moving parts of a motor.",
+      "schemas": [
+        {
+          "name": "Rotor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-rod:5:0|iron-screw:25:0::rotor:1:0"
+        },
+        {
+          "name": "Alternate: Copper Rotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::copper-sheet:6:0|iron-screw:52:0::rotor:3:0"
+        },
+        {
+          "name": "Alternate: Steel Rotor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::steel-pipe:2:0|wire:6:0::rotor:1:0"
+        }
+      ]
     },
     "Desc_Stator_C": {
       "name": "Stator",
@@ -1095,22 +1507,63 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::alumina-solution:2:1|aluminum-casing:1:0::battery:1:0"
+          "fingerprint": "0::blender::sulfuric-acid:2.5:1|alumina-solution:2:1|aluminum-casing:1:0::battery:1:0|water:1.5:1"
         },
         {
           "name": "Alternate: Classic Battery",
           "is_alternative": 1,
           "building_slug": "manufacturer",
           "sort_order": 1,
-          "fingerprint": "1::manufacturer::sulfur:6:0|plastic:8:0|wire:12:0::battery:4:0"
+          "fingerprint": "1::manufacturer::sulfur:6:0|aluminum-plate:7:0|plastic:8:0|wire:12:0::battery:4:0"
         }
       ]
     },
     "Desc_Motor_C": {
-      "name": "Motor"
+      "name": "Motor",
+      "description": "Creates a mechanical force that is used to move things from machines to vehicles.",
+      "schemas": [
+        {
+          "name": "Motor",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::rotor:2:0|stator:2:0::motor:1:0"
+        },
+        {
+          "name": "Alternate: Electric Motor",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::electromagnetic-control-rod:1:0|rotor:2:0::motor:2:0"
+        },
+        {
+          "name": "Alternate: Rigor Motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::rotor:3:0|stator:3:0|crystal-oscillator:1:0::motor:6:0"
+        }
+      ]
     },
     "Desc_AluminumPlateReinforced_C": {
-      "name": "Heat Sink"
+      "name": "Heat Sink",
+      "description": "Used to dissipate heat faster.",
+      "schemas": [
+        {
+          "name": "Heat Sink",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::aluminum-plate:5:0|copper-sheet:3:0::aluminum-plate-reinforced:1:0"
+        },
+        {
+          "name": "Alternate: Heat Exchanger",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::aluminum-casing:3:0|rubber:3:0::aluminum-plate-reinforced:1:0"
+        }
+      ]
     },
     "Desc_CoolingSystem_C": {
       "name": "Cooling System",
@@ -1128,24 +1581,158 @@
           "is_alternative": 1,
           "building_slug": "blender",
           "sort_order": 1,
-          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|nitrogen-gas:24:1::cooling-system:2:0"
+          "fingerprint": "1::blender::aluminum-plate-reinforced:4:0|motor:1:0|nitrogen-gas:24:1::cooling-system:2:0"
         }
       ]
     },
     "Desc_MotorLightweight_C": {
-      "name": "Turbo Motor"
+      "name": "Turbo Motor",
+      "description": "A more complex and powerful version of the regular Motor.",
+      "schemas": [
+        {
+          "name": "Turbo Motor",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::cooling-system:4:0|modular-frame-lightweight:2:0|motor:4:0|rubber:24:0::motor-lightweight:1:0"
+        },
+        {
+          "name": "Alternate: Turbo Electric Motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::motor:7:0|modular-frame-lightweight:9:0|electromagnetic-control-rod:5:0|rotor:7:0::motor-lightweight:3:0"
+        },
+        {
+          "name": "Alternate: Turbo Pressure Motor",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::motor:4:0|pressure-conversion-cube:1:0|packaged-nitrogen-gas:24:0|stator:8:0::motor-lightweight:2:0"
+        }
+      ]
     },
     "Desc_Wire_C": {
-      "name": "Wire"
+      "name": "Wire",
+      "description": "Used for crafting. One of the most basic parts.",
+      "schemas": [
+        {
+          "name": "Wire",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::copper-ingot:1:0::wire:2:0"
+        },
+        {
+          "name": "Alternate: Caterium Wire",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "1::constructor::gold-ingot:1:0::wire:8:0"
+        },
+        {
+          "name": "Alternate: Fused Wire",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::copper-ingot:4:0|gold-ingot:1:0::wire:30:0"
+        },
+        {
+          "name": "Alternate: Iron Wire",
+          "is_alternative": 1,
+          "building_slug": "constructor",
+          "sort_order": 3,
+          "fingerprint": "1::constructor::iron-ingot:5:0::wire:9:0"
+        }
+      ]
     },
     "Desc_Cable_C": {
-      "name": "Cable"
+      "name": "Cable",
+      "description": "Used for crafting. Primarily used to build power lines.",
+      "schemas": [
+        {
+          "name": "Cable",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::wire:2:0::cable:1:0"
+        },
+        {
+          "name": "Alternate: Coated Cable",
+          "is_alternative": 1,
+          "building_slug": "refinery",
+          "sort_order": 1,
+          "fingerprint": "1::refinery::wire:5:0|heavy-oil-residue:2:1::cable:9:0"
+        },
+        {
+          "name": "Alternate: Insulated Cable",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::wire:9:0|rubber:6:0::cable:20:0"
+        },
+        {
+          "name": "Alternate: Quickwire Cable",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::high-speed-wire:3:0|rubber:2:0::cable:11:0"
+        }
+      ]
     },
     "Desc_HighSpeedWire_C": {
-      "name": "Quickwire"
+      "name": "Quickwire",
+      "description": "Caterium's high conductivity and resistance to corrosion make it ideal for small, advanced electronics.",
+      "schemas": [
+        {
+          "name": "Quickwire",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::gold-ingot:1:0::high-speed-wire:5:0"
+        },
+        {
+          "name": "Alternate: Fused Quickwire",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::gold-ingot:1:0|copper-ingot:5:0::high-speed-wire:12:0"
+        }
+      ]
     },
     "Desc_CircuitBoard_C": {
-      "name": "Circuit Board"
+      "name": "Circuit Board",
+      "description": "Advanced electronics that have a plethora of different uses.",
+      "schemas": [
+        {
+          "name": "Circuit Board",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::copper-sheet:2:0|plastic:4:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternate: Caterium Circuit Board",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plastic:10:0|high-speed-wire:30:0::circuit-board:7:0"
+        },
+        {
+          "name": "Alternate: Electrode Circuit Board",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::rubber:4:0|petroleum-coke:8:0::circuit-board:1:0"
+        },
+        {
+          "name": "Alternate: Silicon Circuit Board",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 3,
+          "fingerprint": "1::assembler::copper-sheet:11:0|silica:11:0::circuit-board:5:0"
+        }
+      ]
     },
     "Desc_CircuitBoardHighSpeed_C": {
       "name": "AI Limiter",
@@ -1168,7 +1755,24 @@
       ]
     },
     "Desc_HighSpeedConnector_C": {
-      "name": "High-Speed Connector"
+      "name": "High-Speed Connector",
+      "description": "Connects multiple cables and wires in a very efficient way. Uses a standard pattern, so it has many varied applications.",
+      "schemas": [
+        {
+          "name": "High-Speed Connector",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::high-speed-wire:56:0|cable:10:0|circuit-board:1:0::high-speed-connector:1:0"
+        },
+        {
+          "name": "Alternate: Silicon High-Speed Connector",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::high-speed-wire:60:0|silica:25:0|circuit-board:2:0::high-speed-connector:2:0"
+        }
+      ]
     },
     "Desc_SAMIngot_C": {
       "name": "Reanimated SAM",
@@ -1197,16 +1801,105 @@
       ]
     },
     "Desc_Computer_C": {
-      "name": "Computer"
+      "name": "Computer",
+      "description": "A complex logic machine that is used to control advanced behavior in other machines.",
+      "schemas": [
+        {
+          "name": "Computer",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::circuit-board:4:0|cable:8:0|plastic:16:0::computer:1:0"
+        },
+        {
+          "name": "Alternate: Caterium Computer",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::circuit-board:4:0|high-speed-wire:14:0|rubber:6:0::computer:1:0"
+        },
+        {
+          "name": "Alternate: Crystal Computer",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 2,
+          "fingerprint": "1::assembler::circuit-board:3:0|crystal-oscillator:1:0::computer:2:0"
+        }
+      ]
     },
     "Desc_ComputerSuper_C": {
-      "name": "Supercomputer"
+      "name": "Supercomputer",
+      "description": "The next-gen version of a Computer.",
+      "schemas": [
+        {
+          "name": "Supercomputer",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::computer:4:0|circuit-board-high-speed:2:0|high-speed-connector:3:0|plastic:28:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternate: OC Supercomputer",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::modular-frame-lightweight:2:0|cooling-system:2:0::computer-super:1:0"
+        },
+        {
+          "name": "Alternate: Super-State Computer",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::computer:3:0|electromagnetic-control-rod:1:0|battery:10:0|wire:25:0::computer-super:1:0"
+        }
+      ]
     },
     "Desc_ModularFrameLightweight_C": {
-      "name": "Radio Control Unit"
+      "name": "Radio Control Unit",
+      "description": "Enhances and directs radio signals.",
+      "schemas": [
+        {
+          "name": "Radio Control Unit",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::aluminum-casing:32:0|crystal-oscillator:1:0|computer:2:0::modular-frame-lightweight:2:0"
+        },
+        {
+          "name": "Alternate: Radio Connection Unit",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::aluminum-plate-reinforced:4:0|high-speed-connector:2:0|quartz-crystal:12:0::modular-frame-lightweight:1:0"
+        },
+        {
+          "name": "Alternate: Radio Control System",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 2,
+          "fingerprint": "1::manufacturer::crystal-oscillator:1:0|circuit-board:10:0|aluminum-casing:60:0|rubber:30:0::modular-frame-lightweight:3:0"
+        }
+      ]
     },
     "Desc_CrystalOscillator_C": {
-      "name": "Crystal Oscillator"
+      "name": "Crystal Oscillator",
+      "description": "An electronic oscillator circuit that uses the mechanical resonance of a vibrating crystal to create an electrical signal with a precise frequency.",
+      "schemas": [
+        {
+          "name": "Crystal Oscillator",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::quartz-crystal:36:0|cable:28:0|iron-plate-reinforced:5:0::crystal-oscillator:2:0"
+        },
+        {
+          "name": "Alternate: Insulated Crystal Oscillator",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::quartz-crystal:10:0|rubber:7:0|circuit-board-high-speed:1:0::crystal-oscillator:1:0"
+        }
+      ]
     },
     "Desc_QuantumOscillator_C": {
       "name": "Superposition Oscillator",
@@ -1344,7 +2037,7 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 0,
-          "fingerprint": "0::quantum-encoder::quantum-energy:24:1::dark-energy:24:1"
+          "fingerprint": "0::quantum-encoder::samfluctuator:5:0|crystal-shard:3:0|quantum-oscillator:3:0|quantum-energy:24:1::alien-power-fuel:1:0|dark-energy:24:1"
         }
       ]
     },
@@ -1616,7 +2309,7 @@
           "is_alternative": 0,
           "building_slug": "refinery",
           "sort_order": 1,
-          "fingerprint": "0::refinery::rocket-fuel:16:1::ionized-fuel:16:1|compacted-coal:2:0"
+          "fingerprint": "0::refinery::rocket-fuel:16:1|crystal-shard:1:0::ionized-fuel:16:1|compacted-coal:2:0"
         },
         {
           "name": "Rocket Fuel",
@@ -1753,10 +2446,44 @@
       ]
     },
     "Desc_NuclearFuelRod_C": {
-      "name": "Uranium Fuel Rod"
+      "name": "Uranium Fuel Rod",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Uranium Waste when consumed. Caution: Moderately Radioactive.",
+      "schemas": [
+        {
+          "name": "Uranium Fuel Rod",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::uranium-cell:50:0|steel-plate-reinforced:3:0|electromagnetic-control-rod:5:0::nuclear-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternate: Uranium Fuel Unit",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::uranium-cell:100:0|electromagnetic-control-rod:10:0|crystal-oscillator:3:0|rotor:10:0::nuclear-fuel-rod:3:0"
+        }
+      ]
     },
     "Desc_PlutoniumFuelRod_C": {
-      "name": "Plutonium Fuel Rod"
+      "name": "Plutonium Fuel Rod",
+      "description": "Used as fuel for Nuclear Power Plants. Caution: Produces radioactive Plutonium Waste when consumed. Caution: HIGHLY Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutonium Fuel Rod",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::plutonium-cell:30:0|steel-plate:18:0|electromagnetic-control-rod:6:0|aluminum-plate-reinforced:10:0::plutonium-fuel-rod:1:0"
+        },
+        {
+          "name": "Alternate: Plutonium Fuel Unit",
+          "is_alternative": 1,
+          "building_slug": "assembler",
+          "sort_order": 1,
+          "fingerprint": "1::assembler::plutonium-cell:20:0|pressure-conversion-cube:1:0::plutonium-fuel-rod:1:0"
+        }
+      ]
     },
     "Desc_Gunpowder_C": {
       "name": "Black Powder",
@@ -1774,7 +2501,7 @@
           "is_alternative": 1,
           "building_slug": "assembler",
           "sort_order": 1,
-          "fingerprint": "1::assembler::compacted-coal:2:0::gunpowder:6:0"
+          "fingerprint": "1::assembler::sulfur:1:0|compacted-coal:2:0::gunpowder:6:0"
         }
       ]
     },
@@ -1792,7 +2519,17 @@
       ]
     },
     "Desc_Filter_C": {
-      "name": "Gas Filter"
+      "name": "Gas Filter",
+      "description": "Filters out toxins and pollutants from the air when used with a Gas Mask.",
+      "schemas": [
+        {
+          "name": "Gas Filter",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::fabric:2:0|coal:4:0|iron-plate:2:0::filter:1:0"
+        }
+      ]
     },
     "Desc_ColorCartridge_C": {
       "name": "Color Cartridge",
@@ -1803,7 +2540,17 @@
       "description": "PENDING REMOVAL This item will (likely) be removed in a future update. Currently only used as an ingredient in an alternative recipe."
     },
     "Desc_HazmatFilter_C": {
-      "name": "Iodine-Infused Filter"
+      "name": "Iodine-Infused Filter",
+      "description": "Absorbs radioactive particles when used with the Hazmat Suit.",
+      "schemas": [
+        {
+          "name": "Iodine-Infused Filter",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::filter:1:0|high-speed-wire:8:0|aluminum-casing:1:0::hazmat-filter:1:0"
+        }
+      ]
     },
     "Desc_SpikedRebar_C": {
       "name": "Iron Rebar",
@@ -1879,7 +2626,7 @@
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
-          "fingerprint": "0::assembler::cartridge-standard:20:0::cartridge-smart-projectile:10:0"
+          "fingerprint": "0::assembler::cartridge-standard:20:0|high-speed-connector:1:0::cartridge-smart-projectile:10:0"
         }
       ]
     },
@@ -1943,10 +2690,30 @@
       ]
     },
     "Desc_NobeliskCluster_C": {
-      "name": "Cluster Nobelisk"
+      "name": "Cluster Nobelisk",
+      "description": "Detonates into multiple smaller explosions. Practical for clearing out large areas of vegetation and other inconveniences.",
+      "schemas": [
+        {
+          "name": "Cluster Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::nobelisk-explosive:3:0|gunpowder-mk2:4:0::nobelisk-cluster:1:0"
+        }
+      ]
     },
     "Desc_NobeliskNuke_C": {
-      "name": "Nuke Nobelisk"
+      "name": "Nuke Nobelisk",
+      "description": "Uses a nuclear fission reaction to generate a massive explosion. WARNING: Ensure all FICSIT property is clear of the blast zone before detonation.",
+      "schemas": [
+        {
+          "name": "Nuke Nobelisk",
+          "is_alternative": 0,
+          "building_slug": "manufacturer",
+          "sort_order": 0,
+          "fingerprint": "0::manufacturer::nobelisk-explosive:5:0|uranium-cell:20:0|gunpowder-mk2:10:0|circuit-board-high-speed:6:0::nobelisk-nuke:1:0"
+        }
+      ]
     },
     "Desc_ElectromagneticControlRod_C": {
       "name": "Electromagnetic Control Rod",
@@ -1997,7 +2764,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
+          "fingerprint": "0::blender::nuclear-waste:15:0|silica:10:0|nitric-acid:6:1|sulfuric-acid:6:1::non-fissible-uranium:20:0|water:6:1"
         },
         {
           "name": "Alternate: Fertile Uranium",
@@ -2063,15 +2830,35 @@
           "is_alternative": 0,
           "building_slug": "quantum-encoder",
           "sort_order": 0,
-          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::dark-energy:20:1"
+          "fingerprint": "0::quantum-encoder::ficsonium:2:0|electromagnetic-control-rod:2:0|ficsite-mesh:40:0|quantum-energy:20:1::ficsonium-fuel-rod:1:0|dark-energy:20:1"
         }
       ]
     },
     "Desc_NuclearWaste_C": {
-      "name": "Uranium Waste"
+      "name": "Uranium Waste",
+      "description": "The by-product of consuming Uranium Fuel Rods in a Nuclear Power Plant. Non-fissile Uranium can be extracted. Handle with caution. Caution: HIGHLY Radioactive.",
+      "schemas": [
+        {
+          "name": "Uranium Waste",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::nuclear-fuel-rod:1:0::nuclear-waste:50:0"
+        }
+      ]
     },
     "Desc_PlutoniumWaste_C": {
-      "name": "Plutonium Waste"
+      "name": "Plutonium Waste",
+      "description": "The by-product of consuming Plutonium Fuel Rods in a Nuclear Power Plant. Must be stored in a safe location. Handle with caution. Caution: EXTREMELY Radioactive.",
+      "schemas": [
+        {
+          "name": "Plutonium Waste",
+          "is_alternative": 0,
+          "building_slug": "generator-nuclear",
+          "sort_order": 0,
+          "fingerprint": "0::generator-nuclear::plutonium-fuel-rod:1:0::plutonium-waste:10:0"
+        }
+      ]
     },
     "Desc_Crystal_C": {
       "name": "Blue Power Slug",
@@ -2086,20 +2873,102 @@
       "description": "A strange slug radiating a powerful unknown power."
     },
     "Desc_CrystalShard_C": {
-      "name": "Power Shard"
+      "name": "Power Shard",
+      "description": "Power Slug mucus compressed into a solid crystal-like shard. It radiates a strange power.",
+      "schemas": [
+        {
+          "name": "Power Shard (1)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 0,
+          "fingerprint": "0::constructor::crystal:1:0::crystal-shard:1:0"
+        },
+        {
+          "name": "Power Shard (2)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 1,
+          "fingerprint": "0::constructor::crystal-mk2:1:0::crystal-shard:2:0"
+        },
+        {
+          "name": "Power Shard (5)",
+          "is_alternative": 0,
+          "building_slug": "constructor",
+          "sort_order": 2,
+          "fingerprint": "0::constructor::crystal-mk3:1:0::crystal-shard:5:0"
+        },
+        {
+          "name": "Synthetic Power Shard",
+          "is_alternative": 0,
+          "building_slug": "quantum-encoder",
+          "sort_order": 3,
+          "fingerprint": "0::quantum-encoder::time-crystal:2:0|dark-matter:2:0|quartz-crystal:12:0|quantum-energy:12:1::crystal-shard:1:0|dark-energy:12:1"
+        }
+      ]
     },
     "Desc_ResourceSinkCoupon_C": {
       "name": "FICSIT Coupon",
       "description": "A special FICSIT bonus program Coupon, obtained through the AWESOME Sink. Can be redeemed in the AWESOME Shop for bonus milestones and rewards."
     },
     "Desc_SpaceElevatorPart_1_C": {
-      "name": "Smart Plating"
+      "name": "Smart Plating",
+      "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Smart Plating",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::iron-plate-reinforced:1:0|rotor:1:0::space-elevator-part-1:1:0"
+        },
+        {
+          "name": "Alternate: Plastic Smart Plating",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::iron-plate-reinforced:1:0|rotor:1:0|plastic:3:0::space-elevator-part-1:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_2_C": {
-      "name": "Versatile Framework"
+      "name": "Versatile Framework",
+      "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Versatile Framework",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::modular-frame:1:0|steel-plate:12:0::space-elevator-part-2:2:0"
+        },
+        {
+          "name": "Alternate: Flexible Framework",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::modular-frame:1:0|steel-plate:6:0|rubber:8:0::space-elevator-part-2:2:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_3_C": {
-      "name": "Automated Wiring"
+      "name": "Automated Wiring",
+      "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly.",
+      "schemas": [
+        {
+          "name": "Automated Wiring",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::stator:1:0|cable:20:0::space-elevator-part-3:1:0"
+        },
+        {
+          "name": "Alternate: Automated Speed Wiring",
+          "is_alternative": 1,
+          "building_slug": "manufacturer",
+          "sort_order": 1,
+          "fingerprint": "1::manufacturer::stator:2:0|wire:40:0|high-speed-connector:1:0::space-elevator-part-3:4:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_4_C": {
       "name": "Modular Engine",
@@ -2128,7 +2997,17 @@
       ]
     },
     "Desc_SpaceElevatorPart_7_C": {
-      "name": "Assembly Director System"
+      "name": "Assembly Director System",
+      "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. This extremely fast and precise computing system is specifically designed to direct the Project Assembly: Assembly Phase.",
+      "schemas": [
+        {
+          "name": "Assembly Director System",
+          "is_alternative": 0,
+          "building_slug": "assembler",
+          "sort_order": 0,
+          "fingerprint": "0::assembler::space-elevator-part-5:2:0|computer-super:1:0::space-elevator-part-7:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_6_C": {
       "name": "Magnetic Field Generator",
@@ -2139,7 +3018,7 @@
           "is_alternative": 0,
           "building_slug": "assembler",
           "sort_order": 0,
-          "fingerprint": "0::assembler::electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
+          "fingerprint": "0::assembler::space-elevator-part-2:5:0|electromagnetic-control-rod:2:0::space-elevator-part-6:2:0"
         }
       ]
     },
@@ -2152,12 +3031,22 @@
           "is_alternative": 0,
           "building_slug": "manufacturer",
           "sort_order": 0,
-          "fingerprint": "0::manufacturer::motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
+          "fingerprint": "0::manufacturer::space-elevator-part-4:5:0|motor-lightweight:2:0|cooling-system:6:0|modular-frame-fused:2:0::space-elevator-part-8:2:0"
         }
       ]
     },
     "Desc_SpaceElevatorPart_9_C": {
-      "name": "Nuclear Pasta"
+      "name": "Nuclear Pasta",
+      "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 500-1500 MW (1000 MW average). Nuclear Pasta is extremely dense degenerate matter, formed when extreme pressure forces protons and electrons together into neutrons. It is theorized to exist naturally within the crust of neutron stars.",
+      "schemas": [
+        {
+          "name": "Nuclear Pasta",
+          "is_alternative": 0,
+          "building_slug": "particle-accelerator",
+          "sort_order": 0,
+          "fingerprint": "0::particle-accelerator::copper-dust:200:0|pressure-conversion-cube:1:0::space-elevator-part-9:1:0"
+        }
+      ]
     },
     "Desc_SpaceElevatorPart_10_C": {
       "name": "Biochemical Sculptor",
@@ -2168,7 +3057,7 @@
           "is_alternative": 0,
           "building_slug": "blender",
           "sort_order": 0,
-          "fingerprint": "0::blender::ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
+          "fingerprint": "0::blender::space-elevator-part-7:1:0|ficsite-mesh:80:0|water:20:1::space-elevator-part-10:4:0"
         }
       ]
     },

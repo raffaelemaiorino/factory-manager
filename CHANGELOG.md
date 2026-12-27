@@ -9,6 +9,22 @@ e il versioning [Semantic Versioning](https://semver.org/lang/it/).
 
 ## [Unreleased]
 
+## [3.12.22] - 2026-12-26
+
+### Fixed
+- Il catalogo mostra descrizioni e nomi delle ricette nella lingua scelta, invece del testo italiano di fallback
+- Splash, dialoghi di file, errori di avvio e suggerimenti della calcolatrice seguono la lingua dell’interfaccia
+- I messaggi di errore del database arrivano tradotti; i veicoli usano il nome localizzato quando disponibile
+
+## [3.12.21] - 2026-12-26
+
+### Changed
+- Aggiornato Electron alla versione 45.8.2.
+- L’esportazione dei grafi in PNG usa ora `html-to-image` 2.3.15.
+
+### Security
+- Aggiornate le dipendenze di compilazione, inclusa la correzione di `semver` per GHSA-rfgr-cjwv-66j6.
+
 ## [3.12.20] - 2026-12-06
 
 ### Changed

@@ -827,6 +827,25 @@
     "backspaceAria": "Borrar dígito",
     "clipboardAria": "Portapapeles",
     "copy": "Copiar",
-    "paste": "Pegar"
+    "paste": "Pegar",
+    "mcTitle": "Borrar memoria",
+    "mrTitle": "Recuperar memoria",
+    "mPlusTitle": "Sumar a memoria",
+    "mMinusTitle": "Restar de memoria",
+    "msTitle": "Guardar en memoria"
+  },
+  "splash": {
+    "preparing": "Preparando datos…"
+  },
+  "boot": {
+    "failedTitle": "No se pudo iniciar Factory Manager"
+  },
+  "dialogs": {
+    "allFiles": "Todos los archivos",
+    "exportPng": "Exportar árbol PNG",
+    "exportProduction": "Exportar plano de producción",
+    "importProduction": "Importar plano de producción",
+    "exportEnergy": "Exportar plano de energía",
+    "importEnergy": "Importar plano de energía"
   }
 }

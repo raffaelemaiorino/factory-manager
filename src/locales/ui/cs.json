@@ -827,6 +827,25 @@
     "backspaceAria": "Smazat číslici",
     "clipboardAria": "Schránka",
     "copy": "Kopírovat",
-    "paste": "Vložit"
+    "paste": "Vložit",
+    "mcTitle": "Vymazat paměť",
+    "mrTitle": "Vyvolat paměť",
+    "mPlusTitle": "Přičíst k paměti",
+    "mMinusTitle": "Odečíst od paměti",
+    "msTitle": "Uložit do paměti"
+  },
+  "splash": {
+    "preparing": "Připravuji data…"
+  },
+  "boot": {
+    "failedTitle": "Factory Manager se nepodařilo spustit"
+  },
+  "dialogs": {
+    "allFiles": "Všechny soubory",
+    "exportPng": "Exportovat strom PNG",
+    "exportProduction": "Exportovat výrobní plán",
+    "importProduction": "Importovat výrobní plán",
+    "exportEnergy": "Exportovat energetický plán",
+    "importEnergy": "Importovat energetický plán"
   }
 }
