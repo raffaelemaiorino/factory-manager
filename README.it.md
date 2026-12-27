@@ -35,14 +35,20 @@ Stessa logica per l’**energia**: obiettivo in **MW** oppure in **consumo combu
 - Toolbar: suggerimenti Mk **Nastri/tubi** sugli archi (off di default); export grafo in **PNG**
 - Header compatto in modalità albero così il canvas prende lo schermo
 - Conteggio macchine @ clock in evidenza su nodi e passi; riepilogo costruzione per edificio
+- **Albero a Gruppi** — se lo schema ha raggruppamenti, ogni gruppo è un nodo con soli input e output principali
+- Sugli input compaiono **(non collegato)** o **(esterno)** se manca la fornitura, o arriva da un altro schema
 
 ### Schemi di produzione
 
-- Catalogo oggetti e ricette; selettore risorse con sezione **Cronologia**
+- Catalogo oggetti: nomi, descrizioni e ricette; selettore risorse con sezione **Cronologia**
+- Rinomina, duplica ed evidenzia gli schemi; rinomina i singoli step
+- Raggruppa gli step, poi rinomina, comprimi e riordina i gruppi; lo stato compresso resta salvato
 - Catene: input, output, numero macchine, rate, overclock, Somersloop
 - Rate input/output editabili (anche byproduct) — ricalcolano macchine e overclock
 - **Schema Risorsa Input / Output** — aggiungi una ricetta che produce o consuma un oggetto scelto (es. smaltire scorie di uranio)
-- Estrazioni con riparto multi-fonte; auto-scala estrattori/nodi se l’output supera il max a 250% OC
+- Collega un input al surplus di un altro schema produzione (**Collega da produzione**)
+- Estrazioni divise in **Minerali**, **Liquidi** e **Pozzi di risorse** (sottonodi, pressurizzatore, azoto); acqua e greggio come pompa o pozzo
+- Riparto multi-fonte; auto-scala estrattori/nodi se l’output supera il max a 250% OC
 - Schema linee, Mk nastro/tubo per step, allinea-macchine, pannelli Input/Output per macchina
 - Salva i progetti e riaprili dopo
 
@@ -55,9 +61,11 @@ Stessa logica per l’**energia**: obiettivo in **MW** oppure in **consumo combu
 
 ### Piani di trasporto
 
-- Percorsi salvati con tipo mezzo (treno, drone, camion, …), cargo, tempi andata/ritorno (min o s)
-- Conteggio automatico mezzi/vagoni; Mk nastro/tubo per stazione; rispetto del tetto 2 porte piattaforma
-- Treni: numero di convogli ripartisce il carico; anteprima composizione e contenuto per vagone
+- Per ora piani sul vagone merci (treni); camion, drone e altri mezzi restano visibili ma disabilitati
+- Percorsi salvati con cargo e tempi andata/ritorno (min o s)
+- Conteggio automatico vagoni; Mk nastro/tubo per stazione; rispetto del tetto 2 porte piattaforma
+- Solidi: vagoni dedicati, oppure misti con altri solidi; i fluidi restano in vagoni dedicati
+- Treni: numero di convogli ripartisce il carico; anteprima composizione; click su un vagone per slot o serbatoio
 - Dashboard flotta (KPI, card, grafico) e scorciatoia Trasporti
 
 ### Condividi e riprendi gli schemi
@@ -69,12 +77,12 @@ Esporta e importa in JSON sia la produzione sia l’energia (estrazioni, generat
 - Consumo base (MW) nel catalogo per estrattori e macchine di produzione
 - Consumo calcolato su schemi ed estrazioni con overclock e Somersloop
 - Frammenti energetici e Somersloop nel riepilogo laterale e totali nel box Info
-- Dashboard con KPI consumo/bilancio, grafico produzione vs consumo, top catene e avviso se sprechi più di quanto produci
+- Dashboard con KPI consumo/bilancio, grafico produzione vs consumo, top catene, mix generatori, deficit risorse e avviso se sprechi più di quanto produci
 - Stato chiaro: Coperta / Deficit / Non coperta, con MW di margine o di deficit
 
 ### Multilingua
 
-Parti da italiano e inglese, poi tutte le lingue del catalogo SCIM (tedesco, francese, spagnolo, polacco, portoghese, olandese e altre): interfaccia + nomi di risorse, edifici, ricette e mezzi di trasporto. La preferenza resta al riavvio. Per arabo, ebraico e persiano c’è un layout RTL di base. Se manca un pezzo di UI, si cade in inglese senza rompere l’app. Le nuove installazioni partono da UI inglese e formato numeri en-US.
+Parti da italiano e inglese, poi tutte le lingue del catalogo SCIM (tedesco, francese, spagnolo, polacco, portoghese, olandese e altre): interfaccia + nomi e descrizioni di risorse, edifici, ricette e mezzi di trasporto. La preferenza resta al riavvio. Per arabo, ebraico e persiano c’è un layout RTL di base. Se manca un pezzo di UI, si cade in inglese senza rompere l’app. Le nuove installazioni partono da UI inglese e formato numeri en-US.
 
 ### Desktop, dati sul tuo PC
 

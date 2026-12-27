@@ -1,5 +1,13 @@
 # Registro tecnico
 
+## 2026-12-27 · Cursor · Composer · 3.12.23 · README allineato alle funzioni già in app
+
+- Il README GitHub (`README.md` in pagina, `README.it.md` dal link) descriveva auto-plan, albero e trasporti generici, ma ometteva funzioni già rilasciate: pozzi di risorse, raggruppamenti, «Collega da produzione», etichette albero, e diceva ancora che si sceglievano drone/camion. Confrontato `CHANGELOG.md` con i testi UI attuali (`en.json` / `it.json`, `transport-ui.js`: solo `freight-wagon` selezionabile).
+- Aggiornati i due README in parallelo: albero a gruppi e etichette (non collegato)/(esterno); catalogo con descrizioni; rinomina/duplica/evidenzia e gruppi; collegamento da produzione; picker Minerali/Liquidi/Pozzi; trasporti solo vagone merci, solidi dedicati o misti, click vagone; dashboard mix generatori e deficit risorse. Nessun cambio di codice applicativo.
+- File toccati — `README.md`, `README.it.md`, `package.json`, `CHANGELOG.md`, `CHANGELOG.en.md` e questo registro.
+- Verifiche — confronto changelog ↔ README ↔ chiavi i18n e `isTransportVehicleSelectable`. Nessun test automatico sul markdown. Da controllare a occhio la pagina GitHub dopo il push.
+- Limiti — README resta una panoramica, non un manuale: niente dettaglio pressurizzatore 150 MW, mix fluidi sempre dedicati già implicito, né ogni fix di changelog.
+
 ## 2026-12-26 · Cursor · Composer · 3.12.22 · Traduzioni catalogo, UI e errori database
 
 - La verifica in `out/verifica-traduzioni.md` mostrava descrizioni e ricette italiane nel catalogo non italiano, testi fissi in Electron/boot/calcolatrice, veicoli solo IT/EN e errori DB in italiano. Il parser SCIM saltava le ricette con decimali `٫` (ar/fa/no) e con separatore delle migliaia NBSP tipo `1 500` (cs/fr e altre): Biomass (Alien Protein) e molte ricette avanzate restavano senza nome. Alcune pagine SCIM elencano Compacted Coal senza flag alternate, quindi il fingerprint `0::assembler::…` non coincideva con quello canonico `1::…` e il fallback su `sort_order` poteva attaccare il nome sbagliato.

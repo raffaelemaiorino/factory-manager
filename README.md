@@ -35,14 +35,20 @@ Same idea for **power**: set a target as **MW** or as **fuel consumption /min** 
 - Toolbar: **Belts/pipes** Mk hints on edges (off by default); export graph as **PNG**
 - Compact header in tree mode so the canvas gets the screen
 - Machine count @ clock highlighted on nodes and plan steps; build summary by building type
+- **Group tree** — if the plan has groups, each group is one node with only main inputs and outputs
+- Inputs show **(unlinked)** or **(external)** when they have no supply, or come from another plan
 
 ### Production plans
 
-- Browse the game item catalog and recipes; resource picker with a recent **History** section
+- Browse the game item catalog: names, descriptions, and recipes; resource picker with a recent **History** section
+- Rename, duplicate, and highlight plans; rename individual steps
+- Group steps, then rename, collapse, and reorder groups; collapse state is kept
 - Plan chains: inputs, outputs, machine counts, rates, overclock, Somersloop
 - Editable input/output rates (including byproducts) — recalculate machines and overclock
 - **Resource Schema Input / Output** — add a recipe that produces or consumes a chosen item (e.g. dispose of uranium waste)
-- Extractions with multi-source link allocation; auto-scale extractors/nodes when output exceeds max at 250% OC
+- Link an input to surplus from another production plan (**Link from production**)
+- Extractions split into **Minerals**, **Fluids**, and **Resource wells** (sub-nodes, pressurizer, nitrogen); water and crude oil as pump or well
+- Multi-source link allocation; auto-scale extractors/nodes when output exceeds max at 250% OC
 - Line schematic, per-step belt/pipe Mk, align-machines helper, Input/Output per machine panels
 - Save projects and reopen them later
 
@@ -55,9 +61,11 @@ Same idea for **power**: set a target as **MW** or as **fuel consumption /min** 
 
 ### Transport plans
 
-- Saved routes with vehicle type (train, drone, truck, …), cargo, outbound/return times (min or s)
-- Automatic vehicle / freight-car counts; station belt/pipe Mk; 2-port platform cap awareness
-- Trains: convoy count splits load across trains; composition preview and per-car contents
+- Freight-car (train) plans for now; trucks, drones, and other vehicles stay visible but disabled
+- Saved routes with cargo and outbound/return times (min or s)
+- Automatic freight-car counts; station belt/pipe Mk; 2-port platform cap awareness
+- Solids: dedicated cars, or mixed with other solids; fluids stay in dedicated cars
+- Trains: convoy count splits load across trains; composition preview; click a car for slots or the fluid tank
 - Dashboard fleet overview (KPIs, cards, chart) and Transport shortcut
 
 ### Share and restore plans
@@ -69,12 +77,12 @@ Export and import JSON for production and power (extractions, generators, links)
 - Base MW use in the catalog for extractors and production machines
 - Calculated use on plans and extractions (overclock + Somersloop)
 - Power shards and Somersloops in the side summary, plus totals in Info
-- Dashboard KPIs for use / balance, production vs use chart, top chains, and a warning if you burn more than you produce
+- Dashboard KPIs for use / balance, production vs use chart, top chains, generator mix, resource deficits, and a warning if you burn more than you produce
 - Clear status: Covered / Deficit / Uncovered, with MW of headroom or shortfall
 
 ### Languages
 
-Italian and English first, then the full SCIM catalog set (German, French, Spanish, Polish, Portuguese, Dutch, and more) — UI strings plus resource, building, recipe, and transport names. Your language choice is kept across restarts. Arabic, Hebrew, and Persian get basic RTL layout. If a UI string is missing, it falls back to English without breaking the app. New installs default to English UI and en-US number format.
+Italian and English first, then the full SCIM catalog set (German, French, Spanish, Polish, Portuguese, Dutch, and more) — UI strings plus resource, building, recipe, item description, and transport names. Your language choice is kept across restarts. Arabic, Hebrew, and Persian get basic RTL layout. If a UI string is missing, it falls back to English without breaking the app. New installs default to English UI and en-US number format.
 
 ### Desktop app, data on your PC
 

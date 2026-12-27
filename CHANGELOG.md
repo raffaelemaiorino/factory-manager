@@ -9,6 +9,11 @@ e il versioning [Semantic Versioning](https://semver.org/lang/it/).
 
 ## [Unreleased]
 
+## [3.12.23] - 2026-12-27
+
+### Changed
+- README: funzioni già presenti nell’app (pozzi, gruppi, collegamenti tra schemi, trasporti treno) ora descritte in italiano e inglese
+
 ## [3.12.22] - 2026-12-26
 
 ### Fixed

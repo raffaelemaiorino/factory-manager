@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.12.23] - 2026-12-27
+
+### Changed
+- README: features already in the app (resource wells, groups, cross-plan links, train transport) are now described in English and Italian
+
 ## [3.12.22] - 2026-12-26
 
 ### Fixed
